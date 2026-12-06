@@ -1,0 +1,103 @@
+{
+  "postgres_version": "PostgreSQL 16.6, compiled by Visual C++ build 1942, 64-bit",
+  "isolated_database": "uniguide_stage5b_test (127.0.0.1:55432)",
+  "expected_csv_counts": {
+    "sources": 1605,
+    "accreditation_bodies": 16,
+    "institutions": 285,
+    "campuses": 500,
+    "departments": 726,
+    "programs": 2621,
+    "program_offerings": 3152,
+    "eligibility_rules": 182,
+    "admission_cycles": 61,
+    "fee_schedules": 793,
+    "fee_components": 2562,
+    "scholarships": 226,
+    "program_accreditations": 10788,
+    "qualifications": 4734,
+    "recognition_records": 500,
+    "fact_verifications": 285,
+    "change_log": 1368
+  },
+  "imported_pg_counts": {
+    "sources": 1605,
+    "accreditation_bodies": 16,
+    "institutions": 285,
+    "campuses": 500,
+    "departments": 726,
+    "programs": 2621,
+    "program_offerings": 3152,
+    "eligibility_rules": 182,
+    "admission_cycles": 61,
+    "fee_schedules": 793,
+    "fee_components": 2562,
+    "scholarships": 226,
+    "program_accreditations": 10788,
+    "qualifications": 4734,
+    "recognition_records": 500,
+    "fact_verifications": 285,
+    "change_log": 1368
+  },
+  "queries": {
+    "recognized_active_universities": 267,
+    "universities_with_recognized_subcampuses": 59,
+    "programs_offered_at_comsats_lahore": 51,
+    "programs_offered_at_uet_lahore_gujranwala": 0,
+    "eligibility_rules_total_with_institution": 182,
+    "admission_cycles_open": 24,
+    "admission_cycles_closed": 24,
+    "fee_schedules_pkr": 791,
+    "scholarships_total": 226,
+    "professionally_accredited_programs": 6414,
+    "excluded_suspended_or_needs_review_institutions": 18,
+    "excluded_pnmc_fake_institutes": 38,
+    "excluded_naeac_not_accredited": 54,
+    "excluded_expired_or_stopped_accreditations": 90,
+    "main_campuses_operational_unknown": 265,
+    "main_campuses_operational_active_documented": 20,
+    "offerings_unresolved_null_campus": 20
+  },
+  "checks": [
+    {
+      "check": "pg_migration_executed",
+      "status": "PASS",
+      "detail": "PostgreSQL 16.6, compiled by Visual C++ build 1942, 64-bit"
+    },
+    {
+      "check": "pg_all_17_tables_exact_counts",
+      "status": "PASS",
+      "detail": "17/17 tables matched CSV counts"
+    },
+    {
+      "check": "pg_duplicate_prevention",
+      "status": "PASS",
+      "detail": "UniqueViolation caught=True"
+    },
+    {
+      "check": "pg_foreign_key_rejection",
+      "status": "PASS",
+      "detail": "ForeignKeyViolation caught=True"
+    },
+    {
+      "check": "pg_transaction_rollback",
+      "status": "PASS",
+      "detail": "mid=286, after_rollback=285"
+    },
+    {
+      "check": "pg_idempotent_repeat_import",
+      "status": "PASS",
+      "detail": "All 17 tables unchanged after ON CONFLICT DO NOTHING repeat import"
+    },
+    {
+      "check": "pg_update_correction_workflow",
+      "status": "PASS",
+      "detail": "update_and_change_log_verified=True"
+    },
+    {
+      "check": "pg_student_and_safety_queries",
+      "status": "PASS",
+      "detail": "All student-facing and publication-safety queries verified"
+    }
+  ]
+}

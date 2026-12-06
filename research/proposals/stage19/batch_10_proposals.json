@@ -1,0 +1,1411 @@
+{
+  "batch_number": 10,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "3bb1f789-04c7-519e-bc9a-253db27823d1",
+      "directory_index": 94,
+      "canonical_name": "Jinnah University for Women",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.juw.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.juw.edu.pk/",
+      "homepage_title": "JUW \u2013 Jinnah University for Women, Karachi",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.juw.edu.pk/academic-calendar/",
+          "http_status": 200,
+          "title": "Academic Calendar \u2013 JUW"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.juw.edu.pk/campus-facilities/library-1",
+          "http_status": 404,
+          "title": "Page not found \u2013 JUW"
+        },
+        {
+          "category": "admissions",
+          "url": "http://admission.juw.edu.pk/",
+          "http_status": 200,
+          "title": "Welcome to Admission Portal | Jinnah University for Women"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.juw.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 JUW"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D Degrees Awarded By The University",
+          "level": "doctoral",
+          "source_url": "https://www.juw.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/M.Phil Degrees Awarded by The University",
+          "level": "postgraduate",
+          "source_url": "https://www.juw.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "(MoU) between Jinnah University for Women and Ecommerce Gateway Pakistan",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "Jinnah University for Women Organizes an Insightful Session on the National Research Program for Universities (NRPU)",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "A Celebration of Art, Creativity & Imagination!",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "Pakistan\u2019s Image in International Media: Challenges and Opportunities",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "Admission Related Queries:",
+          "source_url": "https://www.juw.edu.pk/"
+        },
+        {
+          "text": "*Terminal Examinations",
+          "source_url": "https://www.juw.edu.pk/academic-calendar/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Life on Campus",
+        "Campus Facilities",
+        "CAMPUS FACILITIES"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2027",
+        "Session 2027",
+        "Spring 2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f49920a8-10bc-5e77-8009-ec4fbb70ba7c",
+      "directory_index": 95,
+      "canonical_name": "Kalam Bibi International Women Institute, Bannu",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Bannu",
+      "configured_url": "https://www.kiwi.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.kiwi.edu.pk",
+      "homepage_title": "Kalam Bibi International Women Institute Bannu | KIWI Bannu",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.kiwi.edu.pk/academic%20council.php",
+          "http_status": 200,
+          "title": "Academic Council | KIWI Bannu"
+        },
+        {
+          "category": "admissions",
+          "url": "https://eportal.kiwi.edu.pk/",
+          "http_status": 200,
+          "title": "KIWI Admission Portal"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.kiwi.edu.pk/merit_list.php",
+          "http_status": 200,
+          "title": "Merit List - Fall 2026 | KIWI Bannu"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Kalam Bibi International Women Institute Bannu | KIWI Bannu",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "THE KALAM BIBI INTERNATIONAL WOMEN INSTITUTE, BANNU",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "Controller of Examinations Message",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "The Senate",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "Examination Section",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "KIWI Bannu Studio Flats",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "CAIDS 2025: KIWI Bannu Collaborates with Leading Universities for International Conference on Computing and AI",
+          "source_url": "https://www.kiwi.edu.pk"
+        },
+        {
+          "text": "KIWI Bannu Engages with National Leadership at Parliament House to Boost Women\u2019s Educational Development",
+          "source_url": "https://www.kiwi.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "KIWI Campus Finance Office"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2b8d9f85-d1c9-566a-ab86-1940029e96e8",
+      "directory_index": 96,
+      "canonical_name": "Karachi Institute of Economics & Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://kiet.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://kiet.edu.pk/",
+      "homepage_title": "Karachi Institute of Economics and Technology | KIET",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://kiet.edu.pk/#admissions",
+          "http_status": 200,
+          "title": "Karachi Institute of Economics and Technology | KIET"
+        },
+        {
+          "category": "fees",
+          "url": "https://kiet.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Karachi Institute of Economics and Technology | Fee Structure"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://admissions.kiet.edu.pk/scholarship-fee-discount/",
+          "http_status": 200,
+          "title": "KIET ADMISSIONS | Scholarship & Fee Discount"
+        },
+        {
+          "category": "programs",
+          "url": "https://kiet.edu.pk/programs/",
+          "http_status": 200,
+          "title": "Karachi Institute of Economics and Technology | \"Programs Overview: Explore the Pathways to Success "
+        },
+        {
+          "category": "campuses",
+          "url": "https://kiet.edu.pk/about/#campus",
+          "http_status": 200,
+          "title": "Karachi Institute of Economics and Technology | Best University in Karachi"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Faculty",
+          "level": "doctoral",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-ERP",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computing Information Sciences",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 2.5 Year",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Phd Computer Science",
+          "level": "doctoral",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Business Administrator",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA BBA 4 years",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Non Business Degree",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Phd Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Faculty",
+          "level": "doctoral",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Faculty Members",
+          "level": "doctoral",
+          "source_url": "https://kiet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Management Science",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Enterprise Resource Planning (ERP)",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Enterprise Resource Planning",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computing & Information Sciences",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (2.5 Year)",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-CS or 4-Year degree (bridge courses may apply)",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil in relevant area (18 years education)",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Management Sciences",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (4-Year) or 16-Year Management degree",
+          "level": "undergraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences / MPhil",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA / MBA or 4-Year degree (bridge courses may apply)",
+          "level": "postgraduate",
+          "source_url": "https://kiet.edu.pk/programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Collaboration",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "International Conferences",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "latest updates",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "\ud83c\udf93 **NED University and KIET QECs Jointly Host International Seminar**",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "\ud83c\udf93 **NED University and KIET QECs Jointly Host International Seminar** The Quality Enhancement Cells (QECs) of **NED University of Engineering\u2026",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Day 1 | IRCBM 2026 at KIET Glimpses from Day 1 of the 4th International Research Conference on Business Management\u2026",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "*Day 1 | IRCBM 2026 at KIET* Glimpses from Day 1 of the 4th International Research Conference on Business Management\u2026",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Registration & Examination",
+          "source_url": "https://kiet.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "13,000+",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Research funding of over Rs. 200 million",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "13,000+ alumni worldwide",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Rs 30,000/-",
+          "source_url": "https://kiet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs 20,000/-",
+          "source_url": "https://kiet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Each student is required to pay Rs. 1,500/- per semester for IT Charges and Rs. 1,000/- per semester for Examination Fee.",
+          "source_url": "https://kiet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Each student is required to pay Rs. 700/- per semester for copies of research work and publication journal by the Institute.",
+          "source_url": "https://kiet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Internship/Project fees are charged per credit hour, whereas Rs. 38,000/- shall be charged for MS program thesis.",
+          "source_url": "https://kiet.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Fee Discount",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Scholarships and financial assistance for deserving students",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "Wide range of scholarships & concessions",
+          "source_url": "https://kiet.edu.pk/"
+        },
+        {
+          "text": "KIET ADMISSIONS | Scholarship & Fee Discount",
+          "source_url": "https://admissions.kiet.edu.pk/scholarship-fee-discount/"
+        },
+        {
+          "text": "Scholarship & Fee Discount",
+          "source_url": "https://admissions.kiet.edu.pk/scholarship-fee-discount/"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "World-Class Campus",
+        "A Campus Built",
+        "Our Campus",
+        "Campus Life",
+        "KIET is more than academics \u2014 it's a community. Get involved in student societies, sports, and campus events year-round."
+      ],
+      "sessions_detected": [
+        "2027",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "ee13db3e-11a4-50b6-a56d-a1a812d18b56",
+      "directory_index": 97,
+      "canonical_name": "Karachi Institute of Technology and Entrepreneurship (KITE), Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://kite.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://kite.edu.pk/",
+      "homepage_title": "Site Maintenance",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "c3bbccf7-a6cf-57ad-bb38-a1895238a1b1",
+      "directory_index": 98,
+      "canonical_name": "Karachi Metropolitan University, Karachi",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Abbottabad",
+      "configured_url": "https://thekmu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://thekmu.edu.pk/",
+      "homepage_title": "Home -",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://thekmu.edu.pk/admission/",
+          "http_status": 200,
+          "title": "Admission -"
+        },
+        {
+          "category": "programs",
+          "url": "https://thekmu.edu.pk/department-of-physical-therapy/",
+          "http_status": 200,
+          "title": "Department Of Physical Therapy -"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "DPT (Doctor of Physical Therapy)",
+          "level": "professional",
+          "source_url": "https://thekmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Hubs",
+          "source_url": "https://thekmu.edu.pk/"
+        },
+        {
+          "text": "Connect with international students, exchange programs, and global career opportunities",
+          "source_url": "https://thekmu.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://thekmu.edu.pk/"
+        },
+        {
+          "text": "Provide immersive, cutting-edge clinical training using advanced simulation",
+          "source_url": "https://thekmu.edu.pk/department-of-physical-therapy/"
+        },
+        {
+          "text": "evidence-based care across diverse settings through simulation-based education",
+          "source_url": "https://thekmu.edu.pk/department-of-physical-therapy/"
+        },
+        {
+          "text": "Related Downloads",
+          "source_url": "https://thekmu.edu.pk/department-of-physical-therapy/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Discover our world-class academic programs, vibrant campus life, and available financial aid options. Take the first step toward shaping your future today.",
+        "Campus Life"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2232dd86-7fb3-57b1-9fed-e13ba536b358",
+      "directory_index": 99,
+      "canonical_name": "Karachi School of Business and Leadership",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.ksbl.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ksbl.edu.pk/",
+      "homepage_title": "Karachi School of Business and Leadership. KSBL - Karachi School of Business & Leadership",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.ksbl.edu.pk/specialization-program/",
+          "http_status": 200,
+          "title": "Specialization Program | Karachi School of Business and Leadership - Karachi School of Business & Le"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.ksbl.edu.pk/mba/admissions/",
+          "http_status": 200,
+          "title": "MBA Admissions - Karachi School of Business & Leadership"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.ksbl.edu.pk/mba/fees/",
+          "http_status": 200,
+          "title": "MBA Fee Structure - Karachi School of Business & Leadership"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.ksbl.edu.pk/mba/financial-assistance/",
+          "http_status": 200,
+          "title": "Scholarships and Financial Assistance | KSBL"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.ksbl.edu.pk/campus/",
+          "http_status": 200,
+          "title": "Life at KSBL Campus - Karachi School of Business & Leadership - Karachi School of Business & Leaders"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS Business Analytics",
+          "level": "postgraduate",
+          "source_url": "https://www.ksbl.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Management & Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Admissions - Karachi School of Business & Leadership",
+          "level": "postgraduate",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MEBA & BSIT&S",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Fee Structure - Karachi School of Business & Leadership",
+          "level": "postgraduate",
+          "source_url": "https://www.ksbl.edu.pk/mba/fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be admitted to an Undergraduate Program for",
+          "level": "undergraduate",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "National Center for Sustainable Growth (NCSG)",
+          "source_url": "https://www.ksbl.edu.pk/"
+        },
+        {
+          "text": "Bridging International Governance and Higher Education: Netherlands Ambassador Visits KSBL",
+          "source_url": "https://www.ksbl.edu.pk/"
+        },
+        {
+          "text": "At KSBL, shaping the future of global leadership requires a blend of academic excellence, strategic innovation, and strong international connections.",
+          "source_url": "https://www.ksbl.edu.pk/"
+        },
+        {
+          "text": "Colgate Palmolive Pakistan",
+          "source_url": "https://www.ksbl.edu.pk/"
+        },
+        {
+          "text": "KMAT/GMAT/GRE/GAT General",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "This includes HSSC (min. 60% marks), A-Levels (Minimum one B and 2 Cs) or Equivalent & IB",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "KMAT (KSBL Management Admission Test). NTS, GAT, GRE, GMAT are also accepted",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "The credits transferred shall not be counted in calculating the CGPA of the student.",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "A processing fee for PG of PKR 5000 will be charged, which will also include the fee for KMAT",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "Processing fee for UG of PKR 3000 will be charged , which include the fee for KUAT",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "Per credit hour fee is Rs. 23,595 (Total for 3 credit hours: Rs. 70,785; Estimated per semester: Rs. 353,925)",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "Per credit hour fee is Rs. 35,090 (Total for 3 credit hours: Rs. 105,270; Estimated per semester: Rs. 421,080)",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "*38,500",
+          "source_url": "https://www.ksbl.edu.pk/mba/fees/"
+        },
+        {
+          "text": "*35,090",
+          "source_url": "https://www.ksbl.edu.pk/mba/fees/"
+        },
+        {
+          "text": "*23,595",
+          "source_url": "https://www.ksbl.edu.pk/mba/fees/"
+        },
+        {
+          "text": "The scholarship covers 100% of the tuition fee for eligible students.",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Support & Scholarships",
+          "source_url": "https://www.ksbl.edu.pk/"
+        },
+        {
+          "text": "Ans. Yes, Financial assistance options are available which includes Merit Scholarship, KSBL Interest-free loan and Third-party loan.",
+          "source_url": "https://www.ksbl.edu.pk/mba/admissions/"
+        },
+        {
+          "text": "Scholarships and Financial Assistance | KSBL",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/"
+        },
+        {
+          "text": "Merit-Based Scholarships",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/"
+        },
+        {
+          "text": "Scholarships awarded to students demonstrating outstanding academic achievement and leadership potential.",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/"
+        },
+        {
+          "text": "Merit Scholarships",
+          "source_url": "https://www.ksbl.edu.pk/mba/financial-assistance/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus",
+        ", to campus for a high-level dialogue centered on academic values, strategic growth, and global leadership.",
+        "Here is a chance to explore our campus virtually!",
+        "EXPLORE OUR CAMPUS",
+        "Ans. The test is conducted on campus and interviews are conducted online.",
+        "Classes will be held on campus from Monday thru Friday in between 9 am and 5 pm."
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "87bc9d5e-e9d4-5af0-b8ac-3ed83e2e465d",
+      "directory_index": 101,
+      "canonical_name": "KASB Institute of Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.kasbit.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://kasbit.edu.pk/",
+      "homepage_title": "KASB Institute of TechnologyKASB Institute of Technology \u2013 KASBIT University is a leading educational institution of Pakistan offering a wide range of undergraduate and postgraduate programs in business, science, and the technology. Join us to excel in your career and achieve academic excellence.",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Program-Profile-2026-PDF_16-11-26.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "admissions",
+          "url": "http://onlineadmission.kasbit.edu.pk/",
+          "http_status": null,
+          "title": "ERR:ConnectTimeout"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://kasbit.edu.pk/academic-scholarship/",
+          "http_status": 200,
+          "title": "KASB Institute of TechnologyAcademic Scholarship \u2013 KASB Institute of Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Program 2 Years",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree In Commerce (Previous B.COM)",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree In Digital marketing",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS BUSINESS ADMINISTRATION",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS ACCOUNTING AND FINANCE",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-ENTREPRENEURSHIP",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS BUSINESS ANALYTICS",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS SUPPLY CHAIN MANAGEMENT",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS COMPUTER SCIENCE",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 2 Years (After 14 years of Education)",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (41) after 4 years Bachelors",
+          "level": "postgraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (68) After 16 Year Non Business Schooling",
+          "level": "postgraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA PREE",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "bs supply chain",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "bs entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP 21,000 7,000 72-73 26-27 4 84,000 - 113,000",
+          "level": "undergraduate",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "International Board of Advisors",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "NATIONAL & INTERNATIONAL AFFILIATIONS/ ACCREDITATIONS",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Khadim Ali Shah Bukhari\u2019s (Late) Vision for Pakistan \u201cBuild an institution whose name would become a synonym for the international quality education\u201d.",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Khadim Ali Shah Bukhari\u2019s (Late)",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "innovation and extension support for sustainable national and international",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Program-Profile-2026-PDF_16-11-26.pdf"
+        },
+        {
+          "text": "\u2022 INTERNATIONAL RELATIONS",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Program-Profile-2026-PDF_16-11-26.pdf"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Admission Fee 20,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "Admission Fee (Ph.D) 30,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "Registration fee (Ph.D) 10,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "ADP 21,000 7,000 72-73 26-27 4 84,000 - 113,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "BBA 22,000 7,333 141 48 + Project + Internship 4 88,000 - 117,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "BBA 2 Years 22,000 7,333 75-90 23-28 + Project + Internship 4 88,000 - 117,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "BS (Accounting & Finance) 22,000 7,333 141 48 + Project + Internship 4 88,000 - 117,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        },
+        {
+          "text": "BS (Business Analytics) 22,000 7,333 141 48 + Project + Internship 4 88,000 - 117,000",
+          "source_url": "https://kasbit.edu.pk/kasbitcontentstorage/2026/11/Fee-Revision-2026-Sep-1-Sep-2026.pdf"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Academic Scholarship",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "75% and above 25% Scholarship",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Siblings 20% Scholarship",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "Need based Scholarship",
+          "source_url": "https://kasbit.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIP",
+          "source_url": "https://kasbit.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "23eb4748-9214-5f09-9b25-53d568ebb167",
+      "directory_index": 102,
+      "canonical_name": "Khawaja Freed University of Engineering & Information Technology, Rahim Yar Khan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rahim Yar Khan",
+      "configured_url": "http://www.kfueit.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://eportal.kfueit.edu.pk/login",
+      "homepage_title": "Kfueit | E-Portal",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.kfueit.edu.pk/admissions/internationals",
+          "http_status": 200,
+          "title": "Kfueit | Online Admissions"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "International Students",
+          "source_url": "https://eportal.kfueit.edu.pk/login"
+        },
+        {
+          "text": "Latvia",
+          "source_url": "https://admissions.kfueit.edu.pk/admissions/internationals"
+        },
+        {
+          "text": "Nationality",
+          "source_url": "https://admissions.kfueit.edu.pk/admissions/internationals"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "93de1710-758d-5add-af69-c5094ebbf72a",
+      "directory_index": 103,
+      "canonical_name": "Khushal Khan Khattak University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Karak",
+      "configured_url": "http://www.kkkuk.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://kkkuk.edu.pk/",
+      "homepage_title": "KHUSHAL KHAN KHATTAK UNIVERSITY KARAK \u2013 KPK, Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://kkkuk.edu.pk/admission-open/",
+          "http_status": 200,
+          "title": "ADMISSION OPEN \u2013 KHUSHAL KHAN KHATTAK UNIVERSITY KARAK"
+        },
+        {
+          "category": "programs",
+          "url": "https://kkkuk.edu.pk/undergraduate/",
+          "http_status": 200,
+          "title": "UNDERGRADUATE EDUCATION POLICY \u2013 KHUSHAL KHAN KHATTAK UNIVERSITY KARAK"
+        },
+        {
+          "category": "fees",
+          "url": "https://kkkuk.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "FEE STRUCTURE \u2013 KHUSHAL KHAN KHATTAK UNIVERSITY KARAK"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://kkkuk.edu.pk/financial-aids-and-scholarships/",
+          "http_status": 200,
+          "title": "FINANCIAL AIDS AND SCHOLARSHIPS \u2013 KHUSHAL KHAN KHATTAK UNIVERSITY KARAK"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "EXAMINATIONS AND SECRECY SECTION",
+          "source_url": "https://kkkuk.edu.pk/"
+        },
+        {
+          "text": "1st International Conference on Emerging Trends in Materials Physics and Chemistry \u2013 2027",
+          "source_url": "https://kkkuk.edu.pk/"
+        },
+        {
+          "text": "Student Results, Date Sheets, Examination and Schedule",
+          "source_url": "https://kkkuk.edu.pk/"
+        },
+        {
+          "text": "The candidates are advised to avoid any misrepresentation of facts, as doing so may lead to the cancellation of their candidature/admission at any stage.",
+          "source_url": "https://kkkuk.edu.pk/admission-open/"
+        },
+        {
+          "text": "To promote cooperation and inter-disciplinary relationships with other teaching and research organizations of the country and abroad.",
+          "source_url": "https://kkkuk.edu.pk/financial-aids-and-scholarships/"
+        },
+        {
+          "text": "To provide a platform to the student so that to exploit their academic potentials and teaching skills.",
+          "source_url": "https://kkkuk.edu.pk/financial-aids-and-scholarships/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "FINANCIAL AIDS AND SCHOLARSHIPS",
+          "source_url": "https://kkkuk.edu.pk/"
+        },
+        {
+          "text": "FINANCIAL AIDS AND SCHOLARSHIPS \u2013 KHUSHAL KHAN KHATTAK UNIVERSITY KARAK",
+          "source_url": "https://kkkuk.edu.pk/financial-aids-and-scholarships/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024-2025",
+        "2025-2026",
+        "2027",
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "ea443ca5-ee29-5c3e-9050-9a0e2dd3c4a6",
+      "directory_index": 104,
+      "canonical_name": "Khyber Medical University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.kmu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://kmu.edu.pk/",
+      "homepage_title": "Home | Khyber Medical University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "http_status": 200,
+          "title": "Programs | Khyber Medical University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://kmu.edu.pk/notices/list-eligible-candidates-mph-admission-test-2027",
+          "http_status": 200,
+          "title": "List of Eligible Candidates for MPH Admission Test 2027 | Khyber Medical University"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://kmu.edu.pk/storage/app/uploads/public/6b0/950/247/6b0950247fa7a211486338.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://cas.kmu.edu.pk/list.php",
+          "http_status": 200,
+          "title": "KMU MEDICAL"
+        },
+        {
+          "category": "campuses",
+          "url": "https://kmu.edu.pk/events/8th-international-conference-health-professions-education-and-research",
+          "http_status": 200,
+          "title": "8th International Conference on Health Professions Education and Research | Khyber Medical Universit"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS Nursing",
+          "level": "postgraduate",
+          "source_url": "https://kmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS SLP",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anaesthesia",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Audiology",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Perfusion",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiology",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology & Behavioral Sciences",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency Care",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://kmu.edu.pk/programs?level=undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS KIMS Open Merit",
+          "level": "postgraduate",
+          "source_url": "https://cas.kmu.edu.pk/list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS KIMS Self Finance",
+          "level": "postgraduate",
+          "source_url": "https://cas.kmu.edu.pk/list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS KIMS Foreign Self Finance",
+          "level": "postgraduate",
+          "source_url": "https://cas.kmu.edu.pk/list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS KIMS General Self Finance Minority",
+          "level": "postgraduate",
+          "source_url": "https://cas.kmu.edu.pk/list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "Latest news",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor KMU, Dr. Abdul Jalil Khan Joins International Experts in Developing Global Guidelines for Cardiovascular Disease Prevention",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "KMU Hosts Seminar and Awareness Walk to mark International Midwives Day",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "22nd Biannual Anatomy Research Day, Anatomy Department, IBMS KMU",
+          "source_url": "https://kmu.edu.pk/"
+        },
+        {
+          "text": "8th International Conference on Health Professions Education and Research",
+          "source_url": "https://kmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://kmu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus life",
+        "Virtual campus tour",
+        "KMU Main Campus, Peshawar"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "Spring 2027",
+        "Session 2027",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

@@ -1,0 +1,1934 @@
+{
+  "batch_number": 21,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "56ccf6e3-2f4a-5e8c-b046-500576264287",
+      "directory_index": 214,
+      "canonical_name": "The University of Agriculture, Peshawar",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.aup.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.aup.edu.pk/",
+      "homepage_title": "The University of Agriculture, Peshawar",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://121.52.146.71:8080/Admissions/Advertisement",
+          "http_status": 200,
+          "title": "aup cms"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.aup.edu.pk/a/undergraduate-admissions",
+          "http_status": 200,
+          "title": "The University of Agriculture, Peshawar"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.aup.edu.pk/a/semester-renewal-fee",
+          "http_status": 200,
+          "title": "The University of Agriculture, Peshawar"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.aup.edu.pk/a/scholarships",
+          "http_status": 200,
+          "title": "The University of Agriculture, Peshawar"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.aup.edu.pk/campus/mardan-campus",
+          "http_status": 200,
+          "title": "The University of Agriculture, Peshawar"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Defence Seminar",
+          "level": "doctoral",
+          "source_url": "https://www.aup.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. (Hons) Agriculture, BBA (Hons) and BS(CS).",
+          "level": "undergraduate",
+          "source_url": "https://www.aup.edu.pk/campus/mardan-campus",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. (Hons) Agriculture, (Agronomy, Horticulture, SES, Rural Development)",
+          "level": "postgraduate",
+          "source_url": "https://www.aup.edu.pk/campus/mardan-campus",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Rules",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Final Quantification Sheet after Appellate Committee Meeting (Lecturers (on contract basis) Advertised on 04-11-2026)",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Call for Abstracts International Conference on RESPONSIBLE PRODUCTION FOR ZERO HUNGER: INNOVATIONS FOR A CHANGING CLIMATE 21-22 May, 2026",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Announcement for oral presenters / speakers regarding The 10th International Horticulture Conference & Expo (April 07-09, 2026)",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "10th INTERNATIONAL HORTICULTURE CONFERENCE &amp; EXPO Bridging Science and Practice: Climate Resili",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Call for abstracts 10th INTERNATIONAL HORTICULTURE CONFERENCE & EXPO April 07-09, 2026",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Download Conference Brochure Call for abstracts10th INTERNATIONAL HORTICULTURE CONFERENCE &amp; E",
+          "source_url": "https://www.aup.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.aup.edu.pk/"
+        },
+        {
+          "text": "Current Scholarships",
+          "source_url": "https://www.aup.edu.pk/a/scholarships"
+        },
+        {
+          "text": "HEC orientation session - Undergraduate Scholarships for students of Balochistan & Erstwhile Fata (Phase III)-Batch-V.",
+          "source_url": "https://www.aup.edu.pk/a/scholarships"
+        },
+        {
+          "text": "KP Education Foundation Scholarship Scheme 2026-2027",
+          "source_url": "https://www.aup.edu.pk/a/scholarships"
+        },
+        {
+          "text": "Archived Scholarships",
+          "source_url": "https://www.aup.edu.pk/a/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses & Schools",
+        "Amir Muhammad Khan Campus Mardan",
+        "About Campus",
+        "Amir Muhammad Khan Campus, Mardan",
+        "Campus Links",
+        "Notices AMK Campus Mardan"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025",
+        "2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "c785768f-4d21-5f1e-b712-3f58c1b4d8b5",
+      "directory_index": 215,
+      "canonical_name": "The University of Agriculture, Swat",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swat",
+      "configured_url": "https://www.uoas.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uoas.edu.pk/",
+      "homepage_title": "The University of Agriculture Swat \u2013 UOAS",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://uoas.edu.pk/foreign-funded-scholarships/",
+          "http_status": 200,
+          "title": "foreign funded scholarships \u2013 The University of Agriculture Swat \u2013 UOAS"
+        },
+        {
+          "category": "programs",
+          "url": "https://uoas.edu.pk/call-for-interviews-for-selection-board-for-assistant-professors-in-various-departments/",
+          "http_status": 200,
+          "title": "NOTIFICATIONS REGARDING VARIOUS POSITION \u2013 The University of Agriculture Swat \u2013 UOAS"
+        },
+        {
+          "category": "admissions",
+          "url": "https://uoas.edu.pk/new-admission/",
+          "http_status": 200,
+          "title": "New Admission \u2013 The University of Agriculture Swat \u2013 UOAS"
+        },
+        {
+          "category": "fees",
+          "url": "https://uoas.edu.pk/2024/01/03/exams-fee-submission-last-date/",
+          "http_status": 404,
+          "title": "Page not found \u2013 The University of Agriculture Swat \u2013 UOAS"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "CONTROLLER OF EXAMINATIONS",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "statutory bodies (Senate, syndicate, f&PC, Academic council)",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "Notification of Focal person, Inquiry committee and appellate committee regarding Sexual harassment",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "2nd International Conference on CRMA 2026-13-15 October-2026-Day One-34",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "2nd International Conference on Climate Resilient Mountain Agriculture 2026 (CRMA-26)",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "SENATE MEETING 10th JULY 2024",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "Disability coordinators",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "HEC Delegation Visit to uoas for QA & Accreditation awareness seminar for all degree programs",
+          "source_url": "https://uoas.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "foreign funded scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "chevening scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "local/indigenous scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "university\u2019s own resource scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        },
+        {
+          "text": "merit scholarships",
+          "source_url": "https://uoas.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026",
+        "Fall 2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "9e5b0dc1-fac7-590f-b2ce-cf2e768d5d17",
+      "directory_index": 216,
+      "canonical_name": "The University of Faisalabad",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Faisalabad",
+      "configured_url": "http://www.tuf.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://tuf.edu.pk/",
+      "homepage_title": "The University of Faisalabad | Top University in Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.tuf.edu.pk",
+          "http_status": 200,
+          "title": "TUF Admission Portal \u2013 Apply Online | University of Faisalabad"
+        },
+        {
+          "category": "campuses",
+          "url": "https://tuf.edu.pk/our-campuses",
+          "http_status": 200,
+          "title": "Our Campuses"
+        },
+        {
+          "category": "programs",
+          "url": "https://tuf.edu.pk/academic-partners",
+          "http_status": 200,
+          "title": "Academic Partners \u2013 Global Academic Network | TUF"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://tuf.edu.pk/scholarship",
+          "http_status": 200,
+          "title": "Scholarships \u2013 Need-Based & Merit Grants | TUF"
+        },
+        {
+          "category": "fees",
+          "url": "https://tuf.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Program Tuition & Admission Fees | TUF"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Approved Supervisors",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Sciences (BSCS)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering (BSSE)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence (BSAI)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Sciences (BSD)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security and Big Data (BSCYS)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management (BSAM)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics (BSBAN)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance (BSAF)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations (BSIR)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Media and Broadcast Journalism (BSDMJ)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality Management (BSHM)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Culinary Arts & Gastronomy (BSCAG)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry (BSOP)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetic & Cosmetology (BSAC)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology (BSAT)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography & Imaging Technology (BSRIT)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics (BSHND)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology (BSIT)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Hygiene",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology (Clinical)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/scholarship",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee Structure",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Psychology (Clinical)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Sports Sciences and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Digital Media and Broadcast Journalism",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography and Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MLT",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Post RN BSN)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics and Cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Operation Theater Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Sciences and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Sciences",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security and Big Data",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance (ICAP / CAF Qualified Students)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Agribusiness",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA AB",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance (ICAF)",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics and Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Media and Broadcast Journalism",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality Management",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Culinary Arts & Gastronomy",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Sciences",
+          "level": "undergraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physical Therapy",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Optometry",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Diagnostic Ultrasound",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Pathology",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS ENV",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD ENV",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Medical Laboratory Sciences",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Dietetics & Nutritional Sciences",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Anesthesia",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biochemistry",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biochemistry",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physics",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physics",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physiology",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computing and Data Sciences",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial intelligence",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Risk and Safety Management",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Accounting & Finance",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English Literature",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS psychology",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhill Thesis Fee (at the time of submission of thesis)",
+          "level": "postgraduate",
+          "source_url": "https://tuf.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Regulations",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "Contact Alumni Relations Office",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "Internationalization",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "Office of International Linkages (OIL)",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "International Student Exchange Program (ISEP)",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "International Community Service Program (ICSP)",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "International Cultural Program (ICP)",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "International Summer School Program (ISSP)",
+          "source_url": "https://tuf.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "96,750",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "108,750",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "435,000",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "90,500",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "102,500",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "410,000",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "12,000",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        },
+        {
+          "text": "197,250",
+          "source_url": "https://tuf.edu.pk/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://tuf.edu.pk/"
+        },
+        {
+          "text": "The university offers various financial support options, including scholarships, to make quality education accessible to deserving students.",
+          "source_url": "https://admission.tuf.edu.pk"
+        },
+        {
+          "text": "Scholarships \u2013 Need-Based & Merit Grants | TUF",
+          "source_url": "https://tuf.edu.pk/scholarship"
+        },
+        {
+          "text": "Quaid-e-Azam Scholarship (SDG-4)",
+          "source_url": "https://tuf.edu.pk/scholarship"
+        },
+        {
+          "text": "Merit-based scholarships are awarded at the time of admission to students who demonstrate academic excellence.",
+          "source_url": "https://tuf.edu.pk/scholarship"
+        },
+        {
+          "text": "Scholarship Criteria",
+          "source_url": "https://tuf.edu.pk/scholarship"
+        }
+      ],
+      "campus_mentions": [
+        "Life on Campus",
+        "Campus updates",
+        "Campus Directions",
+        "Campus Information",
+        "Our Campuses",
+        "10% (Only for Jinnah Campus)"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "5b29f51b-a196-5b69-a1e5-a09bcdf9a13d",
+      "directory_index": 217,
+      "canonical_name": "The University of Larkano",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Larkana",
+      "configured_url": "https://uolrk.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uolrk.edu.pk/",
+      "homepage_title": "The University of Larkano | Official Website",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "f6e38d06-9df8-5a14-ab01-dd0d908c41c2",
+      "directory_index": 218,
+      "canonical_name": "The University of Mirpurkhas",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Mirpur Khas",
+      "configured_url": "https://umpk.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://umpk.edu.pk/",
+      "homepage_title": "Home - University of Mirpurkhas",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "4d71e14f-2bfd-5f64-a4c4-52ae0ee7e55a",
+      "directory_index": 219,
+      "canonical_name": "The University of Veterinary & Animal Sciences, Swat",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swat",
+      "configured_url": "https://www.uvasswat.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uvasswat.edu.pk/",
+      "homepage_title": "Home - The University Of Veterinary & Animal SciencesThe University Of Veterinary & Animal Sciences Swat",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.uvasswat.edu.pk/about/location_map",
+          "http_status": 200,
+          "title": "Campus Location & Directions - UVAS SwatThe University Of Veterinary & Animal Sciences Swat"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.uvasswat.edu.pk/directorates/Directorate-of-Academics",
+          "http_status": 200,
+          "title": "Directorate of Academics - UVASThe University Of Veterinary & Animal Sciences Swat"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uvasswat.edu.pk/directorates/Directorate-of-Admission",
+          "http_status": 200,
+          "title": "Directorate of Admission - UVASThe University Of Veterinary & Animal Sciences Swat"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "http_status": 200,
+          "title": "Eligibility Criteria - Admissions - UVAS SwatThe University Of Veterinary & Animal Sciences Swat"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uvasswat.edu.pk/academics/fee_structure",
+          "http_status": 200,
+          "title": "Fee StructureThe University Of Veterinary & Animal Sciences Swat"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Allied Health & Computing",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence (AI)",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (CS)",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.uvasswat.edu.pk/admissions/eligibility_criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "Public Relations Office (Media Cell)",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "EXAMINATIONS",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "CGPA Calculator",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "LATEST NEWS",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "Dr. Assar Ali Shah UVAS Swat Publishes Research on Climate Change Impacts on Livestock Production in International Journal",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        },
+        {
+          "text": "Online CGPA & GPA Calculator",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "40,000",
+          "source_url": "https://www.uvasswat.edu.pk/academics/fee_structure"
+        },
+        {
+          "text": "90,000",
+          "source_url": "https://www.uvasswat.edu.pk/academics/fee_structure"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://www.uvasswat.edu.pk/academics/fee_structure"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://www.uvasswat.edu.pk/academics/fee_structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://www.uvasswat.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Map",
+        "LIFE AT CAMPUS",
+        "Daily Campus Life",
+        "Smart Campus & Digital Ecosystem",
+        "Campus Visuals & Photo Moments",
+        "Discover moments of academic excellence, veterinary clinics, cutting-edge laboratories, campus events, and student life at UVAS Swat."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4bf8816f-fa49-57cf-aad4-5bde550dab25",
+      "directory_index": 220,
+      "canonical_name": "The Women University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.wum.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://wum.edu.pk/",
+      "homepage_title": "The Women University Multan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://wum.edu.pk/academic/",
+          "http_status": 200,
+          "title": "Academics \u2013 The Women University Multan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://wum.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u2013 The Women University MultanAdmission Chatbot"
+        },
+        {
+          "category": "campuses",
+          "url": "https://wum.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life \u2013 The Women University Multan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://wum.edu.pk/wp-content/uploads/2026/06/scholorship-25-26.pdf",
+          "http_status": null,
+          "title": "ERR:ReadTimeout"
+        },
+        {
+          "category": "fees",
+          "url": "https://wum.edu.pk/admissions/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 The Women University Multan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Programmes",
+          "level": "doctoral",
+          "source_url": "https://wum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil/MS Programs",
+          "level": "postgraduate",
+          "source_url": "https://wum.edu.pk/academic/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://wum.edu.pk/academic/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "[gtranslate]",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "International Conferences",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "International Conferences -2023",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "Examination Portal Login",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "INTERNATIONAL DAYS",
+          "source_url": "https://wum.edu.pk/campus-life/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "List of Students that avail scholarship 2025-26",
+          "source_url": "https://wum.edu.pk/"
+        },
+        {
+          "text": "EHSAAS Scholarship for Undergraduate",
+          "source_url": "https://wum.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Katchery Campus",
+        "Mattital Campus",
+        "Campus Life \u2013 The Women University Multan"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "ca60dd01-31ab-5e7b-9739-424e0c836082",
+      "directory_index": 221,
+      "canonical_name": "TIMES University, Multan",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "https://www.tum.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.tum.edu.pk/",
+      "homepage_title": "TIMES University, Multan",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.tum.edu.pk/on-campus-facilities.html",
+          "http_status": 200,
+          "title": "TIMES University | Facilities"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.tum.edu.pk/faculties-departments.html",
+          "http_status": 200,
+          "title": "TIMES University | Faculties"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.tum.edu.pk/admissions.html",
+          "http_status": 200,
+          "title": "TIMES University | Admissions"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.tum.edu.pk/admissions/scholarships.html",
+          "http_status": 200,
+          "title": "TIMES University | Scholarships"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/M.Phil. Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS. MARYAM NAWAZ SHARIF",
+          "level": "undergraduate",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS PROGRAMS",
+          "level": "undergraduate",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ASSOCIATE DEGREE PROGRAMS",
+          "level": "undergraduate",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/M Phil PROGRAMS",
+          "level": "undergraduate",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. PROGRAMS",
+          "level": "doctoral",
+          "source_url": "https://www.tum.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest News",
+          "source_url": "https://www.tum.edu.pk/"
+        },
+        {
+          "text": "International Relations",
+          "source_url": "https://www.tum.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 5,003,494",
+          "source_url": "https://www.tum.edu.pk/admissions/scholarships.html"
+        },
+        {
+          "text": "Rs. 4,479,082",
+          "source_url": "https://www.tum.edu.pk/admissions/scholarships.html"
+        },
+        {
+          "text": "Rs. 3,874,041",
+          "source_url": "https://www.tum.edu.pk/admissions/scholarships.html"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.tum.edu.pk/"
+        },
+        {
+          "text": "TIMES University | Scholarships",
+          "source_url": "https://www.tum.edu.pk/admissions/scholarships.html"
+        }
+      ],
+      "campus_mentions": [
+        "On Campus Facilities",
+        "MAIN CAMPUS ADDRESS",
+        "On-Campus Facilities",
+        "The campus is equipped with ample parking space to accommodate vehicles for students, faculty, and visitors, ensuring convenience and safety for everyone."
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024-2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "93d245a5-2007-5d13-baa3-8d9ad2327c5e",
+      "directory_index": 222,
+      "canonical_name": "UIT University, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://www.uitu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uitu.edu.pk/",
+      "homepage_title": "UITU",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "http_status": 200,
+          "title": "Statutory Bodies \u2013 UITU"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uitu.edu.pk/scholarship/",
+          "http_status": 200,
+          "title": "Scholarship \u2013 UITU"
+        },
+        {
+          "category": "fees",
+          "url": "https://uitu.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 UITU"
+        },
+        {
+          "category": "admissions",
+          "url": "https://eduboard.uit.edu/AdmissionPortal/Login",
+          "http_status": 500,
+          "title": "500 - Internal server error."
+        },
+        {
+          "category": "eligibility",
+          "url": "https://uitu.edu.pk/information/",
+          "http_status": 200,
+          "title": "Information \u2013 UITU"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Computer Systems",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Networks and Security",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Tech",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Communication and Networks",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical Engineering (Electronic)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical Engineering (Power)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Program",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Program",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE TECH Program",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Program",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Maheen Salman",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Shabana Naz",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Sameen Fatima",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Areeba Khan",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Erum Jafri",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Software Engineering)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Data Science)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Cyber Security)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical (Electronic)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical (Power)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Accounting & Finance)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Network & Security)",
+          "level": "undergraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Electrical Engineering)",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Communication & Network Engineering)",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Communication and Network Engineering",
+          "level": "postgraduate",
+          "source_url": "https://uitu.edu.pk/information/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "GAT Results",
+          "source_url": "https://uitu.edu.pk/"
+        },
+        {
+          "text": "Dive into the latest campus news, student achievements, blog posts, and international study opportunities. Stay connected with our bustling community!",
+          "source_url": "https://uitu.edu.pk/"
+        },
+        {
+          "text": "GAT Result Spring 2026 Announced",
+          "source_url": "https://uitu.edu.pk/"
+        },
+        {
+          "text": "Follow Us and Get the Latest Updates",
+          "source_url": "https://uitu.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council"
+        },
+        {
+          "text": "Professor-EL & Coordinator Graduate Programs",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council"
+        },
+        {
+          "text": "Professor Department of Electrical Engineering and Coordinator Graduate Programs",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council"
+        },
+        {
+          "text": "Senior. Manager, Electrical & Electronic (International Industries Ltd)",
+          "source_url": "https://uitu.edu.pk/statutory-bodies/#council"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "25,000",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "15,000",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "11,960",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "179,400",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "228,400",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "116,280",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "166,280",
+          "source_url": "https://uitu.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://uitu.edu.pk/"
+        },
+        {
+          "text": "Scholarship \u2013 UITU",
+          "source_url": "https://uitu.edu.pk/scholarship/"
+        },
+        {
+          "text": "UIT University Offers Scholarships",
+          "source_url": "https://uitu.edu.pk/scholarship/"
+        },
+        {
+          "text": "Scholarship Details",
+          "source_url": "https://uitu.edu.pk/scholarship/"
+        },
+        {
+          "text": "UITU scholarships are here to make learning accessible for all.",
+          "source_url": "https://uitu.edu.pk/scholarship/"
+        },
+        {
+          "text": "Merit Scholarship for Top Position Holders of Intermediate or Equivalent Examination:",
+          "source_url": "https://uitu.edu.pk/scholarship/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Life At UIT University",
+        "Dive into the latest campus news, student achievements, blog posts, and international study opportunities. Stay connected with our bustling community!",
+        "Iqra Head of Campus"
+      ],
+      "sessions_detected": [
+        "2024-2025",
+        "2027",
+        "2026",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "0485f460-7a62-508f-b108-6cc5de4f6528",
+      "directory_index": 224,
+      "canonical_name": "University of Art and Culture, Jamshoro",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Jamshoro",
+      "configured_url": "http://uac.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uac.edu.pk/",
+      "homepage_title": "University of Art and Culture (UAC), Jamshoro",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uac.edu.pk/admission/register.php",
+          "http_status": 500,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "batch_number": 27,
+  "batch_size": 5,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "bd42899c-6560-5e50-a60e-9247c6569de0",
+      "directory_index": 281,
+      "canonical_name": "Virtual University of Pakistan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.vu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.vu.edu.pk/",
+      "homepage_title": "Virtual University of Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.vu.edu.pk/AboutUs/ProgramsOffered?Degree=BS-Lateral",
+          "http_status": 200,
+          "title": "Virtual University of Pakistan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.vu.edu.pk/prospectus/default",
+          "http_status": 200,
+          "title": "Virtual University of Pakistan - Prospectus"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.vu.edu.pk/FeeStructure",
+          "http_status": 200,
+          "title": "Virtual University of Pakistan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.vu.edu.pk/pages/VUScholarships",
+          "http_status": 200,
+          "title": "Virtual University of Pakistan"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.vu.edu.pk/PVCs/Default?type=Own",
+          "http_status": 200,
+          "title": "Virtual Campuses"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS-Lateral",
+          "level": "undergraduate",
+          "source_url": "https://www.vu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.vu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Lateral (2 years) Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.vu.edu.pk/AboutUs/ProgramsOffered?Degree=BS-Lateral",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (Hons) Elementary",
+          "level": "undergraduate",
+          "source_url": "https://www.vu.edu.pk/AboutUs/ProgramsOffered?Degree=BS-Lateral",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (Hons.) Early Childhood Care and Education",
+          "level": "undergraduate",
+          "source_url": "https://www.vu.edu.pk/AboutUs/ProgramsOffered?Degree=BS-Lateral",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "BS-Lateral",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "Admission Foreign National",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "Examination (make your date sheet)",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "Examination Portal",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "Latest News ?",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "VU Marks International Day of Persons with Disabilities with....",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "1288 (For Admissions Related Queries)",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "BS-Lateral (2 years) Programs",
+          "source_url": "https://www.vu.edu.pk/AboutUs/ProgramsOffered?Degree=BS-Lateral"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "207,021",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "205,923",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "11,128",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "11,122",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "153,847",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "153,196",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "26,462",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "26,459",
+          "source_url": "https://www.vu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "VU Scholarships",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "Educator Scholarships",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "NEED BASED SCHOLARSHIP \u2014 APPLICATIONS OPEN FOR AZAD JAMMU & ....",
+          "source_url": "https://www.vu.edu.pk/"
+        },
+        {
+          "text": "These Regulations may be called the \u201cStudent Scholarship Regulations, 2015\".",
+          "source_url": "https://www.vu.edu.pk/pages/VUScholarships"
+        },
+        {
+          "text": "These Regulations shall come into force with effect from Fall\u20192015 semester and shall supersede the Student Scholarship Regulation, 2010.",
+          "source_url": "https://www.vu.edu.pk/pages/VUScholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Virtual Campuses",
+        "VU Own Campuses",
+        "Private Campuses",
+        "Become A VU Campus",
+        "Campus Portal"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "Spring 2026",
+        "Fall 2025",
+        "Spring 2025",
+        "Fall 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "47936c26-47c8-5a76-a719-816270a6ee05",
+      "directory_index": 282,
+      "canonical_name": "Woman University Swabi",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swabi",
+      "configured_url": "http://www.wus.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.wus.edu.pk/",
+      "homepage_title": "WUS: |Welcome To Women University Swabi, GuloDheri",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.wus.edu.pk/campuslife.php",
+          "http_status": 200,
+          "title": "Campus LifeCampus Life \u2013 Women University Swabi"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.wus.edu.pk/biochemistry-department.php",
+          "http_status": 200,
+          "title": "Deaprtment of BiochemistryDepartment of Biochemistry"
+        },
+        {
+          "category": "admissions",
+          "url": "https://app.paktech24.com/Login/UserSignUp?PrivateKey=wus%2Fwus_01&UserType=Student&LoginType=Apply",
+          "http_status": 200,
+          "title": "PAKTECH Complete ERP Solution"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.wus.edu.pk/admissions/fall2025/feestructure-.jpg",
+          "http_status": 404,
+          "title": "404 Not Found"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.wus.edu.pk/scholarships.php",
+          "http_status": 200,
+          "title": "Scholarships"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Faculty",
+          "level": "doctoral",
+          "source_url": "https://www.wus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD, Kyungpook National University, South Korea",
+          "level": "doctoral",
+          "source_url": "https://www.wus.edu.pk/biochemistry-department.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD, Abdul Wali Khan University",
+          "level": "doctoral",
+          "source_url": "https://www.wus.edu.pk/biochemistry-department.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "5. Examination",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Decisions of the Appellate Committee given in its meetings for regular advertisement nos: 01/2019, 02/2020 and 04/2020.",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "2.Decisions of the Appellate Committee given in its meetings for regular advertisement nos: 01/2019, 02/2020 and 04/2020.",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Examination and Fee Structure",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Regulations & Guidelines",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Examination:0938-281894",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Examination: 0938-281894",
+          "source_url": "https://www.wus.edu.pk/campuslife.php"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "1.Women University Swabi has invited applications for the MORA Scholarship 2026\u201327 for deserving (Mustahiq) students belonging to District Swabi.",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://www.wus.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.wus.edu.pk/scholarships.php"
+        },
+        {
+          "text": "Scholarship Name",
+          "source_url": "https://www.wus.edu.pk/scholarships.php"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campuses",
+        "Campus Life \u2013 Women University Swabi",
+        "Campus Facilities",
+        "On-campus cafeteria",
+        "Campus Life Staff"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "c57ebb4e-deea-5c91-ba22-70358babaf64",
+      "directory_index": 283,
+      "canonical_name": "Women University Mardan",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Mardan",
+      "configured_url": "http://www.wumardan.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://wumardan.edu.pk/",
+      "homepage_title": "Home - Women University Mardan",
+      "discovered_subpages": [
+        {
+          "category": "fees",
+          "url": "https://wumardan.edu.pk/fee-slips/",
+          "http_status": 200,
+          "title": "Fee Slips - Women University Mardan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.wumardan.edu.pk/application/index.php",
+          "http_status": 200,
+          "title": "Women Univeristy Mardan"
+        },
+        {
+          "category": "programs",
+          "url": "https://wumardan.edu.pk/the-academic-council/",
+          "http_status": 200,
+          "title": "The Academic Council - Women University Mardan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://wumardan.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships - Women University Mardan"
+        },
+        {
+          "category": "campuses",
+          "url": "https://wumardan.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life - Women University Mardan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS LAB Discipline Deposit slip",
+          "level": "undergraduate",
+          "source_url": "https://wumardan.edu.pk/fee-slips/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS NON-LAB Discipline Deposit slip",
+          "level": "undergraduate",
+          "source_url": "https://wumardan.edu.pk/fee-slips/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics MGT & Economics Deposit Slip",
+          "level": "undergraduate",
+          "source_url": "https://wumardan.edu.pk/fee-slips/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be Pakistani nationals currently residing in Pakistan",
+          "level": "undergraduate",
+          "source_url": "https://wumardan.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Office",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "The Senate",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "International Conference on \u201cThe Future Reimagined: Innovation through Science, Social Science & Global Collaboration\u201d",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "6th International Conference; Scientific Outlook of Sustainable Development Goals (IC-SOSDG-2024)",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "10th International Conference",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "Women University Mardan Hosts 3-Day International Conference \u201cFutureCon-2026\u201d",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "Women University Mardan Hosts International",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "10th International Conference titled \u201cBuilding a Sustainable Future:",
+          "source_url": "https://wumardan.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "Number of Scholarships",
+          "source_url": "https://wumardan.edu.pk/"
+        },
+        {
+          "text": "Scholarships - Women University Mardan",
+          "source_url": "https://wumardan.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarships available in Women University Mardan:",
+          "source_url": "https://wumardan.edu.pk/scholarships/"
+        },
+        {
+          "text": "Ehsaas Undergraduate Scholarship Program",
+          "source_url": "https://wumardan.edu.pk/scholarships/"
+        },
+        {
+          "text": "Islamic Development Bank Scholarship",
+          "source_url": "https://wumardan.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus life wum",
+        "Travel to and from home to university two times a year for students staying in on-campus hostels",
+        "Campus Life - Women University Mardan",
+        "Campus Life",
+        "Campus Life at WUM",
+        "Campus Facilities:"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "2025",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "af8cf959-3fac-5953-bf3a-b52dfd0db97b",
+      "directory_index": 284,
+      "canonical_name": "Women University of Azad Jammu & Kashmir",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Bagh",
+      "configured_url": "https://www.wuajk.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.wuajk.edu.pk/",
+      "homepage_title": "Women University of Azad Jammu & kashmir Bagh",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://wuajk.edu.pk/department-of-planning-development",
+          "http_status": 200,
+          "title": "Department of Planning & Development"
+        },
+        {
+          "category": "fees",
+          "url": "https://wuajk.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure"
+        },
+        {
+          "category": "admissions",
+          "url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "campuses",
+          "url": "https://wuajk.edu.pk/news/view/929",
+          "http_status": 200,
+          "title": "Women University of Azad Jammu & kashmir Bagh"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://wuajk.edu.pk/news/view/566",
+          "http_status": 200,
+          "title": "Women University of Azad Jammu & kashmir Bagh"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/ M.Phil Programs Ph.D Programs",
+          "level": "doctoral",
+          "source_url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "COVID-19 Related |",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "International Relations & History",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Controller of Examination's Message",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Office of the Examinations",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "International Relations (IR)",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "The Last Date of Admission is extended up to October 16, 2026 (BS, Lateral entry 5th Semester, MS/MPhil, PhD Fall 2026).",
+          "source_url": "https://www.wuajk.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Call for Papers 2022",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Note: Please submit separate application form (along with Rs.300/- fee, non-refundable) for more than one choice.",
+          "source_url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf"
+        },
+        {
+          "text": "2. Filled forms along with necessary documents with processing fee of Rs. 2000/- for MS/M.Phil/ PhD programs and",
+          "source_url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf"
+        },
+        {
+          "text": "Rs. 1500/- for BS programs through Challan.",
+          "source_url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf"
+        },
+        {
+          "text": "3. Candidate applying for more than one program should deposit Rs.300/-(non-refundable) per admission form.",
+          "source_url": "https://wuajk.edu.pk/uploads//2026/09/form2026.pdf"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "HEC Need Based Scholarship Application Form",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Invitation of Application for the Award of HEC Need-Based Scholarship (7 th Batch)",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "HEC Need Based Scholarship Form",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Invitation of Application for the Award of HEC Need-Based Scholarship",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.wuajk.edu.pk/"
+        },
+        {
+          "text": "# Terms and Conditions for Availing Scholarships",
+          "source_url": "https://www.wuajk.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Tender Notice: Operation, Management and Maintenance of the University Cafeteria at Main Campus, Bani Pasari, District Bagh AJ&K.",
+        "Tender Document: Award of Contract for Operation & Management of University Cafeteria at Main Campus, Bani Pasari, District Bagh, AJ&K."
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "Fall 2026",
+        "2025",
+        "Spring 2025",
+        "Spring 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "07427e38-363b-528c-be5f-2c12bdda9df1",
+      "directory_index": 285,
+      "canonical_name": "Zia-ud-Din University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.zu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://www.zu.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    }
+  ]
+}

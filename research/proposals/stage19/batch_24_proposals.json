@@ -1,0 +1,1113 @@
+{
+  "batch_number": 24,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "761f9f8f-f222-5e78-846f-c065e92af93c",
+      "directory_index": 250,
+      "canonical_name": "University of Kotli",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Kotli",
+      "configured_url": "https://www.uokajk.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uokajk.edu.pk/",
+      "homepage_title": "University of Kotli, Azad Jammu and Kashmir",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://uokajk.edu.pk/department/list",
+          "http_status": 200,
+          "title": "Departments- University of Kotli, Azad Jammu and Kashmir"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.uokajk.edu.pk/",
+          "http_status": 200,
+          "title": "OnlineAdmissions - UMIS"
+        },
+        {
+          "category": "fees",
+          "url": "https://uokajk.edu.pk/storage/f9ae01ce20a779652feece49d4f65725.jpg",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Latest News",
+          "source_url": "https://uokajk.edu.pk/"
+        },
+        {
+          "text": "University of Kotli Delegation Visits Health Services Academy Islamaba...",
+          "source_url": "https://uokajk.edu.pk/"
+        },
+        {
+          "text": "2nd University General Aptitude Test (U-GAT) Fall 2026 will be conduct...",
+          "source_url": "https://uokajk.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor of the University of Kotli Offers Fateha at the Grave of Late President/ Chancellor AJK",
+          "source_url": "https://uokajk.edu.pk/"
+        },
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://uokajk.edu.pk/department/list"
+        },
+        {
+          "text": "(Co-ordinator)",
+          "source_url": "https://uokajk.edu.pk/department/list"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f095a684-9311-5d67-942c-9f15f6eb1935",
+      "directory_index": 251,
+      "canonical_name": "University of Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.uol.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://www.uol.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "977445d9-5c60-5f8b-a318-79c46f564e70",
+      "directory_index": 252,
+      "canonical_name": "University of Lakki Marwat",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Lakki Marwat",
+      "configured_url": "http://www.ulm.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ulm.edu.pk/",
+      "homepage_title": "UNIVERSITY OF LAKKI MARWAT",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ulm.edu.pk/departments/index.php?id=15",
+          "http_status": 200,
+          "title": "ULM"
+        },
+        {
+          "category": "admissions",
+          "url": "https://cms.ulm.edu.pk",
+          "http_status": 200,
+          "title": "Home | ULM"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.ulm.edu.pk/fee-structure.php",
+          "http_status": 200,
+          "title": "UNIVERSITY OF LAKKI MARWAT"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.ulm.edu.pk/downloads.php?type=3",
+          "http_status": 200,
+          "title": "UNIVERSITY OF LAKKI MARWAT"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://ulm.edu.pk/user/eligibility.php",
+          "http_status": 200,
+          "title": "Eligibility"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Dental Technology Fall-2026 (1st Merit List)",
+          "level": "undergraduate",
+          "source_url": "https://www.ulm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing Fall-2026 (2nd Merit List)",
+          "level": "undergraduate",
+          "source_url": "https://www.ulm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://www.ulm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/M.Phil Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.ulm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.ulm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Admission Form is Available.",
+          "level": "undergraduate",
+          "source_url": "https://ulm.edu.pk/user/eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "Examinations Downloads",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "The 7th meeting of the Senate of the University of Lakki Marwat was held on August 07, 2026.",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "HEC delegation visited ULM on July 9, 2026",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "National Testing Service (NTS)",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "Examination Downloads",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "Examination Department",
+          "source_url": "https://ulm.edu.pk/departments/index.php?id=15"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://www.ulm.edu.pk/"
+        },
+        {
+          "text": "EHSAS Scholarship Batch-I,3rd Installment",
+          "source_url": "https://www.ulm.edu.pk/downloads.php?type=3"
+        },
+        {
+          "text": "EHSAS Scholarship Batch-II, 2nd Installment",
+          "source_url": "https://www.ulm.edu.pk/downloads.php?type=3"
+        },
+        {
+          "text": "FDP Scholarship Apply Form",
+          "source_url": "https://www.ulm.edu.pk/downloads.php?type=3"
+        },
+        {
+          "text": "EHSAS Scholarship Program",
+          "source_url": "https://www.ulm.edu.pk/downloads.php?type=3"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Management Solution",
+        "Fee structure for (Session 2020-Onwards) On Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "Session 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "7ea87b13-264d-5849-949d-47834d4a3a52",
+      "directory_index": 253,
+      "canonical_name": "University of Layyah",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Layyah",
+      "configured_url": "https://ul.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://ul.edu.pk/",
+      "homepage_title": "UNIVERSITY OF LAYYAH",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ul.edu.pk/department-detail/MTk1MQ==/department-of-information-technology",
+          "http_status": 200,
+          "title": "UNIVERSITY OF LAYYAH"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Sc Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Poultry Sciences",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dairy Technology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. (Hons) Agriculture (Entomology)",
+          "level": "postgraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Horticulture & Plant Pathology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Horticulture",
+          "level": "doctoral",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. (Hons) Agriculture (Horticulture)",
+          "level": "postgraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. (Hons) Agriculture",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. (Hons.) Agriculture (Plant Breeding and Genetics)",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. (Hons.) Plant Breeding & Genetics",
+          "level": "postgraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Applied Psychology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5)",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Administration & Governance",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-IT",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://ul.edu.pk/department-detail/MTk1MQ==/department-of-information-technology",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "BS International Relations",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "POST-ADP (INTERNATIONAL RELATIONS)",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Ecat Result",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Latest Video",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Stay updated with our latest news and achievements",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "of the Department is to become a center of excellence in information technology education and applied research, contributing to national digital development.",
+          "source_url": "https://ul.edu.pk/department-detail/MTk1MQ==/department-of-information-technology"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "Scholarship Facility",
+          "source_url": "https://ul.edu.pk/"
+        },
+        {
+          "text": "The University of Layyah offers a range of scholarships to support talented and deserving students o...",
+          "source_url": "https://ul.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "The University of Layyah provides on-campus medical services with qualified staff for routine and em...",
+        "Explore our vibrant campus life, academic excellence, and milestone events through curated videos.",
+        "Explore our campus life through our photo gallery"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a7754cff-e676-5abc-87ad-ae3d76bd0e9a",
+      "directory_index": 254,
+      "canonical_name": "University of Loralai",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Loralai",
+      "configured_url": "http://www.uoli.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uoli.edu.pk/",
+      "homepage_title": "University of Loralai (UOLI) \u2014 Balochistan, Pakistan",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "6a66320f-1630-5ef8-8a92-55d6603ce70f",
+      "directory_index": 255,
+      "canonical_name": "University of Makran, Panjgur",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Punjgur",
+      "configured_url": "https://uomp.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uomp.edu.pk/",
+      "homepage_title": "University of Makran, Panjgur | UoMP \u2014 Official Website",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uomp.edu.pk/admission",
+          "http_status": 200,
+          "title": "Admissions 2026\u20132027 \u2014 University of Makran, Panjgur"
+        },
+        {
+          "category": "programs",
+          "url": "https://uomp.edu.pk/programs",
+          "http_status": 200,
+          "title": "Academic Programs \u2014 University of Makran, Panjgur"
+        },
+        {
+          "category": "fees",
+          "url": "https://uomp.edu.pk/feedback",
+          "http_status": 200,
+          "title": "Feedback Portal \u2014 University of Makran, Panjgur"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (Hons) Programs",
+          "level": "undergraduate",
+          "source_url": "https://uomp.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil (18 years)",
+          "level": "postgraduate",
+          "source_url": "https://uomp.edu.pk/admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest Updates",
+          "source_url": "https://uomp.edu.pk/"
+        },
+        {
+          "text": "Gallery & Latest Updates",
+          "source_url": "https://uomp.edu.pk/"
+        },
+        {
+          "text": "Latest News & Updates",
+          "source_url": "https://uomp.edu.pk/"
+        },
+        {
+          "text": "Admission will be offered based on the merit calculated from the marks of Matric, Intermediate and the admission test.",
+          "source_url": "https://uomp.edu.pk/admission"
+        },
+        {
+          "text": "Nationality",
+          "source_url": "https://uomp.edu.pk/admission"
+        },
+        {
+          "text": "\u2014 Select Nationality \u2014",
+          "source_url": "https://uomp.edu.pk/admission"
+        },
+        {
+          "text": "Matric",
+          "source_url": "https://uomp.edu.pk/admission"
+        },
+        {
+          "text": "Intermediate",
+          "source_url": "https://uomp.edu.pk/admission"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Applications Now Open",
+          "source_url": "https://uomp.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Your insights directly influence how we enhance academic programs and campus services for everyone.",
+        "Campus Facilities"
+      ],
+      "sessions_detected": [
+        "Fall 2024",
+        "2024",
+        "2026",
+        "2027",
+        "session 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "77c3116f-01c4-5043-8418-7e8c5bdf6e26",
+      "directory_index": 256,
+      "canonical_name": "University of Malakand",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Malakand",
+      "configured_url": "http://www.uom.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "http://www.uom.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "720cd7c5-9d32-5335-a9e3-251e188db053",
+      "directory_index": 257,
+      "canonical_name": "University of Management & Technology",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.umt.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.umt.edu.pk/",
+      "homepage_title": "UMT - University of Management and Technology",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.umt.edu.pk/",
+          "http_status": 200,
+          "title": "The Best Degree Programs 2026 in Lahore, Pakistan - UMT"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.umt.edu.pk/Undergraduate.aspx",
+          "http_status": 200,
+          "title": "Undergraduate Degree Programs 2021"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.umt.edu.pk/scholarship-and-aid.aspx",
+          "http_status": 200,
+          "title": "Scholarships - UMT"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.umt.edu.pk/on-campus.aspx",
+          "http_status": 200,
+          "title": "UMT - University of Management and Technology"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://admissions.umt.edu.pk/Admission-Criteria/How-to-Apply/Manual-Apply-Process.aspx",
+          "http_status": 200,
+          "title": "Manual Apply Process - UMT"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://admissions.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Faculty Members",
+          "level": "doctoral",
+          "source_url": "https://admissions.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Guides",
+          "level": "undergraduate",
+          "source_url": "https://admissions.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Guides",
+          "level": "postgraduate",
+          "source_url": "https://admissions.umt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International students",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "International Linkages",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "International Students/Overseas Pakistani",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "Explore the shopping and retail of University for your printing, photocopying and related services.",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "Scholarship Calculator",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "Calculator",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "11- Deposit the fee in any of the mentioned banks nationwide",
+          "source_url": "https://admissions.umt.edu.pk/Admission-Criteria/How-to-Apply/Manual-Apply-Process.aspx"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "20,000+",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "44,000+",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "150,000+",
+          "source_url": "https://admissions.umt.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship and Aid",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "Rupees in scholarship",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://www.umt.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "In Scholarships",
+          "source_url": "https://admissions.umt.edu.pk/"
+        },
+        {
+          "text": "Scholarship Handbook PDF",
+          "source_url": "https://admissions.umt.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "On Campus",
+        "Campus Pulse",
+        "The entire campus is Wifi enabled with free high speed internet access.",
+        "BOOK A CAMPUS TOUR",
+        "Kanal Campus"
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2026",
+        "Fall 2025",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "13c6a542-9ad6-5dcc-9c69-005707ba081f",
+      "directory_index": 258,
+      "canonical_name": "University of Mianwali",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Mianwali",
+      "configured_url": "https://umw.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://umw.edu.pk/",
+      "homepage_title": "University of Mianwali \u2013 A Gateway to Excellence",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://umw.edu.pk/acad/",
+          "http_status": 200,
+          "title": "Directorate of Academics \u2013 University of Mianwali"
+        },
+        {
+          "category": "admissions",
+          "url": "https://umw.edu.pk/admission/",
+          "http_status": 200,
+          "title": "Directorate of Admission \u2013 University of Mianwali"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://umw.edu.pk/scholarships-financial-award/",
+          "http_status": 200,
+          "title": "SCHOLARSHIPS & FINANCIAL AWARD\u200b \u2013 University of Mianwali"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://umw.edu.pk/eligibility-lists/",
+          "http_status": 200,
+          "title": "Eligibility Lists \u2013 University of Mianwali"
+        },
+        {
+          "category": "fees",
+          "url": "https://umw.edu.pk/wp-content/uploads/2022/08/Fee-Structure.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Maria Gul",
+          "level": "undergraduate",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Shabana Nawaz",
+          "level": "undergraduate",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "University of Mianwali \u2013 A Gateway to Excellence",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "A Gateway to Excellence",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Public Relations Office",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Admission Regulations",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Semester Regulations",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Blood Donation Society carried out several important activities to raise awareness",
+          "source_url": "https://umw.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "First position(Rs.5,000)",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        },
+        {
+          "text": "Second position(Rs.3,000)",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        },
+        {
+          "text": "Third position (Rs.2,000)",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        },
+        {
+          "text": "Having total family monthly income less than 45,000",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Financial Award\u200b",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "-Financial Aid / Scholarships",
+          "source_url": "https://umw.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS & FINANCIAL AWARD\u200b \u2013 University of Mianwali",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        },
+        {
+          "text": "SCHOLARSHIPS & FINANCIAL AWARD\u200b",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        },
+        {
+          "text": "SCHOLARSHIPS & FINANCIAL AWARD PROCESS",
+          "source_url": "https://umw.edu.pk/scholarships-financial-award/"
+        }
+      ],
+      "campus_mentions": [
+        "University of Mianwali: New Campuses & Disciplines Approved"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "eec89494-04bf-56f7-90ea-8212e15310c1",
+      "directory_index": 259,
+      "canonical_name": "University of Modern Sciences, Tando Muhammad Khan",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Tando Muhammad Khan",
+      "configured_url": "http://ums.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://ums.edu.pk/",
+      "homepage_title": "TUMS",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.ums.edu.pk/",
+          "http_status": 200,
+          "title": "UMS | Login Page"
+        },
+        {
+          "category": "fees",
+          "url": "https://ums.edu.pk/student-services-feedback.php",
+          "http_status": 200,
+          "title": "TUMS"
+        },
+        {
+          "category": "programs",
+          "url": "https://ums.edu.pk/uploads/navbar/nav-20261006-165524-8842c0e5.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "campuses",
+          "url": "https://elearning.ums.edu.pk/",
+          "http_status": 200,
+          "title": "Student Timetable \u2022 University of Modern Sciences"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Examination",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "The Gateway",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "GATEWAY TO A BRIGHTER FUTURE",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "TO PREPARE GRADUATES IN THE FIELD OF MEDICINE, AS THE MOST COMPETENT DOCTORS ABLE TO SERVE THE POPULATION",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "Dissemination of Perfect Pitch Episode",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "URS MUBARAK OF SHAH LATIF BHITTAI",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "Examination Hall",
+          "source_url": "http://ums.edu.pk/"
+        },
+        {
+          "text": "6th International Conference \u2014 Abstract Submission Open",
+          "source_url": "http://ums.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aid / Scholarships",
+          "source_url": "https://ums.edu.pk/student-services-feedback.php"
+        }
+      ],
+      "campus_mentions": [
+        "Main Campus",
+        "Virtual Campus",
+        "Campus Gallery",
+        "Campus",
+        "Campus Life",
+        "Campus Moment"
+      ],
+      "sessions_detected": [
+        "2027",
+        "2025",
+        "2026",
+        "SESSION 2027"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

@@ -1,0 +1,1974 @@
+{
+  "batch_number": 2,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "0961df09-9803-5198-911a-85c5771a9c17",
+      "directory_index": 13,
+      "canonical_name": "Al-Khair University",
+      "sector": "private",
+      "province": "AJK",
+      "city": "Bhimber",
+      "configured_url": "http://alkhair.edu.pk/new/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 404,
+      "final_url": "http://alkhair.edu.pk/new/",
+      "homepage_title": "Page not found \u2013 University",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (404)"
+    },
+    {
+      "institution_id": "e46e88bc-0c6a-5518-b3a8-b799728d6979",
+      "directory_index": 14,
+      "canonical_name": "Allama Iqbal Open University",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.aiou.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.aiou.edu.pk",
+      "homepage_title": "Home | Education For All",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://aiou.edu.pk/certificate-degree-processing-requirements",
+          "http_status": 200,
+          "title": "Certificate/ Degree Processing Requirements | Education For All"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.aiou.edu.pk/admission-department",
+          "http_status": 200,
+          "title": "Admission Department | Education For All"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.aiou.edu.pk/directorate-regional-services",
+          "http_status": 200,
+          "title": "Directorate Of Regional Services | Education For All"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.aiou.edu.pk/certificate-degree-processing-requirements",
+          "http_status": 200,
+          "title": "Certificate/ Degree Processing Requirements | Education For All"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Programmes",
+          "level": "doctoral",
+          "source_url": "https://www.aiou.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed Programmes",
+          "level": "undergraduate",
+          "source_url": "https://www.aiou.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms Amna Wali",
+          "level": "postgraduate",
+          "source_url": "https://www.aiou.edu.pk/admission-department",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms Sadaf Ashraf",
+          "level": "postgraduate",
+          "source_url": "https://www.aiou.edu.pk/directorate-regional-services",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations Department",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Main navigation",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Directorate of Public Relations",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Directorate of International Collaboration & Exchange",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Directorate of Administration & Coordination",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Examination Department",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Centre for Languages and Translation Studies (CeLTS)",
+          "source_url": "https://www.aiou.edu.pk"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://www.aiou.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Regional Campuses",
+        "Main Campus",
+        "Coordination between regional campuses and academic departments",
+        "Implementation of University\u2019s policies in regional campuses",
+        "Allocation of resources to regional campuses",
+        "19 regional Campuses having own purpose built buildings"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a470a795-98a2-588d-b05d-6b8614dd9fdd",
+      "directory_index": 15,
+      "canonical_name": "Aror University of Art, Architecture, Design and Heritage, Sukkur",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Sukkur",
+      "configured_url": "https://aroruniversitysindh.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://aroruniversitysindh.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "b141a968-4f31-5e28-84d6-07e404780ef6",
+      "directory_index": 16,
+      "canonical_name": "Baba Guru Nanak University, Nankana Sahib",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Nankana Sahib",
+      "configured_url": "https://bgnu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://bgnu.edu.pk/",
+      "homepage_title": "Baba Guru Nanak University Nankana Sahib | Admissions, Programs & Facilities",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://bgnu.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Baba Guru Nanak University Nankana Sahib | Admissions, Programs & Facilities"
+        },
+        {
+          "category": "campuses",
+          "url": "https://bgnu.edu.pk/about-us/campus-life",
+          "http_status": 200,
+          "title": "Baba Guru Nanak University Nankana Sahib | Admissions, Programs & Facilities"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.bgnu.edu.pk/",
+          "http_status": 200,
+          "title": "Admissions Portal | Baba Guru Nanak University"
+        },
+        {
+          "category": "programs",
+          "url": "https://bgnu.edu.pk/programs/fee-structure",
+          "http_status": 200,
+          "title": "Baba Guru Nanak University Nankana Sahib | Admissions, Programs & Facilities"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://bgnu.edu.pk/programs/eligibility-criteria",
+          "http_status": 404,
+          "title": "Not Found"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science & Analytics",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nutrition and Food Science Technology",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FIN Tech & E-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Fine Arts",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Textile design",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Animation & Game Design",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Punjabi Language & Literature",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language & Literature",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 1st Semester Programs",
+          "level": "undergraduate",
+          "source_url": "https://admissions.bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 5th Semester Programs",
+          "level": "undergraduate",
+          "source_url": "https://admissions.bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Programs",
+          "level": "postgraduate",
+          "source_url": "https://admissions.bgnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Fine Arts, Graphic Design, Fashion Design, Animation & Game Design)",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Food Science & Technology)",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (I.T, CS, SE, Artificial Intelligence, Data Science & Analytics)",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA, BS Accounting & Finance, BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Office of the Controller of Examinations",
+          "source_url": "https://bgnu.edu.pk/"
+        },
+        {
+          "text": "Natural Sciences and Technology",
+          "source_url": "https://bgnu.edu.pk/"
+        },
+        {
+          "text": "A literary gathering and Mushaira marked the launch, with poetry recitals by faculty members and students.",
+          "source_url": "https://bgnu.edu.pk/"
+        },
+        {
+          "text": "3rd International Conference on",
+          "source_url": "https://bgnu.edu.pk/"
+        },
+        {
+          "text": "Program Nomenclature",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "Examination Fee (Per Semester)",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "44,875",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "34,875",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "43,665",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "33,665",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "32,775",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "22,775",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "33,985",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        },
+        {
+          "text": "23,985",
+          "source_url": "https://bgnu.edu.pk/programs/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://bgnu.edu.pk/"
+        },
+        {
+          "text": "Scholarships at",
+          "source_url": "https://bgnu.edu.pk/scholarships"
+        },
+        {
+          "text": "Merit-Based Scholarships",
+          "source_url": "https://bgnu.edu.pk/scholarships"
+        },
+        {
+          "text": "Meeting merit or need criteria as per the specific scholarship",
+          "source_url": "https://bgnu.edu.pk/scholarships"
+        },
+        {
+          "text": "and university website for open scholarship announcements.",
+          "source_url": "https://bgnu.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Highlights from campus this month",
+        "Campus",
+        "Campus Life",
+        "Experience vibrant campus life filled with learning, leadership opportunities, creativity, and lifelong friendships."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "76785ddb-4d61-544f-8c16-11a804b0bbf7",
+      "directory_index": 17,
+      "canonical_name": "Bacha Khan University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Charsada",
+      "configured_url": "http://www.bkuc.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.bkuc.edu.pk",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "de2e0729-1055-5e24-ba54-dd0c4a5cd9d7",
+      "directory_index": 18,
+      "canonical_name": "Bahauddin Zakariya University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.bzu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://bzu.edu.pk/",
+      "homepage_title": "Bahauddin Zakariya University, Multan (Pakistan)",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://bzu.edu.pk/faculties.php",
+          "http_status": 200,
+          "title": "Faculties - Bahauddin Zakariya University, Multan (Pakistan)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://bzu.edu.pk/international-admissions.php",
+          "http_status": 200,
+          "title": "International Admissions - Bahauddin Zakariya University, Multan (Pakistan)"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://portal.bzu.edu.pk/admissions/bzu_public_merit_lists",
+          "http_status": 200,
+          "title": "BZU Admissions Portal"
+        },
+        {
+          "category": "fees",
+          "url": "https://bzu.edu.pk/fee-structure-fall2026.php",
+          "http_status": 200,
+          "title": "Fee Structure (Fall 2026) - Bahauddin Zakariya University, Multan (Pakistan)"
+        },
+        {
+          "category": "campuses",
+          "url": "https://bzu.edu.pk/campus-facilities.php",
+          "http_status": 200,
+          "title": "Campus Facilities - Bahauddin Zakariya University, Multan (Pakistan)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (5th Semester) Program",
+          "level": "undergraduate",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil degrees with advanced coursework and research.",
+          "level": "postgraduate",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Programs",
+          "level": "undergraduate",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD holders",
+          "level": "doctoral",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Opportunities",
+          "level": "doctoral",
+          "source_url": "https://bzu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest News & Media",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "International Student Admission",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Semester Rules and Regulations",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "5th Semester Rules and Regulations",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Center for International Studies",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Latest from campus",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://bzu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "30,000+",
+          "source_url": "https://bzu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships, hostels, library, transport, societies and support services for every student.",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Scholarship Cell",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://bzu.edu.pk/"
+        },
+        {
+          "text": "Interview and Physical Verification Schedule for CM Honhaar Undergraduate Scholarship (Phase-IV)",
+          "source_url": "https://bzu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Facilities",
+        "On Campus",
+        "Latest from campus",
+        "Sub-Campuses",
+        "B. Z. University Sub-Campus Vehari"
+      ],
+      "sessions_detected": [
+        "2025",
+        "Fall 2026",
+        "2026",
+        "Spring 2027",
+        "Fall 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "6838c31c-6554-5b73-8020-8a2683f6a477",
+      "directory_index": 19,
+      "canonical_name": "Bahria University",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.bahria.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.bahria.edu.pk/",
+      "homepage_title": "Bahria University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "http_status": 200,
+          "title": "Bahria University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "http_status": 200,
+          "title": "Bahria University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5279&websiteId=1",
+          "http_status": 200,
+          "title": "Bahria University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=10201&websiteId=1",
+          "http_status": 200,
+          "title": "Bahria University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS(PM) Students Visit JIC Project Site for Experiential Learning",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health (BSPH)",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma (PGD) in Thalassemia Management & Care",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Molecular Medicine",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Mathematics with Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Artificial General Intelligence (PGD-AGI)",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Data Engineering and Predictive Analytics",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality and Tourism Management",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology (Clinical Psychology)",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in IC Design",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree - Computing",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Generative Artificial Intelligence",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geology",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geophysics",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Remote Sensing & GIS",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Applied Geospatial Technologies",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics and Intelligent Systems",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Electrical Power Systems",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in DevOps",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree - Computing (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maritime Business and Management",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business & Information Technology (BS BIT)",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=UnderGraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS in Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Medical Lab Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Cyber Security",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Information Security",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (for Business graduates)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (for Non-Business graduates)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil International Relations",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Linguistics",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Islamic Banking & Finance",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Project Management",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Supply Chain Management",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Analytics (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Marketing & Sales (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Media Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Supply Chain Management",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Clinical Psychology)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Environmental Science",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Geology",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Geophysics",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Maintenance Engineering and Asset Management",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA ( Pharmaceutical and Health Management)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS ( HRM and Organizational Psychology)",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Maritime Ports and Shipping Management",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Maritime Trade and Logistics",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Maritime Digital Leadership",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Maritime Safety, Health & Environmental Quality (SHEQ) Management",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Shipping Management",
+          "level": "diploma",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Clinical Psychology) Evening Program",
+          "level": "postgraduate",
+          "source_url": "https://www.bahria.edu.pk/Home/AdmissionRoadmap?programType=Graduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "To become a knowledge and creativity driven international university that contributes towards the development of society.",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "Bahria University Hosts International Education Fair 2026 in Islamabad and Karachi",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "Bahria University Hosts ASEAN Roundtable on ASEAN-Pakistan Relations",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "International Summer School on Business Skills",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "Bahria University Hosts Bangladeshi Academic Delegation",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "International Students Admissions Plan - Spring 2027",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.bahria.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "58,000+",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "21,000+",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "PKR 535M+",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "Online Registration for Admissions with Regular Fee (Rs 8,500 for Open Merit / Rs 50,000 for Foreign Seat, Non-Refundable) Ends",
+          "source_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=10201&websiteId=1"
+        },
+        {
+          "text": "Online Registration for Admissions with Late Fee (Rs 9,500 for Open Merit / Rs 55,000 for Foreign Seat, Non-Refundable) Ends",
+          "source_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=10201&websiteId=1"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "HEC Undergraduate Scholarships for Students of Balochistan and Erstwhile FATA Batch-V (2026\u201327)",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "BU Financial Assistance Scholarship Scheme, Fall 2026",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS GRANTED",
+          "source_url": "https://www.bahria.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5279&websiteId=1"
+        },
+        {
+          "text": "BU Scholarship Recipients",
+          "source_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5279&websiteId=1"
+        }
+      ],
+      "campus_mentions": [
+        "Campus",
+        "Bahria University 29th Convocation 2026 \u2013 Islamabad E-8 and H-11 Campuses",
+        "Bahria University Grand Alumni Dinner 2026 - Karachi Campus",
+        "Admission Plan for MBBS & BDS (2026-27) of BU Health Sciences Campuses, Karachi and Islamabad.",
+        "BU Campuses",
+        "Thrive Beyond the Classroom and Experience Bahria\u2019s Vibrant Student Life with Exceptional Campus Facilities!"
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2026",
+        "Spring 2026",
+        "Fall 2026",
+        "Session 2026-27",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "418ea3c4-3f85-5c63-a747-7f4fc6b77c46",
+      "directory_index": 20,
+      "canonical_name": "Balochistan University of Engineering & Technology",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Khuzdar",
+      "configured_url": "http://www.buetk.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 307,
+      "final_url": "http://www.buetk.edu.pk",
+      "homepage_title": "You are being redirected...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "9cdf32c4-a3cc-5af0-9150-10f67cf09f91",
+      "directory_index": 21,
+      "canonical_name": "Balochistan University of Information Technology, Engineering & Management Sciences (BUITEMS)",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Quetta",
+      "configured_url": "http://www.buitms.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.buitms.edu.pk",
+      "homepage_title": "BUITEMS",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://www.buitms.edu.pk/Admission",
+          "http_status": 200,
+          "title": "Addmission"
+        },
+        {
+          "category": "programs",
+          "url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "http_status": 200,
+          "title": "Programs"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.buitms.edu.pk/Fee-Structure",
+          "http_status": 200,
+          "title": "Fee Structure"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.buitms.edu.pk/Scholarships",
+          "http_status": 200,
+          "title": "Scholarships"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.buitms.edu.pk/Campus/Muslim-Bagh",
+          "http_status": 200,
+          "title": "Muslimbagh"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS Dynamics",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Petroleum and Gas",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mechanical",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion &",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemical",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mining",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geological",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronic",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Telecommunication",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Textile",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemical",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mining",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electronic",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Telecommunication",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/PhD Computer",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Information",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Phd Biotechnology",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Phd Environmental",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Microbiology",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Phd Management",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Phd Economics",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS International",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemistry",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/PhD Physics",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Intelligence",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics & Intelligent Systems",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Sciences",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS HEALTH & PHYSICAL EDUCATION",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics with Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics with Machine Learning",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry with Data Science",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Arts and Interior Design",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Science",
+          "level": "undergraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS, MBA, and PhD Programs",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS and MBA Program",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Thesis processing fee Rs. 25,000/-",
+          "level": "postgraduate",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Program",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Thesis processing fee Rs. 50,000/-",
+          "level": "doctoral",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Academic Regulations",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "Controller of Examinations Office",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "Our research scholars translate their academic inquiry into verified facts every day.",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "First National Conference on Renewable Energy and Sustainable Development",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "BUITEMS becomes United Nations Global Hub for SDG 8",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "International Memberships",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "Admission will be o\ufb00ered based on the merit calculated from the marks of Matric, Intermediate and the admission test.",
+          "source_url": "http://www.buitms.edu.pk/Admission"
+        },
+        {
+          "text": "BS International",
+          "source_url": "http://www.buitms.edu.pk/Programs/Undergraduate"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "77,700",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "10,000",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "92,700",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "64,175",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "79,175",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "95,700",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "-17,138",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "75,562",
+          "source_url": "http://www.buitms.edu.pk/Fee-Structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.buitms.edu.pk"
+        },
+        {
+          "text": "Types of Scholarships",
+          "source_url": "http://www.buitms.edu.pk/Scholarships"
+        },
+        {
+          "text": "There are a number of scholarships that can facilitate you during your studies:",
+          "source_url": "http://www.buitms.edu.pk/Scholarships"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "http://www.buitms.edu.pk/Scholarships"
+        },
+        {
+          "text": "Donors\u2019 scholarships",
+          "source_url": "http://www.buitms.edu.pk/Scholarships"
+        },
+        {
+          "text": "Moreover, various donors are also supporting our studious students in the form of scholarships. Some donors providing scholarships to BUITEMS students include:",
+          "source_url": "http://www.buitms.edu.pk/Scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Muslimbagh Campus",
+        "Zhob Campus",
+        "\ud83d\udccd Venue: Training Hall, BUITEMS Takatu Campus, Quetta",
+        "\ud83d\udccd Venue: Orange Hall, Sir Syed Block, BUITEMS Takatu Campus, Quetta",
+        "Campuses",
+        "Takatu Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026",
+        "Fall 2026",
+        "Spring 2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "84ce623e-8189-547f-95ae-b509f5dd2d11",
+      "directory_index": 22,
+      "canonical_name": "Baqai Medical University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.baqai.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.baqai.edu.pk/",
+      "homepage_title": "HOME | Baqai Medical University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://drive.google.com/file/d/1iN-VZ75OXqAL7Hmqs4IrQSama_F8mzym/view?usp=sharing",
+          "http_status": 404,
+          "title": "Page not found"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.baqai.edu.pk/admission-instruction-mbbs-bds",
+          "http_status": 200,
+          "title": "Admission Instruction MBBS & BDS | Baqai Medical University"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.baqai.edu.pk/fee-structure-mbbs-bds",
+          "http_status": 200,
+          "title": "MBBS & BDS Fee Structures | Baqai Medical University"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.baqai.edu.pk/announcements/?id=44",
+          "http_status": 200,
+          "title": "Announcements | Baqai Medical University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBBS & BDS 23-24",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm-D/DPT/Nursing/Medical Lab/Bioinformatics 23-24",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS & BDS Fee Structures",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT-Physical Therapy & Rehabilitation Medicine Fee Structures",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing Fee Structures",
+          "level": "undergraduate",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Sciences Fee Structures",
+          "level": "undergraduate",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing University Admission Test 2",
+          "level": "undergraduate",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing University Admission Test Result 2027",
+          "level": "undergraduate",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS,BDS, Pharm-D, DPT, Nursing, Medical Lab, Bioinformatics & Software Engineering.",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/fee-structure-mbbs-bds",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure",
+          "level": "professional",
+          "source_url": "http://www.baqai.edu.pk/fee-structure-mbbs-bds",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Department",
+          "source_url": "http://www.baqai.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024",
+        "2027",
+        "2026",
+        "2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

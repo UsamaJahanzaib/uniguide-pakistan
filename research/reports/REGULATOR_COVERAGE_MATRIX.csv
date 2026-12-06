@@ -1,0 +1,17 @@
+﻿authority_code,records_discovered,records_extracted,records_official_listed,records_needs_review_or_expired,unique_stage1_institutions_matched,unique_stage1_campuses_matched,inaccessible_or_limitations,retrieved_at
+HEC_PQR,"4,734 NOC PDF + 10.245K PowerBI active + login-gated full PQR",4734,4720,14,230,87,Full PQR/IPFU database login-gated (eportal.hec.gov.pk),2026-11-27T17:30:00+05:00
+NCEAC,2506,2506,2225,281,181,66,0,2026-11-27T17:30:00+05:00
+PEC,1097,1097,1033,64,94,33,Zero/Interim upto 106th EAB (03-03-2023) extracted (61 rows); 107th-123rd EAB transition minutes archived (PDF),2026-11-27T17:30:00+05:00
+PMDC,2819,2819,2782,37,41,1,0,2026-11-27T17:30:00+05:00
+NBEAC,71,71,57,14,55,12,0,2026-11-27T17:30:00+05:00
+NACTE,230,230,200,30,58,5,0,2026-11-27T17:30:00+05:00
+PCATP,46,46,16,30,35,3,0,2026-11-27T17:30:00+05:00
+PCP,970,970,890,80,78,13,0,2026-11-27T17:30:00+05:00
+PNMC,882,882,844,38,26,5,0,2026-11-27T17:30:00+05:00
+PVMC,64,64,48,16,16,0,0,2026-11-27T17:30:00+05:00
+PBC,283 extracted (homepage claims 188 affiliated colleges vs 125 listed),283,283,0,58,3,0,2026-11-27T17:30:00+05:00
+NTC,206,206,203,3,56,7,0,2026-11-27T17:30:00+05:00
+NAEAC,347,347,293,54,66,11,0,2026-11-27T17:30:00+05:00
+NCT,13,13,13,0,5,0,0,2026-11-27T17:30:00+05:00
+AHPC,1254,1254,1254,0,92,13,0,2026-11-27T17:30:00+05:00
+NCH,Unknown (Cloudflare 403 block),0,0,0,0,0,100% blocked by Cloudflare bot challenge (HTTP 403),2026-11-27T17:30:00+05:00

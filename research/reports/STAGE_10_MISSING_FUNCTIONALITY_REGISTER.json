@@ -1,0 +1,31 @@
+{
+  "stage": "STAGE_10",
+  "domains_audited": 25,
+  "domains": [
+    {"id": 1, "domain": "Universities and institutions", "status": "implemented", "notes": "GET /api/v1/public/universities, /{slug}, POST /api/v1/admin/institutions"},
+    {"id": 2, "domain": "Campuses", "status": "implemented", "notes": "GET /api/v1/public/universities/{slug}/campuses, GET /api/v1/public/campuses/{campus_id}"},
+    {"id": 3, "domain": "Departments", "status": "embedded_in_parent_resource", "notes": "Department metadata surfaced via programs; no standalone /public/departments endpoint needed for MVP"},
+    {"id": 4, "domain": "Programs", "status": "implemented", "notes": "GET /api/v1/public/programs, /{program_id}"},
+    {"id": 5, "domain": "Campus-level program offerings", "status": "implemented", "notes": "GET /api/v1/public/offerings"},
+    {"id": 6, "domain": "Eligibility criteria", "status": "implemented", "notes": "GET /api/v1/public/programs/{program_id}/eligibility"},
+    {"id": 7, "domain": "Admission cycles", "status": "implemented", "notes": "GET /api/v1/public/admissions?scope=current|historical|all"},
+    {"id": 8, "domain": "Fee schedules and fee components", "status": "implemented", "notes": "GET /api/v1/public/fees?scope=current|historical|all"},
+    {"id": 9, "domain": "Scholarships", "status": "implemented", "notes": "GET /api/v1/public/scholarships (explicit NULL is_ongoing + VERIFY_SCHOLARSHIP_DEADLINE caveat)"},
+    {"id": 10, "domain": "Professional accreditation", "status": "implemented", "notes": "GET /api/v1/public/accreditations"},
+    {"id": 11, "domain": "Qualification records", "status": "not_implemented_public_endpoint", "notes": "Stored in qualifications table; not yet exposed as standalone public endpoint"},
+    {"id": 12, "domain": "Recognition records", "status": "embedded_in_parent_resource", "notes": "HEC recognition surfaced on university and campus records"},
+    {"id": 13, "domain": "University comparison", "status": "implemented", "notes": "POST /api/v1/public/compare"},
+    {"id": 14, "domain": "Search and filtering", "status": "implemented", "notes": "Trigram search, sector, province, city, level, mode, currency, authority filters"},
+    {"id": 15, "domain": "User registration and login", "status": "intentionally_admin_only", "notes": "Public self-registration is intentionally disabled; admin/researcher/reviewer accounts provisioned via DB/admin"},
+    {"id": 16, "domain": "Refresh token lifecycle", "status": "implemented", "notes": "POST /api/v1/auth/refresh with rotation and reuse detection"},
+    {"id": 17, "domain": "Logout and session management", "status": "implemented", "notes": "POST /api/v1/auth/logout revokes refresh token"},
+    {"id": 18, "domain": "TOTP MFA", "status": "implemented", "notes": "Verified via totp_code on /api/v1/auth/login"},
+    {"id": 19, "domain": "Password security and recovery", "status": "partial", "notes": "Argon2id hashing and 5-attempt lockout implemented; self-service password reset email flow not implemented (admin-managed)"},
+    {"id": 20, "domain": "Roles and permissions", "status": "implemented", "notes": "researcher, reviewer, admin RBAC via require_roles()"},
+    {"id": 21, "domain": "Admin management", "status": "implemented", "notes": "/api/v1/admin/jobs, /institutions, /workflow/*, /revisions/*"},
+    {"id": 22, "domain": "Research and evidence provenance", "status": "implemented", "notes": "source_url, retrieved_at, provenance_status, caveats on all public factual models"},
+    {"id": 23, "domain": "Correction review and approval", "status": "file_register_only", "notes": "Managed via Stage 9D.1 review register JSON; no separate UI-facing correction-review API yet"},
+    {"id": 24, "domain": "Publication governance", "status": "implemented", "notes": "Two-person approval, self-approval block, entity_revisions with FOR UPDATE locking"},
+    {"id": 25, "domain": "Audit history", "status": "implemented", "notes": "Append-only audit_events with PostgreSQL DELETE/UPDATE immutability trigger"}
+  ]
+}

@@ -1,0 +1,1526 @@
+{
+  "batch_number": 14,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "63fb3eee-acc3-5eac-ab04-42748b63c824",
+      "directory_index": 137,
+      "canonical_name": "National Institute of Technology, Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://www.nit.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://nit.edu.pk/",
+      "homepage_title": "Home - NIT - National Institute of Technology",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/",
+          "http_status": 200,
+          "title": "BS in Computer Science - NIT - National Institute of Technology"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission-nit.effii.app/application/",
+          "http_status": 200,
+          "title": "NIT | OAS"
+        },
+        {
+          "category": "fees",
+          "url": "https://nit.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - NIT - National Institute of Technology"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://nit.edu.pk/scholarships-and-financial-aid/",
+          "http_status": 200,
+          "title": "Scholarships and Financial Aid - NIT - National Institute of Technology"
+        },
+        {
+          "category": "campuses",
+          "url": "https://nit.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life - NIT - National Institute of Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cybersecurity",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Business",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurial Leadership",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Management Science",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics & Finance",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics & Political Science",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics & Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS AI in Business",
+          "level": "postgraduate",
+          "source_url": "https://nit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science - NIT - National Institute of Technology",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science (Cybersecurity)",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science (Software Engineering)",
+          "level": "undergraduate",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science, MS AI in Engineering & MS AI in Business",
+          "level": "postgraduate",
+          "source_url": "https://nit.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Home - NIT - National Institute of Technology",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "BS International Business",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "National Institute",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Lorraine W. Frank Office of National Scholarships Advisement, 2023",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "The American Gateway Program",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Stay connected with the latest announcements, events, milestones, and opportunities from NIT.",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "BS in Computer Science - NIT - National Institute of Technology",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "One-time Admission Fee: 145,000",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "One-time Security Fee: 50,000",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "Semester Registration Fee: 40,000 per semester",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "Fall semester: 547,500",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "Spring semester: 657,000",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "Total tuition fee for the Academic year 2025-26: 1,479,500",
+          "source_url": "https://nit.edu.pk/rt-program/bachelors-in-computer-science/"
+        },
+        {
+          "text": "145,000",
+          "source_url": "https://nit.edu.pk/fee-structure/"
+        },
+        {
+          "text": "50,000",
+          "source_url": "https://nit.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "NIT Scholarships +",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Scholarships and Financial Aid",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Graduate Scholarships (Fall 2026)",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "External Scholarships",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Future Innovators Scholarship",
+          "source_url": "https://nit.edu.pk/"
+        },
+        {
+          "text": "Lorraine W. Frank Office of National Scholarships Advisement, 2023",
+          "source_url": "https://nit.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "State-of-the-Art Purpose-Built University Campus",
+        "Purpose Built Campus",
+        "Flexible online or on-campus learning\u200b",
+        "Flexible online or on-campus learning",
+        "Our Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "Session 2027",
+        "2025",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4f0166e3-49ce-591e-8713-f3115a3ed191",
+      "directory_index": 138,
+      "canonical_name": "National Skills University, Islamabad",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "https://www.nsu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://nsu.edu.pk/",
+      "homepage_title": "Learn Top Skills : Develop Your Career | NSU Islamabad",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://nsu.edu.pk/stc/",
+          "http_status": 200,
+          "title": "Sarmad Tanveer Campus - NSU Islamabad"
+        },
+        {
+          "category": "programs",
+          "url": "https://nsu.edu.pk/departments",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "scholarships",
+          "url": "https://nsu.edu.pk/admissions/merit-list",
+          "http_status": 200,
+          "title": "Merit List | Admissions Portal"
+        },
+        {
+          "category": "admissions",
+          "url": "https://nsu.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "NSU Admission Portal"
+        },
+        {
+          "category": "fees",
+          "url": "https://nsu.edu.pk/fees",
+          "http_status": 200,
+          "title": "Fee Structure | NSU Islamabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Gulmina Bilal Ahmad,",
+          "level": "undergraduate",
+          "source_url": "https://nsu.edu.pk/stc/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://nsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory",
+          "level": "undergraduate",
+          "source_url": "https://nsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://nsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Office 365",
+          "level": "postgraduate",
+          "source_url": "https://nsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "Latest Announcements",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "Updates from National Skills University",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "Applications are now open for certifications in various short term courses at National Skills University Islamabad,",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "Brief History of National Skills University Islamabad",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "The Federal Government established the National Technical Teachers\u2019 Training College (NTTTC) in 1985 under ADB assisted ...",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "National Skills University Islamabad Organises Friendly Football ...",
+          "source_url": "https://nsu.edu.pk/"
+        },
+        {
+          "text": "National Skills University Islamabad, organised a friendly football match between the University\u2019s Faculty and Administr...",
+          "source_url": "https://nsu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "18,150",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "43,560",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "54,560",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "88,620",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "99,620",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "1. Internet Charges (Rs. 5,000/-) and Sports Charges (Rs. 2,000/-) shall also be applicable to all existing students.",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "2. Application processing fee of Rs. 500/- shall be charged from all undergraduate applicants.",
+          "source_url": "https://nsu.edu.pk/fees"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://nsu.edu.pk/fees"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Facilities",
+        "Sarmad Tanveer Campus - NSU Islamabad",
+        "Sarmad Tanveer Campus",
+        "NSU Campuses",
+        "STC Campus",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "48aac8d4-c970-57b0-ad5c-bb9da9730588",
+      "directory_index": 139,
+      "canonical_name": "National Textile University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Faisalabad",
+      "configured_url": "http://www.ntu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.ntu.edu.pk/",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "321145eb-8f6e-5645-a1c4-a3b5eb2c80c9",
+      "directory_index": 141,
+      "canonical_name": "National University of Medical Sciences",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://numspak.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://numspak.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "6267e99a-ee1b-539c-8a92-6a52eeafe95a",
+      "directory_index": 143,
+      "canonical_name": "National University of Pakistan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "https://www.nup.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.nup.edu.pk",
+      "homepage_title": "National University of Pakistan",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "National University of Pakistan",
+          "source_url": "https://www.nup.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "b491e6fe-ea25-580d-915b-50ba177ab9e2",
+      "directory_index": 145,
+      "canonical_name": "National University of Technology (NUTECH), Islamabad",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.nutech.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://nutech.edu.pk/",
+      "homepage_title": "Home - NUTECH | Leading to Progress and Excellence",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://nutech.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions - NUTECH | Leading to Progress and Excellence"
+        },
+        {
+          "category": "programs",
+          "url": "https://nutech.edu.pk/about/dou-office/",
+          "http_status": 200,
+          "title": "DoU Office"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://nutech.edu.pk/news/national-university-of-technology-nutech-student-recognizes-at-chief-minister-punjabs-laptop-and-merit-scholarship-distribution-ceremony/",
+          "http_status": 200,
+          "title": "NUTECH | Leading to Progress and Excellence"
+        },
+        {
+          "category": "fees",
+          "url": "https://nutech.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Industrial & Manufacturing Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Climate Change & Enviromental Informatics",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering (BS CE)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mechanical Engineering (BS ME)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering (BS EE)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering (BS CEN)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (BS CS)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering (BS SE)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence (BS AI)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security (BS CY)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science (BS DS)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology (BS IT)",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Qandeel Fatima",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Nida Nadeem",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Saima Ambreen",
+          "level": "undergraduate",
+          "source_url": "https://nutech.edu.pk/about/dou-office/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "National University of",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "NUTECH Makes History with International Competition Win at Global Green Talent Awards 2026",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "The National University of Technology (NUTECH) celebrated its 5th Convocation Ceremony, commemorating the academic achievements of its graduating students.",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "\u201cIqbal\u2019s Philosophy of Khudi and Our Youth\u201d Organized at National University of Technology (NUTECH)",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "National University of Technology (NUTECH) Celebrates Historic Milestone in Pakistan\u2019s Space Exploration Journey with Shenzhou-24 Mission",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "National University of Technology (NUTECH) Student Recognizes at Chief Minister Punjab\u2019s Laptop and Merit Scholarship Distribution Ceremony",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "National University of Technology (NUTECH) Hosts Reception to Honor Inspiring Mountain Twin Fighters",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "Capital Markets Learning Program Organized at National University of Technology (NUTECH)",
+          "source_url": "https://nutech.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "35,000",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "92,500",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "160,000",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://nutech.edu.pk/fee-structure/"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://nutech.edu.pk/fee-structure/"
+        },
+        {
+          "text": "148,600",
+          "source_url": "https://nutech.edu.pk/fee-structure/"
+        },
+        {
+          "text": "100,000",
+          "source_url": "https://nutech.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "National University of Technology (NUTECH) Student Recognizes at Chief Minister Punjab\u2019s Laptop and Merit Scholarship Distribution Ceremony",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://nutech.edu.pk/"
+        },
+        {
+          "text": "NUTECH Talent Scholarship at the Time of Admission",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "NUTECH Talent Scholarship",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        },
+        {
+          "text": "For more scholarships",
+          "source_url": "https://nutech.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Launching Ceremony of PMYSDP & Inauguration of Main campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "Fall 2027",
+        "2027",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "cc692fcd-12fb-52e2-9f3e-13135031fdbe",
+      "directory_index": 146,
+      "canonical_name": "NED University of Engineering & Technology",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.neduet.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.neduet.edu.pk",
+      "homepage_title": "Home | NED University of Engineering & Technology",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.neduet.edu.pk/administrative-departments",
+          "http_status": 200,
+          "title": "Administrative Departments | NED University of Engineering & Technology"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.neduet.edu.pk/",
+          "http_status": 200,
+          "title": "Home | NED University of Engineering & Technology"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.neduet.edu.pk/scholarships-NED",
+          "http_status": 200,
+          "title": "Scholarships NED | NED University of Engineering & Technology"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.neduet.edu.pk/campus-map",
+          "http_status": 200,
+          "title": "Campus Map | NED University of Engineering & Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PGD Admission",
+          "level": "diploma",
+          "source_url": "https://www.neduet.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Student Portal",
+          "level": "doctoral",
+          "source_url": "https://www.neduet.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Payment Gateway",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Main navigation",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Examination Results",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Examination Schedules",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Examination FAQs",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "NED Mentorship Programme, Lead the Nation....",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Undergraduate - Notification of Foreign Language examinations of Fall Semester 2026",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Undergraduate - Theory Schedule of Fall Semester Examinations - 2026",
+          "source_url": "https://www.neduet.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships NED",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Ma'Jee Scholarship Endowment Fund",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Ma'Jee Scholarship",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Founder, Maa'Jee Scholarship Endowment Fund",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.neduet.edu.pk"
+        },
+        {
+          "text": "Scholarships NED | NED University of Engineering & Technology",
+          "source_url": "https://www.neduet.edu.pk/scholarships-NED"
+        }
+      ],
+      "campus_mentions": [
+        "Venue: Main Campus, NED University of Engineering & Technology, Karachi",
+        "Campus Management System",
+        "Planted trees within campus followed by planting trees in Tharparker District",
+        "Main Campus",
+        "City Campus",
+        "LEJ Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e8cab43e-8355-5584-a120-8d6545046737",
+      "directory_index": 147,
+      "canonical_name": "Newport Institute of Communications & Economics",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.newports.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://newports.edu.pk/",
+      "homepage_title": "Home - Newports",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://newports.edu.pk/academics/",
+          "http_status": 200,
+          "title": "Smart Academics System - Newports"
+        },
+        {
+          "category": "admissions",
+          "url": "https://newports.edu.pk/admission-schedule/",
+          "http_status": 200,
+          "title": "admission-schedule - Newports"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://newports.edu.pk/admission-criteria/",
+          "http_status": 200,
+          "title": "Smart admission-criteria - Newports"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://newports.edu.pk/scholarships-and-financial-assistance/",
+          "http_status": 200,
+          "title": "scholarships-and-financial-assistance - Newports"
+        },
+        {
+          "category": "fees",
+          "url": "https://newports.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - Newports"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Technology",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Database Management",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Web Development",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "associate degree program",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/academics/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Commerce",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Database Management",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Web Development",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (2 Years)",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 Years)",
+          "level": "postgraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration (1.5 Years)",
+          "level": "postgraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://newports.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "1+1 International Master\u2019s Degree in Innovative Marketing in Advertising",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "NICE International Conference of Business Management and Computing (ICBMC) NICE 2025",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "Latest News and Updates",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "Full details on available scholarships, eligibility criteria, and the application process are available on the institute\u2019s website and other official platforms.",
+          "source_url": "https://newports.edu.pk/admission-schedule/"
+        },
+        {
+          "text": "Intermediate or equivalent with at least 40% marks.",
+          "source_url": "https://newports.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Intermediate or equivalent with at least 50% marks.",
+          "source_url": "https://newports.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Bachelor (Hons) or equivalent with at least 50% marks.",
+          "source_url": "https://newports.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Intermediate or equivalent with at least 50% marks, with Mathematics or Computer Science as a compulsory subject.",
+          "source_url": "https://newports.edu.pk/admission-criteria/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "20,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "238,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "256,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "25,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "40,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "659,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "355,500",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        },
+        {
+          "text": "527,000",
+          "source_url": "https://newports.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "SCHOLARSHIP/FINANCIAL ASSISTANCE",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "scholarship form",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "Scholarships Awarded",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS AWARDED",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://newports.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Assistance",
+          "source_url": "https://newports.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "A balanced campus life that promotes sports, teamwork, leadership, and well-being.",
+        "Newports Institute offers a Work-Study Scheme to help students meet their financial needs through part-time on-campus work.",
+        "The Human Resource Department will announce available positions for students to work on-campus."
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "7d41cbde-0d89-55ce-a26f-99996d64b3b2",
+      "directory_index": 148,
+      "canonical_name": "NFC Institute of Engineering & Technology",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.nfciet.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.nfciet.edu.pk/",
+      "homepage_title": "Home - NFC IET Multan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://nfciet.edu.pk/engineering-programs/",
+          "http_status": 200,
+          "title": "Engineering Programs"
+        },
+        {
+          "category": "admissions",
+          "url": "https://nfciet.edu.pk/admission/chairman-admissions/",
+          "http_status": 200,
+          "title": "Chairman Admissions"
+        },
+        {
+          "category": "campuses",
+          "url": "https://nfciet.edu.pk/CampusLife/cultural-festivals-nfc-iet/",
+          "http_status": 200,
+          "title": "Cultural Festivals | NFC IET Multan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://nfciet.edu.pk/uploads/meritlist/firstlist.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD & MS Scholars",
+          "level": "doctoral",
+          "source_url": "https://www.nfciet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Hina Yousaf",
+          "level": "undergraduate",
+          "source_url": "https://www.nfciet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Chemical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical (Power) Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical (Computer System) Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical (Electronics) Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Petroleum and Gas Engineering",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemical Engineering",
+          "level": "doctoral",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. ELECTRICAL ENGINEERING",
+          "level": "undergraduate",
+          "source_url": "https://nfciet.edu.pk/uploads/meritlist/firstlist.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Blood Donation Camp at NFCIET Multan",
+          "source_url": "https://www.nfciet.edu.pk/"
+        },
+        {
+          "text": "\u2705 FSC pre-engineering with minimum 60% marks and ECAT.",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": ": Opportunities from Punjab Workers Welfare Board, Fauji Foundation, Gurmani Foundation, District Councils, National Bank of Pakistan (Qarz-e-Hasna).",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": "Navigation Menu",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": "Designation",
+          "source_url": "https://nfciet.edu.pk/admission/chairman-admissions/"
+        },
+        {
+          "text": "Enty Test Coordinator",
+          "source_url": "https://nfciet.edu.pk/admission/chairman-admissions/"
+        },
+        {
+          "text": "Admission Coordinator",
+          "source_url": "https://nfciet.edu.pk/admission/chairman-admissions/"
+        },
+        {
+          "text": "National & Institutional Celebrations",
+          "source_url": "https://nfciet.edu.pk/CampusLife/cultural-festivals-nfc-iet/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": "Merit-Based Scholarships",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": "External Scholarships",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        },
+        {
+          "text": ": Industry scholarships, NFC-IET employee children scholarships, or other special awards.",
+          "source_url": "https://nfciet.edu.pk/engineering-programs/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2a8a9eac-d68f-54f4-ad96-09d37185d4be",
+      "directory_index": 149,
+      "canonical_name": "Nippon Institute of Advanced Sciences, Sheikhupura",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Sheikhupura",
+      "configured_url": "http://www.nias.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.nias.edu.pk/",
+      "homepage_title": "Nippon Institute of Advanced Sciences | NIAS Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.nias.edu.pk/programmes",
+          "http_status": 200,
+          "title": "Programmes | NIAS - Advanced Sciences Shaping Futures"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.nias.edu.pk/admissions",
+          "http_status": 200,
+          "title": "NIAS Admissions 2026 | Apply for Undergraduate Study"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Building pathways for international collaboration and modern research.",
+          "source_url": "https://www.nias.edu.pk/"
+        },
+        {
+          "text": "Using education as a force for community development and national progress.",
+          "source_url": "https://www.nias.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus activities and sports facilities that support fitness, teamwork, recreation, and a balanced student lifestyle.",
+        "Campus Sports & Recreation Day",
+        "An introduction to NIAS support services, helping students understand the guidance available for academics, careers, and campus life."
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

@@ -1,0 +1,2667 @@
+{
+  "total_attempted": 86,
+  "recovered_institutions": 16,
+  "recovered_programs_total": 280,
+  "homepage_accessible_no_static": 45,
+  "still_source_unavailable": 23,
+  "institutions": [
+    {
+      "directory_index": 2,
+      "canonical_name": "Abbottabad University of Science and Technology (AUST)",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://aust.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://aust.edu.pk/",
+        "https://aust.edu.pk/programs",
+        "https://aust.edu.pk/academics",
+        "https://aust.edu.pk/departments",
+        "https://aust.edu.pk/admissions",
+        "https://aust.edu.pk/faculties",
+        "https://aust.edu.pk/undergraduate",
+        "https://aust.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "PhD.",
+          "source_url": "https://aust.edu.pk/"
+        },
+        {
+          "official_title": "Pharm-D Test Result Fall 2026",
+          "source_url": "https://aust.edu.pk/"
+        },
+        {
+          "official_title": "PHD",
+          "source_url": "https://aust.edu.pk/"
+        },
+        {
+          "official_title": "ADP Programs",
+          "source_url": "https://aust.edu.pk/"
+        },
+        {
+          "official_title": "PhD Programs",
+          "source_url": "https://aust.edu.pk/"
+        },
+        {
+          "official_title": "Ms. Meena Khan Afridi",
+          "source_url": "https://aust.edu.pk/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 7,
+      "canonical_name": "Al-Ghazali University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.alghazaliuniversity.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.alghazaliuniversity.edu.pk/",
+        "https://alghazaliuniversity.edu.pk",
+        "https://abdullahcpa.ca/programs",
+        "https://abdullahcpa.ca/academics",
+        "https://abdullahcpa.ca/departments",
+        "https://abdullahcpa.ca/admissions",
+        "https://abdullahcpa.ca/faculties",
+        "https://abdullahcpa.ca/undergraduate",
+        "https://abdullahcpa.ca/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 13,
+      "canonical_name": "Al-Khair University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://alkhair.edu.pk/new/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://alkhair.edu.pk/new/",
+        "https://www.alkhair.edu.pk",
+        "https://alkhair.edu.pk/programs",
+        "https://alkhair.edu.pk/academics",
+        "https://alkhair.edu.pk/departments",
+        "https://alkhair.edu.pk/admissions",
+        "https://alkhair.edu.pk/faculties",
+        "https://alkhair.edu.pk/undergraduate",
+        "https://alkhair.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS, BEd, MEd, MCS MS, PhD, MPhil, MBA, & MA.",
+          "source_url": "https://alkhair.edu.pk/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 15,
+      "canonical_name": "Aror University of Art, Architecture, Design and Heritage, Sukkur",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://aroruniversitysindh.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://aroruniversitysindh.edu.pk/",
+        "https://www.aroruniversitysindh.edu.pk",
+        "https://admissions.aroruniversitysindh.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 17,
+      "canonical_name": "Bacha Khan University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.bkuc.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.bkuc.edu.pk",
+        "https://www.bkuc.edu.pk/programs",
+        "https://www.bkuc.edu.pk/academics",
+        "https://www.bkuc.edu.pk/departments",
+        "https://www.bkuc.edu.pk/admissions",
+        "https://www.bkuc.edu.pk/faculties",
+        "https://www.bkuc.edu.pk/undergraduate",
+        "https://www.bkuc.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "Pharm-D (5-Year Program)",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS English",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Mathematics with Finance",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Mathematics with Artificial Intelligence",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "B.Ed. 1.5 Years",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Physics",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Radiology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology (MLT)",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Doctor of Physical Therapy (5 years)",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Dentistry",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Zoology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Sociology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Political Science",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Commerce",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BBA",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Geology",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Economics",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Botany",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Computer Science 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "Bs Mathematics with Data Science",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Urdu 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/"
+        },
+        {
+          "official_title": "BS Urdu",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Pashto",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Zoology 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Physics 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Political Science 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Islamic Studies 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS remote-sensing and GIS",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "B.Ed. 4 Years",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "B.Ed. 2.5 Years",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Chemistry 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        },
+        {
+          "official_title": "BS Botany 5th Semester",
+          "source_url": "https://www.bkuc.edu.pk/departments"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 20,
+      "canonical_name": "Balochistan University of Engineering & Technology",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.buetk.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.buetk.edu.pk",
+        "http://www.buetk.edu.pk/programs",
+        "http://www.buetk.edu.pk/academics",
+        "http://www.buetk.edu.pk/departments",
+        "http://www.buetk.edu.pk/admissions",
+        "http://www.buetk.edu.pk/faculties",
+        "http://www.buetk.edu.pk/undergraduate",
+        "http://www.buetk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 26,
+      "canonical_name": "Benazir Bhutto Shaheed University of Technology & Skill Development, Khairpur Mirs",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://www.under%20process.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [],
+      "recovered_programs": [],
+      "recovery_status": "UNRESOLVED",
+      "notes": "No valid official URL in DB"
+    },
+    {
+      "directory_index": 28,
+      "canonical_name": "Capital University of Science & Technology",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.cust.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.cust.edu.pk/",
+        "https://cust.edu.pk",
+        "https://admissions.cust.edu.pk",
+        "https://admission.cust.edu.pk/programs",
+        "https://admission.cust.edu.pk/academics",
+        "https://admission.cust.edu.pk/departments",
+        "https://admission.cust.edu.pk/admissions",
+        "https://admission.cust.edu.pk/faculties",
+        "https://admission.cust.edu.pk/undergraduate",
+        "https://admission.cust.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 40,
+      "canonical_name": "Emaan Institute of Management & Sciences, Karachi",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.emaan.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.emaan.edu.pk",
+        "https://emaan.edu.pk",
+        "https://admissions.emaan.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 44,
+      "canonical_name": "Fatima Jinnah Women University, Rawalpindi",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.fjwu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.fjwu.edu.pk/",
+        "https://www.fjwu.edu.pk/programs",
+        "https://www.fjwu.edu.pk/academics",
+        "https://www.fjwu.edu.pk/departments",
+        "https://www.fjwu.edu.pk/admissions",
+        "https://www.fjwu.edu.pk/faculties",
+        "https://www.fjwu.edu.pk/undergraduate",
+        "https://www.fjwu.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 48,
+      "canonical_name": "Gambat Institute of Medical Sciences",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://gims.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://gims.edu.pk/",
+        "http://gims.edu.pk/programs",
+        "http://gims.edu.pk/academics",
+        "http://gims.edu.pk/departments",
+        "http://gims.edu.pk/admissions",
+        "http://gims.edu.pk/faculties",
+        "http://gims.edu.pk/undergraduate",
+        "http://gims.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 51,
+      "canonical_name": "Ghazi University, Dera Ghazi Khan",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.gudgk.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.gudgk.edu.pk/",
+        "https://gudgk.edu.pk",
+        "https://admissions.gudgk.edu.pk",
+        "https://admissions.gudgk.edu.pk/programs",
+        "https://admissions.gudgk.edu.pk/academics",
+        "https://admissions.gudgk.edu.pk/departments",
+        "https://admissions.gudgk.edu.pk/admissions",
+        "https://admissions.gudgk.edu.pk/faculties",
+        "https://admissions.gudgk.edu.pk/undergraduate",
+        "https://admissions.gudgk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 54,
+      "canonical_name": "Global Institute, Lahore",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://global.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://global.edu.pk",
+        "https://www.global.edu.pk",
+        "https://admissions.global.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 56,
+      "canonical_name": "Government College for Women University, Sialkot",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.gcwus.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.gcwus.edu.pk/",
+        "https://gcwus.edu.pk/programs",
+        "https://gcwus.edu.pk/academics",
+        "https://gcwus.edu.pk/departments",
+        "https://gcwus.edu.pk/admissions",
+        "https://gcwus.edu.pk/faculties",
+        "https://gcwus.edu.pk/undergraduate",
+        "https://gcwus.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS Botany",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        },
+        {
+          "official_title": "BS (4-YEAR) Botany Hons 2016 AND ONWARD",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        },
+        {
+          "official_title": "M.Sc. Botany",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        },
+        {
+          "official_title": "M.Sc. Botany (2-YEAR) 2016 AND ONWARD",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        },
+        {
+          "official_title": "MS Botany",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        },
+        {
+          "official_title": "MS Botany (2-YEAR) 2016 AND ONWARD",
+          "source_url": "https://gcwus.edu.pk/faculties/faculty-of-natural-science/botany/programs/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 57,
+      "canonical_name": "Government College University, Faisalabad",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.gcuf.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.gcuf.edu.pk/",
+        "https://gcuf.edu.pk",
+        "https://gcuf.edu.pk/programs",
+        "https://gcuf.edu.pk/academics",
+        "https://gcuf.edu.pk/departments",
+        "https://gcuf.edu.pk/admissions",
+        "https://gcuf.edu.pk/faculties",
+        "https://gcuf.edu.pk/undergraduate",
+        "https://gcuf.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "MS/MPhil Programs",
+          "source_url": "https://gcuf.edu.pk"
+        },
+        {
+          "official_title": "PhD Programs",
+          "source_url": "https://gcuf.edu.pk"
+        },
+        {
+          "official_title": "Ms. Sana Javed",
+          "source_url": "https://gcuf.edu.pk/directorates/academics/"
+        },
+        {
+          "official_title": "BS Fine Arts, Bachelor of Engineering Technologies, MS/M.Phil and Ph.D programs",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "BS Degree Programs (Morning, Replica/Evening)",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "BS Degree Programs (5-Year)",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "BS (Bridging) Programs",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "MS/M.Phil Degree Programs (Morning, Replica/Evening)",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "Ph.D Degree Programs",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        },
+        {
+          "official_title": "MBA, B.Ed, Diplomas",
+          "source_url": "https://gcuf.edu.pk/admissions/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 58,
+      "canonical_name": "Government College University, Hyderabad",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.gcuh.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.gcuh.edu.pk",
+        "http://www.gcuh.edu.pk/programs",
+        "http://www.gcuh.edu.pk/academics",
+        "http://www.gcuh.edu.pk/departments",
+        "http://www.gcuh.edu.pk/admissions",
+        "http://www.gcuh.edu.pk/faculties",
+        "http://www.gcuh.edu.pk/undergraduate",
+        "http://www.gcuh.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 59,
+      "canonical_name": "Government College University, Lahore",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.gcu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.gcu.edu.pk/",
+        "https://gcu.edu.pk",
+        "https://gcu.edu.pk/programs",
+        "https://gcu.edu.pk/academics",
+        "https://gcu.edu.pk/departments",
+        "https://gcu.edu.pk/admissions",
+        "https://gcu.edu.pk/faculties",
+        "https://gcu.edu.pk/undergraduate",
+        "https://gcu.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "Ph.D Program",
+          "source_url": "https://gcu.edu.pk"
+        },
+        {
+          "official_title": "MS/MPhil Program",
+          "source_url": "https://gcu.edu.pk"
+        },
+        {
+          "official_title": "BS Program",
+          "source_url": "https://gcu.edu.pk"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 63,
+      "canonical_name": "Greenwich University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.greenwichuniversity.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.greenwichuniversity.edu.pk/",
+        "https://greenwichuniversity.edu.pk",
+        "https://admissions.greenwichuniversity.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 65,
+      "canonical_name": "Hajvery University",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.hajvery.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.hajvery.edu.pk/",
+        "https://apply.hup.edu.pk/programs",
+        "https://apply.hup.edu.pk/academics",
+        "https://apply.hup.edu.pk/departments",
+        "https://apply.hup.edu.pk/admissions",
+        "https://apply.hup.edu.pk/faculties",
+        "https://apply.hup.edu.pk/undergraduate",
+        "https://apply.hup.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 69,
+      "canonical_name": "Health Services Academy (HSA), Islamabad",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.hsa.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.hsa.edu.pk/",
+        "http://www.hsa.edu.pk/programs",
+        "http://www.hsa.edu.pk/academics",
+        "http://www.hsa.edu.pk/departments",
+        "http://www.hsa.edu.pk/admissions",
+        "http://www.hsa.edu.pk/faculties",
+        "http://www.hsa.edu.pk/undergraduate",
+        "http://www.hsa.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 71,
+      "canonical_name": "Hyderabad Institute for Technology & Management Sciences",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.hec.gov.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.hec.gov.pk",
+        "https://www.hec.gov.pk/programs",
+        "https://www.hec.gov.pk/academics",
+        "https://www.hec.gov.pk/departments",
+        "https://www.hec.gov.pk/admissions",
+        "https://www.hec.gov.pk/faculties",
+        "https://www.hec.gov.pk/undergraduate",
+        "https://www.hec.gov.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 74,
+      "canonical_name": "ILMA University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.ibt.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.ibt.edu.pk",
+        "https://ibt.edu.pk",
+        "https://admissions.ibt.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 77,
+      "canonical_name": "Indus Valley School of Art & Architecture",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.indusvalley.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.indusvalley.edu.pk/",
+        "https://indusvalley.edu.pk",
+        "https://admissions.indusvalley.edu.pk",
+        "https://admissions.indusvalley.edu.pk/programs",
+        "https://admissions.indusvalley.edu.pk/academics",
+        "https://admissions.indusvalley.edu.pk/departments",
+        "https://admissions.indusvalley.edu.pk/admissions",
+        "https://admissions.indusvalley.edu.pk/faculties",
+        "https://admissions.indusvalley.edu.pk/undergraduate",
+        "https://admissions.indusvalley.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 78,
+      "canonical_name": "Information Technology University of the Punjab",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.itu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.itu.edu.pk/",
+        "https://itu.edu.pk",
+        "https://itu.edu.pk/programs",
+        "https://itu.edu.pk/academics",
+        "https://itu.edu.pk/departments",
+        "https://itu.edu.pk/admissions",
+        "https://itu.edu.pk/faculties",
+        "https://itu.edu.pk/undergraduate",
+        "https://itu.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS Economics with Data Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Financial Technology",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Management and Technology",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Management and Technology",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Computer Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Data Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "MS Cybersecurity",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "PHD Electrical Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "PHD Computer Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "PhD in Electrical Engineering",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "PhD in Computer Science",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS Management & Technology",
+          "source_url": "https://itu.edu.pk"
+        },
+        {
+          "official_title": "BS (Computer Science)",
+          "source_url": "https://itu.edu.pk/programs-course-outline/"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "source_url": "https://itu.edu.pk/programs-course-outline/"
+        },
+        {
+          "official_title": "MS PUBLIC POLICY AND SOCIETY",
+          "source_url": "https://itu.edu.pk/academics/"
+        },
+        {
+          "official_title": "MS Interviews",
+          "source_url": "https://itu.edu.pk/admissions"
+        },
+        {
+          "official_title": "BS (COMPUTER SCIENCE) 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/undergraduate-1st-merit-lists-2019-have-been-announced/"
+        },
+        {
+          "official_title": "BS (ELECTRICAL ENGINEERING) 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/undergraduate-1st-merit-lists-2019-have-been-announced/"
+        },
+        {
+          "official_title": "BS (MANAGEMENT AND TECHNOLOGY 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/undergraduate-1st-merit-lists-2019-have-been-announced/"
+        },
+        {
+          "official_title": "BS (ECONOMICS WITH DATA SCIENCE) 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/undergraduate-1st-merit-lists-2019-have-been-announced/"
+        },
+        {
+          "official_title": "MS Electrical Engineering 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/graduate-1st-merit-lists-2021-have-been-announced/"
+        },
+        {
+          "official_title": "MS Computer Science 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/graduate-1st-merit-lists-2021-have-been-announced/"
+        },
+        {
+          "official_title": "MS Data Science 1",
+          "source_url": "https://itu.edu.pk/itu-latest-news/graduate-1st-merit-lists-2021-have-been-announced/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 84,
+      "canonical_name": "Institute of Space Technology",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.ist.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.ist.edu.pk/",
+        "https://www.ist.edu.pk/programs",
+        "https://www.ist.edu.pk/academics",
+        "https://www.ist.edu.pk/departments",
+        "https://www.ist.edu.pk/admissions",
+        "https://www.ist.edu.pk/faculties",
+        "https://www.ist.edu.pk/undergraduate",
+        "https://www.ist.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 85,
+      "canonical_name": "International Institute of Science, Arts and Technology, Gujranwala",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://www.iisat.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.iisat.edu.pk",
+        "https://www.iisat.edu.pk/programs",
+        "https://www.iisat.edu.pk/academics",
+        "https://www.iisat.edu.pk/departments",
+        "https://www.iisat.edu.pk/admissions",
+        "https://www.iisat.edu.pk/faculties",
+        "https://www.iisat.edu.pk/undergraduate",
+        "https://www.iisat.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 90,
+      "canonical_name": "Islamia College Peshawar",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.icp.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.icp.edu.pk",
+        "https://www.icp.edu.pk/programs",
+        "https://www.icp.edu.pk/academics",
+        "https://www.icp.edu.pk/departments",
+        "https://www.icp.edu.pk/admissions",
+        "https://www.icp.edu.pk/faculties",
+        "https://www.icp.edu.pk/undergraduate",
+        "https://www.icp.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS Academic Calendar 2026-27",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "B.Ed (1.5-Year) afternoon admissions are open",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS Admission Schedule",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS admissions are open in various Departments, last date 28 September",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS Session 2025,2024, 2023, and 2022 semester fee deposit slips",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS admissions are open in various departments",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS 1st Semester Girls hostel admission fee, last date extended to 18",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS 3rd semester lateral entry and 5th semester Associate Degree",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS 1st Semester Hostel admission Schedule",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        },
+        {
+          "official_title": "BS/BBA/LLB and Shariah Session 2026, admissions are open on the basis of",
+          "source_url": "https://www.icp.edu.pk/icp/index.php"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 95,
+      "canonical_name": "Kalam Bibi International Women Institute, Bannu",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://www.kiwi.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.kiwi.edu.pk",
+        "https://www.kiwi.edu.pk/programs",
+        "https://www.kiwi.edu.pk/academics",
+        "https://www.kiwi.edu.pk/departments",
+        "https://www.kiwi.edu.pk/admissions",
+        "https://www.kiwi.edu.pk/faculties",
+        "https://www.kiwi.edu.pk/undergraduate",
+        "https://www.kiwi.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 97,
+      "canonical_name": "Karachi Institute of Technology and Entrepreneurship (KITE), Karachi",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://kite.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://kite.edu.pk/",
+        "https://www.kite.edu.pk",
+        "https://admissions.kite.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 102,
+      "canonical_name": "Khawaja Freed University of Engineering & Information Technology, Rahim Yar Khan",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.kfueit.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.kfueit.edu.pk/",
+        "https://eportal.kfueit.edu.pk/programs",
+        "https://eportal.kfueit.edu.pk/academics",
+        "https://eportal.kfueit.edu.pk/departments",
+        "https://eportal.kfueit.edu.pk/admissions",
+        "https://eportal.kfueit.edu.pk/faculties",
+        "https://eportal.kfueit.edu.pk/undergraduate",
+        "https://eportal.kfueit.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 103,
+      "canonical_name": "Khushal Khan Khattak University",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.kkkuk.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.kkkuk.edu.pk",
+        "https://kkkuk.edu.pk/programs",
+        "https://kkkuk.edu.pk/academics",
+        "https://kkkuk.edu.pk/departments",
+        "https://kkkuk.edu.pk/admissions",
+        "https://kkkuk.edu.pk/faculties",
+        "https://kkkuk.edu.pk/undergraduate",
+        "https://kkkuk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 107,
+      "canonical_name": "Kohat University of Science and Technology",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.kust.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.kust.edu.pk",
+        "https://www.kust.edu.pk/programs",
+        "https://www.kust.edu.pk/academics",
+        "https://www.kust.edu.pk/departments",
+        "https://www.kust.edu.pk/admissions",
+        "https://www.kust.edu.pk/faculties",
+        "https://www.kust.edu.pk/undergraduate",
+        "https://www.kust.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 108,
+      "canonical_name": "Kohsar University, Murree",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://www.kum.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.kum.edu.pk/",
+        "https://www.kum.edu.pk/programs",
+        "https://www.kum.edu.pk/academics",
+        "https://www.kum.edu.pk/departments",
+        "https://www.kum.edu.pk/admissions",
+        "https://www.kum.edu.pk/faculties",
+        "https://www.kum.edu.pk/undergraduate",
+        "https://www.kum.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 112,
+      "canonical_name": "Lahore School of Economics",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.lahoreschoolofeconomics.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.lahoreschoolofeconomics.edu.pk/",
+        "https://www.lahoreschoolofeconomics.edu.pk/programs",
+        "https://www.lahoreschoolofeconomics.edu.pk/academics",
+        "https://www.lahoreschoolofeconomics.edu.pk/departments",
+        "https://www.lahoreschoolofeconomics.edu.pk/admissions",
+        "https://www.lahoreschoolofeconomics.edu.pk/faculties",
+        "https://www.lahoreschoolofeconomics.edu.pk/undergraduate",
+        "https://www.lahoreschoolofeconomics.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 119,
+      "canonical_name": "Metropolitan University Karachi",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.metropolitanuniversity.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.metropolitanuniversity.pk/",
+        "https://metropolitanuniversity.pk",
+        "https://admissions.metropolitanuniversity.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 123,
+      "canonical_name": "Mir Chakar Khan Rind University, Sibi Balochistan",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://www.mckru.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.mckru.edu.pk/",
+        "https://mckru.edu.pk",
+        "https://admissions.mckru.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 126,
+      "canonical_name": "Muhammad Ali Jinnah University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.jinnah.edu",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.jinnah.edu",
+        "https://jinnah.edu",
+        "https://admissions.jinnah.edu",
+        "https://admissions.jinnah.edu/programs",
+        "https://admissions.jinnah.edu/academics",
+        "https://admissions.jinnah.edu/departments",
+        "https://admissions.jinnah.edu/admissions",
+        "https://admissions.jinnah.edu/faculties",
+        "https://admissions.jinnah.edu/undergraduate",
+        "https://admissions.jinnah.edu/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BBA",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS FinTech",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Business Computing",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Psychology",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Cyber security",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BBA (2 years)",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Accounting and Finance (2 Years)",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Biotechnology (2 Years)",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Psychology (2 years)",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "BS Fintech (2 Years )",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MBA",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Project Management",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Management Science",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Datascience",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "MS Bioinformatics",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "PhD Management Science",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "source_url": "https://admissions.jinnah.edu"
+        },
+        {
+          "official_title": "PhD Biosciences",
+          "source_url": "https://admissions.jinnah.edu"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 127,
+      "canonical_name": "Muhammad Nawaz Shareef University of Agriculture",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.mnsuam.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.mnsuam.edu.pk/",
+        "https://mnsuam.edu.pk/programs",
+        "https://mnsuam.edu.pk/academics",
+        "https://mnsuam.edu.pk/departments",
+        "https://mnsuam.edu.pk/admissions",
+        "https://mnsuam.edu.pk/faculties",
+        "https://mnsuam.edu.pk/undergraduate",
+        "https://mnsuam.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 133,
+      "canonical_name": "National College of Arts",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.nca.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.nca.edu.pk/",
+        "https://www.nca.edu.pk/programs",
+        "https://www.nca.edu.pk/academics",
+        "https://www.nca.edu.pk/departments",
+        "https://www.nca.edu.pk/admissions",
+        "https://www.nca.edu.pk/faculties",
+        "https://www.nca.edu.pk/undergraduate",
+        "https://www.nca.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 139,
+      "canonical_name": "National Textile University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.ntu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.ntu.edu.pk/",
+        "http://www.ntu.edu.pk/programs",
+        "http://www.ntu.edu.pk/academics",
+        "http://www.ntu.edu.pk/departments",
+        "http://www.ntu.edu.pk/admissions",
+        "http://www.ntu.edu.pk/faculties",
+        "http://www.ntu.edu.pk/undergraduate",
+        "http://www.ntu.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS Textile Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Polymer Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Technical Textiles",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Textile Engineering Technology",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Garment Engineering Technology",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Industrial Engineering Technology",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Data Analytics",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Textile Management & Marketing",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Textile & Apparel Marchendizing",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Quality & Supply Chain Management",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS English",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Textile Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Advanced Materials Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Polymer Science & Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Textile Technology",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Textile Chemistry",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Advanced Clothing & Fashion",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MBA-2 Years (For Non Business Graduates)",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MBA (Project Based Program)",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "MS Physics",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Textile Engineering",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Textile Technology",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Apparel Manufacturing",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Advanced Materials",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Physics",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "source_url": "http://www.ntu.edu.pk/"
+        },
+        {
+          "official_title": "BS Q & S Chain Management",
+          "source_url": "http://www.ntu.edu.pk/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 141,
+      "canonical_name": "National University of Medical Sciences",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://numspak.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://numspak.edu.pk/",
+        "https://www.numspak.edu.pk",
+        "https://admissions.numspak.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 143,
+      "canonical_name": "National University of Pakistan",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://www.nup.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.nup.edu.pk",
+        "https://www.nup.edu.pk/programs",
+        "https://www.nup.edu.pk/academics",
+        "https://www.nup.edu.pk/departments",
+        "https://www.nup.edu.pk/admissions",
+        "https://www.nup.edu.pk/faculties",
+        "https://www.nup.edu.pk/undergraduate",
+        "https://www.nup.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 149,
+      "canonical_name": "Nippon Institute of Advanced Sciences, Sheikhupura",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.nias.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.nias.pk",
+        "https://www.nias.edu.pk/programs",
+        "https://www.nias.edu.pk/academics",
+        "https://www.nias.edu.pk/departments",
+        "https://www.nias.edu.pk/admissions",
+        "https://www.nias.edu.pk/faculties",
+        "https://www.nias.edu.pk/undergraduate",
+        "https://www.nias.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 150,
+      "canonical_name": "Nishtar Medical University, Multan",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.nmch.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.nmch.edu.pk",
+        "https://nmch.edu.pk",
+        "https://admissions.nmch.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 152,
+      "canonical_name": "Nur International University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.niu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.niu.edu.pk/",
+        "https://niu.edu.pk",
+        "https://admissions.niu.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 153,
+      "canonical_name": "PAF Air War College Institute, Karachi",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://awci.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://awci.edu.pk/",
+        "https://www.awci.edu.pk",
+        "https://admissions.awci.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 156,
+      "canonical_name": "Pakistan Institute of Development Economics",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.pide.org.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.pide.org.pk/",
+        "https://pide.org.pk",
+        "https://admissions.pide.org.pk",
+        "https://admissions.pide.org.pk/programs",
+        "https://admissions.pide.org.pk/academics",
+        "https://admissions.pide.org.pk/departments",
+        "https://admissions.pide.org.pk/admissions",
+        "https://admissions.pide.org.pk/faculties",
+        "https://admissions.pide.org.pk/undergraduate",
+        "https://admissions.pide.org.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 159,
+      "canonical_name": "Pakistan Military Academy",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.pma.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.pma.edu.pk",
+        "https://pma.edu.pk",
+        "https://admissions.pma.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 160,
+      "canonical_name": "Pakistan Naval Academy",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.paknavy.gov.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.paknavy.gov.pk",
+        "https://www.paknavy.gov.pk/programs",
+        "https://www.paknavy.gov.pk/academics",
+        "https://www.paknavy.gov.pk/departments",
+        "https://www.paknavy.gov.pk/admissions",
+        "https://www.paknavy.gov.pk/faculties",
+        "https://www.paknavy.gov.pk/undergraduate",
+        "https://www.paknavy.gov.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 174,
+      "canonical_name": "Rawalpindi Women University, Rawalpindi",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://rwu.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://rwu.edu.pk",
+        "https://www.rwu.edu.pk/programs",
+        "https://www.rwu.edu.pk/academics",
+        "https://www.rwu.edu.pk/departments",
+        "https://www.rwu.edu.pk/admissions",
+        "https://www.rwu.edu.pk/faculties",
+        "https://www.rwu.edu.pk/undergraduate",
+        "https://www.rwu.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "MS/M.Phil/Phd Test samples",
+          "source_url": "https://www.rwu.edu.pk/"
+        },
+        {
+          "official_title": "BS 2021-2025",
+          "source_url": "https://www.rwu.edu.pk/"
+        },
+        {
+          "official_title": "BS ZOLOOGY",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        },
+        {
+          "official_title": "MS/ Mphil Zoloogy",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        },
+        {
+          "official_title": "PhD Zoloogy",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        },
+        {
+          "official_title": "MS Zoology",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        },
+        {
+          "official_title": "PHd Zoology",
+          "source_url": "https://www.rwu.edu.pk/programs-testing/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 180,
+      "canonical_name": "Shah Abdul Latif University",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.salu.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.salu.edu.pk",
+        "http://www.salu.edu.pk/programs",
+        "http://www.salu.edu.pk/academics",
+        "http://www.salu.edu.pk/departments",
+        "http://www.salu.edu.pk/admissions",
+        "http://www.salu.edu.pk/faculties",
+        "http://www.salu.edu.pk/undergraduate",
+        "http://www.salu.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 181,
+      "canonical_name": "Shaheed Allah Buksh Soomro University of Arts, Design and Heritages, Jamshoro",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://www.sabsu.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.sabsu.edu.pk/",
+        "https://sabsu.edu.pk/programs",
+        "https://sabsu.edu.pk/academics",
+        "https://sabsu.edu.pk/departments",
+        "https://sabsu.edu.pk/admissions",
+        "https://sabsu.edu.pk/faculties",
+        "https://sabsu.edu.pk/undergraduate",
+        "https://sabsu.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 182,
+      "canonical_name": "Shaheed Benazir Bhutto City University",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.sbbcu.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.sbbcu.edu.pk",
+        "http://www.sbbcu.edu.pk/programs",
+        "http://www.sbbcu.edu.pk/academics",
+        "http://www.sbbcu.edu.pk/departments",
+        "http://www.sbbcu.edu.pk/admissions",
+        "http://www.sbbcu.edu.pk/faculties",
+        "http://www.sbbcu.edu.pk/undergraduate",
+        "http://www.sbbcu.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 183,
+      "canonical_name": "Shaheed Benazir Bhutto Dewan University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://Under%20construction",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://Under%20construction",
+        "https://www.Under%20construction",
+        "https://admissions.Under%20construction"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 185,
+      "canonical_name": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.sbbuvas.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.sbbuvas.edu.pk",
+        "https://sbbuvas.edu.pk/programs",
+        "https://sbbuvas.edu.pk/academics",
+        "https://sbbuvas.edu.pk/departments",
+        "https://sbbuvas.edu.pk/admissions",
+        "https://sbbuvas.edu.pk/faculties",
+        "https://sbbuvas.edu.pk/undergraduate",
+        "https://sbbuvas.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 186,
+      "canonical_name": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://http://www.sbbusba.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://http://www.sbbusba.edu.pk/",
+        "https://www.http:",
+        "https://admissions.http:"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 189,
+      "canonical_name": "Shaheed Zulfikar Ali Bhutto Institute of Science & Technology",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://szabist.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://szabist.edu.pk/",
+        "https://szabist.edu.pk/programs",
+        "https://szabist.edu.pk/academics",
+        "https://szabist.edu.pk/departments",
+        "https://szabist.edu.pk/admissions",
+        "https://szabist.edu.pk/faculties",
+        "https://szabist.edu.pk/undergraduate",
+        "https://szabist.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BBA",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Entrepreneurship",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Business Analytics (BSBA)",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BE Mechatronics Engineering",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Autonomous Systems and Artificial Intelligence",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Social Sciences",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Psychology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS (English)",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Sociology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Development Studies",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS International Relations",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS in Economics with Data Science",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Education (4 Yrs Program)",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS (Educational Psychology)",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Biosciences",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Public Health",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Nutrition and Dietetics",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS in Food Science and Technology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS Computational Biology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "LLB University of London",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MBA",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Project Management",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS in Finance & Economics",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Cyber Security",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Data Science",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Social Sciences",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Economics",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Psychology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Sociology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Educational Leadership and Management",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Biosciences",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Public Health",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "Ph.D. Guideline",
+          "source_url": "https://szabist.edu.pk/"
+        },
+        {
+          "official_title": "BS (Accounting & Finance)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS (Accounting & Finance) 2.5 year",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS (Computer Science)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BE Mechatronics",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS (Social Sciences)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS (Media Sciences)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Biosciences (BS Bio)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Biotechnology (BS Biotech)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Public Health (BS PH)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Public Health and Bachelor of Science in Nutrition and Dietetics",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS English",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Education (4-Years)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS (Management Sciences)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS-Social Sciences (International Relation, Economics, Psychology, Sociology)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "B.Ed (1.5 Years) Secondary",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS Education Leadership and Management",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS (Media Sciences)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS Public Health (MS PH)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS Biosciences (MS Bio)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "MS Biotechnology (MS Biotech)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "PhD Computing",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "PhD Management Science",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "PhD-Social Sciences (International Relation, Economics, Psychology, Sociology)",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "PhD Educational Leadership and Management",
+          "source_url": "https://szabist.edu.pk/programs/"
+        },
+        {
+          "official_title": "PhD Biosciences",
+          "source_url": "https://szabist.edu.pk/programs/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 191,
+      "canonical_name": "Shaheed Zulfiqar Ali Bhutto University of Law",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.szabul.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.szabul.edu.pk",
+        "https://www.szabul.edu.pk/programs",
+        "https://www.szabul.edu.pk/academics",
+        "https://www.szabul.edu.pk/departments",
+        "https://www.szabul.edu.pk/admissions",
+        "https://www.szabul.edu.pk/faculties",
+        "https://www.szabul.edu.pk/undergraduate",
+        "https://www.szabul.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "LL.B",
+          "source_url": "https://www.szabul.edu.pk/"
+        },
+        {
+          "official_title": "Ph.D",
+          "source_url": "https://www.szabul.edu.pk/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 196,
+      "canonical_name": "Sindh Institute of Medical Sciences",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.siut.org",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.siut.org",
+        "https://siut.org/programs",
+        "https://siut.org/academics",
+        "https://siut.org/departments",
+        "https://siut.org/admissions",
+        "https://siut.org/faculties",
+        "https://siut.org/undergraduate",
+        "https://siut.org/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 201,
+      "canonical_name": "South Punjab Institute of Science and Technology, Dera Ghazi Khan",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://spist.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://spist.edu.pk/",
+        "https://spist.edu.pk/programs",
+        "https://spist.edu.pk/academics",
+        "https://spist.edu.pk/departments",
+        "https://spist.edu.pk/admissions",
+        "https://spist.edu.pk/faculties",
+        "https://spist.edu.pk/undergraduate",
+        "https://spist.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 211,
+      "canonical_name": "The Sindh Institute of Physical Medicine and Rehabilitation, Karachi",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": null,
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [],
+      "recovered_programs": [],
+      "recovery_status": "UNRESOLVED",
+      "notes": "No valid official URL in DB"
+    },
+    {
+      "directory_index": 213,
+      "canonical_name": "The University of Agriculture, D. I. Khan",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://www.uad.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.uad.edu.pk/",
+        "https://www.uad.edu.pk/programs",
+        "https://www.uad.edu.pk/academics",
+        "https://www.uad.edu.pk/departments",
+        "https://www.uad.edu.pk/admissions",
+        "https://www.uad.edu.pk/faculties",
+        "https://www.uad.edu.pk/undergraduate",
+        "https://www.uad.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 215,
+      "canonical_name": "The University of Agriculture, Swat",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://www.uoas.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.uoas.edu.pk/",
+        "https://uoas.edu.pk/programs",
+        "https://uoas.edu.pk/academics",
+        "https://uoas.edu.pk/departments",
+        "https://uoas.edu.pk/admissions",
+        "https://uoas.edu.pk/faculties",
+        "https://uoas.edu.pk/undergraduate",
+        "https://uoas.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "Ph.D Program",
+          "source_url": "https://uoas.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS in Artificial Intelligence",
+          "source_url": "https://uoas.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS in Climate Change Sciences",
+          "source_url": "https://uoas.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS in Computer Science",
+          "source_url": "https://uoas.edu.pk/programs/"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "source_url": "https://uoas.edu.pk/programs/"
+        },
+        {
+          "official_title": "MBBS, BDS, BSN, AHS GRADUATES, BS HUMAN NUTRITION & DIETETICS.",
+          "source_url": "https://uoas.edu.pk/programs/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 217,
+      "canonical_name": "The University of Larkano",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://uolrk.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://uolrk.edu.pk/",
+        "https://uolrk.edu.pk/programs",
+        "https://uolrk.edu.pk/academics",
+        "https://uolrk.edu.pk/departments",
+        "https://uolrk.edu.pk/admissions",
+        "https://uolrk.edu.pk/faculties",
+        "https://uolrk.edu.pk/undergraduate",
+        "https://uolrk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 218,
+      "canonical_name": "The University of Mirpurkhas",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://umpk.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://umpk.edu.pk/",
+        "https://umpk.edu.pk/programs",
+        "https://umpk.edu.pk/academics",
+        "https://umpk.edu.pk/departments",
+        "https://umpk.edu.pk/admissions",
+        "https://umpk.edu.pk/faculties",
+        "https://umpk.edu.pk/undergraduate",
+        "https://umpk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 224,
+      "canonical_name": "University of Art and Culture, Jamshoro",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://uac.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://uac.edu.pk",
+        "https://uac.edu.pk/programs",
+        "https://uac.edu.pk/academics",
+        "https://uac.edu.pk/departments",
+        "https://uac.edu.pk/admissions",
+        "https://uac.edu.pk/faculties",
+        "https://uac.edu.pk/undergraduate",
+        "https://uac.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 227,
+      "canonical_name": "University of Baltistan, Skardu",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.uobs.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uobs.edu.pk",
+        "https://uobs.edu.pk",
+        "https://admissions.uobs.edu.pk",
+        "https://admissions.uobs.edu.pk/programs",
+        "https://admissions.uobs.edu.pk/academics",
+        "https://admissions.uobs.edu.pk/departments",
+        "https://admissions.uobs.edu.pk/admissions",
+        "https://admissions.uobs.edu.pk/faculties",
+        "https://admissions.uobs.edu.pk/undergraduate",
+        "https://admissions.uobs.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 231,
+      "canonical_name": "University of Chenab, Gujrat",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "https://uchenab.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://uchenab.edu.pk/",
+        "https://uchenab.edu.pk/programs",
+        "https://uchenab.edu.pk/academics",
+        "https://uchenab.edu.pk/departments",
+        "https://uchenab.edu.pk/admissions",
+        "https://uchenab.edu.pk/faculties",
+        "https://uchenab.edu.pk/undergraduate",
+        "https://uchenab.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 233,
+      "canonical_name": "University of Chitral",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.uoch.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uoch.edu.pk",
+        "https://www.uoch.edu.pk/programs",
+        "https://www.uoch.edu.pk/academics",
+        "https://www.uoch.edu.pk/departments",
+        "https://www.uoch.edu.pk/admissions",
+        "https://www.uoch.edu.pk/faculties",
+        "https://www.uoch.edu.pk/undergraduate",
+        "https://www.uoch.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 238,
+      "canonical_name": "University of Engineering & Technology, Taxila",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.uettaxila.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uettaxila.edu.pk/",
+        "https://www.uettaxila.edu.pk/programs",
+        "https://www.uettaxila.edu.pk/academics",
+        "https://www.uettaxila.edu.pk/departments",
+        "https://www.uettaxila.edu.pk/admissions",
+        "https://www.uettaxila.edu.pk/faculties",
+        "https://www.uettaxila.edu.pk/undergraduate",
+        "https://www.uettaxila.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 239,
+      "canonical_name": "University of Engineering and Applied Sciences, Swat",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "https://ueas.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://ueas.edu.pk/",
+        "https://www.ueas.edu.pk",
+        "https://admissions.ueas.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 241,
+      "canonical_name": "University of Gujrat",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.uog.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uog.edu.pk/",
+        "https://www.uog.edu.pk/programs",
+        "https://www.uog.edu.pk/academics",
+        "https://www.uog.edu.pk/departments",
+        "https://www.uog.edu.pk/admissions",
+        "https://www.uog.edu.pk/faculties",
+        "https://www.uog.edu.pk/undergraduate",
+        "https://www.uog.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 243,
+      "canonical_name": "University of Haripur",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.uoh.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uoh.edu.pk/",
+        "http://www.uoh.edu.pk/programs",
+        "http://www.uoh.edu.pk/academics",
+        "http://www.uoh.edu.pk/departments",
+        "http://www.uoh.edu.pk/admissions",
+        "http://www.uoh.edu.pk/faculties",
+        "http://www.uoh.edu.pk/undergraduate",
+        "http://www.uoh.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 250,
+      "canonical_name": "University of Kotli",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://www.uokajk.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://www.uokajk.edu.pk",
+        "https://uokajk.edu.pk/programs",
+        "https://uokajk.edu.pk/academics",
+        "https://uokajk.edu.pk/departments",
+        "https://uokajk.edu.pk/admissions",
+        "https://uokajk.edu.pk/faculties",
+        "https://uokajk.edu.pk/undergraduate",
+        "https://uokajk.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 251,
+      "canonical_name": "University of Lahore",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.uol.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uol.edu.pk/",
+        "https://uol.edu.pk",
+        "https://admissions.uol.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 254,
+      "canonical_name": "University of Loralai",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://www.uoli.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uoli.edu.pk/",
+        "https://www.uoli.edu.pk/programs",
+        "https://www.uoli.edu.pk/academics",
+        "https://www.uoli.edu.pk/departments",
+        "https://www.uoli.edu.pk/admissions",
+        "https://www.uoli.edu.pk/faculties",
+        "https://www.uoli.edu.pk/undergraduate",
+        "https://www.uoli.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 256,
+      "canonical_name": "University of Malakand",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.uom.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uom.edu.pk/",
+        "https://uom.edu.pk",
+        "https://admissions.uom.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 259,
+      "canonical_name": "University of Modern Sciences, Tando Muhammad Khan",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://ums.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://ums.edu.pk/",
+        "http://ums.edu.pk/programs",
+        "http://ums.edu.pk/academics",
+        "http://ums.edu.pk/departments",
+        "http://ums.edu.pk/admissions",
+        "http://ums.edu.pk/faculties",
+        "http://ums.edu.pk/undergraduate",
+        "http://ums.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "MBBS",
+          "source_url": "http://ums.edu.pk/"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 262,
+      "canonical_name": "University of Peshawar",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.upesh.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.upesh.edu.pk/",
+        "https://upesh.edu.pk",
+        "https://admissions.upesh.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 263,
+      "canonical_name": "University of Poonch",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.upr.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.upr.edu.pk",
+        "https://upr.edu.pk",
+        "https://admissions.upr.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 264,
+      "canonical_name": "University of Rasul-Mandi Bahauddin",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "https://uorm.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "https://uorm.edu.pk/",
+        "https://uorm.edu.pk/programs",
+        "https://uorm.edu.pk/academics",
+        "https://uorm.edu.pk/departments",
+        "https://uorm.edu.pk/admissions",
+        "https://uorm.edu.pk/faculties",
+        "https://uorm.edu.pk/undergraduate",
+        "https://uorm.edu.pk/graduate"
+      ],
+      "recovered_programs": [
+        {
+          "official_title": "BS Commerce",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Hospitality Management",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "PhD",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS in Economics",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Electrical Engineering Technology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Mechanical Engineering Technology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Physics",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Zoology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "B.Ed. 4 Year",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "Bs in English",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS International Relations",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Political Science",
+          "source_url": "https://uorm.edu.pk/academics"
+        },
+        {
+          "official_title": "BS Psychology",
+          "source_url": "https://uorm.edu.pk/academics"
+        }
+      ],
+      "recovery_status": "RECOVERED_PROGRAMS"
+    },
+    {
+      "directory_index": 266,
+      "canonical_name": "University of Sargodha",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.uos.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uos.edu.pk/",
+        "https://uos.edu.pk",
+        "https://admissions.uos.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 274,
+      "canonical_name": "University of Sufism and Modern Sciences, Bhitshah Sindh",
+      "original_status": "NEEDS_MANUAL_VERIFICATION",
+      "configured_url": "http://usms.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://usms.edu.pk",
+        "https://www.usms.edu.pk",
+        "https://admissions.usms.edu.pk",
+        "https://admissions.usms.edu.pk/programs",
+        "https://admissions.usms.edu.pk/academics",
+        "https://admissions.usms.edu.pk/departments",
+        "https://admissions.usms.edu.pk/admissions",
+        "https://admissions.usms.edu.pk/faculties",
+        "https://admissions.usms.edu.pk/undergraduate",
+        "https://admissions.usms.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 275,
+      "canonical_name": "University of Swabi",
+      "original_status": "PARTIAL_RESEARCH",
+      "configured_url": "http://www.uoswabi.edu.pk/",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uoswabi.edu.pk/",
+        "http://www.uoswabi.edu.pk/programs",
+        "http://www.uoswabi.edu.pk/academics",
+        "http://www.uoswabi.edu.pk/departments",
+        "http://www.uoswabi.edu.pk/admissions",
+        "http://www.uoswabi.edu.pk/faculties",
+        "http://www.uoswabi.edu.pk/undergraduate",
+        "http://www.uoswabi.edu.pk/graduate"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "HOMEPAGE_ACCESSIBLE_NO_STATIC_PROGRAMS"
+    },
+    {
+      "directory_index": 280,
+      "canonical_name": "University of Wah",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.uw.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.uw.edu.pk",
+        "https://uw.edu.pk",
+        "https://admissions.uw.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    },
+    {
+      "directory_index": 285,
+      "canonical_name": "Zia-ud-Din University",
+      "original_status": "SOURCE_UNAVAILABLE",
+      "configured_url": "http://www.zu.edu.pk",
+      "retrieved_at": "2026-12-06T10:32:22.420725+00:00",
+      "attempted_urls": [
+        "http://www.zu.edu.pk",
+        "https://zu.edu.pk",
+        "https://admissions.zu.edu.pk"
+      ],
+      "recovered_programs": [],
+      "recovery_status": "STILL_SOURCE_UNAVAILABLE"
+    }
+  ]
+}

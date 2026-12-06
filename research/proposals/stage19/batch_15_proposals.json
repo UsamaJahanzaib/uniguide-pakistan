@@ -1,0 +1,1191 @@
+{
+  "batch_number": 15,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "251aa1b7-7e6e-5cbe-97ff-d4645266582a",
+      "directory_index": 150,
+      "canonical_name": "Nishtar Medical University, Multan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.nmch.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.nmch.edu.pk",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "f2b5d711-a57b-5391-9ec7-633135707c23",
+      "directory_index": 151,
+      "canonical_name": "Northern University",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Nowshehra",
+      "configured_url": "http://www.northern.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://northern.edu.pk/",
+      "homepage_title": "Welcome to Northern University | NU",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "http_status": 200,
+          "title": "Admissions | Northern University"
+        },
+        {
+          "category": "fees",
+          "url": "https://northern.edu.pk/admission.php?content=fee-structure",
+          "http_status": 200,
+          "title": "Admissions | Northern University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://northern.edu.pk/admission.php?content=scholarship",
+          "http_status": 200,
+          "title": "Admissions | Northern University"
+        },
+        {
+          "category": "programs",
+          "url": "https://northern.edu.pk/English.php?program=adp-eng",
+          "http_status": 200,
+          "title": "Department of English | Northern University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiology Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Climate Change",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maths (Cyber Security)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MLT",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Speech & Language Pathology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Non-Business)",
+          "level": "postgraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English Linguistics",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English Literature",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Programs",
+          "level": "postgraduate",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://northern.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (AI)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (Cyber)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (Data Science)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (IT)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (SE)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics (Cyber Security)",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Result Card (if applicable)",
+          "level": "postgraduate",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination",
+          "source_url": "https://northern.edu.pk/"
+        },
+        {
+          "text": "International Office",
+          "source_url": "https://northern.edu.pk/"
+        },
+        {
+          "text": "Join our vibrant community of passionate students dedicated to excellence, creativity, and making a positive impact on campus and beyond.",
+          "source_url": "https://northern.edu.pk/"
+        },
+        {
+          "text": "Intermediate Result Card",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "60 % Marks for general subjects as per IBCC Pakistan equivalency formula",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Equivalency letter form IBCC",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Equivalency letter form IBCC/HEC",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Yes, the university offers various scholarships and financial aid options for both local and international students based on merit or financial need.",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "11,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "30,250/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "42,250/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "20,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "32,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "35,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "47,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "40,000/-",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aid / Scholarships",
+          "source_url": "https://northern.edu.pk/"
+        },
+        {
+          "text": "Following are the scholarships offered by Northern University:",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Alumni Scholarship",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Future Educators Scholarship",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Industrial Linkages Scholarship",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        },
+        {
+          "text": "Merit Based Scholarship",
+          "source_url": "https://northern.edu.pk/admission.php?content=admission-form"
+        }
+      ],
+      "campus_mentions": [
+        "Join our vibrant community of passionate students dedicated to excellence, creativity, and making a positive impact on campus and beyond.",
+        "Campus Visit"
+      ],
+      "sessions_detected": [
+        "2025",
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "1d944f50-7bc4-5173-b917-e72dc0b46fe7",
+      "directory_index": 152,
+      "canonical_name": "Nur International University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.niu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.niu.edu.pk/",
+      "homepage_title": "ERR:RemoteProtocolError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "institution_id": "266d7671-9509-5a92-8612-2303fba4c96a",
+      "directory_index": 153,
+      "canonical_name": "PAF Air War College Institute, Karachi",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://awci.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://awci.edu.pk/",
+      "homepage_title": "ERR:ConnectTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectTimeout)"
+    },
+    {
+      "institution_id": "de4224ea-32b3-52f4-9992-fcae14715d7d",
+      "directory_index": 154,
+      "canonical_name": "Pak-Austria Fachhochschule Institute of Applied Sciences and Technology, Haripur",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Haripur",
+      "configured_url": "http://www.paf-iast.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://paf-iast.edu.pk/",
+      "homepage_title": "Pak-Austria Fachhochschule",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://paf-iast.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "PAF IAST Admissions | Apply Online | Admissions Fall 2026"
+        },
+        {
+          "category": "campuses",
+          "url": "https://paf-iast.edu.pk/ccc-services/",
+          "http_status": 200,
+          "title": "IT in Pak-Austria Fachhochschule"
+        },
+        {
+          "category": "programs",
+          "url": "https://paf-iast.edu.pk/departments/",
+          "http_status": 200,
+          "title": "Departments at PAF IAST"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://paf-iast.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships at PAF-IAST | Merit, Need-Based"
+        },
+        {
+          "category": "fees",
+          "url": "https://paf-iast.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Policy"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Be a part of our History",
+          "level": "undergraduate",
+          "source_url": "https://paf-iast.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Faculty",
+          "level": "doctoral",
+          "source_url": "https://paf-iast.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS,MS, PhD Fee Structure",
+          "level": "doctoral",
+          "source_url": "https://paf-iast.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure",
+          "level": "professional",
+          "source_url": "https://paf-iast.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Studentship / Assistantship",
+          "level": "postgraduate",
+          "source_url": "https://paf-iast.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Assistantship",
+          "level": "doctoral",
+          "source_url": "https://paf-iast.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "International Office",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Directorate of Examination",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Cancellation of Admission",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Empowering education with 76 PhD faculty, 5177 students, 934 proud alumni, and 73 international learners.",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "16th International Biennial Conference \u2013 PSM 2027",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "LaTeX for Researchers: A Workshop on Professional Research Paper Writing and Publication",
+          "source_url": "https://paf-iast.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "To boost innovation through the technology Park, every faculty member, trained in Austria and China, will be offered an average grant of USD 50,000.",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Rs 396.8M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rs 210.9M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rs 185.9M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rs 138.9M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rs 158.4M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rs 105.4M",
+          "source_url": "https://paf-iast.edu.pk/scholarships/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Awards",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Need Based Scholarships",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "External Scholarships",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://paf-iast.edu.pk/"
+        },
+        {
+          "text": "PAF IAST offers different types of local and foreign scholarship opportunities on a need and merit basis. Financial Aid is also granted to deserving candidates.",
+          "source_url": "https://paf-iast.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Computing and Communication Services (3CS)",
+        "Campus Life",
+        "Our Green Campus",
+        "campus with",
+        "Our Campus",
+        "PAF-IAST Campus, Haripur"
+      ],
+      "sessions_detected": [
+        "Session 2026-27",
+        "Spring 2027",
+        "2027",
+        "2026",
+        "SPRING 2027",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "1a4ac005-7778-5580-98ee-5b2856c073c8",
+      "directory_index": 155,
+      "canonical_name": "Pakistan Global Institute, Rawat",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Rawat",
+      "configured_url": "http://www.mypgi.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://mypgi.edu.pk/",
+      "homepage_title": "South Korean University in Pakistan | Pakistan Global Institute",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://mypgi.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Pakistan Global Institute Admissions | Apply for Fall 2026"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://mypgi.edu.pk/admissions/admissions-policy/",
+          "http_status": 200,
+          "title": "Pakistan Global Institute Admissions Policy & Eligibility"
+        },
+        {
+          "category": "fees",
+          "url": "https://mypgi.edu.pk/admissions/admissions-fee/",
+          "http_status": 200,
+          "title": "Pakistan Global Institute Admissions Fee & Tuition Structure"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://mypgi.edu.pk/admissions/scholarships/",
+          "http_status": 200,
+          "title": "Pakistan Global Institute Scholarships & Financial Aid"
+        },
+        {
+          "category": "programs",
+          "url": "https://mypgi.edu.pk/academics/",
+          "http_status": 200,
+          "title": "Pakistan Global Institute Academic Programs | BSCS, BBA"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA Program",
+          "level": "undergraduate",
+          "source_url": "https://mypgi.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Admissions",
+          "source_url": "https://mypgi.edu.pk/"
+        },
+        {
+          "text": "International Faculty",
+          "source_url": "https://mypgi.edu.pk/"
+        },
+        {
+          "text": "Higher Secondary School Certificate (HSSC) or equivalent in Sciences (Completed)",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "60% cumulative score",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "Higher Secondary School Certificate (HSSC) or equivalent (Completed)",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "50% cumulative score",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "Intermediate English proficiency development",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Fee: PKR 25,000.",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "Fee: PKR 25,000",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "per semester, payable at the beginning of each semester (Total Program Fee: PKR 50,000).",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "PKR 25,000",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "PKR 112,500",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-policy/"
+        },
+        {
+          "text": "153,000",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-fee/"
+        },
+        {
+          "text": "306,000",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-fee/"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-fee/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://mypgi.edu.pk/"
+        },
+        {
+          "text": "Scholarship Available",
+          "source_url": "https://mypgi.edu.pk/"
+        },
+        {
+          "text": "Scholarship Programs",
+          "source_url": "https://mypgi.edu.pk/admissions/"
+        },
+        {
+          "text": "Discover PGI\u2019s scholarship opportunities designed to support talented and deserving students.",
+          "source_url": "https://mypgi.edu.pk/admissions/"
+        },
+        {
+          "text": "What are the scholarship and financial aid options available?",
+          "source_url": "https://mypgi.edu.pk/admissions/"
+        },
+        {
+          "text": "Scholarships and Funding",
+          "source_url": "https://mypgi.edu.pk/admissions/admissions-fee/"
+        }
+      ],
+      "campus_mentions": [
+        "Explore campus life, academic events, student activities, and community moments.",
+        "Get complete information about PGI programs, policies, and campus life.",
+        "What is campus life like at PGI?",
+        "Housing Applications: Apply for on-campus housing."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Spring 2027",
+        "Fall 2026",
+        "Fall 2025",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "c030a2d3-d4df-5d1b-9d88-1d141016e115",
+      "directory_index": 156,
+      "canonical_name": "Pakistan Institute of Development Economics",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.pide.org.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://www.pide.org.pk/",
+      "homepage_title": "Attention Required! | Cloudflare",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "1e907db8-2559-586c-8cd8-ed6213e956c3",
+      "directory_index": 157,
+      "canonical_name": "Pakistan Institute of Engineering & Applied Sciences",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.pieas.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.pieas.edu.pk/",
+      "homepage_title": "PIEAS",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.pieas.edu.pk/departments.cshtml",
+          "http_status": 200,
+          "title": "PIEAS"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.pieas.edu.pk/",
+          "http_status": 200,
+          "title": "Registration and Examination Division, PIEAS"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.pieas.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "PIEAS"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.pieas.edu.pk/about-us.cshtml#menu7",
+          "http_status": 200,
+          "title": "PIEAS"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Admissions",
+          "level": "doctoral",
+          "source_url": "https://www.pieas.edu.pk/departments.cshtml",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Program",
+          "level": "doctoral",
+          "source_url": "https://admissions.pieas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS, MS and PhD",
+          "level": "doctoral",
+          "source_url": "https://admissions.pieas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Session 2014-16.",
+          "level": "postgraduate",
+          "source_url": "https://admissions.pieas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 11-13,12-14 and BS 10-14.",
+          "level": "postgraduate",
+          "source_url": "https://admissions.pieas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M Phil",
+          "level": "postgraduate",
+          "source_url": "https://www.pieas.edu.pk/about-us.cshtml#menu7",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Pakistan Shines at the First International Nuclear Science Olympiad 2024, Philippines",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "In a remarkable debut at the first International Nuclear Science Olympiad, held from July 31st to Au...",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Pakistan WINS 3 Bronze Medals and 1 Honorable Mention in International Physics Olympiad 2024",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Pakistan team won 3 Bronze medals in 54th International Physics Olympiad (IPhO), held in Isfahan, Ir...",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "https://www.pieas.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.pieas.edu.pk/"
+        },
+        {
+          "text": "Available Scholarships",
+          "source_url": "https://admissions.pieas.edu.pk/"
+        },
+        {
+          "text": "Coordination with different organizations providing scholarships to PIEAS students",
+          "source_url": "https://admissions.pieas.edu.pk/"
+        },
+        {
+          "text": "Need and Merit based scholarships are regulated by the division.",
+          "source_url": "https://admissions.pieas.edu.pk/"
+        },
+        {
+          "text": "Scholarships - Home Page",
+          "source_url": "https://www.pieas.edu.pk/scholarships/"
+        },
+        {
+          "text": "Rizvee-Kidwai Scholarship",
+          "source_url": "https://www.pieas.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Our Campus Life",
+        "Campus Life",
+        "Coordination with campuses",
+        "Campuses (NIAB-C, NIBGE-C, KINPOE-C, NILOP-C) RED related activities are regulated."
+      ],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "5fac10dd-2d9a-5154-8832-1c9bceb9c17a",
+      "directory_index": 158,
+      "canonical_name": "Pakistan Institute of Fashion & Design",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.pifd.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.pifd.edu.pk/",
+      "homepage_title": "PIFD - Pakistan Institute of Fashion and Design",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://www.pifd.edu.pk/notice/PAK-EEF%20Scholarship%20Notice.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.pifd.edu.pk/admission.html",
+          "http_status": 200,
+          "title": "PIFD - Admission"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.pifd.edu.pk/downloads/E-Prospectus-2026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.pifd.edu.pk/life-at-pifd.html",
+          "http_status": 200,
+          "title": "PIFD - Life at PIFD"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD in Design Management",
+          "level": "doctoral",
+          "source_url": "https://www.pifd.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Design",
+          "level": "doctoral",
+          "source_url": "https://www.pifd.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Art and Design Education",
+          "level": "postgraduate",
+          "source_url": "https://www.pifd.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Visual Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.pifd.edu.pk/admission.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Intermediate",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "2nd Floor, National Book Foundation, Braille Complex Building, near PTV Station, Karachi.",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Flat Pattern Making",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Prime Minister\u00e2\u20ac\u2122s National Innovation Award (PMNIA), HEC",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Day 3 of the International Design Conference at PIFD",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Day 3 of the International Design Conference at PIFD...",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "PIFD inaugurated its first International Design Conference with an opening ceremony addressed by the Vice Chancellor",
+          "source_url": "https://www.pifd.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 32,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 36,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 38,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 40,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 30,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 25,000",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Rs. 7,500",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "onwards on payment of Rs. 2000/- in favor of Pakistan Institute of Fashion and Design, Lahore.",
+          "source_url": "https://www.pifd.edu.pk/admission.html"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship offered (PAK-EEF) for the Academic Year 2026-27",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "PAK-EEF Scholarship Form",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Honhaar Scholarship For Foundation Year Studies 2026-27",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "https://honhaarscholarship.punjabhec.gov.pk",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.pifd.edu.pk/"
+        },
+        {
+          "text": "HEC Need-Based Scholarship Programme",
+          "source_url": "https://www.pifd.edu.pk/admission.html"
+        }
+      ],
+      "campus_mentions": [
+        "Fall Short Courses 2026 - Karachi Campus",
+        "PIFD Karachi Campus",
+        "Short Courses 2026 - Islamabad Campus",
+        "PIFD Islamabad Campus",
+        "Campus Life",
+        "Campus & Student Activities"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "3ebea27a-bc6a-57ad-8335-3987c34f3641",
+      "directory_index": 159,
+      "canonical_name": "Pakistan Military Academy",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Abbottabad",
+      "configured_url": "http://www.pma.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.pma.edu.pk",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    }
+  ]
+}

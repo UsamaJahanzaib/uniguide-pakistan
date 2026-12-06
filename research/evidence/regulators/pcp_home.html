@@ -1,0 +1,3243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Pharmacy Council of Pakistan - Official Website</title>
+    <meta name="description" content="Official Website of Pharmacy Council of Pakistan (PCP) - Statutory Regulatory Body under Pharmacy Act 1967. Regulating pharmacy education, licensing, and professional standards across Pakistan.">
+    <meta name="keywords" content="Pharmacy Council of Pakistan, PCP, Pharmacist Registration, Pharm.D Accreditation, Pharmacy Act 1967, Category A, Category B">
+
+    <!-- Favicon -->
+    <link href="https://pcpisb.gov.pk/images/pcp.png" rel="icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Swiper Slider CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="https://pcpisb.gov.pk/css/style.css" rel="stylesheet">
+<script id="browser-logger-active">
+(function() {
+    const ENDPOINT = 'https://pcpisb.gov.pk/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+<body>
+
+    <style>
+        .mainNavMenu {
+
+        }
+    </style>
+    <!-- ======= Top Utility Bar ======= -->
+    <div class="top-utility-bar">
+        <div class="container d-flex flex-wrap justify-content-end align-items-center">
+            <div class="d-flex align-items-center">
+                <span><i class="fa-solid fa-phone me-1 text-warning"></i> (051) 9204191 / 9218995</span>
+                <span class="utility-divider">|</span>
+                <span><i class="fa-solid fa-envelope me-1 text-warning"></i> info@pcpisb.gov.pk</span>
+                <span class="utility-divider d-none d-md-inline">|</span>
+                <span class="d-none d-md-inline"><i class="fa-solid fa-clock me-1 text-warning"></i> Mon - Fri: 8:30 AM
+                    - 4:30 PM</span>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- ======= Main Header ======= -->
+    <header id="mainHeader">
+        <div class="container-fluid">
+            <div class="header-container">
+                <!-- Brand Section -->
+                <a href="https://pcpisb.gov.pk" class="brand-section">
+                    <img src="https://pcpisb.gov.pk/images/pcp.png" alt="PCP Logo" class="brand-logo-img">
+                    <div class="brand-titles">
+                        <h1 class="brand-main-title">Pharmacy Council of Pakistan</h1>
+                        <span class="brand-urdu-sub">فارمیسی کونسل پاکستان</span>
+                        <p class="brand-gov-sub">Ministry of National Health Services Regulations &amp; Coordination</p>
+                    </div>
+                </a>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Toggle navigation"
+                    aria-controls="mainNavMenu" aria-expanded="false">
+                    <i class="bi bi-list" id="toggleNavIcon"></i>
+                </button>
+
+                <!-- Navbar Menu -->
+                <ul class="navbar-nav-custom" id="mainNavMenu">
+                    <li class="active"><a href="https://pcpisb.gov.pk">Home</a></li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk#about" aria-haspopup="true" aria-expanded="false">About PCP <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <a href="https://pcpisb.gov.pk/vision-and-mandate"><i class="bi bi-arrow-right-short text-success"></i> Vision & Mandate</a>
+                            <!-- <a href="https://pcpisb.gov.pk#cases"><i class="bi bi-arrow-right-short text-success"></i> Statutory Decisions &amp; Cases</a> -->
+                            <a href="https://pcpisb.gov.pk/management"><i class="bi bi-arrow-right-short text-success"></i> Executive Leadership</a>
+                            <a href="https://pcpisb.gov.pk/about-us/members"><i class="bi bi-arrow-right-short text-success"></i> PCP Members</a>
+                            <a href="https://pcpisb.gov.pk#provincial"><i class="bi bi-arrow-right-short text-success"></i> Provincial Councils</a>
+                            <a href="https://pcpisb.gov.pk/functions"><i class="bi bi-arrow-right-short text-success"></i> Functions</a>
+
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk#regulations" aria-haspopup="true" aria-expanded="false">Regulations <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Pharmacy Act 1967 (Amended)</a>
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Pharm.D Curriculum &amp; Exam Rules</a>
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Accreditation Standards</a>
+                            
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk" aria-haspopup="true" aria-expanded="false">Institutions <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <div class="nested-dropdown">
+                                <a href="javascript:void(0)" class="nested-dropdown-toggle d-flex justify-content-between align-items-center" aria-haspopup="true" aria-expanded="false">
+                                    <span><i class="bi bi-check2-circle text-primary me-1"></i>Pharm-D</span>
+                                    <i class="bi bi-chevron-right nested-chevron" aria-hidden="true"></i>
+                                </a>
+                                <div class="dropdown-panel">
+                                    <a href="https://pcpisb.gov.pk/institutions?type=Recognized"><i class="bi bi-check2-circle text-primary me-1"></i>Recognized</a>
+                                    <a href="https://pcpisb.gov.pk/institutions?type=NOC"><i class="bi bi-check2-circle text-primary me-1"></i>NOC</a>
+                                </div>
+                            </div>
+                            <a href="https://pcpisb.gov.pk/institutions?type=technician"><i class="bi bi-check2-circle text-primary me-1"></i>Technician </a>
+                            <a href="https://pcpisb.gov.pk/post-grad-institutions"><i class="bi bi-check2-circle text-primary me-1"></i> Post Graduate</a>
+                            <!-- <a href="https://pcpisb.gov.pk"><i class="bi bi-check2-circle text-primary me-1"></i> Post Doctorate</a> -->
+                        </div>
+                    </li>
+                    <li><a href="https://pcpisb.gov.pk#notices">Announcements &amp; Notices</a></li>
+                    <!-- <li><a href="https://pcpisb.gov.pk#cases">Cases &amp; Decisions</a></li> -->
+                    <li><a href="https://pcpisb.gov.pk/faqs">FAQs</a></li>
+                    <li><a href="https://pcpisb.gov.pk#contact">Contact</a></li>
+                    <li>
+                        <a href="https://pcpisb.gov.pk/admin/login" class="btn-portal-login">
+                            <i class="fa-solid fa-fingerprint"></i>
+                            <span>Online Portal</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <img src="https://pcpisb.gov.pk/images/Ministry-of-Health-logo.png" alt="Government of Pakistan" class="header-government-logo">
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+            <!-- ======= Official Announcements Marquee Ribbon ======= -->
+    <div class="announcement-ribbon">
+        <div class="ribbon-tag">
+            <i class="fa-solid fa-bullhorn"></i> Official Notices
+        </div>
+        <marquee id="pcpMarquee" class="ribbon-marquee" onmouseover="this.stop();" onmouseout="this.start();">
+                            <a href="https://pcpisb.gov.pk/announcements/38">
+                    <strong>26 Nov 2026:</strong>
+                    PRESS RELEASE  PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat
+                </a>
+                                    &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                                            <a href="https://pcpisb.gov.pk/announcements/37">
+                    <strong>20 Nov 2026:</strong>
+                    PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in Islamabad to Ensure Compliance with Prescribed Educational Standards  Islamabad | 20 November 2026
+                </a>
+                                    &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+                                            <a href="https://pcpisb.gov.pk/announcements/36">
+                    <strong>19 Nov 2026:</strong>
+                    PRESS RELEASE  Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections of Pharmacy Institutions
+                </a>
+                                    </marquee>
+        <div class="marquee-controls">
+            <button onclick="document.getElementById('pcpMarquee').start();" title="Play"><i
+                    class="fa-solid fa-play"></i></button>
+            <button onclick="document.getElementById('pcpMarquee').stop();" title="Pause"><i
+                    class="fa-solid fa-pause"></i></button>
+        </div>
+    </div>
+
+    <!-- ======= 1. HERO SECTION (hero_image_bg.jpg Full Background) ======= -->
+    <section id="home" class="pcp-hero">
+        <div class="pcp-hero-glow pcp-hero-glow-left"></div>
+        <div class="pcp-hero-glow pcp-hero-glow-right"></div>
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 col-md-12">
+                    <div class="hero-content">
+                        <!-- Badge -->
+                        
+                        <!-- Main Heading -->
+                        <h1 class="hero-title">
+                            Ensuring Excellence in
+                            <span>Pharmacy Education</span>
+                            &amp; Professional Practice
+                        </h1>
+                        <!-- Description -->
+                        <p class="hero-subtitle">
+                            Pharmacy Council of Pakistan is an autonomous statutory body established Pharmacy Act, 1967
+                            with the core function of overseeing the standard of education being maintained by the
+                            institutes offering pharmacy education in Pakistan.
+                        </p>
+                        <!-- BUTTONS -->
+                        <div class="hero-actions">
+                            <a href="#about" class="btn-hero-primary">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>Established Under Pharmacy Act 1967</span>
+                                <i class="fa-solid fa-arrow-right hero-button-arrow"></i>
+                            </a>
+                            <!-- <a href="#regulations" class="btn-hero-secondary">
+                                <i class="fa-solid fa-book-open"></i>
+                                <span>Pharmacy Act &amp; By-Laws</span>
+                            </a> -->
+                        </div>
+                        <!-- KEY POINTS -->
+                        <!-- <div class="hero-key-points">
+                            <div class="hero-point">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>National Register 'A' &amp; 'B'</span>
+                            </div>
+                            <div class="hero-point">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Pharm.D University Accreditation</span>
+                            </div>
+                            <div class="hero-point">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Ethics &amp; Good Pharmacy Practice</span>
+                            </div>
+                        </div> -->
+                        <!-- STATISTICS -->
+
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-12">
+                    <div class="hero-pathways-wrapper">
+                        <!-- Section Badge/Title -->
+                        <div class="pathways-header">
+                            <span class="pathways-badge">
+                                <i class="fa-solid fa-graduation-cap"></i> CAREER PATHWAYS
+                            </span>
+                            <h3 class="pathways-title">PROGRAMS</h3>
+                            <p class="pathways-desc">Choose your official qualification pathway in Pakistan</p>
+                        </div>
+
+                        <!-- 2 Cards Grid (Side by side desktop, stacked mobile) -->
+                        <div class="pathways-grid">
+                            <!-- Card 1: Pharm.D -->
+                            <div class="pathway-card pathway-card-pharmd" onclick="openPathwayModal('modal-pharmd')">
+                                <div class="pathway-card-badge">
+                                    <i class="fa-solid fa-award"></i> Register "A"
+                                </div>
+                                <div class="pathway-card-icon">
+                                    <i class="fa-solid fa-user-doctor"></i>
+                                </div>
+                                <h4 class="pathway-card-title">Doctor of Pharmacy</h4>
+                                <div class="pathway-card-degree">(Pharm.D)</div>
+                                <p class="pathway-card-subtitle">Become a Pharmacist</p>
+
+                                <ul class="pathway-card-meta">
+                                    <li>
+                                        <i class="fa-solid fa-clock"></i>
+                                        <span><strong>Duration:</strong> 5 Years</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <span><strong>Admission:</strong> F.Sc (Pre-Med) &ge; 60%</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-id-card"></i>
+                                        <span><strong>Registration:</strong> Register "A"</span>
+                                    </li>
+                                </ul>
+
+                                <button type="button" class="btn-pathway-action"
+                                    onclick="event.stopPropagation(); openPathwayModal('modal-pharmd');">
+                                    <span>View Details</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+
+                            <!-- Card 2: Pharmacy Technician (Category B) -->
+                            <div class="pathway-card pathway-card-catb" onclick="openPathwayModal('modal-catb')">
+                                <div class="pathway-card-badge badge-catb">
+                                    <i class="fa-solid fa-certificate"></i> Register "B"
+                                </div>
+                                <div class="pathway-card-icon icon-catb">
+                                    <i class="fa-solid fa-notes-medical"></i>
+                                </div>
+                                <h4 class="pathway-card-title">Pharmacy Technician</h4>
+                                <div class="pathway-card-degree">(Category B)</div>
+                                <p class="pathway-card-subtitle">Become a Pharmacy Technician</p>
+
+                                <ul class="pathway-card-meta">
+                                    <li>
+                                        <i class="fa-solid fa-clock"></i>
+                                        <span><strong>Duration:</strong> 2 Years</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <span><strong>Admission:</strong> Matriculation (Science)</span>
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-id-card"></i>
+                                        <span><strong>Registration:</strong> Register "B"</span>
+                                    </li>
+                                </ul>
+
+                                <button type="button" class="btn-pathway-action"
+                                    onclick="event.stopPropagation(); openPathwayModal('modal-catb');">
+                                    <span>View Details</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pathway Modals Container -->
+                <!-- Modal 1: Pharm.D -->
+                <div class="pcp-pathway-modal" id="modal-pharmd" role="dialog" aria-modal="true"
+                    aria-labelledby="modal-pharmd-title">
+                    <div class="pcp-pathway-modal-overlay" onclick="closePathwayModal('modal-pharmd')"></div>
+                    <div class="pcp-pathway-modal-dialog">
+                        <div class="pcp-pathway-modal-header header-pharmd">
+                            <div class="modal-header-content">
+                                <span class="modal-header-badge"><i class="fa-solid fa-user-doctor"></i> Register "A"
+                                    Pathway</span>
+                                <h3 id="modal-pharmd-title" class="modal-header-title">Doctor of Pharmacy (Pharm.D)</h3>
+                                <p class="modal-header-sub">Become a Registered Pharmacist in Pakistan</p>
+                            </div>
+                            <button type="button" class="pcp-modal-close" onclick="closePathwayModal('modal-pharmd')"
+                                aria-label="Close modal">&times;</button>
+                        </div>
+                        <div class="pcp-pathway-modal-body">
+                            <!-- Overview Bar -->
+                            <div class="pathway-overview-grid">
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-clock"></i></div>
+                                    <div class="overview-text">
+                                        <label>Duration</label>
+                                        <span>5 years (10 semesters), 198 credit hours</span>
+                                    </div>
+                                </div>
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                    <div class="overview-text">
+                                        <label>Admission Requirement</label>
+                                        <span>F.Sc (Pre-Medical) or equivalent with minimum 60% marks</span>
+                                    </div>
+                                </div>
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-id-card"></i></div>
+                                    <div class="overview-text">
+                                        <label>Registration</label>
+                                        <span>Register "A"</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Career Paths -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-briefcase"></i> Career Paths
+                                </h4>
+                                <div class="career-tags">
+                                    <span class="career-tag"><i class="fa-solid fa-hospital-user"></i> Hospital
+                                        clinical pharmacist</span>
+                                    <span class="career-tag"><i class="fa-solid fa-industry"></i> Industrial
+                                        pharmacy</span>
+                                    <span class="career-tag"><i class="fa-solid fa-vial-circle-check"></i> Quality
+                                        control/assurance</span>
+                                    <span class="career-tag"><i class="fa-solid fa-scale-balanced"></i> Drug
+                                        regulation</span>
+                                    <span class="career-tag"><i class="fa-solid fa-store"></i> Community
+                                        pharmacy</span>
+                                    <span class="career-tag"><i class="fa-solid fa-microscope"></i> Research &amp;
+                                        academia</span>
+                                </div>
+                            </div>
+
+                            <!-- Program Objectives -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-bullseye"></i> Program
+                                    Objectives</h4>
+                                <div class="pathway-callout">
+                                    <p>The Pharm.D program prepares a health-caring, community-oriented pharmacist
+                                        competent to deal with health and pharmaceutical problems using appropriate
+                                        technology and holistic approach. Graduates are eligible to practice pharmacy
+                                        upon completion.</p>
+                                </div>
+                            </div>
+
+                            <!-- Core Competencies -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-list-check"></i> Core
+                                    Competencies</h4>
+                                <ul class="competencies-list">
+                                    <li><i class="fa-solid fa-circle-check"></i> Conduct patient interviews and take
+                                        drug histories</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Monitor prescriptions for drug
+                                        interactions and adverse reactions</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Dispensation of drugs</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Supervise procurement, storage and
+                                        drug delivery systems</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Act as Secretary/member of Pharmacy
+                                        and Therapeutic Committee</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Evaluate and select drugs for
+                                        formularies</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Understand GMP, CGMP and quality
+                                        assurance</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Perform production pharmacist roles
+                                    </li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Understand pharmaceutical research and
+                                        development</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pcp-pathway-modal-footer">
+                            <button type="button" class="btn-modal-close"
+                                onclick="closePathwayModal('modal-pharmd')">Close</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal 2: Category B -->
+                <div class="pcp-pathway-modal" id="modal-catb" role="dialog" aria-modal="true"
+                    aria-labelledby="modal-catb-title">
+                    <div class="pcp-pathway-modal-overlay" onclick="closePathwayModal('modal-catb')"></div>
+                    <div class="pcp-pathway-modal-dialog">
+                        <div class="pcp-pathway-modal-header header-catb">
+                            <div class="modal-header-content">
+                                <span class="modal-header-badge"><i class="fa-solid fa-certificate"></i> Register "B"
+                                    Pathway</span>
+                                <h3 id="modal-catb-title" class="modal-header-title">Pharmacy Technician (Category B)
+                                </h3>
+                                <p class="modal-header-sub">Become a Certified Pharmacy Technician</p>
+                            </div>
+                            <button type="button" class="pcp-modal-close" onclick="closePathwayModal('modal-catb')"
+                                aria-label="Close modal">&times;</button>
+                        </div>
+                        <div class="pcp-pathway-modal-body">
+                            <!-- Overview Bar -->
+                            <div class="pathway-overview-grid">
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-clock"></i></div>
+                                    <div class="overview-text">
+                                        <label>Duration</label>
+                                        <span>2 years (Part I + Part II)</span>
+                                    </div>
+                                </div>
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                    <div class="overview-text">
+                                        <label>Admission Requirement</label>
+                                        <span>Matriculation (Science) or equivalent from a recognized Board</span>
+                                    </div>
+                                </div>
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-id-card"></i></div>
+                                    <div class="overview-text">
+                                        <label>Registration</label>
+                                        <span>Register "B"</span>
+                                    </div>
+                                </div>
+                                <div class="overview-item">
+                                    <div class="overview-icon"><i class="fa-solid fa-building-columns"></i></div>
+                                    <div class="overview-text">
+                                        <label>Examination Body</label>
+                                        <span>Provincial Pharmacy Council</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Career Paths -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-briefcase"></i> Career Paths
+                                </h4>
+                                <div class="career-tags">
+                                    <span class="career-tag"><i class="fa-solid fa-hospital"></i> Hospital pharmacy
+                                        assistant</span>
+                                    <span class="career-tag"><i class="fa-solid fa-store"></i> Retail pharmacy
+                                        assistant</span>
+                                    <span class="career-tag"><i class="fa-solid fa-industry"></i> Pharmaceutical
+                                        industry production/QC assistant</span>
+                                    <span class="career-tag"><i class="fa-solid fa-prescription-bottle-medical"></i>
+                                        Medical store assistant</span>
+                                </div>
+                            </div>
+
+                            <!-- Program Objectives -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-bullseye"></i> Program
+                                    Objectives</h4>
+                                <div class="pathway-callout">
+                                    <p>The Category B course prepares health-caring, community-oriented personnel
+                                        competent to deal with common health problems under the guidance and supervision
+                                        of a qualified graduate pharmacist.</p>
+                                </div>
+                            </div>
+
+                            <!-- Core Competencies -->
+                            <div class="pathway-section">
+                                <h4 class="pathway-section-title"><i class="fa-solid fa-list-check"></i> Core
+                                    Competencies</h4>
+                                <ul class="competencies-list">
+                                    <li><i class="fa-solid fa-circle-check"></i> Assist pharmacists in compounding and
+                                        dispensing pharmaceutical preparations</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Assist in filling, packing, and
+                                        labeling of dispensed medicaments</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Assist in supply and storage of drugs,
+                                        surgical, and medical items</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Maintain inventory records with
+                                        emphasis on quantities and expiries</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Communicate effectively with
+                                        healthcare team members</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Assist community pharmacist</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Understand pharmaceutical
+                                        manufacturing and proper storage conditions</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pcp-pathway-modal-footer">
+                            <button type="button" class="btn-modal-close"
+                                onclick="closePathwayModal('modal-catb')">Close</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Styles for Career Pathways & Modals -->
+                <style>
+                    /* Container & Header */
+                    .hero-pathways-wrapper {
+                        position: relative;
+                        z-index: 5;
+                        background: rgba(4, 40, 31, 0.55);
+                        backdrop-filter: blur(16px);
+                        -webkit-backdrop-filter: blur(16px);
+                        border: 1px solid rgba(255, 255, 255, 0.15);
+                        border-radius: 20px;
+                        padding: 24px;
+                        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25), 0 0 30px rgba(16, 185, 129, 0.1);
+                    }
+
+                    .pathways-header {
+                        margin-bottom: 20px;
+                        text-align: left;
+                    }
+
+                    .pathways-badge {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 6px;
+                        padding: 4px 12px;
+                        background: rgba(194, 155, 56, 0.2);
+                        border: 1px solid rgba(194, 155, 56, 0.4);
+                        border-radius: 50px;
+                        color: #fef08a;
+                        font-size: 0.75rem;
+                        font-weight: 700;
+                        letter-spacing: 0.5px;
+                        text-transform: uppercase;
+                        margin-bottom: 8px;
+                    }
+
+                    .pathways-title {
+                        color: #ffffff;
+                        font-size: 1.25rem;
+                        font-weight: 800;
+                        margin: 0 0 4px 0;
+                        letter-spacing: -0.3px;
+                    }
+
+                    .pathways-desc {
+                        color: #cbd5e1;
+                        font-size: 0.82rem;
+                        margin: 0;
+                    }
+
+                    /* 2-Card Side-by-Side Grid */
+                    .pathways-grid {
+                        display: grid;
+                        grid-template-columns: repeat(2, 1fr);
+                        gap: 16px;
+                    }
+
+                    /* Pathway Cards */
+                    .pathway-card {
+                        position: relative;
+                        background: rgba(255, 255, 255, 0.06);
+                        border: 1px solid rgba(255, 255, 255, 0.12);
+                        border-radius: 16px;
+                        padding: 18px 16px;
+                        cursor: pointer;
+                        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                    }
+
+                    .pathway-card:hover {
+                        transform: translateY(-5px);
+                        background: rgba(255, 255, 255, 0.11);
+                        border-color: rgba(16, 185, 129, 0.4);
+                        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3), 0 0 20px rgba(16, 185, 129, 0.15);
+                    }
+
+                    .pathway-card-catb:hover {
+                        border-color: rgba(2, 132, 199, 0.4);
+                        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3), 0 0 20px rgba(2, 132, 199, 0.15);
+                    }
+
+                    .pathway-card-badge {
+                        align-self: flex-start;
+                        font-size: 0.68rem;
+                        font-weight: 700;
+                        padding: 3px 8px;
+                        border-radius: 6px;
+                        background: rgba(6, 78, 59, 0.8);
+                        color: #6ee7b7;
+                        border: 1px solid rgba(110, 231, 183, 0.3);
+                        margin-bottom: 12px;
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 4px;
+                    }
+
+                    .pathway-card-badge.badge-catb {
+                        background: rgba(12, 74, 110, 0.8);
+                        color: #7dd3fc;
+                        border-color: rgba(125, 211, 252, 0.3);
+                    }
+
+                    .pathway-card-icon {
+                        width: 42px;
+                        height: 42px;
+                        border-radius: 12px;
+                        background: linear-gradient(135deg, #059669, #047857);
+                        color: #ffffff;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 1.15rem;
+                        margin-bottom: 12px;
+                        box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+                    }
+
+                    .pathway-card-icon.icon-catb {
+                        background: linear-gradient(135deg, #0284c7, #0369a1);
+                        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+                    }
+
+                    .pathway-card-title {
+                        color: #ffffff;
+                        font-size: 1.02rem;
+                        font-weight: 800;
+                        margin: 0;
+                        line-height: 1.25;
+                    }
+
+                    .pathway-card-degree {
+                        color: #34d399;
+                        font-size: 0.82rem;
+                        font-weight: 700;
+                        margin-bottom: 4px;
+                    }
+
+                    .pathway-card-catb .pathway-card-degree {
+                        color: #38bdf8;
+                    }
+
+                    .pathway-card-subtitle {
+                        color: #94a3b8;
+                        font-size: 0.78rem;
+                        margin-bottom: 14px;
+                        line-height: 1.3;
+                    }
+
+                    .pathway-card-meta {
+                        list-style: none;
+                        padding: 0;
+                        margin: 0 0 16px 0;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 8px;
+                    }
+
+                    .pathway-card-meta li {
+                        font-size: 0.76rem;
+                        color: #e2e8f0;
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 8px;
+                        line-height: 1.35;
+                    }
+
+                    .pathway-card-meta li i {
+                        color: #10b981;
+                        font-size: 0.82rem;
+                        margin-top: 2px;
+                        flex-shrink: 0;
+                    }
+
+                    .pathway-card-catb .pathway-card-meta li i {
+                        color: #0284c7;
+                    }
+
+                    .btn-pathway-action {
+                        width: 100%;
+                        background: linear-gradient(135deg, #047857, #065f46);
+                        color: #ffffff;
+                        border: none;
+                        padding: 9px 12px;
+                        border-radius: 10px;
+                        font-size: 0.8rem;
+                        font-weight: 700;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 6px;
+                        transition: all 0.25s ease;
+                        box-shadow: 0 4px 12px rgba(4, 120, 87, 0.25);
+                    }
+
+                    .pathway-card-catb .btn-pathway-action {
+                        background: linear-gradient(135deg, #0284c7, #0369a1);
+                        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+                    }
+
+                    .pathway-card:hover .btn-pathway-action {
+                        background: linear-gradient(135deg, #10b981, #047857);
+                        box-shadow: 0 6px 16px rgba(16, 185, 129, 0.4);
+                    }
+
+                    .pathway-card-catb:hover .btn-pathway-action {
+                        background: linear-gradient(135deg, #38bdf8, #0284c7);
+                        box-shadow: 0 6px 16px rgba(56, 189, 248, 0.4);
+                    }
+
+                    .btn-pathway-action i {
+                        transition: transform 0.25s ease;
+                    }
+
+                    .pathway-card:hover .btn-pathway-action i {
+                        transform: translateX(4px);
+                    }
+
+                    /* Modal Overlay & Base */
+                    .pcp-pathway-modal {
+                        position: fixed;
+                        inset: 0;
+                        z-index: 99999;
+                        display: none;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 20px;
+                    }
+
+                    .pcp-pathway-modal.active {
+                        display: flex;
+                    }
+
+                    .pcp-pathway-modal-overlay {
+                        position: fixed;
+                        inset: 0;
+                        background: rgba(2, 28, 22, 0.78);
+                        backdrop-filter: blur(8px);
+                        -webkit-backdrop-filter: blur(8px);
+                        animation: pcpFadeIn 0.3s ease;
+                    }
+
+                    .pcp-pathway-modal-dialog {
+                        position: relative;
+                        z-index: 2;
+                        width: 100%;
+                        max-width: 720px;
+                        max-height: 88vh;
+                        background: #ffffff;
+                        border-radius: 20px;
+                        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+                        overflow: hidden;
+                        display: flex;
+                        flex-direction: column;
+                        animation: pcpScaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+                    }
+
+                    /* Modal Header */
+                    .pcp-pathway-modal-header {
+                        padding: 24px 28px;
+                        background: linear-gradient(135deg, #064e3b, #022c22);
+                        color: #ffffff;
+                        display: flex;
+                        align-items: flex-start;
+                        justify-content: space-between;
+                        gap: 16px;
+                        position: relative;
+                    }
+
+                    .pcp-pathway-modal-header.header-catb {
+                        background: linear-gradient(135deg, #0c4a6e, #032b45);
+                    }
+
+                    .modal-header-badge {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 6px;
+                        font-size: 0.72rem;
+                        font-weight: 700;
+                        padding: 3px 10px;
+                        background: rgba(255, 255, 255, 0.15);
+                        border-radius: 50px;
+                        color: #6ee7b7;
+                        margin-bottom: 8px;
+                        text-transform: uppercase;
+                        letter-spacing: 0.5px;
+                    }
+
+                    .header-catb .modal-header-badge {
+                        color: #7dd3fc;
+                    }
+
+                    .modal-header-title {
+                        color: #ffffff;
+                        font-size: 1.4rem;
+                        font-weight: 800;
+                        margin: 0 0 4px 0;
+                        line-height: 1.2;
+                    }
+
+                    .modal-header-sub {
+                        color: #cbd5e1;
+                        font-size: 0.88rem;
+                        margin: 0;
+                    }
+
+                    .pcp-modal-close {
+                        background: rgba(255, 255, 255, 0.15);
+                        border: none;
+                        color: #ffffff;
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 50%;
+                        font-size: 1.5rem;
+                        line-height: 1;
+                        cursor: pointer;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: all 0.2s ease;
+                        flex-shrink: 0;
+                    }
+
+                    .pcp-modal-close:hover {
+                        background: rgba(255, 255, 255, 0.3);
+                        transform: rotate(90deg);
+                    }
+
+                    /* Modal Body */
+                    .pcp-pathway-modal-body {
+                        padding: 24px 28px;
+                        overflow-y: auto;
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 22px;
+                    }
+
+                    /* Overview Grid */
+                    .pathway-overview-grid {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                        gap: 14px;
+                        background: #f8fafc;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 14px;
+                        padding: 16px;
+                    }
+
+                    .overview-item {
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 12px;
+                    }
+
+                    .overview-icon {
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 10px;
+                        background: #e6f4ea;
+                        color: #047857;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-size: 1rem;
+                        flex-shrink: 0;
+                    }
+
+                    .header-catb+.pcp-pathway-modal-body .overview-icon {
+                        background: #e0f2fe;
+                        color: #0284c7;
+                    }
+
+                    .overview-text {
+                        display: flex;
+                        flex-direction: column;
+                    }
+
+                    .overview-text label {
+                        font-size: 0.72rem;
+                        font-weight: 700;
+                        text-transform: uppercase;
+                        color: #64748b;
+                        margin: 0;
+                        letter-spacing: 0.4px;
+                    }
+
+                    .overview-text span {
+                        font-size: 0.85rem;
+                        font-weight: 700;
+                        color: #1e293b;
+                        line-height: 1.3;
+                    }
+
+                    /* Modal Sections */
+                    .pathway-section-title {
+                        font-size: 1.05rem;
+                        font-weight: 800;
+                        color: #064e3b;
+                        margin: 0 0 12px 0;
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                        border-bottom: 2px solid #f1f5f9;
+                        padding-bottom: 8px;
+                    }
+
+                    .header-catb+.pcp-pathway-modal-body .pathway-section-title {
+                        color: #0c4a6e;
+                    }
+
+                    .career-tags {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 8px;
+                    }
+
+                    .career-tag {
+                        background: #f1f5f9;
+                        color: #334155;
+                        font-size: 0.82rem;
+                        font-weight: 600;
+                        padding: 6px 14px;
+                        border-radius: 50px;
+                        border: 1px solid #e2e8f0;
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 6px;
+                    }
+
+                    .career-tag i {
+                        color: #059669;
+                    }
+
+                    .header-catb+.pcp-pathway-modal-body .career-tag i {
+                        color: #0284c7;
+                    }
+
+                    .pathway-callout {
+                        background: #f0fdf4;
+                        border-left: 4px solid #10b981;
+                        padding: 14px 16px;
+                        border-radius: 0 12px 12px 0;
+                    }
+
+                    .header-catb+.pcp-pathway-modal-body .pathway-callout {
+                        background: #f0f9ff;
+                        border-left-color: #0284c7;
+                    }
+
+                    .pathway-callout p {
+                        margin: 0;
+                        font-size: 0.88rem;
+                        color: #1e293b;
+                        line-height: 1.5;
+                    }
+
+                    .competencies-list {
+                        list-style: none;
+                        padding: 0;
+                        margin: 0;
+                        display: grid;
+                        grid-template-columns: 1fr;
+                        gap: 10px;
+                    }
+
+                    .competencies-list li {
+                        font-size: 0.86rem;
+                        color: #334155;
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 10px;
+                        line-height: 1.4;
+                        background: #fafafa;
+                        padding: 10px 14px;
+                        border-radius: 10px;
+                        border: 1px solid #f1f5f9;
+                    }
+
+                    .competencies-list li i {
+                        color: #10b981;
+                        font-size: 0.95rem;
+                        margin-top: 2px;
+                        flex-shrink: 0;
+                    }
+
+                    .header-catb+.pcp-pathway-modal-body .competencies-list li i {
+                        color: #0284c7;
+                    }
+
+                    /* Modal Footer */
+                    .pcp-pathway-modal-footer {
+                        padding: 16px 28px;
+                        background: #f8fafc;
+                        border-top: 1px solid #e2e8f0;
+                        display: flex;
+                        justify-content: flex-end;
+                    }
+
+                    .btn-modal-close {
+                        background: #e2e8f0;
+                        color: #334155;
+                        border: none;
+                        padding: 8px 20px;
+                        border-radius: 8px;
+                        font-weight: 700;
+                        font-size: 0.85rem;
+                        cursor: pointer;
+                        transition: all 0.2s ease;
+                    }
+
+                    .btn-modal-close:hover {
+                        background: #cbd5e1;
+                        color: #0f172a;
+                    }
+
+                    /* Keyframes */
+                    @keyframes pcpFadeIn {
+                        from {
+                            opacity: 0;
+                        }
+
+                        to {
+                            opacity: 1;
+                        }
+                    }
+
+                    @keyframes pcpScaleUp {
+                        from {
+                            opacity: 0;
+                            transform: scale(0.94);
+                        }
+
+                        to {
+                            opacity: 1;
+                            transform: scale(1);
+                        }
+                    }
+
+                    /* Responsive Breakpoints */
+                    @media (max-width: 767.98px) {
+                        .pathways-grid {
+                            grid-template-columns: 1fr;
+                        }
+
+                        .hero-pathways-wrapper {
+                            padding: 18px;
+                            margin-top: 20px;
+                        }
+
+                        .pcp-pathway-modal-dialog {
+                            max-height: 92vh;
+                        }
+
+                        .pcp-pathway-modal-header {
+                            padding: 18px 20px;
+                        }
+
+                        .pcp-pathway-modal-body {
+                            padding: 18px 20px;
+                            gap: 16px;
+                        }
+
+                        .modal-header-title {
+                            font-size: 1.15rem;
+                        }
+
+                        .pathway-overview-grid {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+                </style>
+
+                <!-- Modal Interaction Script -->
+                <script>
+                    function openPathwayModal(modalId) {
+                        const modal = document.getElementById(modalId);
+                        if (modal) {
+                            modal.classList.add('active');
+                            document.body.style.overflow = 'hidden';
+                        }
+                    }
+
+                    function closePathwayModal(modalId) {
+                        const modal = document.getElementById(modalId);
+                        if (modal) {
+                            modal.classList.remove('active');
+                            document.body.style.overflow = '';
+                        }
+                    }
+
+                    // Global keydown handler for Escape key
+                    document.addEventListener('keydown', function(event) {
+                        if (event.key === 'Escape') {
+                            const activeModals = document.querySelectorAll('.pcp-pathway-modal.active');
+                            activeModals.forEach(modal => {
+                                closePathwayModal(modal.id);
+                            });
+                        }
+                    });
+                </script>
+
+            </div>
+        </div>
+    </section>
+    <!-- ======= 8. EXECUTIVE LEADERSHIP / MANAGEMENT (Vertical Hierarchy) ======= -->
+    <section id="leadership" class="leadership-section">
+
+        <!-- SVG Vector Decorations (Background) -->
+        <div class="leadership-vectors" aria-hidden="true">
+            <!-- Top-left: Mortar & Pestle vector -->
+            <svg class="vec vec-mortar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="50" cy="70" rx="38" ry="14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+                <path d="M20 70 Q18 50 50 45 Q82 50 80 70" fill="none" stroke="currentColor" stroke-width="4" />
+                <line x1="50" y1="45" x2="50" y2="18" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+                <ellipse cx="50" cy="17" rx="8" ry="4" fill="currentColor" opacity="0.5" />
+            </svg>
+            <!-- Top-right: Molecular structure -->
+            <svg class="vec vec-molecule" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="10" fill="none" stroke="currentColor" stroke-width="3" />
+                <circle cx="20" cy="30" r="7" fill="none" stroke="currentColor" stroke-width="3" />
+                <circle cx="100" cy="30" r="7" fill="none" stroke="currentColor" stroke-width="3" />
+                <circle cx="20" cy="90" r="7" fill="none" stroke="currentColor" stroke-width="3" />
+                <circle cx="100" cy="90" r="7" fill="none" stroke="currentColor" stroke-width="3" />
+                <circle cx="60" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3" />
+                <line x1="60" y1="50" x2="27" y2="35" stroke="currentColor" stroke-width="2" opacity="0.6" />
+                <line x1="60" y1="50" x2="93" y2="35" stroke="currentColor" stroke-width="2" opacity="0.6" />
+                <line x1="60" y1="70" x2="27" y2="85" stroke="currentColor" stroke-width="2" opacity="0.6" />
+                <line x1="60" y1="70" x2="93" y2="85" stroke="currentColor" stroke-width="2" opacity="0.6" />
+                <line x1="60" y1="50" x2="60" y2="16" stroke="currentColor" stroke-width="2" opacity="0.6" />
+            </svg>
+            <!-- Bottom-left: DNA Helix -->
+            <svg class="vec vec-dna" viewBox="0 0 60 160" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q50 30 10 50 Q50 70 10 90 Q50 110 10 130 Q50 150 10 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <path d="M50 10 Q10 30 50 50 Q10 70 50 90 Q10 110 50 130 Q10 150 50 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+                <line x1="10" y1="30" x2="50" y2="30" stroke="currentColor" stroke-width="2" opacity="0.4" />
+                <line x1="10" y1="70" x2="50" y2="70" stroke="currentColor" stroke-width="2" opacity="0.4" />
+                <line x1="10" y1="110" x2="50" y2="110" stroke="currentColor" stroke-width="2" opacity="0.4" />
+                <line x1="10" y1="150" x2="50" y2="150" stroke="currentColor" stroke-width="2" opacity="0.4" />
+            </svg>
+            <!-- Bottom-right: Scales of Justice -->
+            <svg class="vec vec-scales" viewBox="0 0 100 110" xmlns="http://www.w3.org/2000/svg">
+                <line x1="50" y1="5" x2="50" y2="95" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <line x1="20" y1="100" x2="80" y2="100" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <line x1="50" y1="18" x2="15" y2="35" stroke="currentColor" stroke-width="2" />
+                <line x1="50" y1="18" x2="85" y2="35" stroke="currentColor" stroke-width="2" />
+                <path d="M5 35 Q15 52 25 35" fill="none" stroke="currentColor" stroke-width="2.5" />
+                <path d="M75 35 Q85 52 95 35" fill="none" stroke="currentColor" stroke-width="2.5" />
+                <circle cx="50" cy="12" r="5" fill="currentColor" opacity="0.5" />
+            </svg>
+            <!-- Center top: Star & Crescent (Pakistan) -->
+            <svg class="vec vec-crescent" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                <path d="M40 8 A32 32 0 1 0 40 72 A22 22 0 1 1 40 8Z" fill="none" stroke="currentColor" stroke-width="3" />
+                <polygon points="55,25 57,32 64,32 58,37 60,44 55,39 50,44 52,37 46,32 53,32" fill="none" stroke="currentColor" stroke-width="2" />
+            </svg>
+            <!-- Hex grid pattern (center decorative) -->
+            <svg class="vec vec-hex" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,10 90,10 110,44 90,78 50,78 30,44" fill="none" stroke="currentColor" stroke-width="2" />
+                <polygon points="110,10 150,10 170,44 150,78 110,78 90,44" fill="none" stroke="currentColor" stroke-width="2" />
+                <polygon points="80,78 120,78 140,112 120,146 80,146 60,112" fill="none" stroke="currentColor" stroke-width="2" />
+                <polygon points="30,112 70,112 90,146 70,180 30,180 10,146" fill="none" stroke="currentColor" stroke-width="2" />
+                <polygon points="130,112 170,112 190,146 170,180 130,180 110,146" fill="none" stroke="currentColor" stroke-width="2" />
+            </svg>
+        </div>
+
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Executive Governance &amp; Command</span>
+                <h3 class="section-title" style="color:white">Top Management &amp; Hierarchy</h3>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="hierarchy-container">
+
+    
+        <div class="hierarchy-node text-center">
+
+            <!-- <span class="tier-badge ">
+                <i class="fa-solid fa-crown me-1"></i>
+                Tier 1 &bull; Apex Ministry
+            </span> -->
+
+            <a href="https://pcpisb.gov.pk/management/1" class="text-decoration-none">
+            <div class="hierarchy-card tier-Tier 1">
+
+                <div class="hierarchy-photo">
+                    <img
+                        src="https://pcpisb.gov.pk/storage/management/mustafa_kamal.jpg"
+                        alt="Syed Mustafa Kamal"
+                    >
+                </div>
+
+                <div class="hierarchy-content text-start">
+
+                    <span class="hierarchy-tag
+                        pres-tag">
+
+                        Federal Minister for Health
+
+                    </span>
+
+                    <h4 class="hierarchy-name">
+                        Syed Mustafa Kamal
+                    </h4>
+
+                    <p class="hierarchy-dept">
+                        <i class="fa-solid
+                            fa-hospital-user text-success
+                            me-1">
+                        </i>
+
+                        Ministry of National Health Services Regulations &amp; Coordination
+                    </p>
+
+                    <p class="hierarchy-sub">
+                        Government of Pakistan
+                    </p>
+
+                    <!--                         <div class="mt-3 pt-3 border-top" style="font-size: 0.9rem; font-style: italic; color: white;">
+                            "The Pharmacy Council of Pakistan plays a vital role in maintaining standards of pharmacy education and professional practice, contributing to the delivery of safe and quality healthcare. As the pharmacy profession continues to evolve, strengthening regulatory standards and promoting professional excellence remain essential. The launch of this website, first time in the history of Pharmacy Council, is a great step towards improving access to information, enhancing transparency and strengthening communication with students, institutions and pharmacy professionals."
+                        </div>
+                     -->
+
+                </div>
+            </div>
+            </a>
+
+        </div>
+
+                    <div class="hierarchy-connector">
+                <div class="connector-line"></div>
+                <!-- <div class="connector-arrow">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div> -->
+            </div>
+        
+    
+        <div class="hierarchy-node text-center">
+
+            <!-- <span class="tier-badge ">
+                <i class="fa-solid fa-building-columns me-1"></i>
+                Tier 2 &bull; Administrative Executive
+            </span> -->
+
+            <a href="https://pcpisb.gov.pk/management/2" class="text-decoration-none">
+            <div class="hierarchy-card tier-Tier 2">
+
+                <div class="hierarchy-photo">
+                    <img
+                        src="https://pcpisb.gov.pk/storage/management/AdC3b6LJGUPkJriQ0ziMpw3gqOFav0t3fisQNIkq.jpg"
+                        alt="Momin Agha"
+                    >
+                </div>
+
+                <div class="hierarchy-content text-start">
+
+                    <span class="hierarchy-tag
+                        pres-tag">
+
+                        Federal Secretary Health
+
+                    </span>
+
+                    <h4 class="hierarchy-name">
+                        Momin Agha
+                    </h4>
+
+                    <p class="hierarchy-dept">
+                        <i class="fa-solid
+                            fa-hospital-user text-success
+                            me-1">
+                        </i>
+
+                        Ministry of National Health Services
+                    </p>
+
+                    <p class="hierarchy-sub">
+                        Government of Pakistan
+                    </p>
+
+                    <!--                         <div class="mt-3 pt-3 border-top" style="font-size: 0.9rem; font-style: italic; color: white;">
+                            "The Pharmacy Council of Pakistan has an important responsibility in regulating pharmacy education and supporting the development of a competent and professional pharmacy workforce. Effective regulation, transparent processes and meaningful engagement with stakeholders are fundamental to strengthening the pharmacy sector and, ultimately, the healthcare system. The launch of this website will provide a more accessible and reliable platform for information, communication and public engagement."
+                        </div>
+                     -->
+
+                </div>
+            </div>
+            </a>
+
+        </div>
+
+                    <div class="hierarchy-connector">
+                <div class="connector-line"></div>
+                <!-- <div class="connector-arrow">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div> -->
+            </div>
+        
+    
+        <div class="hierarchy-node text-center">
+
+            <!-- <span class="tier-badge ">
+                <i class="fa-solid fa-shield-halved me-1"></i>
+                Tier 3 &bull; Statutory Council President
+            </span> -->
+
+            <a href="https://pcpisb.gov.pk/management/3" class="text-decoration-none">
+            <div class="hierarchy-card tier-Tier 3">
+
+                <div class="hierarchy-photo">
+                    <img
+                        src="https://pcpisb.gov.pk/storage/management/tm_main.jpeg"
+                        alt="Dr. Zaeem Zia"
+                    >
+                </div>
+
+                <div class="hierarchy-content text-start">
+
+                    <span class="hierarchy-tag
+                        pres-tag">
+
+                        DG Health / President, PCP
+
+                    </span>
+
+                    <h4 class="hierarchy-name">
+                        Dr. Zaeem Zia
+                    </h4>
+
+                    <p class="hierarchy-dept">
+                        <i class="fa-solid
+                            fa-hospital-user text-success
+                            me-1">
+                        </i>
+
+                        DG Health / President, Pharmacy Council
+                    </p>
+
+                    <p class="hierarchy-sub">
+                        Statutory Head of the Council
+                    </p>
+
+                    <!--                         <div class="mt-3 pt-3 border-top" style="font-size: 0.9rem; font-style: italic; color: white;">
+                            "The Pharmacy Council of Pakistan remains committed to upholding standards in pharmacy education and professional practice while responding to the evolving needs of the profession. The launch of the Council&#039;s new website marks an important step towards providing accessible, timely and transparent information to students, institutions, pharmacists and other stakeholders. We look forward to further strengthening the Council&#039;s regulatory services and engagement with the pharmacy community."
+                        </div>
+                     -->
+
+                </div>
+            </div>
+            </a>
+
+        </div>
+
+        
+    
+</div>
+
+            
+        </div>
+    </section>
+
+    <!-- Colorful Transition Divider -->
+    <span class="colorful-divider"></span>
+    <style>
+    .stat-card-link {
+        text-decoration: none;
+        display: block;
+        height: 100%;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .stat-card-link:hover {
+        transform: translateY(-5px);
+    }
+
+    .stat-card-link:hover .card {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+    }
+</style>
+<!-- ======= COUNCIL STATISTICS & OFFICIAL RECORDS ======= -->
+<section id="council-statistics" class="py-5" style="background-color: #f4fdf8;">
+    <div class="container">
+        <div class="section-header text-center mb-5">
+            
+            <h3 class="section-title">Recognized Institutes by Pharmacy Council of Pakistan</h3>
+            <div class="section-divider"></div>
+        </div>
+        <div class="row justify-content-center mb-5">
+            <!-- Verify Institute Search -->
+            <div class="col-lg-9">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden" style="background: linear-gradient(135deg, #10b981, #047857); color: white;">
+                    <div class="card-body p-5">
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bolder text-white mb-2">
+                                <i class="fa-solid fa-shield-halved me-2"></i> Verify Your Institute
+                            </h3>
+                            <p class="text-white-50 fs-5 mb-0 text-black">Search the official registry to check the status of any institute instantly.</p>
+                        </div>
+                        <form action="https://pcpisb.gov.pk#council-statistics" method="GET">
+                            <div class="input-group input-group-lg shadow rounded-pill overflow-hidden bg-white p-2" style="border: 4px solid rgba(255,255,255,0.2);">
+                                <span class="input-group-text bg-transparent border-0 text-muted ps-4"><i class="fa-solid fa-search fs-5"></i></span>
+                                <input type="text" name="verify" class="form-control border-0 shadow-none fs-5 bg-transparent text-dark"
+                                    placeholder="Enter institute name to verify..." value="" required>
+                                <button class="btn rounded-pill px-5 fw-bold fs-5 shadow-sm" type="submit"
+                                    style="background: linear-gradient(135deg, #10b981, #047857); color: white;">
+                                    Verify Now
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 mb-5">
+            <!-- Statistics -->
+            <div class="col-md-4">
+                <a href="https://pcpisb.gov.pk/institutions?type=Pharm-D" class="stat-card-link">
+                    <div class="card border-0 shadow rounded-4 text-center h-100 py-5 px-4"
+                        style="background: linear-gradient(135deg, #00b09b, #96c93d); color: white;">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-graduation-cap fa-4x" style="opacity: 0.95;"></i>
+                        </div>
+                        <h1 class="fw-bolder mb-2 display-5 counter-value" data-target="238">0</h1>
+                        <h5 class="mb-0 fw-bold">Pharm-D Institutes</h5>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://pcpisb.gov.pk/institutions?type=technician" class="stat-card-link">
+                    <div class="card border-0 shadow rounded-4 text-center h-100 py-5 px-4"
+                        style="background: linear-gradient(135deg, #00c6ff, #0072ff); color: white;">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-user-nurse fa-4x" style="opacity: 0.95;"></i>
+                        </div>
+                        <h1 class="fw-bolder mb-2 display-5 counter-value" data-target="717">0</h1>
+                        <h5 class="mb-0 fw-bold text-white">Pharmacy Technician Institutes</h5>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://pcpisb.gov.pk/post-grad-institutions" class="stat-card-link">
+                    <div class="card border-0 shadow rounded-4 text-center h-100 py-5 px-4"
+                        style="background: linear-gradient(135deg, #f7971e, #ffd200); color: white;">
+                        <div class="mb-4">
+                            <i class="fa-solid fa-user-graduate fa-4x" style="opacity: 0.95;"></i>
+                        </div>
+                        <h1 class="fw-bolder mb-2 display-5 counter-value" data-target="13">0</h1>
+                        <h5 class="mb-0 fw-bold">Post Graduate Institutes</h5>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+
+
+        <!-- Verification Results -->
+            </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const counters = document.querySelectorAll('.counter-value');
+    const speed = 200;
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const counter = entry.target;
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 10);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+                observer.unobserve(counter);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    counters.forEach(counter => {
+        observer.observe(counter);
+    });
+});
+</script>
+    <!-- ======= 3. ABOUT SECTION (Full Pharmacy Scenery Background) ======= -->
+    <section id="about" class="about-section">
+        <style>
+            .pcp-pdf-cards-wrapper {
+                background: #ffffff;
+                border: 1px solid #e2e8f0;
+                border-radius: 20px;
+                padding: 22px;
+                box-shadow: 0 14px 35px rgba(6, 78, 59, 0.08);
+            }
+
+            .pdf-cards-header {
+                margin-bottom: 16px;
+                border-bottom: 2px dashed #f1f5f9;
+                padding-bottom: 12px;
+            }
+
+            .pdf-cards-badge {
+                display: inline-flex;
+                align-items: center;
+                font-size: 0.72rem;
+                font-weight: 700;
+                color: #dc2626;
+                background: #fef2f2;
+                border: 1px solid #fecaca;
+                padding: 3px 10px;
+                border-radius: 50px;
+                text-transform: uppercase;
+                letter-spacing: 0.4px;
+                margin-bottom: 6px;
+            }
+
+            .pdf-cards-title {
+                color: #064e3b;
+                font-size: 1.15rem;
+                font-weight: 800;
+                margin: 0;
+            }
+
+            .pdf-cards-list {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .pdf-doc-card {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                background: #f8fafc;
+                border: 1px solid #e2e8f0;
+                border-radius: 14px;
+                padding: 12px 14px;
+                text-decoration: none !important;
+                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                position: relative;
+                overflow: hidden;
+            }
+
+            .pdf-doc-card:hover {
+                transform: translateX(6px);
+                background: #ffffff;
+                border-color: #059669;
+                box-shadow: 0 10px 25px rgba(6, 78, 59, 0.12);
+            }
+
+            .pdf-card-icon {
+                width: 44px;
+                height: 44px;
+                border-radius: 12px;
+                background: linear-gradient(135deg, #ef4444, #b91c1c);
+                color: #ffffff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.25rem;
+                flex-shrink: 0;
+                box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+                transition: transform 0.3s ease;
+            }
+
+            .pdf-doc-card:hover .pdf-card-icon {
+                transform: scale(1.08) rotate(-4deg);
+            }
+
+            .pdf-card-content {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .pdf-card-tag {
+                font-size: 0.65rem;
+                font-weight: 700;
+                padding: 2px 7px;
+                border-radius: 4px;
+                text-transform: uppercase;
+                letter-spacing: 0.3px;
+                display: inline-block;
+                margin-bottom: 3px;
+                background: #e2e8f0;
+                color: #475569;
+            }
+
+            .pdf-card-tag.tag-act {
+                background: #fef3c7;
+                color: #92400e;
+            }
+
+            .pdf-card-tag.tag-curriculum {
+                background: #dcfce7;
+                color: #166534;
+            }
+
+            .pdf-card-tag.tag-accreditation {
+                background: #e0f2fe;
+                color: #075985;
+            }
+
+            .pdf-card-tag.tag-ethics {
+                background: #f3e8ff;
+                color: #6b21a8;
+            }
+
+            .pdf-card-tag.tag-catb {
+                background: #ffedd5;
+                color: #9a3412;
+            }
+
+            .pdf-card-title {
+                color: #1e293b;
+                font-size: 0.88rem;
+                font-weight: 700;
+                margin: 0;
+                line-height: 1.25;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .pdf-doc-card:hover .pdf-card-title {
+                color: #064e3b;
+            }
+
+            .pdf-card-meta {
+                color: #64748b;
+                font-size: 0.74rem;
+                margin: 2px 0 0 0;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .pdf-card-action {
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                color: #059669;
+                font-size: 0.85rem;
+                flex-shrink: 0;
+            }
+
+            .pdf-action-badge {
+                font-size: 0.65rem;
+                font-weight: 800;
+                background: #fee2e2;
+                color: #991b1b;
+                padding: 2px 6px;
+                border-radius: 4px;
+            }
+
+            .pdf-card-action i {
+                transition: transform 0.25s ease;
+            }
+
+            .pdf-doc-card:hover .pdf-card-action i {
+                transform: translateY(3px);
+                color: #047857;
+            }
+        </style>
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 col-md-12">
+                    <div class="pcp-pdf-cards-wrapper">
+                        <div class="pdf-cards-header">
+                            <span class="pdf-cards-badge">
+                                <i class="fa-solid fa-file-pdf me-1"></i>Official Publications
+                            </span>
+                            <h4 class="pdf-cards-title">Documents &amp; Regulations</h4>
+                        </div>
+
+                        <div class="pdf-cards-list">
+                            <!-- Card 1 -->
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Pharmacy Act 1967 (ammended).pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Pharmacy Act 1967 (Amended)</h5>
+                                    <p class="pdf-card-meta">Federal Legislation &bull; Official Gazette</p>
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+                            
+
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Pharm. D regulations 2005.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Pharm.D Regulations 2005</h5>
+                                    <p class="pdf-card-meta">5-Year Degree Program</p>
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            <!-- Card 3 -->
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/PCP Regulations for Register B.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Register-B Regulations</h5>
+                                    <p class="pdf-card-meta">2 year Program</p>
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Minimum Requirements Pharm.D.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Minimum Requirement for est. of Pharm.D Institutes</h5>
+                                    
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Minimum Requirements for Pharmacy Technician.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Minimum Requirement for est. of Register 'B' Institutes
+                                    </h5>
+                                    
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Applied for NOC - Assessment Form - Pharm.D.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    
+                                    <h5 class="pdf-card-title">Assessment Form for Pharm.D NOC</h5>
+                                    
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Checklist - Renewal or accreditation or enhancement - Assessment Form.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    <h5 class="pdf-card-title">ASSESSMENT FORM FOR RENWAL/ACCREDITATION</h5>
+                                    <!-- <p class="pdf-card-meta">Rules &amp; Guidelines</p> -->
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/Migration policy.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    <h5 class="pdf-card-title">MIGRATION POLICY</h5>
+                                    <!-- <p class="pdf-card-meta">Rules &amp; Guidelines</p> -->
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+                            <a href="https://pcpisb.gov.pk/assets/pdfs/circular.pdf" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    <h5 class="pdf-card-title">Fee Schedule Circular</h5>
+                                    <!-- <p class="pdf-card-meta">Rules &amp; Guidelines</p> -->
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge">PDF</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a>
+
+                            
+
+                            
+
+                            <!-- Card 5 -->
+                            <!-- <a href="https://pcpisb.gov.pk/assets/pdfs/Career Pathways.docx" target="_blank" class="pdf-doc-card">
+                                <div class="pdf-card-icon" style="background: linear-gradient(135deg, #2563eb, #1e40af);">
+                                    <i class="fa-solid fa-file-word"></i>
+                                </div>
+                                <div class="pdf-card-content">
+                                    <h5 class="pdf-card-title">Career Pathways</h5>
+                                    <p class="pdf-card-meta">Career Guidance &amp; Opportunities</p>
+                                </div>
+                                <div class="pdf-card-action">
+                                    <span class="pdf-action-badge" style="background: #dbeafe; color: #1e40af;">DOCX</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </div>
+                            </a> -->
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-6 col-md-12">
+                    
+                    <a href="https://pcpisb.gov.pk/assets/pdfs/Applied for NOC - Assessment Form - Pharm.D.pdf" target="_blank">
+                    <img src="https://pcpisb.gov.pk/docs/SAF.jpeg" alt="Pharmacy Council of Pakistan"
+                        class="img-fluid rounded-4 shadow-sm pdf-doc-card" id="aboutImage">
+                        </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        // Onclick download image
+        document.getElementById('aboutImage').addEventListener('click', function() {
+            const imageUrl = this.src;
+            const link = document.createElement('a');
+            link.href = imageUrl;
+            link.download =
+            'Pharmacy_Council_of_Pakistan.jpeg'; // Set the desired filename for the downloaded image
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        });
+    </script>
+    <!-- ======= Quick E-Services Action Grid (Split View: Text on Left, Cards on Right) ======= -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <!-- Left Column: Engaging Introductory Text -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="services-intro-panel">
+                        <span class="section-tag mb-3">
+                            <i class="fa-solid fa-bolt me-1 text-warning"></i> Fast-Track Portal
+                        </span>
+                        <h2 class="services-intro-title">
+                            Digital <span>E-Services</span> &amp; Verification
+                        </h2>
+                        
+                        
+                        <div class="mt-4 pt-1">
+                            <a href="#contact" class="btn-services-help">
+                                <i class="fa-solid fa-headset me-2"></i> Portal Help &amp; Support
+                            </a>
+                        </div>
+                    </div>
+                </div>
+<style>
+    .service-card a{
+        background-color: red;
+    }
+</style>
+                <!-- Right Column: 2x2 Grid of Colorful Cards -->
+                <div class="col-lg-8 col-md-12">
+                    <div class="row g-3 g-sm-4">
+                        <div class="col-sm-6">
+                            <div class="service-card card-border-gold">
+                                <div class="service-icon-box icon-gold">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+                                <h3 class="service-title">Institute Accreditation</h3>
+                                <p class="service-desc">Inspection standards, lab facilities, faculty criteria, and evaluation
+                                    proformas for Pharm.D degree institutions.</p>
+                                <a href="#services" class="service-link">Coming Soon!
+                                    
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="service-card card-border-green">
+                                <div class="service-icon-box icon-green">
+                                    <i class="fa-solid fa-user-check"></i>
+                                </div>
+                                <h3 class="service-title">Student Enrollment Verification</h3>
+                                <p class="service-desc">Verify the enrollment status of students in ongoing sessions.</p>
+                                <a href="#services" class="service-link">Coming Soon!
+                                    
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="service-card card-border-blue">
+                                <div class="service-icon-box icon-blue">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <h3 class="service-title">Faculty Verification</h3>
+                                <p class="service-desc">Verify the credentials and qualifications of faculty members in pharmacy institutions.</p>
+                                <a href="#services" class="service-link">Coming Soon!
+                                    
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="service-card card-border-teal">
+                                <div class="service-icon-box icon-teal">
+                                    <i class="fa-solid fa-file-arrow-down"></i>
+                                </div>
+                                <h3 class="service-title">Online Forms &amp; Challans</h3>
+                                <p class="service-desc">Download statutory application forms, NBP fee payment challans, renewal
+                                    affidavits, and examination schedules.</p>
+                                <a href="#services" class="service-link">Coming Soon!
+                                    
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======= 6. EVENTS & WORKSHOPS (Pharmacy DNA Background) ======= -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <div class="section-header">
+                
+                <h3 class="section-title light">Academic Workshops, Events &amp; NewsLetters</h3>
+                <div class="section-divider"></div>
+            </div>
+                            <div class="events-slider-wrapper">
+                    <div class="swiper events-swiper">
+                        <div class="swiper-wrapper">
+                                                            <div class="swiper-slide">
+                                    <div class="event-modern-card">
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/NQoZCHUiY8xyhbjfYVBBySCMNZjyxDv0aGs3Ikir.jpg" alt="A New Era of Transparency: PCP Revolutionizes Institutional Inspections with pilot Testing of Body Cam Technology" class="event-thumb">
+                                        <div class="event-body">
+                                            <span class="event-date-pill"><i class="fa-solid fa-calendar-day me-1"></i> October 13, 2026</span>
+                                            <h5 class="event-heading">A New Era of Transparency: PCP Revolutionizes Institutional Inspections with pilot Testing of Body Cam Technology</h5>
+                                            <p class="event-text">A New Era of Transparency: PCP Revolutionizes Institutional Inspections with pilot Testing of Body Cam Technology
+In an...</p>
+                                            <div class="event-footer">
+                                                <span class="event-venue"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Pakistan</span>
+                                                <a href="https://pcpisb.gov.pk/announcements/16" class="event-link">Details <i class="bi bi-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="swiper-slide">
+                                    <div class="event-modern-card">
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/IPxGaZW80FPUwZZLcCHE0S0co79FcyuDpvbfghWx.jpg" alt="69th Meeting of Pharmacy Council of Pakistan" class="event-thumb">
+                                        <div class="event-body">
+                                            <span class="event-date-pill"><i class="fa-solid fa-calendar-day me-1"></i> September 14, 2026</span>
+                                            <h5 class="event-heading">69th Meeting of Pharmacy Council of Pakistan</h5>
+                                            <p class="event-text">The 69th meeting of Pharmacy Council of Pakistan was held online on September 14, 2026. The meeting was presided over by...</p>
+                                            <div class="event-footer">
+                                                <span class="event-venue"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Pakistan</span>
+                                                <a href="https://pcpisb.gov.pk/announcements/3" class="event-link">Details <i class="bi bi-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="swiper-slide">
+                                    <div class="event-modern-card">
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/2Q6PR5g45KjGJUhNC4dz5704qqklYCe1vpu1GqbV.jpg" alt="Detailed briefing to the Federal Minister for Health, Syed Mustafa Kamal, on the affairs of the Pharmacy Council." class="event-thumb">
+                                        <div class="event-body">
+                                            <span class="event-date-pill"><i class="fa-solid fa-calendar-day me-1"></i> September 16, 2025</span>
+                                            <h5 class="event-heading">Detailed briefing to the Federal Minister for Health, Syed Mustafa Kamal, on the affairs of the Pharmacy Council.</h5>
+                                            <p class="event-text">The briefing covered the Council’s current performance, the registration process, the education and training of pharmaci...</p>
+                                            <div class="event-footer">
+                                                <span class="event-venue"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Pakistan</span>
+                                                <a href="https://pcpisb.gov.pk/announcements/1" class="event-link">Details <i class="bi bi-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="swiper-slide">
+                                    <div class="event-modern-card">
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/K6HwncRHk8Soe8JEuT4S4KSETqmuvb0nLPmWOsIj.jpg" alt="Consultative Session on Pharm-D Curriculum Review" class="event-thumb">
+                                        <div class="event-body">
+                                            <span class="event-date-pill"><i class="fa-solid fa-calendar-day me-1"></i> April 30, 2025</span>
+                                            <h5 class="event-heading">Consultative Session on Pharm-D Curriculum Review</h5>
+                                            <p class="event-text">The Pharmacy Council of Pakistan (PCP), Ministry of National Health Services, Regulations and Coordination, Government o...</p>
+                                            <div class="event-footer">
+                                                <span class="event-venue"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Pakistan</span>
+                                                <a href="https://pcpisb.gov.pk/announcements/2" class="event-link">Details <i class="bi bi-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+
+                        <!-- Pagination Dots -->
+                        <div class="swiper-pagination events-swiper-pagination"></div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <button type="button" class="events-swiper-btn events-swiper-prev" aria-label="Previous event">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button type="button" class="events-swiper-btn events-swiper-next" aria-label="Next event">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            
+            <a href="https://nhsrc.gov.pk/" target="_blank" class="text-decoration-none">
+                <div class="hierarchy-card mt-5 mx-auto align-items-center d-flex flex-row rounded-4" style="max-width: 500px; padding: 15px 25px; background: #ffffff; box-shadow: 0 8px 24px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; transition: transform 0.3s, box-shadow 0.3s;">
+                    <div style="flex-shrink: 0; padding: 5px; border-radius: 50%;">
+                        <img
+                            src="https://pcpisb.gov.pk/images/Ministry-of-Health-logo.png"
+                            alt="Ministry of Health Logo"
+                            style="width: 80px; height: 80px; object-fit: contain;"
+                        >
+                    </div>
+
+                    <div class="hierarchy-content text-start ms-3">
+                        <p class="mb-0" style="line-height: 1.5;">
+                            <i class="fa-solid fa-landmark text-success me-1 fs-5 align-middle"></i>
+                            <strong class="text-dark fs-5 fw-bolder">For Latest News & Updates</strong><br>
+                            <span class="text-muted fw-bold" style="font-size: 0.95rem;">visit official website of M/o NHSR&C</span>
+                        </p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Colorful Transition Divider -->
+    <span class="colorful-divider"></span>
+
+    <script>
+        (function () {
+            function initEventsSwiper() {
+                if (typeof Swiper !== 'undefined' && document.querySelector('.events-swiper')) {
+                    new Swiper('.events-swiper', {
+                        slidesPerView: 1,
+                        spaceBetween: 20,
+                        speed: 650,
+                        grabCursor: true,
+                        watchOverflow: true,
+                        loop: true,
+                        autoplay: {
+                            delay: 4500,
+                            disableOnInteraction: false,
+                            pauseOnMouseEnter: true,
+                        },
+                        navigation: {
+                            nextEl: '.events-swiper-next',
+                            prevEl: '.events-swiper-prev',
+                        },
+                        pagination: {
+                            el: '.events-swiper-pagination',
+                            clickable: true,
+                            dynamicBullets: true,
+                        },
+                        breakpoints: {
+                            640: {
+                                slidesPerView: 1,
+                                spaceBetween: 20,
+                            },
+                            768: {
+                                slidesPerView: 2,
+                                spaceBetween: 24,
+                            },
+                            1024: {
+                                slidesPerView: 3,
+                                spaceBetween: 26,
+                            },
+                        },
+                    });
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initEventsSwiper);
+            } else {
+                initEventsSwiper();
+            }
+        })();
+    </script>
+    <!-- ======= 4. NOTICES, GAZETTE & ANNOUNCEMENTS (Colorful Panels) ======= -->
+    <section id="notices" class="notices-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Official Communications</span>
+                <h3 class="section-title">Notices &amp; Announcements</h3>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <!-- Column 1: Council Gazette (Blue Accent) -->
+                
+
+                <!-- Column 2: Public Announcements (Orange Accent) -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="notice-box">
+                        <div class="notice-box-header header-orange">
+                            <h5><i class="fa-solid fa-bullhorn me-2 text-warning"></i>Announcements</h5>
+                            <span class="badge bg-warning text-dark">Updates</span>
+                        </div>
+                        <div class="notice-box-body">
+                                                            <div class="notice-item-card">
+                                    <span class="notice-date-badge badge-amber">26 Nov 2026</span>
+                                    <h6 class="notice-title"><a href="https://pcpisb.gov.pk/announcements/38">PRESS RELEASE  PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat</a></h6>
+                                    <p class="notice-snippet">PRESS RELEASE
+
+PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat
+
+On the directio...</p>
+                                </div>
+                                                            <div class="notice-item-card">
+                                    <span class="notice-date-badge badge-amber">20 Nov 2026</span>
+                                    <h6 class="notice-title"><a href="https://pcpisb.gov.pk/announcements/37">PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in Islamabad to Ensure Compliance with Prescribed Educational Standards  Islamabad | 20 November 2026</a></h6>
+                                    <p class="notice-snippet">PRESS RELEASE
+
+Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in...</p>
+                                </div>
+                                                            <div class="notice-item-card">
+                                    <span class="notice-date-badge badge-amber">19 Nov 2026</span>
+                                    <h6 class="notice-title"><a href="https://pcpisb.gov.pk/announcements/36">PRESS RELEASE  Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections of Pharmacy Institutions</a></h6>
+                                    <p class="notice-snippet">PRESS RELEASE
+
+Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections o...</p>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+
+                <!-- Column 3: Live Notifications Feed (Green Accent) -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="notice-box">
+                        <div class="notice-box-header header-green">
+                            <h5><i class="fa-solid fa-bell me-2 text-warning"></i> Recent Notifications</h5>
+                            <span class="badge bg-success">Live Feed</span>
+                        </div>
+                        <div class="notice-box-body p-2">
+                            <div class="scroll-feed" style="max-height: 400px; overflow-y: auto;">
+                                                                    <a href="https://pcpisb.gov.pk/announcements/20" class="feed-item d-flex align-items-start p-3 mb-2 bg-light border rounded text-decoration-none">
+                                        <div class="feed-icon-box me-3"><i class="fa-solid fa-file-lines text-success"></i></div>
+                                        <div class="feed-content flex-grow-1">
+                                            <h6 class="mb-1 text-dark fw-bold">Students Parents Alert</h6>
+                                            <small class="text-muted d-block">23 Oct 2026</small>
+                                        </div>
+                                    </a>
+                                                                    <a href="https://pcpisb.gov.pk/announcements/17" class="feed-item d-flex align-items-start p-3 mb-2 bg-light border rounded text-decoration-none">
+                                        <div class="feed-icon-box me-3"><i class="fa-solid fa-file-lines text-success"></i></div>
+                                        <div class="feed-content flex-grow-1">
+                                            <h6 class="mb-1 text-dark fw-bold">With the approval of the competent authority, some institutes have been issued show-cause notices and some institutes have been stopped from taking further admissions due to violations of rules and regulations in the Pharm.D program</h6>
+                                            <small class="text-muted d-block">17 Oct 2026</small>
+                                        </div>
+                                    </a>
+                                                                    <a href="https://pcpisb.gov.pk/announcements/9" class="feed-item d-flex align-items-start p-3 mb-2 bg-light border rounded text-decoration-none">
+                                        <div class="feed-icon-box me-3"><i class="fa-solid fa-file-lines text-success"></i></div>
+                                        <div class="feed-content flex-grow-1">
+                                            <h6 class="mb-1 text-dark fw-bold">Honorable Federal Minister Regarding Launch of Official Website of Pharmacy Council of Pakitsan</h6>
+                                            <small class="text-muted d-block">01 Oct 2026</small>
+                                        </div>
+                                    </a>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======= 7. PROVINCIAL COUNCILS (Colorful Themed Cards) ======= -->
+    <section id="provincial" class="provincial-section">
+        <div class="container">
+            <div class="section-header">
+                
+                <h3 class="section-title">Provincial Pharmacy Councils</h3>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="council-card punjab">
+                        <span class="council-badge badge-punjab">Punjab</span>
+                        <h5 class="council-title"><a href="https://punjabpharmacycouncil.com/" target='_blank' class="text-white">Punjab Pharmacy Council</a></h5>
+                        <p class="council-desc">Punjab Pharmacy Council, established under Pharmacy Act 1967 as amended in 1973, with the crystal clear objective to regulate the practice of pharmacy. The Secretary Health Government of the Punjab acts as President (Ex-officio) while the secretary, bears the office of Punjab Pharmacy Council to execute and exercise all the legislative functions (Section-23 of the Pharmacy Act, 1967).</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="council-card sindh">
+                        <span class="council-badge badge-sindh">Sindh</span>
+                        <h5 class="council-title"><a href="https://pcsindh.com/" target='_blank' class="text-white">Sindh Pharmacy Council</a></h5>
+                        <p class="council-desc">Sindh Pharmacy Council (SPC) is an Autonomous Statuary body functioning under Federal Legislation. It is a Statutory Body functioning under the Pharmacy Act 1967 to maintain the high Standards of Pharmacy Education. It deals with the Regulation of Profession and Practice of Pharmacy through Advancing and Assuring Quality in Pharmacy Education. The Secretary Health, Government of Sindh, acts as President (Ex-officio) of the Council. The Secretary of the Council, bears the office of Sindh Pharmacy Council to execute and exercise all the legislative functions (Section-23 of the Pharmacy Act, 1967).</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="council-card kp">
+                        <span class="council-badge badge-kp">Khyber Pakhtunkhwa</span>
+                        <h5 class="council-title"><a href="https://kppc.gkp.pk" target='_blank' class="text-white">KP Pharmacy Council</a></h5>
+                        <p class="council-desc">KPPC is performing its functions under Pharmacy Act, 1967 and providing support to the Pharmacists/ Pharmacy technicians who wish to pursue their careers aboard being a centralized body.  Moreover, it is solely responsible for the quality of education being imparted by the Pharmacy institutions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="council-card balochistan">
+                        <span class="council-badge badge-balochistan">Balochistan</span>
+                        <h5 class="council-title"><a href="#" class="text-white">Balochistan Council</a></h5>
+                        <p class="council-desc">BPC is performing its functions under Pharmacy Act, 1967 and providing support to the Pharmacists/ Pharmacy technicians who wish to pursue their careers aboard being a centralized body.  Moreover, it is solely responsible for the quality of education being imparted by the Pharmacy institutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ======= COMPLAINTS & FEEDBACK SECTION ======= -->
+<section id="complaints" class="complaint-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Public Assistance</span>
+            <h3 class="section-title">Complaints &amp; Queries</h3>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="notice-box complaint-form-panel">
+                    <div class="notice-box-header header-green">
+                        <h5><i class="fa-solid fa-envelope-open-text me-2 text-warning"></i> Send a Complaint or Query</h5>
+                        <span class="badge bg-light text-dark">Confidential</span>
+                    </div>
+                    <div class="notice-box-body complaint-form-body">
+                        
+                        <form action="https://pcpisb.gov.pk/complaint#complaints" method="POST">
+                            <input type="hidden" name="_token" value="kae3gJLMfg3ZwunA6Iuv61OEw4l4jZuVvFuVd54k" autocomplete="off">                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Full Name</label>
+                                    <input type="text" name="name" class="form-control form-control-lg " value="" placeholder="Your Name">
+                                                                    </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Email Address</label>
+                                    <input type="email" name="email" class="form-control form-control-lg " value="" placeholder="Your Email">
+                                                                    </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Contact Number (Optional)</label>
+                                    <input type="text" name="contact_number" class="form-control form-control-lg " value="" placeholder="Your Contact Number">
+                                                                    </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Complaint Type <span class="text-danger">*</span></label>
+                                    <select name="type" class="form-select form-select-lg " required>
+                                        <option value="">Select Type</option>
+                                        <option value="General" >General Query</option>
+                                        <option value="Student" >Student Complaint</option>
+                                        <option value="Institutional" >Institutional Complaint</option>
+                                        <option value="Faculty" >Faculty Complaint</option>
+                                    </select>
+                                                                    </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Message / Details <span class="text-danger">*</span></label>
+                                    <textarea name="message" rows="5" class="form-control form-control-lg " placeholder="Write your complaint or query here..." required></textarea>
+                                                                    </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-success btn-lg px-5 rounded-pill shadow-sm complaint-submit-btn">
+                                        <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+        <!-- Global Popup Modal for Homepage -->
+    <div class="modal fade" id="homePopupModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden">
+                <div class="modal-header border-0 pb-0 position-absolute w-100" style="z-index: 10;">
+                    <button type="button" class="btn-close bg-white rounded-circle shadow-sm m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div id="popupCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                                                        <div class="carousel-item active">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/JVMEqIqAQrp93DxQygmGUvssDonx8A70GbxDmxRy.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/JVMEqIqAQrp93DxQygmGUvssDonx8A70GbxDmxRy.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE  PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE  PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+
+PCP Panel Inspects Swat College of Pharmaceutical Sciences, Swat
+
+On the directions of the President,...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/38" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/jhLYQIwBrlH3pxkO4dWi1o32euxavjF9mj5CiG2v.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/jhLYQIwBrlH3pxkO4dWi1o32euxavjF9mj5CiG2v.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in Islamabad to Ensure Compliance with Prescribed Educational Standards  Islamabad | 20 November 2026">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in Islamabad to Ensure Compliance with Prescribed Educational Standards  Islamabad | 20 November 2026</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+
+Pharmacy Council of Pakistan (PCP) Conducts Inspection of Pharmacy Institutions in Islamabad to Ensure...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/37" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/L8A5vrT5hoIrhl7AVu9txHblhiK5vwQHEZciRAql.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/L8A5vrT5hoIrhl7AVu9txHblhiK5vwQHEZciRAql.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE  Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections of Pharmacy Institutions">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE  Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections of Pharmacy Institutions</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+
+Pharmacy Council of Pakistan Intensifies Regulatory Oversight Through Inspections of Pharmacy Instituti...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/36" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/dDLN3yteteZ6jL6pKaTwyu2cCg8KUrFeKmdwXvvx.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/dDLN3yteteZ6jL6pKaTwyu2cCg8KUrFeKmdwXvvx.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE: President PCP Directs Inspection Panel Members to Ensure Merit-Based and Transparent Evaluation of Pharmacy Institutions">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE: President PCP Directs Inspection Panel Members to Ensure Merit-Based and Transparent Evaluation of Pharmacy Institutions</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE: President PCP Directs Inspection Panel Members to Ensure Merit-Based and Transparent Evaluation of Pharma...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/35" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/gP0i8el2A206hFQRGWWPACeN8fkibtKUET46GyRV.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/gP0i8el2A206hFQRGWWPACeN8fkibtKUET46GyRV.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Issues Warnings and Defers Accreditation Renewals of Pharmacy Instutions: Islamabad">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE  Pharmacy Council of Pakistan (PCP) Issues Warnings and Defers Accreditation Renewals of Pharmacy Instutions: Islamabad</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+
+Pharmacy Council of Pakistan (PCP) Issues Warnings and Defers Accreditation Renewals of Pharmacy Instit...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/34" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/Q7PgVRpDZM6flOpD8rWp8gFppSvyejYYZkjIJUgW.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/Q7PgVRpDZM6flOpD8rWp8gFppSvyejYYZkjIJUgW.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE  Pharmacy Council of Pakistan Holds 4th Meeting of Grievance Redressal Committee">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE  Pharmacy Council of Pakistan Holds 4th Meeting of Grievance Redressal Committee</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+
+Pharmacy Council of Pakistan Holds 4th Meeting of Grievance Redressal Committee
+
+The Grievance Redres...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/33" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/mY67BHCnIRYpgjThv75hVICbG8XdLXTKgErQFcNN.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/mY67BHCnIRYpgjThv75hVICbG8XdLXTKgErQFcNN.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="Grievances Redressal Committee of the Pharmacy Council of Pakistan (PCP) Performance Period: 21 October – 10 November 2026">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">Grievances Redressal Committee of the Pharmacy Council of Pakistan (PCP) Performance Period: 21 October – 10 November 2026</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">Grievances Redressal Committee of the Pharmacy Council of Pakistan (PCP)
+Performance Period: 21 October – 10 November 2...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/32" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/HFA4dYOxOdXZGOspB5Bx3cKLJOACFdVTXOwHex9m.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/HFA4dYOxOdXZGOspB5Bx3cKLJOACFdVTXOwHex9m.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PUBLIC ADVISORY:  Unauthorized Inspections in the Name of Pharmacy Council of Pakistan">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PUBLIC ADVISORY:  Unauthorized Inspections in the Name of Pharmacy Council of Pakistan</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PUBLIC ADVISORY
+
+Unauthorized Inspections in the Name of Pharmacy Council of Pakistan
+
+The Pharmacy Council of Pakis...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/31" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/o6AoM27YbReMTUtjwlP3AnpRiJ7yoVJnb8Fa7297.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/o6AoM27YbReMTUtjwlP3AnpRiJ7yoVJnb8Fa7297.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PCP Grievance Committee Reviews Complaints; Strict Action to be Taken Against Over-Enrollment | Islamabad | 02 November 2026">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PCP Grievance Committee Reviews Complaints; Strict Action to be Taken Against Over-Enrollment | Islamabad | 02 November 2026</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PCP Grievance Committee Reviews Complaints; Strict Action to be Taken Against Over-Enrollment | Islamabad | 02 November...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/30" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/6yKihy1yUReewnrx9hFpOSx9Q8sCNR3iY1qolIrz.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/6yKihy1yUReewnrx9hFpOSx9Q8sCNR3iY1qolIrz.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="Second (2nd) Online Meeting of Pharmacy Council of Pakistan Grievances Committee Held | Islamabad | 27 October 2026">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">Second (2nd) Online Meeting of Pharmacy Council of Pakistan Grievances Committee Held | Islamabad | 27 October 2026</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">Second (2nd) Online Meeting of Pharmacy Council of Pakistan Grievances Committee Held
+
+Islamabad | 27 October 2026...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/29" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/hxNh48TCa8tlfbIKlXkuB7u2L2a93X89O8wpDhF8.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/hxNh48TCa8tlfbIKlXkuB7u2L2a93X89O8wpDhF8.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="KASHMIR BLACK DAY — 27 OCTOBER  The Pharmacy Council of Pakistan (PCP) stands firm in solidarity with our Kashmiri brothers and sisters in Indian-Occupied Jammu and Kashmir on Kashmir Black Day.">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">KASHMIR BLACK DAY — 27 OCTOBER  The Pharmacy Council of Pakistan (PCP) stands firm in solidarity with our Kashmiri brothers and sisters in Indian-Occupied Jammu and Kashmir on Kashmir Black Day.</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">KASHMIR BLACK DAY — 27 OCTOBER
+
+The Pharmacy Council of Pakistan (PCP) stands firm in solidarity with our Kashmiri bro...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/27" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/WU9Er78WlP9dqaVtepxpz872XwuFSAKcLS7GZGr3.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/WU9Er78WlP9dqaVtepxpz872XwuFSAKcLS7GZGr3.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE | Islamabad | 26 October 2026  Pharmacy Council of Pakistan Directs Institutions to Withdraw Unauthorized Pharm.D Advertisements and Cease Admission Activities">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE | Islamabad | 26 October 2026  Pharmacy Council of Pakistan Directs Institutions to Withdraw Unauthorized Pharm.D Advertisements and Cease Admission Activities</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE |Islamabad | 26 October 2026
+
+Pharmacy Council of Pakistan Directs Institutions to Withdraw Unauthorized...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/23" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/FFgafoFJRvt48Gs1hg0rwuOrsnbC6cMa6hxHdpTe.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/FFgafoFJRvt48Gs1hg0rwuOrsnbC6cMa6hxHdpTe.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE: PCP Complaint Grievance Committee Meets Online to Ensure Fast-Track Redressal of Public Complaints">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE: PCP Complaint Grievance Committee Meets Online to Ensure Fast-Track Redressal of Public Complaints</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE: PCP Complaint Grievance Committee Meets Online to Ensure Fast-Track Redressal of Public Complaints
+
+ISL...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/21" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/6wvboFk96KTRHgaV97VUdGdPm9mjualqRoE96x7e.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/6wvboFk96KTRHgaV97VUdGdPm9mjualqRoE96x7e.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE: Pharmacy Council of Pakistan introduces BODY CAMS during visits to ensure academic excellence Islamabad, October 13, 2026">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE: Pharmacy Council of Pakistan introduces BODY CAMS during visits to ensure academic excellence Islamabad, October 13, 2026</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE: Pharmacy Council of Pakistan introduces BODY CAMS during visits to ensure academic excellence Islamabad,...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/15" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/HvsBSL4oTWlF7VbYHaHykfI69gT6CpqPPiXuy3Tg.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/HvsBSL4oTWlF7VbYHaHykfI69gT6CpqPPiXuy3Tg.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="PRESS RELEASE Islamabad: The Federal Minister for Health inaugurated the new website of the Pharmacy Council of Pakistan (PCP), marking an important step towards digitalization in the health sector and improving public services.">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">PRESS RELEASE Islamabad: The Federal Minister for Health inaugurated the new website of the Pharmacy Council of Pakistan (PCP), marking an important step towards digitalization in the health sector and improving public services.</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">PRESS RELEASE
+Pharmacy Council of Pakistan, Ministry of National Health Services, Regulations &amp; Coordination
+
+Islamab...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/14" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/Z4AqrmpaAF1gMwSw3kBA2VwbJ1eAF8IGU0M4HWUv.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/Z4AqrmpaAF1gMwSw3kBA2VwbJ1eAF8IGU0M4HWUv.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="Federal Health Minister Syed Mustafa Kamal launches official website of Pharmacy Council of Pakistan. Health Minister Mustafa Kamal says digitization of Pharmacy Council is a historic step for transparency.">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">Federal Health Minister Syed Mustafa Kamal launches official website of Pharmacy Council of Pakistan. Health Minister Mustafa Kamal says digitization of Pharmacy Council is a historic step for transparency.</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">Federal Health Minister Syed Mustafa Kamal launches official website of Pharmacy Council of Pakistan. Health Minister Mu...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/13" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="carousel-item ">
+                                                                    <div class="position-relative bg-dark" style="height: 300px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                        <!-- Blurred background for aesthetics -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://pcpisb.gov.pk/storage/announcements/Y831ks4q3JIAihAQwkGrDX3hfRitBVtsTLKumHqo.jpg'); background-size: cover; background-position: center; filter: blur(20px); opacity: 0.6;"></div>
+                                        
+                                        <!-- Actual Image -->
+                                        <img src="https://pcpisb.gov.pk/storage/announcements/Y831ks4q3JIAihAQwkGrDX3hfRitBVtsTLKumHqo.jpg" class="position-relative" style="max-height: 100%; max-width: 100%; object-fit: contain; z-index: 1;" alt="DG Health directs to fully digitise all functions of Pharmacy Council as per Health Minister&#039;s instructions. Pharmacists can now apply and track applications online: Director General Health.">
+                                    </div>
+                                                                
+                                <div class="bg-white p-4 text-center pb-5">
+                                                                            <h4 class="fw-bold mb-3 text-dark">DG Health directs to fully digitise all functions of Pharmacy Council as per Health Minister&#039;s instructions. Pharmacists can now apply and track applications online: Director General Health.</h4>
+                                                                                    <p class="text-muted mb-4 px-3" style="font-size: 0.95rem;">DG Health directs to fully digitise all functions of Pharmacy Council as per Health Minister&#039;s instructions. Pharmacists...</p>
+                                                                                                                
+                                    <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+                                                                                
+                                        <a href="https://pcpisb.gov.pk/announcements/11" class="btn btn-success rounded-pill px-4 fw-semibold shadow-sm" style="background: linear-gradient(135deg, #059669, #047857); border: none;">
+                                            Read More <i class="fa-solid fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                                                    </div>
+                                                <div class="carousel-indicators" style="bottom: -15px;">
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="1" class="" aria-current="false" aria-label="Slide 2" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="2" class="" aria-current="false" aria-label="Slide 3" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="3" class="" aria-current="false" aria-label="Slide 4" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="4" class="" aria-current="false" aria-label="Slide 5" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="5" class="" aria-current="false" aria-label="Slide 6" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="6" class="" aria-current="false" aria-label="Slide 7" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="7" class="" aria-current="false" aria-label="Slide 8" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="8" class="" aria-current="false" aria-label="Slide 9" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="9" class="" aria-current="false" aria-label="Slide 10" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="10" class="" aria-current="false" aria-label="Slide 11" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="11" class="" aria-current="false" aria-label="Slide 12" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="12" class="" aria-current="false" aria-label="Slide 13" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="13" class="" aria-current="false" aria-label="Slide 14" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="14" class="" aria-current="false" aria-label="Slide 15" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="15" class="" aria-current="false" aria-label="Slide 16" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                            <button type="button" data-bs-target="#popupCarousel" data-bs-slide-to="16" class="" aria-current="false" aria-label="Slide 17" style="background-color: #198754; width: 10px; height: 10px; border-radius: 50%;"></button>
+                                                    </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#popupCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon shadow-sm rounded-circle bg-dark p-2" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#popupCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon shadow-sm rounded-circle bg-dark p-2" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        #homePopupModal .carousel-control-prev {
+            left: 10px;
+            width: 33px;
+        }
+        #homePopupModal .carousel-control-next {
+            right: 10px;
+            width: 33px;
+        }
+
+        #homePopupModal .carousel-control-prev-icon,
+        #homePopupModal .carousel-control-next-icon {
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 50%;
+            padding: 15px;
+            background-size: 50%;
+        }
+        @media (max-width: 768px) {
+            #homePopupModal .carousel-control-prev { left: 0px; }
+            #homePopupModal .carousel-control-next { right: 0px; }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var myModal = new bootstrap.Modal(document.getElementById('homePopupModal'), {
+                keyboard: true
+            });
+            myModal.show();
+        });
+    </script>
+        </main>
+
+    <!-- ======= OFFICIAL FOOTER ======= -->
+    <footer id="contact" class="pcp-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Col 1: About & Info -->
+                    <div class="col-lg-4 col-md-6 footer-brand">
+                        <h4>Pharmacy Council of Pakistan</h4>
+                        <p>
+                            A statutory regulatory body under the Ministry of National Health Services Regulations &amp;
+                            Coordination, established pursuant to the Pharmacy Act 1967.
+                        </p>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Office No. 304(A), 3rd Floor, Evacuee Trust Complex, Agha Khan Road, F-5/1, Islamabad,
+                                Pakistan</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>(051) 9204191 / (051) 9218995</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>info@pcp.gov.pk</span>
+                        </div>
+                        <div class="footer-social-row">
+                            <a href="https://www.facebook.com/share/19UfEAaHGM/" class="footer-social-btn"
+                                title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="footer-social-btn" title="Twitter / X"><i
+                                    class="fa-brands fa-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/pcpislamabad?stkn=MTBsY2Jib2tiaTBnYg=="
+                                class="footer-social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="footer-social-btn" title="YouTube"><i
+                                    class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Col 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-widget-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Home</a></li>
+                            <li><a href="https://pcpisb.gov.pk#about"><i class="bi bi-chevron-right"></i> About PCP</a>
+                            </li>
+                            <li><a href="https://pcpisb.gov.pk#services"><i class="bi bi-chevron-right"></i>
+                                    E-Services</a></li>
+                            <li><a href="https://pcpisb.gov.pk#notices"><i class="bi bi-chevron-right"></i> Public
+                                    Notices</a></li>
+                            
+                            <li><a href="https://pcpisb.gov.pk#events"><i class="bi bi-chevron-right"></i> Workshops</a>
+                            </li>
+                            <li><a href="https://www.hec.gov.pk/english/Pages/default.aspx"><i class="bi bi-chevron-right"></i> HEC for Degree Equivalence</a>
+                            </li>
+                            
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Statutory Regulations -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-widget-title">Regulations</h5>
+                        <ul class="footer-links">
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Pharmacy Act 1967
+                                    (Amended)</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Pharm.D Regulations
+                                    2005</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Register-B
+                                    Regulations</a>
+                            </li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Minimum Requirement
+                                    for
+                                    est. of Pharm.D Institutes</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Minimum Requirement
+                                    for
+                                    est. of Register 'B' Institutes</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Assessment Form for
+                                    Pharm.D NOC</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 4: Downloads & Portal -->
+                    <div class="col-lg-3 col-md-6">
+                        
+                        <iframe width="350px" height="350px"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.5!2d73.048!3d33.722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919047e08429773%3A0xb591ad350850748b!2sPharmacy%20Council%20of%20Pakistan!5e0!3m2!1sen!2spk!4v1700000000000"
+                            width="100%" height="180" style="border:0; border-radius:8px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright -->
+        <div class="footer-bottom">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="mb-0">&copy; 2026 <strong>Pharmacy Council of Pakistan</strong>. All Rights
+                    Reserved. Official
+                    Portal | Developed by <a class="m-0 p-0" href="https://css.net.pk" target="_blank">COMSATS Software
+                        Solutions</a></p>
+                <div class="mt-2 mt-md-0">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Disclaimer</a>
+                    <a href="#contact">Contact Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<style>
+
+</style>
+    <!-- ======= Floating Complaint Button ======= -->
+    <a href="https://pcpisb.gov.pk#complaints" class="floating-complaint-btn" title="Lodge a Complaint">
+        <i class="fa-solid fa-headset"></i>
+        <span class="btn-text">Lodge a Complaint</span>
+    </a>
+
+    <!-- ======= Back to Top Button ======= -->
+    <button class="scroll-to-top" id="scrollToTopBtn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper Slider JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Interactive Logic -->
+    <script>
+        // ── Back to Top Visibility & Smooth Scroll ──
+        const topBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', function () {
+            if (topBtn) {
+                if (window.scrollY > 250) {
+                    topBtn.classList.add('visible');
+                } else {
+                    topBtn.classList.remove('visible');
+                }
+            }
+        });
+
+        if (topBtn) {
+            topBtn.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // ── Mobile Navigation Toggle ──
+        const mobileToggle = document.getElementById('mobileNavToggle');
+        const mainNavMenu = document.getElementById('mainNavMenu');
+        const toggleIcon = document.getElementById('toggleNavIcon');
+        const compactNav = window.matchMedia('(max-width: 1199px)');
+
+        function closeMobileMenu() {
+            if (!mainNavMenu || !mobileToggle) {
+                return;
+            }
+
+            mainNavMenu.classList.remove('show');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            if (toggleIcon) {
+                toggleIcon.className = 'bi bi-list';
+            }
+
+            mainNavMenu.querySelectorAll('.dropdown.open, .nested-dropdown.open').forEach(function (dropdown) {
+                dropdown.classList.remove('open');
+                dropdown.querySelector('.nav-dropdown-row > a, a.nested-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+            });
+        }
+
+        if (mobileToggle && mainNavMenu) {
+            mobileToggle.addEventListener('click', function () {
+                const isExpanded = mainNavMenu.classList.toggle('show');
+                mobileToggle.setAttribute('aria-expanded', String(isExpanded));
+                if (toggleIcon) {
+                    toggleIcon.className = isExpanded ? 'bi bi-x' : 'bi bi-list';
+                }
+            });
+        }
+
+        // ── Mobile Dropdowns Accordion ──
+        const dropdownLinks = document.querySelectorAll('.navbar-nav-custom .dropdown > .nav-dropdown-row > a, .navbar-nav-custom .nested-dropdown > a.nested-dropdown-toggle');
+        dropdownLinks.forEach(function (dropdownLink) {
+            dropdownLink.addEventListener('click', function (event) {
+                if (compactNav.matches) {
+                    event.preventDefault();
+                    const dropdown = this.closest('.dropdown, .nested-dropdown');
+                    const isExpanded = dropdown.classList.toggle('open');
+                    this.setAttribute('aria-expanded', String(isExpanded));
+
+                    if (isExpanded) {
+                        const parentPanel = dropdown.closest('.dropdown-panel');
+                        const context = parentPanel ? parentPanel : mainNavMenu;
+                        context.querySelectorAll('.dropdown.open, .nested-dropdown.open').forEach(function (otherDropdown) {
+                            if (otherDropdown !== dropdown && !dropdown.contains(otherDropdown) && !otherDropdown.contains(dropdown)) {
+                                otherDropdown.classList.remove('open');
+                                otherDropdown.querySelector('.nav-dropdown-row > a, a.nested-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+                            }
+                        });
+                    }
+                }
+            });
+        });
+
+        if (mainNavMenu) {
+            mainNavMenu.querySelectorAll('a').forEach(function (navLink) {
+                navLink.addEventListener('click', function () {
+                    if (compactNav.matches && !this.closest('.nav-dropdown-row') && !this.classList.contains('nested-dropdown-toggle')) {
+                        closeMobileMenu();
+                    }
+                });
+            });
+        }
+
+        compactNav.addEventListener('change', function (event) {
+            if (!event.matches) {
+                closeMobileMenu();
+            }
+        });
+
+        // ── Active Navigation State on Scroll ──
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section[id], header[id]');
+            const navLinks = document.querySelectorAll('.navbar-nav-custom > li');
+            let currentSection = '';
+
+            sections.forEach(function (sec) {
+                const secTop = sec.offsetTop - 100;
+                if (window.scrollY >= secTop) {
+                    currentSection = sec.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(function (li) {
+                li.classList.remove('active');
+                const link = li.querySelector('a');
+                if (link && link.getAttribute('href') === '#' + currentSection) {
+                    li.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1688 @@
+{
+  "batch_number": 5,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "0c321e38-4caf-5651-8626-1ba60868d65f",
+      "directory_index": 44,
+      "canonical_name": "Fatima Jinnah Women University, Rawalpindi",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://www.fjwu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjwu.edu.pk/",
+      "homepage_title": "One moment, please...Loader",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "3722a8df-c0a2-5b1b-bcfe-6376cc867743",
+      "directory_index": 45,
+      "canonical_name": "Federal Urdu University of Arts, Sciences & Technology",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.fuuastisb.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fuuastisb.edu.pk/",
+      "homepage_title": "FUUAST IslamabadBootstrap Example",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://www.fuuastisb.edu.pk/Scholarship.aspx",
+          "http_status": 200,
+          "title": "FUUAST Islamabad"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.fuuastisb.edu.pk/Graduate.aspx",
+          "http_status": 200,
+          "title": "FUUAST Islamabad"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "http_status": 200,
+          "title": "FUUAST Islamabad"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "http_status": 200,
+          "title": "FUUAST Islamabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D Programs",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/Graduate.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS/BE/BA (2 yrs & 4 yrs) Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD/MS/MPHIL/MBA Programs",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bachelor Program (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bachelor Program (5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 3rd Year Program (5th Semester Intake)",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program(2 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Program",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/AdMissionMain.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 3rd Year (Special Program) 5th Semester Intake",
+          "level": "undergraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Physics(2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Business Administration (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Business Administration (3 Years)",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Computer Science (3 Years)",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Economics(2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Economics (3 Years)",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Electrical Engineering (3 Years)",
+          "level": "doctoral",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Islamic Studies (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://www.fuuastisb.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.fuuastisb.edu.pk/"
+        },
+        {
+          "text": "Qurshi Natural Clinic will be established at Federal Urdu University Islamabad",
+          "source_url": "https://www.fuuastisb.edu.pk/"
+        },
+        {
+          "text": "Northwest A & F University, China Delegation Visits FUUAST Islamabad.",
+          "source_url": "https://www.fuuastisb.edu.pk/"
+        },
+        {
+          "text": "Passed HSSC/Equivalent in first annual.",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "Secured at least 60% marks in the above mentioned examination.",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "1. Attested Copies of academic(Matric/O-Level/F.A/F.Sc/A-Level/B.Sc/B.A/M.A/M.Sc/MBA Marks sheets)",
+          "source_url": "https://www.fuuastisb.edu.pk/Graduate.aspx"
+        },
+        {
+          "text": "4. NTS/GAT Results for (MBA/MS/M.Phil/PhD)",
+          "source_url": "https://www.fuuastisb.edu.pk/Graduate.aspx"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Monthly income of parents/guardian (from all sources) of Rs. 30,000/- or less.",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "65,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "75,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "50,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "55,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "93,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "70,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        },
+        {
+          "text": "80,000",
+          "source_url": "https://www.fuuastisb.edu.pk/FeeDetails.aspx"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "SCHOLARSHIP",
+          "source_url": "https://www.fuuastisb.edu.pk/"
+        },
+        {
+          "text": "a. Pakistan Bait-ul-Mal Scholarship",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "Bait ul Mal Scholarship Form",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "University Baitul Mal Scholarship Form",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "Requirements for Students already availing Bait-ul-Mal Scholarship",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        },
+        {
+          "text": "b. HEC Need Based Scholarship",
+          "source_url": "https://www.fuuastisb.edu.pk/Scholarship.aspx"
+        }
+      ],
+      "campus_mentions": [
+        "Incharge Campus",
+        "Office # 504, Block Admin-II -FUUAST Islamabad Campus",
+        "Visit the University Islamabad Campus with all Documents Required in Documents Required section",
+        "Apply OnCampus",
+        "Visit the University Islamabad Campus with all Documents mentioned in"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "e861e027-2dd7-510d-8862-f737a0762ed7",
+      "directory_index": 46,
+      "canonical_name": "Forman Christian College",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.fccollege.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.fccollege.edu.pk/",
+      "homepage_title": "Welcome to Forman Christian College | FCCU",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.fccollege.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions - FCCU University"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.fccollege.edu.pk/academics/",
+          "http_status": 200,
+          "title": "Academics - FCCU University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.fccollege.edu.pk/campus-counseling-center/",
+          "http_status": 200,
+          "title": "Campus Counseling Center - FCCU University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.fccollege.edu.pk/tuition-fee/",
+          "http_status": 200,
+          "title": "Tuition Fee - FCCU University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.fccollege.edu.pk/fccu-homepage/financial-aid-scholarships/",
+          "http_status": 403,
+          "title": "Just a moment..."
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD programs",
+          "level": "doctoral",
+          "source_url": "http://www.fccollege.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PharmD Admissions",
+          "level": "professional",
+          "source_url": "https://www.fccollege.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Fee Structure",
+          "level": "doctoral",
+          "source_url": "https://www.fccollege.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "International Education",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "Toggle Navigation",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "International Education and Global Engagement Office",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "Latest News & Upcoming Events",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "International CVC Conference",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "2nd International Psychology Conference",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "2nd International Forman Pharmaceutical Conference (FORMAN PHARMACON)",
+          "source_url": "http://www.fccollege.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "10,000+",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "PKR 702+ million",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "45,000+",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "PKR 170+ million",
+          "source_url": "https://www.fccollege.edu.pk/admissions/"
+        },
+        {
+          "text": "16,000",
+          "source_url": "https://www.fccollege.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "15,000",
+          "source_url": "https://www.fccollege.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "125,000",
+          "source_url": "https://www.fccollege.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "50,000",
+          "source_url": "https://www.fccollege.edu.pk/tuition-fee/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aid & Scholarships",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "students financial aid and merit scholarships.",
+          "source_url": "http://www.fccollege.edu.pk/"
+        },
+        {
+          "text": "How to apply for scholarships?",
+          "source_url": "https://www.fccollege.edu.pk/admissions/"
+        },
+        {
+          "text": "25% scholarship for all candidates with T-Score 69.",
+          "source_url": "https://www.fccollege.edu.pk/admissions/"
+        },
+        {
+          "text": "50% scholarship for all candidates with T-Score 70.",
+          "source_url": "https://www.fccollege.edu.pk/admissions/"
+        },
+        {
+          "text": "Rector\u2019s Merit Scholarship \u2013 One scholarship worth 100% Tuition Fee.",
+          "source_url": "https://www.fccollege.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Counseling Center",
+        "Campus Residence",
+        "Centrally located campus",
+        "Campus Counseling Center - FCCU University",
+        "How can I schedule an appointment with a counselor at Campus Counseling Center (CCC)?",
+        "In case you wish to refer friends or colleagues who are part of the Forman community to Campus Counseling Center, please follow the same steps."
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "Spring 2027",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "51688388-32f5-507f-86db-b8af2387b8bf",
+      "directory_index": 47,
+      "canonical_name": "Foundation University",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.fui.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.fui.edu.pk/",
+      "homepage_title": "FUI | A Non Profit University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://fui.edu.pk/admissions",
+          "http_status": 403,
+          "title": "Just a moment..."
+        },
+        {
+          "category": "programs",
+          "url": "https://fush.fui.edu.pk/admission-chpe-dhpe-2027",
+          "http_status": 403,
+          "title": "Just a moment..."
+        },
+        {
+          "category": "eligibility",
+          "url": "http://www.fui.edu.pk/admissions-requirements",
+          "http_status": 200,
+          "title": "Admissions Requirements | A Non Profit University"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.fui.edu.pk/newwebsite/foundation-university-rawalpindi-campus",
+          "http_status": 404,
+          "title": "404 - Not Found Page | A Non Profit University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Ayesha Liaqat",
+          "level": "undergraduate",
+          "source_url": "http://www.fui.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Hajira Baig",
+          "level": "undergraduate",
+          "source_url": "http://www.fui.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS BDS",
+          "level": "professional",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Call for Application Bilateral Exchange Program at Istanbul Ayd\u0131n University, Turkiye - Spring 2027",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Main navigation",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Examination Branch",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "International Office",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Internationalization Strategy",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Academic Coordinator",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Harassments Committees/ Appellate Body / Focal Person details",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Related Information",
+          "source_url": "http://www.fui.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Merit Scholarship",
+          "source_url": "http://www.fui.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarships",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf"
+        },
+        {
+          "text": "The FUI offers the following Pre-Admission and Post Admission Scholarships to the students:",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf"
+        },
+        {
+          "text": "1. Foundation Merit Scholarship (Pre-Admission Scholarship)",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf"
+        },
+        {
+          "text": "2. Merit Scholarship",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf"
+        },
+        {
+          "text": "\uf0d8 The Foundation Merit Scholarship shall be awarded to undergraduate students for first",
+          "source_url": "http://www.fui.edu.pk/sites/default/files/others/Scholarship_Policy.pdf"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Colleges/Campuses",
+        "Foundation University Rawalpindi Campus",
+        "Foundation University Rawalpindi Campus - FURC",
+        "Foundation University Islamabad Campus",
+        "Rector Dr. Raza Ali Khan Engages FUI Student Representatives to Foster an Inclusive Campus"
+      ],
+      "sessions_detected": [
+        "Session 2026-27",
+        "2027",
+        "Spring 2027",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "d44bbe14-4535-512c-9d95-cc80fe2231f3",
+      "directory_index": 48,
+      "canonical_name": "Gambat Institute of Medical Sciences",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Khairpur",
+      "configured_url": "http://gims.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://gims.edu.pk/",
+      "homepage_title": "Gims | Home",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://gims.edu.pk/admission.html",
+          "http_status": 200,
+          "title": "Gims | Home"
+        },
+        {
+          "category": "programs",
+          "url": "http://gims.edu.pk/department.html",
+          "http_status": 200,
+          "title": "Gims | Home"
+        },
+        {
+          "category": "fees",
+          "url": "http://gims.edu.pk/pdf/Fee-Notice-for-IEAP-Overseas-20260818125815.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "EXAMINATION",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "DONATE US",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "\u2022 Result of Professional MBBS 1st & 2nd Year(Annual) Examination, Session (2017-2018) (2018-2019) is Announced. (View Result)",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "Latest Results",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "Supplementary Examination Time Table for 1st and 2nd Year MBBS",
+          "source_url": "http://gims.edu.pk/"
+        },
+        {
+          "text": "Notice Examination Forms of First Professional MBBS (2021-2022)",
+          "source_url": "http://gims.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "session 2026-27",
+        "Session 2026-27",
+        "2024",
+        "Session 2024-2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b5b92b73-6fb2-5b66-ba35-765a7ae059e9",
+      "directory_index": 49,
+      "canonical_name": "Gandhara University",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.gandhara.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gandhara.edu.pk/",
+      "homepage_title": "Home - Gandhara University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.gandhara.edu.pk/",
+          "http_status": 200,
+          "title": "Gandhara University"
+        },
+        {
+          "category": "fees",
+          "url": "https://gandhara.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - Gandhara University"
+        },
+        {
+          "category": "programs",
+          "url": "https://gandhara.edu.pk/kmc/programme/",
+          "http_status": 200,
+          "title": "Programme - Gandhara University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Orthodontics",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Oral & Maxillofacial Surgery",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Prosthodontics",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Operative Dentistry",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Periodontology",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Dental Sciences",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pathology",
+          "level": "postgraduate",
+          "source_url": "https://gandhara.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS / BDS Prospectus",
+          "level": "professional",
+          "source_url": "https://gandhara.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Surgeon Muhammad Kabir 2nd International Conference on \u2018AI: Dawn of a New Reality in Healthcare and Education.",
+          "source_url": "https://gandhara.edu.pk/"
+        },
+        {
+          "text": "Research Proposal Template",
+          "source_url": "https://gandhara.edu.pk/"
+        },
+        {
+          "text": "Surgeon Muhammad Kabir 2nd International Conference",
+          "source_url": "https://gandhara.edu.pk/"
+        },
+        {
+          "text": "Blood Donation Camp",
+          "source_url": "https://gandhara.edu.pk/"
+        },
+        {
+          "text": "Department of Anatomy",
+          "source_url": "https://gandhara.edu.pk/kmc/programme/"
+        },
+        {
+          "text": "A student having passed the MDCAT exam and obtained 65% or more in the F.Sc or equivalent exam shall be eligible for admission in a medical or dental college.",
+          "source_url": "https://gandhara.edu.pk/kmc/programme/"
+        },
+        {
+          "text": "Merit List will be prepared as per PMC Admission regulation 2020-21.",
+          "source_url": "https://gandhara.edu.pk/kmc/programme/"
+        },
+        {
+          "text": "MDCAT Exemption Criteria for Foreign Students for 2020-2021.",
+          "source_url": "https://gandhara.edu.pk/kmc/programme/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Life at Campus"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2f3272f1-4335-5e6b-a8bd-68f809ed7e71",
+      "directory_index": 50,
+      "canonical_name": "Ghazi National Institute of Engineering and Sciences, Dera Ghazi Khan",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Dera Ghazi Khan",
+      "configured_url": "https://www.gnies.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.gnies.edu.pk/",
+      "homepage_title": "GNIES \u2013 Ghazi National Institute of Engineering & Sciences | Dera Ghazi Khan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.gnies.edu.pk/apply/",
+          "http_status": 200,
+          "title": "GNIES \u2013 Ghazi National Institute of Engineering & Sciences | Dera Ghazi Khan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.gnies.edu.pk/apply/status.php",
+          "http_status": 200,
+          "title": "GNIES \u2013 Ghazi National Institute of Engineering & Sciences | Dera Ghazi Khan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (4 Years)",
+          "level": "professional",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.gnies.edu.pk/apply/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "GNIES \u2013 Ghazi National Institute of Engineering & Sciences | Dera Ghazi Khan",
+          "source_url": "https://www.gnies.edu.pk/"
+        },
+        {
+          "text": "Examination Office",
+          "source_url": "https://www.gnies.edu.pk/"
+        },
+        {
+          "text": "Ghazi National Institute of Engineering & Sciences",
+          "source_url": "https://www.gnies.edu.pk/"
+        },
+        {
+          "text": "Ghazi National Institute of Engineering & Sciences, (GNIES), Dera Ghazi Khan",
+          "source_url": "https://www.gnies.edu.pk/"
+        },
+        {
+          "text": "Sardar Abdul Karim Khosa (Late)",
+          "source_url": "https://www.gnies.edu.pk/"
+        },
+        {
+          "text": "Ghazi National Institute of Engineering & Sciences - Dera Ghazi Khan",
+          "source_url": "https://www.gnies.edu.pk/apply/"
+        },
+        {
+          "text": "LAT Required",
+          "source_url": "https://www.gnies.edu.pk/apply/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Discover Our Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "ce563483-4565-5f2a-8b7a-ef05fe622017",
+      "directory_index": 51,
+      "canonical_name": "Ghazi University, Dera Ghazi Khan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Dera Ghazi Khan",
+      "configured_url": "http://www.gudgk.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://www.gudgk.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "4243191e-52ef-531a-b41e-9a6c0258b98d",
+      "directory_index": 52,
+      "canonical_name": "Ghulam Ishaq Khan Institute of Engineering Sciences & Technology",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Abbottabad",
+      "configured_url": "http://www.giki.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://giki.edu.pk/",
+      "homepage_title": "GIKI - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+          "http_status": 200,
+          "title": "Aid & Scholarships - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://giki.edu.pk/admissions/admissions-graduate/grad-aid-scholarships/",
+          "http_status": 200,
+          "title": "Graduate Admission Schemes - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.giki.edu.pk/signup/",
+          "http_status": 200,
+          "title": "GIKI Admissions - Get Started | AppSeed"
+        },
+        {
+          "category": "fees",
+          "url": "https://giki.edu.pk/fee/",
+          "http_status": 200,
+          "title": "Faculty Of Electrical Engineering - Ghulam Ishaq Khan Institute of Engineering Sciences and Technolo"
+        },
+        {
+          "category": "campuses",
+          "url": "https://giki.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Saima Salman",
+          "level": "undergraduate",
+          "source_url": "https://giki.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Admissions",
+          "level": "undergraduate",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/PhD Admissions",
+          "level": "doctoral",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Office of Admission & Examination",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "The Washington Accord\u2013IEA delegation, led by Prof. Dr. Andrew Cleland (Engineering New Zealand), P \u2026",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "GIKI Hosts 21st IEEE International Conference on Emerging Technologies",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "4th International Conference on Climate Change and Emerging Trends in Civil Engineering (CCETC-2027)",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Notice for PhD Dissertation Defense Presentation and Examination by Ms. Nayab, Reg. No. ES2154, PhD \u2026",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "At admission, after announcement of result, and later after one year",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "Pakistani national; preference for KP domicile holders",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "HSSC (or Equivalent) : Minimum 60% marks",
+          "source_url": "https://giki.edu.pk/admissions/admissions-graduate/grad-aid-scholarships/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "KP domiciled with annual family income less than Rs. 1,200,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "Punjab domiciled with annual family income less than Rs. 500,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "KP domiciled with annual family income less than Rs. 840,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "KP domiciled with annual family income less than Rs. 1,920,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "Punjab domiciled with annual family income less than Rs. 720,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "Sindh domiciled with annual family income less than Rs. 1,200,000",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "Total seats 10, Scholarship amount Rs.500, 000/-",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        },
+        {
+          "text": "The annual household family income of each of the Students must not be more than Rs. 720,000/- (Rupees Seven Hundred Twenty Thousand Only).",
+          "source_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Undergraduate Scholarships",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Graduate Scholarship",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Scholarship's",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial AID",
+          "source_url": "https://giki.edu.pk/"
+        },
+        {
+          "text": "Empowering Dreams with Scholarships & Financial Aid",
+          "source_url": "https://giki.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "CAMPUS LIFE",
+        "Campus Life",
+        "Campus Life & Community",
+        "Campus Life - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
+        "There are many options to travel in the campus."
+      ],
+      "sessions_detected": [
+        "Spring 2026",
+        "Fall 2025",
+        "Spring 2024",
+        "2025",
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "a70ff1b5-b485-5e48-ac97-ad725b7b1a6a",
+      "directory_index": 53,
+      "canonical_name": "GIFT University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Gujranwala",
+      "configured_url": "http://www.gift.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gift.edu.pk/",
+      "homepage_title": "GIFT University - Converting Knowledge into Practical Experience",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.gift.edu.pk/pl/signup.php",
+          "http_status": 200,
+          "title": "GIFT Admission PortalAdmission Portal | Sign Up"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://gift.edu.pk/scholarships.php",
+          "http_status": 200,
+          "title": "Scholarships & Financial Aid - GIFT University"
+        },
+        {
+          "category": "programs",
+          "url": "https://gift.edu.pk/programs.php",
+          "http_status": 200,
+          "title": "Our Programs - GIFT University"
+        },
+        {
+          "category": "fees",
+          "url": "https://gift.edu.pk/fee-structure.php",
+          "http_status": 200,
+          "title": "Fee Structure - GIFT University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://gift.edu.pk/business-on-campus.php",
+          "http_status": 200,
+          "title": "Business on Campus - GIFT University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA (After 14 yeard edu) ADR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (After 14 years edu) ADNR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accouting and Finance (after 14 years) (ADNR)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accouting and Finance (after 14 years) (ADR)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics (After 14 years edu) ADNR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics (After 14 years edu) ADR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology - Girls Block (Only for Females)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology - Main Block",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology - Main Block (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology only for females (after 14 years)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce (After 14 years)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce (After 14 years) ADNR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce (After 14 years) ADR",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Analytics",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics (Data Analytics)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Home Economics (Food & Nutrition) Main Block",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass Communication and Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass Communication and Media Studies (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology - Main Block",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology - Main Block (After 14 years edu)",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (1.5 years)",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (After 14 Years Education)",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Financial Technology (FinTech)",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Home Economics (Food & Nutrition)",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking and Digital Finance",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass Communication & Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Social Media",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Visual Arts",
+          "level": "undergraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in English Language Teaching",
+          "level": "diploma",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Psychology",
+          "level": "doctoral",
+          "source_url": "https://gift.edu.pk/programs.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest Happenings",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "Showcasing International Business Growth Window (IBGW) Initiatives expanding across the Continents of Asia, Africa, Europe, and America",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "International Tours",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "International Linkages & Collaborations",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "AD International Relations",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php"
+        },
+        {
+          "text": "BS International Relations",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php"
+        },
+        {
+          "text": "BS International Relations (After 14 years edu)",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php"
+        },
+        {
+          "text": "Latvia",
+          "source_url": "https://admission.gift.edu.pk/pl/signup.php"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Financial Aid",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "My heart for being an access ambassador for a non-fee Master Scholarship opportunity in the direction by supporting the Global UGRAD Program scholarship.",
+          "source_url": "https://gift.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid - GIFT University",
+          "source_url": "https://gift.edu.pk/scholarships.php"
+        },
+        {
+          "text": "Result Based Scholarships and Awards",
+          "source_url": "https://gift.edu.pk/scholarships.php"
+        }
+      ],
+      "campus_mentions": [
+        "Business on-campus",
+        "Campus Virtual Tour",
+        "Campus Life",
+        "Business On-Campus",
+        "Business on Campus",
+        "ALLIED SCHOOL (NAJJAF CAMPUS) FOR BOYS, COLLEGE ROAD, GUJRANWALA"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

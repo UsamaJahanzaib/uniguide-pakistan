@@ -1,0 +1,2696 @@
+{
+  "batch_number": 7,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "4a89a5ba-41f9-5578-bc2b-c6995722d42a",
+      "directory_index": 64,
+      "canonical_name": "Habib University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.habib.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://habib.edu.pk/",
+      "homepage_title": "Habib University: Best University in Pakistan for Liberal Arts",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://eapplication.habib.edu.pk/login.aspx",
+          "http_status": 200,
+          "title": "University E-Application: Online Admission Portal 2027"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://habib.edu.pk/HU-news/my-guide-to-getting-an-admission-at-habib-as-an-hutops-scholar/",
+          "http_status": 200,
+          "title": "How to Get into Habib University as a HUTOPS Scholar"
+        },
+        {
+          "category": "programs",
+          "url": "https://habib.edu.pk/HU-news/habib-university-and-national-bank-of-pakistan-partner-to-fund-undergraduate-education/",
+          "http_status": 200,
+          "title": "Habib University & NBP Partner to Fund Undergrad Scholarships"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://habib.edu.pk/office-of-academic-affairs/academic-dossier/",
+          "http_status": 200,
+          "title": "Academic Dossier - Habib University - Liberal Arts Education"
+        },
+        {
+          "category": "fees",
+          "url": "https://habib.edu.pk/admissions/student-finance/",
+          "http_status": 200,
+          "title": "Habib University Fee Structure, Scholarships & FInancial Aid"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS in Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://habib.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://habib.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://habib.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Habib University and National Bank of Pakistan Partner to Fund Undergraduate Education",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "Academic Policies and Regulations",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "International Examination Board",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "National Examination Board",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "Latest News and Updates",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "Related Posts",
+          "source_url": "https://habib.edu.pk/HU-news/my-guide-to-getting-an-admission-at-habib-as-an-hutops-scholar/"
+        },
+        {
+          "text": "Habib University and National Bank of Pakistan Partner to Fund\u2026",
+          "source_url": "https://habib.edu.pk/HU-news/habib-university-and-national-bank-of-pakistan-partner-to-fund-undergraduate-education/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "75,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "120,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "850,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "235,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "175,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "35,000",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Tuition, Scholarships and Financial Aid",
+          "source_url": "https://habib.edu.pk/"
+        },
+        {
+          "text": "It all begins with your application. Make sure that when applying for scholarships, either",
+          "source_url": "https://habib.edu.pk/HU-news/my-guide-to-getting-an-admission-at-habib-as-an-hutops-scholar/"
+        },
+        {
+          "text": "Habib University & NBP Partner to Fund Undergrad Scholarships",
+          "source_url": "https://habib.edu.pk/HU-news/habib-university-and-national-bank-of-pakistan-partner-to-fund-undergraduate-education/"
+        },
+        {
+          "text": "The four-year scholarship initiative will support talented young women across Pakistan, advancing access to higher education in STEM and the humanities.",
+          "source_url": "https://habib.edu.pk/HU-news/habib-university-and-national-bank-of-pakistan-partner-to-fund-undergraduate-education/"
+        },
+        {
+          "text": "Habib University Fee Structure, Scholarships & FInancial Aid",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        },
+        {
+          "text": "Tuition, Scholarships & Financial Aid",
+          "source_url": "https://habib.edu.pk/admissions/student-finance/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus News",
+        "Virtual Campus",
+        "Explore the Campus",
+        "Campus Tour",
+        "Campus Spaces",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2027",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "64cdfd71-f089-51bf-9d8f-a1e48caaf9c7",
+      "directory_index": 65,
+      "canonical_name": "Hajvery University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.hajvery.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://apply.hup.edu.pk",
+      "homepage_title": "Hajvery University \u2014 Shape Your Future",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "6ff80392-5057-5f4a-972a-a2b974b3fb9a",
+      "directory_index": 66,
+      "canonical_name": "Hamdard University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.hamdard.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.hamdard.edu.pk/",
+      "homepage_title": "Home - Hamdard University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.hamdard.edu.pk",
+          "http_status": 200,
+          "title": "Hamdard University - Admission Portal | Responsive Registration"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.hamdard.edu.pk/programs-offered/",
+          "http_status": 200,
+          "title": "Programs Offered - Hamdard University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.hamdard.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - Hamdard University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://isb.hamdard.edu.pk/",
+          "http_status": 200,
+          "title": "Hamdard University | In Pursuit Of Excellence"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "LLB Admission Schedule Spring 2027",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Program Portfolio",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmaceutics",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmaceutical Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmacognosy",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pharmaceutical Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pharmacognosy",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics (HND)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. (Eastern Medicine)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. (Eastern Medicine)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. (Eastern Medicine), Clear GAT (Subjective) Test",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Business)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Non-Business)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health, Physical Education & Sports Sciences (HPESS)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in English",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Education (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Psychology (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Education (Weekend)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Education",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Educational Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Educational Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (Honours) Regular",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. - 2.5 Years Weekend",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 1.5 Years Weekend",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. (Islamic Studies) (Weekend)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. (Islamic Studies)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Zahida Anwar 0328-3081892",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Mechanical",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Computer Systems",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Civil",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Biomedical",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Forensics & Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Systems and Web Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cloud Applications Development and Operations",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics and Intelligent Systems",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Energy & Environment",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science (Software Engineering)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science (Computer and Communication Networks)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Food & Science Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Energy & Environment",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Food Science and Technology",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHARM-D (Doctor of Pharmacy) (2026-27)",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Doctor of Pharmacy) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (Bachelor of Law) (2026-27)",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Nutrition & Dietetics) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Eastern Medicine) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Eastern Medicine) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Accounting & Finance) (4-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Accounting & Finance) (2-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Accounting & Finance) (4-Years) (5th-Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Business Administration) (4-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Business Administration) (2-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Business Administration) (4-Years) (5th-Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Marketing) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Marketing) (5th Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Supply Chain Management) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Masters of Business Administration) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Masters of Business Administration, Non-Business) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Management Sciences) (1.5 Years) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Management Sciences) (2.5 Years) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Management Sciences) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2026-27",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2025-26",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2024-25",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2023-24",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2022-23",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2021-22",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Fee Structure 2020-21",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2026-27",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2025-26",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2024-25",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2023-24",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2022-23",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2021-22",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Fee Structure 2020-21",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT (Doctor of Physical Therapy) (2026-27)",
+          "level": "professional",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Health Physical Education & Sports Sciences) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Nursing) (4-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (English) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Educational Psychology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Bachelor of Education) (4-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Bachelor of Education) (2.5-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Bachelor of Education) (1.5-Years) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Bachelor of Education) (5 Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Islamic Studies) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Psychology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Clinical Psychology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MM (Bachelor of Science in Media Management) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Education) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (English - Linguistics / Literature) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Islamic Studies) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Psychology General/Organizational Clinical) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Islamic Studies) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Linguistics) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Education) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Psychology General/Organizational Clinical) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Artificial Intelligence) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Biotechnology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Bio Medical) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Science) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Computer System) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Civil) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Cloud Applications Developments & Operations) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Cloud Applications Developments & Operations) (5th Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Forensics & Cyber Security) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Forensics & Cyber Security) (5th Semester) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Systems & Web Technology) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Systems & Web Technology) (5th Semester) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Electrical) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Food Science & Technology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Mechanical) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Microbiology) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Robotics & Intelligent System) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Software Engineering) (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Masters of Science) (2026-27)",
+          "level": "postgraduate",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Doctor of Philosophy) (2026-27)",
+          "level": "doctoral",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Office",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Madinat Al-Hikmah \u2013 Book",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Hamdard University, Madinat al-Hikmah, Hakim Mohammed Said Road, Karachi, Pakistan",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Latest post",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Examination Office:",
+          "source_url": "https://www.hamdard.edu.pk/"
+        },
+        {
+          "text": "Intermediate or equivalent in pre-medical with 60%",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/"
+        },
+        {
+          "text": "Second Division intermediate with 50% marks in any discipline or \u2018A\u2019 level with 50% marks Law Admission test (LAT) conducted by HEC and HU entry test 60%",
+          "source_url": "https://www.hamdard.edu.pk/programs-offered/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "26,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "34,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "162,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "27,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "223,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "143,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        },
+        {
+          "text": "196,000",
+          "source_url": "https://www.hamdard.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campuses & Sites",
+        "Our Campuses & Sites",
+        "Islamabad Campus",
+        "Campus Tour",
+        "UNIVERSITY CAMPUSES & SITES AROUND THE COUNTRY",
+        "Main Campus"
+      ],
+      "sessions_detected": [
+        "2027",
+        "Spring 2027",
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "febf48be-1c92-51c2-93ea-96bf2ee8369c",
+      "directory_index": 67,
+      "canonical_name": "Hands-Institute of Development Studies, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://hands-ids.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://hands-ids.edu.pk",
+      "homepage_title": "HANDS Institute of Development Studies \u2013 Learning Practicing and Developing",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "http_status": 200,
+          "title": "Academic Areas of HANDS-IDS \u2013 HANDS Institute of Development Studies"
+        },
+        {
+          "category": "admissions",
+          "url": "https://hands-ids.edu.pk/admission-process-2/",
+          "http_status": 200,
+          "title": "Admission Process \u2013 HANDS Institute of Development Studies"
+        },
+        {
+          "category": "fees",
+          "url": "https://hands-ids.edu.pk/tuition-fee/",
+          "http_status": 200,
+          "title": "Tuition Fee \u2013 HANDS Institute of Development Studies"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://hands-ids.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 HANDS Institute of Development Studies"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Be the change. Learn with HANDS-IDS.",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Business Administration AD (BA) 2 Year",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS in Management Sciences (MS / M.Phil)",
+          "level": "postgraduate",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Development Studies",
+          "level": "doctoral",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Environmental Management",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Community Development & Leadership",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Sports Management",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in BA",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(EM) Fee",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(SPD)",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS(DS) Fee",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS(MS) Fee",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Fee",
+          "level": "postgraduate",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://hands-ids.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "HANDS IDS Rector Prof. (Meritorious) Dr. Abuzar Wajidi Advocates for Inclusive AI and Sustainable Development at KIET\u2019s 4th International Conference",
+          "source_url": "https://hands-ids.edu.pk"
+        },
+        {
+          "text": "We are passionate education dedicated to providing high-quality resources learners all backgrounds.",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/"
+        },
+        {
+          "text": "Matric Certificate",
+          "source_url": "https://hands-ids.edu.pk/admission-process-2/"
+        },
+        {
+          "text": "Mark sheet of the last examination passed",
+          "source_url": "https://hands-ids.edu.pk/admission-process-2/"
+        },
+        {
+          "text": "Flat Rate (Undergraduate)",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "Non-Matriculated Student Fee (if applicable)",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "Minimum 80% marks in previous examination",
+          "source_url": "https://hands-ids.edu.pk/scholarships/"
+        },
+        {
+          "text": "Minimum 60% marks in previous examination",
+          "source_url": "https://hands-ids.edu.pk/scholarships/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "88,200",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "68,200",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "74,320",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "81,052",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "88,457",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "98,457",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "61,600",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        },
+        {
+          "text": "46,600",
+          "source_url": "https://hands-ids.edu.pk/tuition-fee/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://hands-ids.edu.pk"
+        },
+        {
+          "text": "With scholarships, financial aid, and student support services, HANDS-IDS makes quality education accessible to all.",
+          "source_url": "https://hands-ids.edu.pk"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://hands-ids.edu.pk/academic-areas-of-hands-ids/"
+        },
+        {
+          "text": "Scholarships \u2013 HANDS Institute of Development Studies",
+          "source_url": "https://hands-ids.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://hands-ids.edu.pk/scholarships/"
+        },
+        {
+          "text": "We believe that financial constraints should never hinder your pursuit of quality education. Explore our scholarship opportunities.",
+          "source_url": "https://hands-ids.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Prof. A. Gaffar Billoo Campus HANDS-IDS, Karachi Sindh, Pakistan",
+        "Campus",
+        "Prof. A. Gaffar Billoo Campus, HANDS-IDS, Karachi, Sindh, Pakistan",
+        "Candidates can apply online by visiting the official website or register physically at the HANDS-IDS campus.",
+        "The list of successful candidates will be announced on the website/campus according to the schedule.",
+        "Fee payments (Cash/Cheque/Pay Order) will be made on campus before the deadline."
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "FALL 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "2855bcc5-fc60-5059-a9c7-1cf853d921ae",
+      "directory_index": 68,
+      "canonical_name": "Hazara University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Mansehra",
+      "configured_url": "http://www.hu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.hu.edu.pk/",
+      "homepage_title": "Hazara University Mansehra | Excellence in Education",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.hu.edu.pk/degree-verification",
+          "http_status": 200,
+          "title": "Degree Verification | Hazara University Mansehra"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.hu.edu.pk",
+          "http_status": 200,
+          "title": "HU Admissions | Home"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://admissions.hu.edu.pk/",
+          "http_status": 200,
+          "title": "HU Admissions | Home"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.hu.edu.pk/news/pre-interview-merit-list-faculty-advt-03-04-06-2025-phase-1",
+          "http_status": 200,
+          "title": "Pre-Interview Merit List of candidates for the Faculty Position Advt. No. 03-2025, 04-2025 & 06-2025"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D Faculty",
+          "level": "doctoral",
+          "source_url": "https://admissions.hu.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural & Computational Sciences",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Experience the natural beauty and academic spirit of Hazara University",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Political Science and International Relations",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "National Conference",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Prof. Dr. Ikramullah Khan Graces Closing Ceremony of Two Day National Conference",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Our research agenda addresses societal challenges and supports evidence-driven development at regional and national levels.",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "National Partners",
+          "source_url": "https://www.hu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Discover an inspiring campus where scholarship, innovation, and leadership come together to shape tomorrow.",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Merit-based and need-based scholarships",
+          "source_url": "https://www.hu.edu.pk/"
+        },
+        {
+          "text": "Fully Funded Scholarships",
+          "source_url": "https://admissions.hu.edu.pk"
+        },
+        {
+          "text": "Scholarships and financial assistance programs available for deserving students to support their educational journey.",
+          "source_url": "https://admissions.hu.edu.pk"
+        },
+        {
+          "text": "Funded Scholarships",
+          "source_url": "https://admissions.hu.edu.pk"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Glimpse",
+        "Discover an inspiring campus where scholarship, innovation, and leadership come together to shape tomorrow.",
+        "Student-Centered Campus",
+        "Stay Connected with Campus Life and Academic Updates",
+        "Key announcements, academic progress, and institutional highlights shaping campus life at Hazara University.",
+        "Latest Campus Highlights"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "2025",
+        "Fall 2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a9d56a08-270a-545a-8663-3d14b3f44035",
+      "directory_index": 69,
+      "canonical_name": "Health Services Academy (HSA), Islamabad",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.hsa.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.hsa.edu.pk/",
+      "homepage_title": "Health Services Academy - Promoting Public health",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "2bf17212-49fd-5fca-ac57-5f8d7d1128ab",
+      "directory_index": 70,
+      "canonical_name": "HITEC University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://www.hitecuni.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.hitecuni.edu.pk/",
+      "homepage_title": "Home Page - HITEC University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.hitecuni.edu.pk/",
+          "http_status": 200,
+          "title": ".:: HITEC University Admission Portal ::."
+        },
+        {
+          "category": "fees",
+          "url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "http_status": 200,
+          "title": "Fee Structure - HITEC University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.hitecuni.edu.pk/Admission/Scholarship",
+          "http_status": 200,
+          "title": "Scholarships - HITEC University"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.hitecuni.edu.pk/Faculties/Programs?department=ME",
+          "http_status": 200,
+          "title": "Mechanical Engineering Programs - HITEC University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://library.hitecuni.edu.pk/cgi-bin/koha/opac-main.pl",
+          "http_status": null,
+          "title": "ERR:ConnectTimeout"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Engineering Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computing Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering (NC)",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics & Automation",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Internet of Things",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Engineering & Technology)",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Thesis Supervisory and Evaluation Charges",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Engineering & Technology)",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD Thesis Supervisory and Evaluation Charges",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS research specialization areas",
+          "level": "postgraduate",
+          "source_url": "https://www.hitecuni.edu.pk/Faculties/Programs?department=ME",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mechanical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.hitecuni.edu.pk/Faculties/Programs?department=ME",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Academic Regulations",
+          "source_url": "https://www.hitecuni.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.hitecuni.edu.pk/"
+        },
+        {
+          "text": "Outstanding Performance in National Skill Competency Test",
+          "source_url": "https://www.hitecuni.edu.pk/"
+        },
+        {
+          "text": "The Management can revise the Transport charges subject to escalation in prices of fuel.",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "Recalculation Charges (Per Course)",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "Fines/Penalties on Late Payments",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "Rules & Regulations (MS)",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "Rules & Regulations (PhD)",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "30,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "25,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "160,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "40,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "155,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "102,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "15,000",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "67,500",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/FeeStructure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://www.hitecuni.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIP",
+          "source_url": "https://www.hitecuni.edu.pk/"
+        },
+        {
+          "text": "Scholarships - HITEC University",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/Scholarship"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/Scholarship"
+        },
+        {
+          "text": "Undergraduate Scholarships",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/Scholarship"
+        },
+        {
+          "text": "Admission Test Merit based Scholarship",
+          "source_url": "https://www.hitecuni.edu.pk/Admission/Scholarship"
+        }
+      ],
+      "campus_mentions": [
+        "In-Campus Library",
+        "Campus Life",
+        "Campus News",
+        "More Campus News"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2024-2025",
+        "2025-2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "8e6a7b08-27c4-5fef-ae63-48a6ce7611ec",
+      "directory_index": 71,
+      "canonical_name": "Hyderabad Institute for Technology & Management Sciences",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Hyderabad",
+      "configured_url": "http://www.hec.gov.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.hec.gov.pk/english/Pages/default.aspx",
+      "homepage_title": "English Home",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.hec.gov.pk/_layouts/15/previewwithstatus.aspx?Url=%2F%5Fcatalogs%2Fmasterpage%2FHEC%20Services%20Detail%20Page%20With%20Side%20Nav%2Ehtml#v-pills-home",
+          "http_status": 401,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "79abbdd4-6555-53ce-b95c-286a06cb8edc",
+      "directory_index": 72,
+      "canonical_name": "Ibadat International University, Islamabad",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "https://iiui.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://iiui.edu.pk/",
+      "homepage_title": "IBADAT International University, Islamabad \u2013 Thousand Dreams, One Place",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://iiuipakpattan.com/",
+          "http_status": 200,
+          "title": "Ibadat International university \u2013 Ibadat International university"
+        },
+        {
+          "category": "programs",
+          "url": "https://iiui.edu.pk/transport-department/",
+          "http_status": 200,
+          "title": "Transport Department \u2013 IBADAT International University, Islamabad"
+        },
+        {
+          "category": "admissions",
+          "url": "https://iiui.edu.pk/admission-criteria/",
+          "http_status": 200,
+          "title": "Admission Criteria \u2013 IBADAT International University, Islamabad"
+        },
+        {
+          "category": "fees",
+          "url": "https://iiui.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 IBADAT International University, Islamabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD-qualified professors from top international universities with real-world expertise.",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD Qualified Faculty",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS radiography and imaging technology",
+          "level": "undergraduate",
+          "source_url": "https://iiuipakpattan.com/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Post RN) - 2 Years",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. / PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration (BBA)",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Islamic Banking",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Supply Chain",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Urdu",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Maths",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance (BSAF)",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature & Linguistics",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Tourism and Hospitality Management",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Taxation",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil. / PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics and Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Audiology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bio Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Perfusion Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Operation Theatre Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetic and Skin Care",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renal Dialysis Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Speech Language Pathology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Ultrasound and Sonography",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiovascular Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health Care Management",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing - 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Rehabilitation Sciences",
+          "level": "undergraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Microbiology and Immunology (MSMI)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Medical Diagnostic Ultrasound (MSDU)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health (Health Professionals)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health (Non-Health Professionals)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy (Musculoskeletal)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy (Neurology)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy (Sports)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy (Paediatrics)",
+          "level": "postgraduate",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physical Therapy",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Microbiology",
+          "level": "doctoral",
+          "source_url": "https://iiui.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "IBADAT International University, Islamabad \u2013 Thousand Dreams, One Place",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "IBADAT International University, Islamabad",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "Ibadat International University has established state of art facilities with fully developed infra-structure.",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "PhD-qualified professors from top international universities with real-world expertise.",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "IBADAT International University Islamabad",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "Ibadat International university \u2013 Ibadat International university",
+          "source_url": "https://iiuipakpattan.com/"
+        },
+        {
+          "text": "Ibadat International",
+          "source_url": "https://iiuipakpattan.com/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "20,000",
+          "source_url": "https://iiuipakpattan.com/"
+        },
+        {
+          "text": "16,214",
+          "source_url": "https://iiuipakpattan.com/"
+        },
+        {
+          "text": "25,000",
+          "source_url": "https://iiuipakpattan.com/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://iiui.edu.pk/"
+        },
+        {
+          "text": "Need-based and merit-based scholarships ensuring accessibility for deserving students.",
+          "source_url": "https://iiui.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "IIUI Campuses",
+        "Pakpattan Campus",
+        "Smart Campus",
+        "IIUI Pakpattan Campus",
+        "IBADAT International University, Pakpattan Campus * Estd. 1971 * Explore Future *",
+        "ABOUT OUR IBADAT INTERNATIONAL UNIVERSITY PAKPATTAN CAMPUS"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "8c0a88a0-73fa-59d6-8c57-439e92cb1764",
+      "directory_index": 73,
+      "canonical_name": "Ibn-e-Sina University, Mirpurkhas",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Mirpur Khas",
+      "configured_url": "https://isu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://isu.edu.pk",
+      "homepage_title": "Ibn-e-Sina University | Mirpurkhas",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.mmc.edu.pk",
+          "http_status": 200,
+          "title": "Sign In \u2014 MM&DC Admission Portal"
+        },
+        {
+          "category": "programs",
+          "url": "https://isu.edu.pk/admission_portal/",
+          "http_status": 200,
+          "title": "Candidate Sign In \u2014 ISU Admissions Portal"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://isu.edu.pk/ProgramsAndCriteria.php",
+          "http_status": 200,
+          "title": "Ibn-e-Sina University | Mirpurkhas"
+        },
+        {
+          "category": "fees",
+          "url": "https://isu.edu.pk/FeeStructure.php",
+          "http_status": 200,
+          "title": "Ibn-e-Sina University | Mirpurkhas"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://scholar.google.com/citations?hl=en&user=E1Y7PDMAAAAJ",
+          "http_status": 200,
+          "title": "\u202aISUM - Publications\u202c - \u202aGoogle Scholar\u202c"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS MLT",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (DOW), FRCS (Edinburgh), FRCS (Glasgow), Diploma in Urology (London), MBA, MEd",
+          "level": "postgraduate",
+          "source_url": "https://isu.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Program",
+          "level": "professional",
+          "source_url": "https://admission.mmc.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Program",
+          "level": "professional",
+          "source_url": "https://admission.mmc.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology (BS-MLT)",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk/admission_portal/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology & Imaging Technology (BS-RIT)",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk/admission_portal/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS & BDS have a separate PMDC portal.",
+          "level": "professional",
+          "source_url": "https://isu.edu.pk/admission_portal/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology (BS-MLT) - 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology & Imaging Technology (BS-RIT) - 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination",
+          "source_url": "https://isu.edu.pk"
+        },
+        {
+          "text": "Latest Updates",
+          "source_url": "https://isu.edu.pk"
+        },
+        {
+          "text": "- MDCAT 55% (110 Marks) for MBBS Program",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        },
+        {
+          "text": "- MDCAT 50% (100 Marks) for BDS Program",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        },
+        {
+          "text": "- FSc-Pre Medical 60% (660 Marks)",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        },
+        {
+          "text": "Merit Formulation",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        },
+        {
+          "text": "- MDCAT 50%",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        },
+        {
+          "text": "- FSc 40%",
+          "source_url": "https://isu.edu.pk/ProgramsAndCriteria.php"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Life",
+        "ISU Campus"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2025",
+        "2026",
+        "Session 2026-27",
+        "Session 2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

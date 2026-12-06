@@ -1,0 +1,1055 @@
+{
+  "batch_number": 23,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "aa4caa10-42b8-5d22-86c7-ae58a395463e",
+      "directory_index": 239,
+      "canonical_name": "University of Engineering and Applied Sciences, Swat",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swat",
+      "configured_url": "https://ueas.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://ueas.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "c48d36cb-e553-546e-9089-530957cfbdd4",
+      "directory_index": 240,
+      "canonical_name": "University of FATA",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Kohat",
+      "configured_url": "https://www.fu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fu.edu.pk/",
+      "homepage_title": "Home - FATA University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://app.paktech24.com/Login/UserSignUp?PrivateKey=fu_2023%2Ffu_01&UserType=Student&LoginType=Apply",
+          "http_status": 200,
+          "title": "PAKTECH Complete ERP Solution"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.fu.edu.pk/Academic/Undergraduate",
+          "http_status": 200,
+          "title": "Undergraduate Programs - FATA University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.fu.edu.pk/events/fata-university-holds-zindigi-prize-campus-round-rewards-students-for-innovative-business-ideas.",
+          "http_status": 200,
+          "title": "FATA University Holds \"Zindigi Prize Campus Round\" Rewards Students for Innovative Business Ideas. -"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Ed(1.5)",
+          "level": "undergraduate",
+          "source_url": "https://www.fu.edu.pk/Academic/Undergraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Senate",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Senate Memebers",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Senate Proceeding",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Post-Appellate and Post-Demonstration Merit Lists for Lecturer Positions Advertised Vide Advertisement No. 2/2026",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Post-Appellate Merit Lists for Admin Positions Advertised Vide Advertisement No. 3/2026",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Decision of the Appellate Committee (Admin Positions adv vide 3/2026)",
+          "source_url": "https://www.fu.edu.pk/"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "https://www.fu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "FATA University Holds \"Zindigi Prize Campus Round\" Rewards Students for Innovative Business Ideas.",
+        "Visit our campus or follow us on social media to stay updated",
+        "FATA University Holds \"Zindigi Prize Campus Round\" Rewards Students for Innovative Business Ideas. - FATA University"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2322e0cf-8880-5a3a-a843-cb76e8a15650",
+      "directory_index": 241,
+      "canonical_name": "University of Gujrat",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Gujrat",
+      "configured_url": "http://www.uog.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uog.edu.pk/",
+      "homepage_title": "University of Gujrat",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://uog.edu.pk/news/urj6ad4ed8a8c24f/academics-posts-@-university-of-gujrat-with-closing-date-10-11-2026",
+          "http_status": 200,
+          "title": "UOG News -University of Gujrat"
+        },
+        {
+          "category": "campuses",
+          "url": "https://uog.edu.pk/contact-us",
+          "http_status": 200,
+          "title": "-University of Gujrat"
+        },
+        {
+          "category": "admissions",
+          "url": "https://uog.edu.pk/en/admission/admission-schedule",
+          "http_status": 200,
+          "title": "Admission Schedule -University of Gujrat"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uog.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships -University of Gujrat"
+        },
+        {
+          "category": "fees",
+          "url": "https://uog.edu.pk/feedback",
+          "http_status": 200,
+          "title": "Feed Back -University of Gujrat"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "CoreTeam",
+          "source_url": "https://www.uog.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://www.uog.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.uog.edu.pk/"
+        },
+        {
+          "text": "Examination Notices",
+          "source_url": "https://www.uog.edu.pk/"
+        },
+        {
+          "text": "Pakistan Journal of Languages and Translation Studies (PJLTS)",
+          "source_url": "https://www.uog.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.uog.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://uog.edu.pk/news/urj6ad4ed8a8c24f/academics-posts-@-university-of-gujrat-with-closing-date-10-11-2026"
+        },
+        {
+          "text": "Scholarships -University of Gujrat",
+          "source_url": "https://www.uog.edu.pk/scholarships/"
+        },
+        {
+          "text": "HEC Need Based Scholarships",
+          "source_url": "https://www.uog.edu.pk/scholarships/"
+        },
+        {
+          "text": "HEC Need Based Scholarship & UOGTuition Fee Concession",
+          "source_url": "https://www.uog.edu.pk/scholarships/"
+        },
+        {
+          "text": "Mora Zakat Scholarships",
+          "source_url": "https://www.uog.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "MANDI BAHAUDDIN SUB CAMPUS",
+        "Sustainability and Green Campus PolicySustainability and Green Campus Policy",
+        "University of Gujrat Hafiz Hayat Campus Jalalpur Road Gujrat, Pakistan."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2025",
+        "2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "84a67239-d537-5c86-b88d-dac91d298bc4",
+      "directory_index": 242,
+      "canonical_name": "University of Gwadar",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Gawadar",
+      "configured_url": "https://ug.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://ug.edu.pk/",
+      "homepage_title": "University Of Gwadar",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ug.edu.pk/faculties",
+          "http_status": 200,
+          "title": "Faculties - University Of Gwadar"
+        },
+        {
+          "category": "admissions",
+          "url": "https://ug.edu.pk/prospectus",
+          "http_status": 200,
+          "title": "Prospectus - University Of Gwadar"
+        },
+        {
+          "category": "fees",
+          "url": "https://ug.edu.pk/event/university-of-gwadars-chairman-of-the-cs-department-hafeezullah-awarded-hecs-irsip-research-fellowship",
+          "http_status": 200,
+          "title": "University of Gwadar\u2019s Chairman of the CS Department Hafeezullah Awarded HEC\u2019s IRSIP Research Fellow"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://ug.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination",
+          "source_url": "https://ug.edu.pk/"
+        },
+        {
+          "text": "Latest News & Event",
+          "source_url": "https://ug.edu.pk/"
+        },
+        {
+          "text": "National Days",
+          "source_url": "https://ug.edu.pk/event/university-of-gwadars-chairman-of-the-cs-department-hafeezullah-awarded-hecs-irsip-research-fellowship"
+        },
+        {
+          "text": "International Conference's/Expo",
+          "source_url": "https://ug.edu.pk/event/university-of-gwadars-chairman-of-the-cs-department-hafeezullah-awarded-hecs-irsip-research-fellowship"
+        },
+        {
+          "text": "Senate Meeting",
+          "source_url": "https://ug.edu.pk/event/university-of-gwadars-chairman-of-the-cs-department-hafeezullah-awarded-hecs-irsip-research-fellowship"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://ug.edu.pk/event/university-of-gwadars-chairman-of-the-cs-department-hafeezullah-awarded-hecs-irsip-research-fellowship"
+        }
+      ],
+      "campus_mentions": [
+        "Two hostels for boys and girls with all basic needs and comfort in the campus and also the transportaion"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "bbcfbb41-0ac0-5551-98de-f6efe4d32012",
+      "directory_index": 243,
+      "canonical_name": "University of Haripur",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Haripur",
+      "configured_url": "http://www.uoh.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.uoh.edu.pk/",
+      "homepage_title": "The University of Haripur",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.uoh.edu.pk/departments.php?page=biology",
+          "http_status": 200,
+          "title": "The University of Haripur"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uoh.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "The University of Haripur"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.uoh.edu.pk/news-events.php?id=MjMxOQ==",
+          "http_status": 200,
+          "title": "The University of Haripur"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uoh.edu.pk/news-events.php?id=MjMwNA==",
+          "http_status": 200,
+          "title": "The University of Haripur"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations Section",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "International Conference on Emerging Trends in Artificial Intelligence: Research, Innovation, and Real-World Applications",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "11th International Horticulture Conference and Expo (6th\u20138th April 2027)",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "University of Haripur Delegation Visits Silicon Village at Capital Smart City, Islamabad",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor Prof. Dr. Sajid Rashid Ahmad Congratulates Dr. Abdul Qayyum on Prestigious Gold Medal",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor, The University of Haripur Participates in National Conference on Allama Iqbal\u2019s Thought and Sustainable Economic Development in Islamabad",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "University of Haripur Leadership Attends International Seminar on QS Insights for Building Globally Competitive Universities",
+          "source_url": "http://www.uoh.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Over Rs. 193 Million awarded to 4,631 students through 30 scholarship and financial assistance programs (2022\u20132025).",
+          "source_url": "https://www.uoh.edu.pk/scholarships"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Khyber Pakhtunkhwa Education Foundation Merit-Cum-Inaffordability Scholarship Scheme 2026-27",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Khyber Pakhtunkhwa Education Foundation \"Merit-cum-Inaffordability\" Scholarship Scheme 2026-27",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Alkhidmat Academic Scholarship Program 2026: Applications Open for Undergraduate Students \u2013 Deadline October 31, 2026",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Tahir Iqbal Shaheed Scholarships for Male and Female Students of PK-48 Constituency (Extended Deadline)",
+          "source_url": "http://www.uoh.edu.pk/"
+        },
+        {
+          "text": "Scotland Pakistan Scholarships for Young Women and Girls 2026\u201327 \u2013 Application Deadline Extended to September 15, 2026",
+          "source_url": "http://www.uoh.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Vice Chancellor Prof. Dr. Sajid Rashid Ahmad Conducts Detailed Inspection of University of Haripur Campus",
+        "Vice Chancellor Conducts Campus-Wide Visit to Ensure Student Safety and Smooth Orientation at The University of Haripur",
+        "HRDC Successfully Conducts One-Day Training on Campus Management System (CMS)"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "2024",
+        "2025",
+        "Fall 2025",
+        "Session 2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a741e82a-c6f7-59b1-a35c-518df18d0189",
+      "directory_index": 244,
+      "canonical_name": "University of Haveli",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Haveli",
+      "configured_url": "http://www.uohajk.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.uohajk.edu.pk/",
+      "homepage_title": "University of Haveli \u2014 Kahuta, Azad Jammu & Kashmir",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.uohajk.edu.pk/departments/computer-science-it",
+          "http_status": 200,
+          "title": "Department of Computer Sciences & IT \u2014 University of Haveli"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.uohajk.edu.pk/assets/docs/admission-form.pdf",
+          "http_status": 404,
+          "title": "pdf_unreadable"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "http://www.uohajk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Sociology)",
+          "level": "undergraduate",
+          "source_url": "http://www.uohajk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Botany)",
+          "level": "undergraduate",
+          "source_url": "http://www.uohajk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Mathematics)",
+          "level": "undergraduate",
+          "source_url": "http://www.uohajk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "http://www.uohajk.edu.pk/departments/computer-science-it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Chaudhary Latif Akbar",
+          "source_url": "http://www.uohajk.edu.pk/"
+        },
+        {
+          "text": "Appear in the university entry test or interview (where applicable). MPhil applicants must pass the GAT/UGAT test.",
+          "source_url": "http://www.uohajk.edu.pk/"
+        },
+        {
+          "text": "Intermediate / FA / F.Sc / A-Level or equivalent with minimum 2nd Division for undergraduate programs.",
+          "source_url": "http://www.uohajk.edu.pk/"
+        },
+        {
+          "text": "50% marks",
+          "source_url": "http://www.uohajk.edu.pk/departments/computer-science-it"
+        },
+        {
+          "text": "in Intermediate, DAE with Mathematics, or an equivalent 12 years of education with Mathematics as a subject for admission to the BSCS program.",
+          "source_url": "http://www.uohajk.edu.pk/departments/computer-science-it"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Upon selection, pay your dues and confirm your enrollment. Scholarship applications can be submitted alongside enrollment.",
+          "source_url": "http://www.uohajk.edu.pk/"
+        },
+        {
+          "text": "Need-cum-merit scholarships available \u2014 apply at the time of enrollment.",
+          "source_url": "http://www.uohajk.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Bachelor of Science \u2014 Full-time, Campus-based",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e025a102-5ff9-5c18-9ed5-1caf440775e8",
+      "directory_index": 245,
+      "canonical_name": "University of Health Sciences",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.uhs.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uhs.edu.pk/",
+      "homepage_title": "UHS Public Notices",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://iphentrytest.uhs.edu.pk/login",
+          "http_status": 200,
+          "title": "IPH Entrance Test"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uhs.edu.pk/1stselectionlistquotambbs2026.php",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uhs.edu.pk/finalprivatemeritlist2026.php",
+          "http_status": 200,
+          "title": "Order of Merit"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Surgical Technology-including Operating Room Technology (BS OTT)",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Orthotic and Prosthetics",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Audiology",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency and Intensive Care",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Occupational Therapy",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Respiratory Therapy",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "MDCAT 2026: Question Paper ID- A",
+          "source_url": "https://www.uhs.edu.pk/"
+        },
+        {
+          "text": "MDCAT 2026: Question Paper ID- B",
+          "source_url": "https://www.uhs.edu.pk/"
+        },
+        {
+          "text": "MDCAT 2026: Question Paper ID- C",
+          "source_url": "https://www.uhs.edu.pk/"
+        },
+        {
+          "text": "MDCAT 2026: Question Paper ID- D",
+          "source_url": "https://www.uhs.edu.pk/"
+        },
+        {
+          "text": "Aggregate",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistquotambbs2026.php"
+        },
+        {
+          "text": "Kalat",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistquotambbs2026.php"
+        },
+        {
+          "text": "ABDUL LATIF",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php"
+        },
+        {
+          "text": "SHAHBAZ LATIF KHOKHAR",
+          "source_url": "https://www.uhs.edu.pk/1stselectionlistfugadmissionp3.php"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "First Selection List for Admission to On-Campus Undergraduate Programs (Phase-III) Fall-2026",
+        "Seventh Selection List for Admission to On-Campus Undergraduate Programs (Phase-II) Fall-2026",
+        "7th Selection List for Admission to On-Campus Undergraduate Programs Fall-2026",
+        "3rd Selection List for Admission to On-Campus Undergraduate Programs (Phase-II) Fall-2026"
+      ],
+      "sessions_detected": [
+        "Session 2026-27",
+        "Fall 2026",
+        "2027",
+        "2026",
+        "Session 2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "66ba324e-8a99-5576-b5a5-a3024f43bf46",
+      "directory_index": 246,
+      "canonical_name": "University of Home Economics, Lahore",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://uhe.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uhe.edu.pk/",
+      "homepage_title": "University of Home Economics Lahore \u2013 University of Home Economics Lahore",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.uhe.edu.pk/department-of-art-design/",
+          "http_status": 200,
+          "title": "Department of Art & Design \u2013 University of Home Economics Lahore"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uhe.edu.pk/intermediate-admissions/",
+          "http_status": 200,
+          "title": "Intermediate Admissions \u2013 University of Home Economics Lahore"
+        },
+        {
+          "category": "fees",
+          "url": "https://uhe.superapp.pk/admissions/merit-list",
+          "http_status": 200,
+          "title": "Merit List \u2014 Admissions"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS PROGRAMS",
+          "level": "postgraduate",
+          "source_url": "https://www.uhe.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS PROGRAMS",
+          "level": "undergraduate",
+          "source_url": "https://www.uhe.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS/BFA/MS/MPHIL",
+          "level": "postgraduate",
+          "source_url": "https://www.uhe.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Art and Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uhe.edu.pk/department-of-art-design/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "INTERMEDIATE",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "EXAMINATIONS",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "Intermediate",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "UHE Hosts International Conference on Art & Design: Tradition Meets Technology",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "FALL ADMISSIONS FOR INTERMEDIATE/ BS/MS/PGD PHASE III (LAST DATE TO APPLY EXTENDED TILL 29TH SEPTEMBER 2026)",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "APPLY FOR INTERMEDIATE",
+          "source_url": "https://www.uhe.edu.pk/"
+        },
+        {
+          "text": "Nature of Course",
+          "source_url": "https://www.uhe.edu.pk/department-of-art-design/"
+        },
+        {
+          "text": "Natural Sciences (Choose from the List)",
+          "source_url": "https://www.uhe.edu.pk/department-of-art-design/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2c79cb89-f637-5a5b-a4a2-c277a682e95f",
+      "directory_index": 247,
+      "canonical_name": "University of Jhang",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Jhang",
+      "configured_url": "https://uoj.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uoj.edu.pk/",
+      "homepage_title": "University of Jhang",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uoj.edu.pk/content/admission/index.html",
+          "http_status": 200,
+          "title": "Admissions | University of Jhang"
+        },
+        {
+          "category": "programs",
+          "url": "https://uoj.edu.pk/content/department/education/index.html",
+          "http_status": 200,
+          "title": "Department of Education - University of Jhang"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/ M.Phil. Test Pattern",
+          "level": "postgraduate",
+          "source_url": "https://uoj.edu.pk/content/admission/index.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Accelerating our progress as an international leader in sciences, engineering, social sciences, health science and business.",
+          "source_url": "https://uoj.edu.pk/content/department/education/index.html"
+        },
+        {
+          "text": "Maintain a level of excellence and standards in all programs that will give them statewide, national and international significance.",
+          "source_url": "https://uoj.edu.pk/content/department/education/index.html"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://uoj.edu.pk/content/admission/index.html"
+        }
+      ],
+      "campus_mentions": [
+        "We look forward to seeing you on campus!",
+        "A public university in the heart of Punjab \u2014 academic excellence, research, and a student-centred campus built around this administration block.",
+        "study, research and service off campus and abroad."
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "cd8b9a82-4184-5112-a9b9-bd2bd4076929",
+      "directory_index": 248,
+      "canonical_name": "University of Kamalia",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Kamalia",
+      "configured_url": "https://www.ukm.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ukm.edu.pk/",
+      "homepage_title": "UKM - University of Kamalia, Toba Tek Singh",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ukm.edu.pk/ukm_Excellence/academic_2026.php",
+          "http_status": 200,
+          "title": "UKM - University of Kamalia, Toba Tek SinghUniversity of Kamalia - Academic Excellence 2026"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://ukm.edu.pk/includes/scholarship.php",
+          "http_status": 200,
+          "title": "UKM - University of Kamalia, Toba Tek SinghUniversity of Kamalia - Scholarships"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS E-Commerce & Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.ukm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Expert Advisory Board",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "Call For Donation",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "UKM Expands International Academic and Research Collaboration with UNITEN",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "Historic Hosting of a Korean Educational Delegation Welcoming a Distinguished Korean Academic Delegation",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "Zeenat Begum Scholarship",
+          "source_url": "https://ukm.edu.pk/includes/scholarship.php"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships Awarded to First Semester Position Holder Students by the Vice Chancellor",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.ukm.edu.pk/"
+        },
+        {
+          "text": "University of Kamalia - Scholarships",
+          "source_url": "https://ukm.edu.pk/includes/scholarship.php"
+        },
+        {
+          "text": "Scholarship Opportunities",
+          "source_url": "https://ukm.edu.pk/includes/scholarship.php"
+        },
+        {
+          "text": "Name of Scholarship",
+          "source_url": "https://ukm.edu.pk/includes/scholarship.php"
+        },
+        {
+          "text": "No. of Scholarships",
+          "source_url": "https://ukm.edu.pk/includes/scholarship.php"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

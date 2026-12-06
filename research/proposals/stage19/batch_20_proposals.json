@@ -1,0 +1,3320 @@
+{
+  "batch_number": 20,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "11bea27e-b5d2-5d85-8878-a58f1ea0bab1",
+      "directory_index": 203,
+      "canonical_name": "Textile Institute of Pakistan",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.tip.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://tip.edu.pk/",
+      "homepage_title": "Textile Institute Of Pakistan | Top Textile College",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://tip.edu.pk/study/academic-documents-and-certificates/",
+          "http_status": 200,
+          "title": "TIP Governance | Textile Institute Of Pakistan Board"
+        },
+        {
+          "category": "campuses",
+          "url": "https://tip.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life At Textile Institute Of Pakistan | TIP"
+        },
+        {
+          "category": "admissions",
+          "url": "https://tip.edu.pk/admission-criteria/",
+          "http_status": 200,
+          "title": "Admission Criteria | Textile Institute Of Pakistan"
+        },
+        {
+          "category": "fees",
+          "url": "https://tip.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure | Textile Institute Of Pakistan | TIP"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://tip.edu.pk/scholarships-and-financial-aid/",
+          "http_status": 200,
+          "title": "Scholarships & Financial Aid | Textile Institute Of PakistanScholarships & Financial SupportLogo Sli"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Sustainable Textile Science",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design Technology",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Textile Management & Marketing",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Apparel Manufacturing & Merchandising",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Fashion Design Management",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Science",
+          "level": "undergraduate",
+          "source_url": "https://tip.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "National Textile Foundation",
+          "source_url": "https://tip.edu.pk/"
+        },
+        {
+          "text": "Stay updated with the latest stories, achievements and events from TIP",
+          "source_url": "https://tip.edu.pk/"
+        },
+        {
+          "text": "Latest Issue",
+          "source_url": "https://tip.edu.pk/"
+        },
+        {
+          "text": "Minimum 45% marks in Intermediate from any discipline.",
+          "source_url": "https://tip.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Minimum 50% marks in Intermediate from any discipline.",
+          "source_url": "https://tip.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "* Equivalency certificate from IBCC must be submitted.",
+          "source_url": "https://tip.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Merit Criteria: Intermediate/GCE A Level (20%) + Entry Test Marks (50%) + Interview (30%)",
+          "source_url": "https://tip.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "Minimum 65% in Intermediate/Equivalent.",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 3,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 1,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 10,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 12,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 2,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 5,000/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 1,500/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        },
+        {
+          "text": "Rs. 300/-",
+          "source_url": "https://tip.edu.pk/study/academic-documents-and-certificates/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://tip.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid | Textile Institute Of Pakistan",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        },
+        {
+          "text": "scholarships and education loans",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        },
+        {
+          "text": "Types of Scholarships & Financial Aid",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        },
+        {
+          "text": "Scholarships & Financial Support",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://tip.edu.pk/scholarships-and-financial-aid/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Infrastructure",
+        "The campus offers students a peaceful, visually appealing environment away from urban chaos, fostering a healthy and conducive atmosphere for learning.",
+        "Campus Highlights",
+        "Campus Portal",
+        "MAIN CAMPUS"
+      ],
+      "sessions_detected": [
+        "Spring 2026",
+        "2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "3327348b-51a4-50f1-9b82-aa97555a4afe",
+      "directory_index": 204,
+      "canonical_name": "Thal University, Bhakkar",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Bhakkar",
+      "configured_url": "https://tu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://tu.edu.pk/",
+      "homepage_title": "Thal University Bhakkar | Official Website",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://tu.edu.pk/academics",
+          "http_status": 200,
+          "title": "All Academic Programs | Thal University Bhakkar"
+        },
+        {
+          "category": "campuses",
+          "url": "https://tu.edu.pk/campus-life",
+          "http_status": 200,
+          "title": "Campus Life | Thal University Bhakkar"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://tu.edu.pk/downloads",
+          "http_status": 200,
+          "title": "Download Center | Thal University Bhakkar"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Social Work",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Communication and Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS History",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://tu.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Platforms Built",
+          "source_url": "https://tu.edu.pk/"
+        },
+        {
+          "text": "The team engineering TU's digital campus, portals, and platforms.",
+          "source_url": "https://tu.edu.pk/"
+        },
+        {
+          "text": "Events And Latest News",
+          "source_url": "https://tu.edu.pk/"
+        },
+        {
+          "text": "Department of Political Science and International Relations",
+          "source_url": "https://tu.edu.pk/academics"
+        },
+        {
+          "text": "BS International Relations",
+          "source_url": "https://tu.edu.pk/academics"
+        },
+        {
+          "text": "Study diplomacy, foreign policy, international law, and global politics.",
+          "source_url": "https://tu.edu.pk/academics"
+        },
+        {
+          "text": "Develop expertise in journalism, digital media, public relations, broadcasting, and strategic communication.",
+          "source_url": "https://tu.edu.pk/academics"
+        },
+        {
+          "text": "Multi-cuisine dining for every palate and preference",
+          "source_url": "https://tu.edu.pk/campus-life"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Sample Papers 2027",
+          "source_url": "https://tu.edu.pk/downloads"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://tu.edu.pk/"
+        },
+        {
+          "text": "Scholarship Application Form",
+          "source_url": "https://tu.edu.pk/downloads"
+        },
+        {
+          "text": "Full overview of programmes and campus life, covering faculties, scholarships, and facilities.",
+          "source_url": "https://tu.edu.pk/downloads"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "The team engineering TU's digital campus, portals, and platforms.",
+        "Campus Life | Thal University Bhakkar",
+        "A Campus Built Around",
+        "Virtual Campus Tour",
+        "A Day in Campus Life"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "2025",
+        "2024",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "e2f555f4-859e-5943-9753-15aa14b4657a",
+      "directory_index": 206,
+      "canonical_name": "The Bolan University of Medical and Health Sciences, Quetta",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Quetta",
+      "configured_url": "http://www.bumhs.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://bumhs.edu.pk/",
+      "homepage_title": "BUMHS, QUETTA",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://bumhs.edu.pk/admission",
+          "http_status": 200,
+          "title": "BUMHS, QUETTA"
+        },
+        {
+          "category": "programs",
+          "url": "https://bumhs.edu.pk/images/exam_notifications/datesheet_3rd_year_annual_2022_23.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://bumhs.edu.pk/images/bsfall_2024/bs_fall_2024_uedp.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "https://bumhs.edu.pk/images/bsfall_2024/BS_FALL_2024_extension_notification.jpg",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "DPT is a Five years (10 Semester) program.",
+          "level": "professional",
+          "source_url": "https://bumhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS, FRCS (GLASGOW), FCPS (NEUROSURGERY)",
+          "level": "professional",
+          "source_url": "https://bumhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "MDCAT-2023",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click Here For The Results of BDS Final Professional Annual Examination Session 2021-22.",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click Here For Notification regarding Examination of MBBS Final Professional (Annual Examination) Session 2020-21..",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click Here For The Results of MBBS & BDS 3rd Professional Supplementary Examination Session 2022-23.",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click Here For Booklet of MDCAT-2026.",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click here to View the Notification for Grievances Regarding MDCAT-2026.",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click here to View the Result of MDCAT-2026.",
+          "source_url": "https://bumhs.edu.pk/"
+        },
+        {
+          "text": "Click here to View the Answer Keys of MDCAT-2026.",
+          "source_url": "https://bumhs.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "Session 2026",
+        "2026",
+        "Session 2024-25",
+        "Session 2025-29",
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "5a92122b-0823-5ca1-940c-eec1501a6bef",
+      "directory_index": 207,
+      "canonical_name": "The Ganj Shakar University, Pakpattan",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Pakpatan",
+      "configured_url": "https://www.gsu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gsu.edu.pk/",
+      "homepage_title": "Home - Ganj Shakar University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://gsu.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions - Ganj Shakar University"
+        },
+        {
+          "category": "programs",
+          "url": "https://gsu.edu.pk/faculties/",
+          "http_status": 200,
+          "title": "Faculties - Ganj Shakar University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Radiography & Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Agriculture Sciences",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://gsu.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "FSc (Pre-Medical) with Biology, Physics and Chemistry, A-Level or an equivalent qualification.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "Intermediate (HSSC), A-Level, DAE or an equivalent qualification with Mathematics.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "Applicants who have not studied Mathematics at Intermediate level (Pre-Medical students) must complete",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "FA, FSc, GCE A-Level or an equivalent qualification.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "HEC Law Admission Test (LAT)",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "50% marks",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "FA, FSc, I.Com or an equivalent qualification.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "GCE A-Level with at least three subjects from an IBCC-recognised institution.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "15,000 books",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "View Scholarship Policy",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "Scholarships are awarded in accordance with The Ganj Shakar University\u2019s approved Scholarship Policy.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "Scholarships are applicable to tuition fees only.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "The Registration Fee is payable separately, is non-refundable, and is not covered under the scholarship.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        },
+        {
+          "text": "Students become eligible for scholarship consideration only after completing their registration.",
+          "source_url": "https://gsu.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Student-centred Campus",
+        "We are here to help reach out for admissions guidance, general information or to arrange a campus visit.",
+        "If you have any questions before visiting the campus, our admissions team is here to help.",
+        "adjacent to the campus.",
+        "What facilities are available on campus?",
+        "Campus-wide Wi-Fi"
+      ],
+      "sessions_detected": [
+        "2025",
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "68a17732-abc0-5860-ab95-adf019741ce9",
+      "directory_index": 208,
+      "canonical_name": "The Green International University, Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://www.giu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.giu.edu.pk/",
+      "homepage_title": "Green International University \u2013 Apply Now | GIU",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.giu.edu.pk/campus-facilities",
+          "http_status": 200,
+          "title": "Explore GIU Campus Facilities | Green International University"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.giu.edu.pk/programs",
+          "http_status": 200,
+          "title": "Apply GIU Degree Programs | Green International University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.giu.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Explore Affordable Programs | GIU"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.giu.edu.pk/admission-policy",
+          "http_status": 200,
+          "title": "Admission Policy \u2013 What You Need to Know | GIU"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.giu.edu.pk/scholarship-policy",
+          "http_status": 200,
+          "title": "Scholarship Policy \u2013 Learn How to Get a Scholarship | GIU"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Rehabilitation Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Public Health",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS BA",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech (Financial Technology)",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media and Mass Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Policy & Governance",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Medical Diagnostic Ultrasound",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Nutrition & Dietetics",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Anesthesia Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics and Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Literature",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Biochemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Nutrition and Dietetics",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Litrature",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP & PG",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/M.phil",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Thesis Fee (at the time of submission of thesis)",
+          "level": "postgraduate",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Thesis Fee (at the time of submission of thesis)",
+          "level": "doctoral",
+          "source_url": "https://www.giu.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Operation Theatre Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Perfusion",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renal Dialysis Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography & Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Ultrasound Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Green International University \u2013 Apply Now | GIU",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "About Green International University",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "Green International University",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "Why Choose Green International University",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "Green International University (GIU), Lahore, successfully held its 1st ORIC Steering Committee Meeting, chaired by Prof. Dr. Mubbsher Munawar Khan, R...",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "PNMC Delegation Visits Green Nursin...",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "A delegation from the Pakistan Nursing and Midwifery Council (PNMC), led by Convener Mr. Nouman Ali, visited Green Nursing School at Ali Fatima Hospit...",
+          "source_url": "https://www.giu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "170,750",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "184,250",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "1,474,000",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "1,500,000",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "137,500",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "151,000",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "604,000",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        },
+        {
+          "text": "630,000",
+          "source_url": "https://www.giu.edu.pk/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Policy",
+          "source_url": "https://www.giu.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIP POLICY /FINANCIAL ASSISTANCE",
+          "source_url": "https://www.giu.edu.pk/admission-policy"
+        },
+        {
+          "text": "Scholarship Policy \u2013 Learn How to Get a Scholarship | GIU",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy"
+        },
+        {
+          "text": "Scholarship Policy Fall 2026",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy"
+        },
+        {
+          "text": "Following scholarship policy for Fall-2026 is effective from 01 July 2026.",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy"
+        },
+        {
+          "text": "Scholarship % on Tuition Fee",
+          "source_url": "https://www.giu.edu.pk/scholarship-policy"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Facilities",
+        "Campus Security and Surveillance Policy",
+        "Explore GIU Campus Facilities | Green International University",
+        "CAMPUS FACILITIES"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2025",
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "cb4c6cbd-57fd-5911-be5d-e698bae7105d",
+      "directory_index": 209,
+      "canonical_name": "The Nazeer Hussain University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.nhu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://nhu.edu.pk/",
+      "homepage_title": "Nazeer Hussain University (NHU) - Karachi",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://nhu.smartcampusses.co//Student",
+          "http_status": 200,
+          "title": "Smart Campuses | Student Portal"
+        },
+        {
+          "category": "admissions",
+          "url": "https://nhu.smartcampusses.co/Admission/",
+          "http_status": 200,
+          "title": "Smart Campuses | Admission Form"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://nhu.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Eligibility Criteria - Nazeer Hussain University"
+        },
+        {
+          "category": "programs",
+          "url": "https://nhu.edu.pk/wp-content/uploads/2026/04/Academic-Calendar-2026-Updated.png",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "fees",
+          "url": "https://nhu.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - Nazeer Hussain University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BE Technology",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 4 years",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 2 years",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 1.5 & 2 years",
+          "level": "postgraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm-D Students Visiting Genix Pharma",
+          "level": "professional",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical students visited General Tyre Company",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm-D students had the privilege of visiting Genix...",
+          "level": "professional",
+          "source_url": "https://nhu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-1.5(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-2(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-AI(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-CyS(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-AI(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-BM(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-CS(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-CY(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-PT(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-4(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-2(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-4 E(E)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-4 M(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-COMMERCE(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-IBF(M)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-IBF(E)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS.COMMERCE(E)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT(M)",
+          "level": "professional",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil(W)",
+          "level": "postgraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 1.5(W)",
+          "level": "postgraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 2(W)",
+          "level": "postgraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BA(E)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BM - 1.5(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BM - 2(W)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm.D(M)",
+          "level": "professional",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-1.5",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-2",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-AI",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-CyS",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-AI",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-BM",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-CS",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-CY",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-PT",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed-4",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-2",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-4 E",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-4 M",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-COMMERCE",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-IBF",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS.COMMERCE",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 1.5",
+          "level": "postgraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 2",
+          "level": "postgraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BA",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BM - 1.5",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-BM - 2",
+          "level": "undergraduate",
+          "source_url": "https://nhu.smartcampusses.co/Admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science/Software Engineering/Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(CS) / BS(SE) / BS(AI)",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Technology Programs",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP - Physical Therapy",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP - Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP - Business Management",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science/Software Engineering/Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://nhu.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Bilateral Agreement Signing Ceremony",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "International Education Programs",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "5th International Conference of PNQAHE",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "Bilateral Agreement between NAVTTC and NHU",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "Our students showcased their skills at the Diplomatic Model United Nations",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "Our BBA Students Visit Multinational Export Bureau",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "NHU students visit National Incubation Center-Karachi",
+          "source_url": "https://nhu.edu.pk/"
+        },
+        {
+          "text": "Bilateral Relations Pakistan & Indonesia",
+          "source_url": "https://nhu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 20,000/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 7,500/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 1,000/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 136,500/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 79,275/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 99,225/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 82,950/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        },
+        {
+          "text": "Rs. 52,800/-",
+          "source_url": "https://nhu.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship NHU",
+          "source_url": "https://nhu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Purpose-Built Campus",
+        "Smart Campuses | Student Portal",
+        "Smart Campuses",
+        "Smart Campuses | Admission Form"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "Spring 2026",
+        "Fall 2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "63d082e6-2123-5629-81fd-80c62436e298",
+      "directory_index": 210,
+      "canonical_name": "The Shaikh Ayaz University, Shikarpur Sindh",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Shikarpur",
+      "configured_url": "https://saus.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://saus.edu.pk/",
+      "homepage_title": "Home - The Shaikh Ayaz University Shikarpur",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://saus.edu.pk/new-campus/",
+          "http_status": 200,
+          "title": "New Campus Under Construction - The Shaikh Ayaz University Shikarpur"
+        },
+        {
+          "category": "admissions",
+          "url": "https://saus.edu.pk/admission-requirements/",
+          "http_status": 200,
+          "title": "Admission Requirements - The Shaikh Ayaz University ShikarpurAdmission Requirements | Shaikh Ayaz Un"
+        },
+        {
+          "category": "fees",
+          "url": "https://saus.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - The Shaikh Ayaz University ShikarpurFee Structure \u2013 Shaikh Ayaz University Shikarpur"
+        },
+        {
+          "category": "programs",
+          "url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "http_status": 200,
+          "title": "Degree Programs - The Shaikh Ayaz University Shikarpur"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://saus.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships - The Shaikh Ayaz University ShikarpurScholarships & Support | Shaikh Ayaz University S"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (English)",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Mathematics)",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(COM), B.Ed, BS(ENG), BS(MATH)",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language & Literature",
+          "level": "undergraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Finance",
+          "level": "postgraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English",
+          "level": "postgraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://saus.edu.pk/academic-areas-of-saus/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of Basic Sciences & Related Studies",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "Examination Office",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "Senate",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "International Conference",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "Students with HSSC (Pre\u2011Medical) must pass a",
+          "source_url": "https://saus.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "National Computing Education Accreditation Council (NCEAC)",
+          "source_url": "https://saus.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "5 seats for international applicants.",
+          "source_url": "https://saus.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "Examination Fee",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "10,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "16,500",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "11,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "18,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "13,500",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "15,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        },
+        {
+          "text": "50,000",
+          "source_url": "https://saus.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://saus.edu.pk/"
+        },
+        {
+          "text": "Scholarships - The Shaikh Ayaz University Shikarpur",
+          "source_url": "https://saus.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarships & Support | Shaikh Ayaz University Shikarpur",
+          "source_url": "https://saus.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarships & Financial Support",
+          "source_url": "https://saus.edu.pk/scholarships/"
+        },
+        {
+          "text": "There is Variety of scholarships opportunities available to students on merit and need based",
+          "source_url": "https://saus.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "New Campus Under Construction",
+        "Degree & Training Programme Offered at Campus",
+        "Commemoration of Marka-e-Haq: Campus Rally at",
+        "New Campus Under Construction - The Shaikh Ayaz University Shikarpur",
+        "Campus Visit",
+        "Main Campus Under Construction"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "ca637adb-34b8-5d09-a752-d09bab84d423",
+      "directory_index": 211,
+      "canonical_name": "The Sindh Institute of Physical Medicine and Rehabilitation, Karachi",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": null,
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": null,
+      "homepage_title": null,
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION",
+      "notes": "No official_website_url in DB"
+    },
+    {
+      "institution_id": "062cf0a8-324d-52c6-8960-118b47e8298f",
+      "directory_index": 212,
+      "canonical_name": "The Superior University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.superior.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.superior.edu.pk/",
+      "homepage_title": "Admissions Open Fall 2026 | Discover your 3C AdvantagesCloseMenu",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.superior.edu.pk/about-us/our-campuses/",
+          "http_status": 200,
+          "title": "Universities in Lahore \u2013 Superior University CampusesCloseMenu"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.superior.edu.pk/partnerships-and-collaborations/academic-partnerships/",
+          "http_status": 200,
+          "title": "Academic Partnerships - Superior UniversityCloseMenu"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.superior.edu.pk/admissions-2/",
+          "http_status": 200,
+          "title": "Admissions - Superior UniversityCloseMenu"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships - Superior UniversitySuperior University Scholarship PortalCloseMenu"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - Superior UniversityCloseMenu"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs (ADP)",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Culinary Arts Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons.)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (Azra Naheed Medical College)",
+          "level": "professional",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (Azra Naheed Dental College)",
+          "level": "professional",
+          "source_url": "https://www.superior.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Business Administration",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Analytics",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Banking and Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Construction & Engineering Management",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 1.5 year",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 2 years",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Culinary Arts and Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality and Tourism Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Economics",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Commerce",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Commerce & Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Economics",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Accounting & Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Ecommerce",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Data Science",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Artificial Intelligence",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Information Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Project Management",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Information Security",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Internet of Things (IoT)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Gaming & Animation",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronics and Computing",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Applied Computing",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Avionics Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics & Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Engineering Technology (AI)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Engineering Technology (Cyber)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pharmaceutics",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health, MS Anesthesia Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Medical Laboratory Sciences, MS Allied Health Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Rehabilitation sciences, MS Physical Therapy",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Speech Language Pathology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics, BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Diagnostic Ultrasound Technology (DUT)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics And cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology (Operation Theatre Technology)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health, BS Sports Science and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nuclear Medicine Technology (NMT)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiation Therapy Technology (RTT)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Perfusion Technology, BS Respiratory Therapy",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renal Dialysis Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency and intensive Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Speech Language Pathology, BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Hygiene, BS Audiology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biochemistry, PhD Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Zoology, MS Botany",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biochemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Microbiology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Climate Change and Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Sciences in Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Communication Studies, PhD Clinical Psychology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS International Relations",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Media & Mass Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Art & Design",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Visual Communication Design",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education, PhD Islamic Studies, PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Linguistics",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Urdu",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language & Literature",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Plant Breeding and Genetics",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Plant Breeding and Genetics",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Agriculture",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be enrolled in the 1st semester/year of selected disciplines.",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee Structure",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP & Post-ADP",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons).",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Sciences with Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Engineering Technology (Al)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anaesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry & Vision Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology (MIT)",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Perfusion",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Respiratory Therapy",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renal and Dialysis Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Safety and Quality Management",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Occupational Therapy",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Speech Language Pathology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Bs Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Bs Dental Hygiene",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Audiology",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (4 years, 8 semesters)",
+          "level": "professional",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D in Business Administration",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Economics",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Commerce",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D in Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Data Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Artificial Intelligence",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Biochemistry",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Zoology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Botany",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Clinical Psychology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Communication Studies",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Education",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Eastern Medicine",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Allied Health Sciences (Nutrition and Dietetics)",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Rehabilitation Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Food Science and Technology",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD AHS (Medical Imaging Technology & Diagnostic Ultrasound)",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physical Therapy",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD AHS (Medical Laboratory Technology)",
+          "level": "doctoral",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Anaesthesia Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Medical Laboratory Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Allied Health Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Rehabilitation Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Speech Language & Pathology",
+          "level": "postgraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Web Design and Development",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Partners",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Regulations",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Contact Alumni Relations Office",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Internationalization",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "International Programs",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Why Superior for International Program",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "How to apply as an International Student",
+          "source_url": "https://www.superior.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Have a monthly family income of less than Rs. 500,000.",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/"
+        },
+        {
+          "text": "The PhD scholars shall teach two courses per semester as a \"Research Associate\", in lieu of stipend of Rs. 50,000/-",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        },
+        {
+          "text": "195,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        },
+        {
+          "text": "1,640,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        },
+        {
+          "text": "185,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        },
+        {
+          "text": "1,560,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        },
+        {
+          "text": "150,000",
+          "source_url": "https://www.superior.edu.pk/academics/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Unlock your potential with our range of scholarships, paving the way for exceptional minds to thrive at Superior University.",
+          "source_url": "https://www.superior.edu.pk/"
+        },
+        {
+          "text": "Looking to Apply for a Scholarship?",
+          "source_url": "https://www.superior.edu.pk/admissions-2/"
+        },
+        {
+          "text": "View Scholarships",
+          "source_url": "https://www.superior.edu.pk/admissions-2/"
+        },
+        {
+          "text": "Are scholarships or financial aid available?",
+          "source_url": "https://www.superior.edu.pk/admissions-2/"
+        },
+        {
+          "text": "Scholarships - Superior University",
+          "source_url": "https://www.superior.edu.pk/admissions-2/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Our Campuses",
+        "Main Campus",
+        "Gold Campus",
+        "City Campus",
+        "Faisalabad Campus",
+        "Rahim Yar Khan Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2024",
+        "2025",
+        "Spring 2026",
+        "2026",
+        "Spring 2026-27"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "7ed46cb7-e53c-50dc-8ff2-8a217d9a5d57",
+      "directory_index": 213,
+      "canonical_name": "The University of Agriculture, D. I. Khan",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Dera Ismail Khan",
+      "configured_url": "https://www.uad.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uad.edu.pk/",
+      "homepage_title": "UAD \u2014 D.I.Khan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.uad.edu.pk/cms_pro/applicant_login.php",
+          "http_status": 200,
+          "title": "Applicant Login - UAD"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.uad.edu.pk/revamp/office.php?id=8",
+          "http_status": 200,
+          "title": "UAD \u2014 D.I.Khan"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uad.edu.pk/revamp/fee_structure.php",
+          "http_status": 200,
+          "title": "UAD \u2014 D.I.Khan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uad.edu.pk/revamp/scholarships.php",
+          "http_status": 200,
+          "title": "UAD \u2014 D.I.Khan"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.uad.edu.pk/revamp/photo_gallery.php",
+          "http_status": 200,
+          "title": "UAD \u2014 D.I.Khan"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Office",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Department of Irrigation & Drainage",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Dr. Muhammad Latif Gondal",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "CGPA Calculator",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Interactive GPA and CGPA tools for calculating semester results.",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Irrigation & Drainage",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "Office Navigation",
+          "source_url": "https://www.uad.edu.pk/revamp/office.php?id=8"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.uad.edu.pk/"
+        },
+        {
+          "text": "The University of Agriculture offers different Scholarships:",
+          "source_url": "https://www.uad.edu.pk/revamp/scholarships.php"
+        },
+        {
+          "text": "HEC Ehsas Scholarship",
+          "source_url": "https://www.uad.edu.pk/revamp/scholarships.php"
+        },
+        {
+          "text": "HEC Need Based Scholarship",
+          "source_url": "https://www.uad.edu.pk/revamp/scholarships.php"
+        },
+        {
+          "text": "HEC-German Need Based Scholarships",
+          "source_url": "https://www.uad.edu.pk/revamp/scholarships.php"
+        },
+        {
+          "text": "UAD Need Based Scholarship",
+          "source_url": "https://www.uad.edu.pk/revamp/scholarships.php"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Access high-tech academic resources and campus directories instantly.",
+        "Campus Life & Gallery"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

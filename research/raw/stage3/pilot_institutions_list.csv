@@ -1,0 +1,21 @@
+pilot_id,record_id,canonical_name,province_territory,sector,institution_type_broad,official_website_url,research_priority
+P01,e4b57497-e442-585f-944f-2860eddefd7b,University of the Punjab,Punjab,public,general_large,https://www.upu.edu.pk,HIGH
+P02,113b2d5c-090e-55be-a086-86c09abe309a,COMSATS University Islamabad,ICT,public,engineering_cs,https://www.comsats.edu.pk/,HIGH
+P03,7a975345-0830-5259-abd8-9c30df63eca5,National University of Sciences & Technology,ICT,public,engineering_science,https://www.nust.edu.pk/,HIGH
+P04,6fcfc0cd-464a-5637-a069-263da43397ce,Quaid-i-Azam University,ICT,public,general_research,https://www.qau.edu.pk/,HIGH
+P05,3b8415fc-4b0c-569a-841a-8ae80a466a98,University of Karachi,Sindh,public,general_large,https://www.uok.edu.pk/,HIGH
+P06,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,University of Balochistan,Balochistan,public,general,https://www.uob.edu.pk/,HIGH
+P07,ab9debd3-860b-553c-b455-b4b9413a10e1,University of Engineering & Technology,Khyber_Pakhtunkhwa,public,engineering,https://www.uetpeshawar.edu.pk/,HIGH
+P08,9339d853-e25c-544e-9d9d-0d0038cf5af0,University of Central Punjab,Punjab,private,general_private,https://www.ucp.edu.pk/,HIGH
+P09,209bfe73-b7cc-5252-88a7-80f15aef6e38,Aga Khan University,Sindh,private,medical_private,http://www.aku.edu/,HIGH
+P10,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,King Edward Medical University,Punjab,public,medical_public,http://www.kemu.edu.pk/,HIGH
+P11,498df844-afa7-53a3-88f7-97c7976e9822,University of Agriculture,Punjab,public,agriculture,http://www.uaf.edu.pk/,MEDIUM
+P12,3f29d034-a1b0-5fa5-9850-cd272f6aa462,University of Engineering & Technology Lahore,Punjab,public,engineering,http://www.uet.edu.pk/,HIGH
+P13,321f809d-5cf8-50f7-ac90-52182e096556,Shaheed Benazir Bhutto Women University,Khyber_Pakhtunkhwa,public,women_university,http://www.sbbwu.edu.pk/,MEDIUM
+P14,15273e3e-da10-5f5b-baf2-3300af417041,The Azad Jammu & Kashmir University of Bhimber,AJK,public,general,https://ajkuob.edu.pk/,MEDIUM
+P15,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Karakurum International University,Gilgit_Baltistan,public,general,http://www.kiu.edu.pk/,MEDIUM
+P16,3535665d-8eb9-5e85-b5ff-10f965694507,National University of Modern Languages,ICT,public,languages_arts,http://www.numl.edu.pk/,MEDIUM
+P17,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah International University,ICT,private,general_private,https://www.riphah.edu.pk/,MEDIUM
+P18,76bece51-c043-553e-b3ee-8f94108c82fe,National University of Computer & Emerging Sciences,ICT,private,cs_engineering_private,https://www.nu.edu.pk/,HIGH
+P19,56a7b6b1-57f5-561f-93ae-96c98e486562,Air University,ICT,public,engineering_specialized,http://www.au.edu.pk/,MEDIUM
+P20,e9120e91-dff5-5d9d-8a6d-2db0fc110441,Mehran University of Engineering & Technology,Sindh,public,engineering,https://www.muet.edu.pk/,MEDIUM

@@ -1,0 +1,2484 @@
+{
+  "batch_number": 19,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "1101d18e-3b9a-5ddf-81c7-1c32857ddb82",
+      "directory_index": 193,
+      "canonical_name": "Shuhada-e-Army Public School University of Technology, Nowshera",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Nowshehra",
+      "configured_url": "http://uotnowshera.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uotnowshera.edu.pk/",
+      "homepage_title": "University of Technology, Nowshera",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uotnowshera.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u2013 University of Technology, Nowshera"
+        },
+        {
+          "category": "programs",
+          "url": "https://uotnowshera.edu.pk/department-of-electrical-engineering-technology/",
+          "http_status": 200,
+          "title": "DEPARTMENT OF ELECTRICAL ENGINEERING TECHNOLOGY \u2013 University of Technology, Nowshera"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uotnowshera.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "SCHOLARSHIPS \u2013 University of Technology, Nowshera"
+        },
+        {
+          "category": "fees",
+          "url": "https://uotnowshera.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 University of Technology, Nowshera"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "http_status": 200,
+          "title": "Admissions Eligibility Criteria \u2013 University of Technology, Nowshera"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Be a part of",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Admissions Fall 2026 Open -",
+          "level": "doctoral",
+          "source_url": "https://uotnowshera.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Engg Technology and BS Robotics Programs Online Admission Apply Click Here",
+          "level": "postgraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / PhD Online Admission Apply Click Here",
+          "level": "doctoral",
+          "source_url": "https://uotnowshera.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Porgrams",
+          "level": "doctoral",
+          "source_url": "https://uotnowshera.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electronics Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Energy Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Information Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Renewable Energy Engineering",
+          "level": "postgraduate",
+          "source_url": "https://uotnowshera.edu.pk/admissions-eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Directorate of Examination",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Cancellation of Admission",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "2nd International Conference on Technology and Sustainable Solutions. For details",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "LATEST NEWS",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "2nd International Conference on Technology and Sustainable Solutions-",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "National Technology Council (NTC)",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "PEO3: Contribute towards socio-economic development by adhering to professional obligations and ethical standards.",
+          "source_url": "https://uotnowshera.edu.pk/department-of-electrical-engineering-technology/"
+        },
+        {
+          "text": "Investigation (SA4)",
+          "source_url": "https://uotnowshera.edu.pk/department-of-electrical-engineering-technology/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Ehsaas Scholarships",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Need Base Scholarships",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Merit Based Scholarships",
+          "source_url": "https://uotnowshera.edu.pk/"
+        },
+        {
+          "text": "Vice chancellor Scholarships",
+          "source_url": "https://uotnowshera.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "ON CAMPUS",
+        "Our Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "012cca2a-770a-5943-8dc7-05d6d9b334ac",
+      "directory_index": 194,
+      "canonical_name": "Sindh Agriculture University, Tandojam",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Hyderabad",
+      "configured_url": "http://www.sau.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.sau.edu.pk/",
+      "homepage_title": "Sindh Agriculture University, TandojamCareer SliderMeet Our OfficialsSAU \u2013 Quick Links SectionSAU Footer \u2013 Sindh Agriculture University, Tandojam",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.sau.edu.pk/",
+          "http_status": 200,
+          "title": "Home \u00b7 Sindh Agriculture University, Tandojam"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.sau.edu.pk/rules-and-regulations-governing-graduate-program-under-semester-system.php",
+          "http_status": 200,
+          "title": "Sindh Agriculture University, TandojamSAU Footer \u2013 Sindh Agriculture University, Tandojam"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.sau.edu.pk/sub-campus-colleges/",
+          "http_status": 404,
+          "title": "404 Not Found"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.sau.edu.pk/feed-back.php",
+          "http_status": 200,
+          "title": "Feedback - Sindh Agriculture UniversitySindh Agriculture University, TandojamSAU Footer \u2013 Sindh Agri"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Sc. (Hons.) in Food Sciences & Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.sau.edu.pk/rules-and-regulations-governing-graduate-program-under-semester-system.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Rules And Regulations Governing Graduate Program Under Semester System",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Admission Regulations",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Irrigation and Drainage",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Anatomy and Histology",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "International Ranking",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Stay updated with the latest happenings at SAU",
+          "source_url": "https://www.sau.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.sau.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.sau.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Sub Campus/ Colleges",
+        "Sub-Campus Umerkot",
+        "SAU Campus, Umerkot",
+        "Campus Life",
+        "Campus Hub",
+        "Director Campus Security"
+      ],
+      "sessions_detected": [
+        "Session 2027",
+        "Fall 2026",
+        "2024",
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e49167fa-8071-5b92-9f4f-c5a1309c6a9c",
+      "directory_index": 195,
+      "canonical_name": "Sindh Institute of Management & Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.simat.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://simat.edu.pk/",
+      "homepage_title": "Sindh Institute Of Management & Technology",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://forms.simat.edu.pk/admission-form/",
+          "http_status": 200,
+          "title": "Admission Form \u2013 forms"
+        },
+        {
+          "category": "fees",
+          "url": "https://forms.simat.edu.pk/fee-voucher/",
+          "http_status": 200,
+          "title": "FEE VOUCHER \u2013 forms"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://simat.edu.pk/index.php/scholarship/",
+          "http_status": 200,
+          "title": "Scholarship/Financial Aid \u2013 Sindh Institute Of Management & Technology"
+        },
+        {
+          "category": "programs",
+          "url": "https://forms.simat.edu.pk/coordination-form/",
+          "http_status": 200,
+          "title": "Coordination Form \u2013 forms"
+        },
+        {
+          "category": "campuses",
+          "url": "https://simat.edu.pk/index.php/campus-other-facilities/",
+          "http_status": 200,
+          "title": "Campus & Other Facilities \u2013 Sindh Institute Of Management & Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA (4 years)",
+          "level": "undergraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Science) (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Technology)",
+          "level": "undergraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.E.Technology (Electrical)",
+          "level": "undergraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS ELECTRICAL ENGINEERING TECHNOLOGY",
+          "level": "postgraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS MECHANICAL ENGINEERING TECHNOLOGY",
+          "level": "postgraduate",
+          "source_url": "https://simat.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (F)",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-TECH (mech)",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical",
+          "level": "postgraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-TECH (elec)",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical",
+          "level": "postgraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (R)",
+          "level": "postgraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (N/R)",
+          "level": "postgraduate",
+          "source_url": "https://forms.simat.edu.pk/admission-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/coordination-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA F 2 Years",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/coordination-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS- TECH",
+          "level": "undergraduate",
+          "source_url": "https://forms.simat.edu.pk/coordination-form/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Journal of Global Perspective(IJGP)",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "International Conferences",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "International conference 2023",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "International Conference 2022",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "Coordination",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "Late CRF",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "Matric",
+          "source_url": "https://forms.simat.edu.pk/admission-form/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://simat.edu.pk/"
+        },
+        {
+          "text": "Scholarship/Financial Aid \u2013 Sindh Institute Of Management & Technology",
+          "source_url": "https://simat.edu.pk/index.php/scholarship/"
+        },
+        {
+          "text": "Scholarship/Financial Aid",
+          "source_url": "https://simat.edu.pk/index.php/scholarship/"
+        },
+        {
+          "text": "1. Talent Hunt Scholarship Program",
+          "source_url": "https://simat.edu.pk/index.php/scholarship/"
+        },
+        {
+          "text": "Position holders of National & International Examinations are sent letters through their colleges to inform them of their scholarship award.",
+          "source_url": "https://simat.edu.pk/index.php/scholarship/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus & Other Facilities",
+        "Campus & Other Facilities \u2013 Sindh Institute Of Management & Technology"
+      ],
+      "sessions_detected": [],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b9e3133a-1a4f-5310-a8c7-d1e4f9eeea20",
+      "directory_index": 196,
+      "canonical_name": "Sindh Institute of Medical Sciences",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.siut.org",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://siut.org/",
+      "homepage_title": "SIUT | Free Kidney & Urology Care in Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://siut.org/education-training/academic-activities",
+          "http_status": 200,
+          "title": "Academic Activities | SIUT"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Donate Now",
+          "source_url": "https://siut.org/"
+        },
+        {
+          "text": "Provide free state-of-the-art medical care without discrimination.",
+          "source_url": "https://siut.org/"
+        },
+        {
+          "text": "Latest updates,",
+          "source_url": "https://siut.org/"
+        },
+        {
+          "text": "Global Paediatric Urology Experts Gather at SIUT",
+          "source_url": "https://siut.org/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2025",
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "7d68b9e7-c3c8-5713-9aea-4e04d2bd3bec",
+      "directory_index": 197,
+      "canonical_name": "Sindh Madresatul Islam University",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.smiu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.smiu.edu.pk/",
+      "homepage_title": "Sindh Madressatul Islam University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "http_status": 200,
+          "title": "Sindh Madressatul Islam University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "http_status": 200,
+          "title": "Sindh Madressatul Islam University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "http_status": 200,
+          "title": "Sindh Madressatul Islam University"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "http_status": 200,
+          "title": "Sindh Madressatul Islam University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.smiu.edu.pk/students/scholarships",
+          "http_status": 200,
+          "title": "Sindh Madressatul Islam University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (After 14 years of Education)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Entrepreneurship)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Public Administration)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Economics)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS AI",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (04-Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (02-Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (1.5-Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Tech",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/undergraduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 1.5 Years",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 2 Years",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Management Sciences)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Public Administration)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Media Studies Research Track)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Linguistics)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Development Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in EPM",
+          "level": "diploma",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Education)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Environmental Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science (Morning)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Software Engineering (Morning)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Software Engineering (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Food Science and Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Climate Change",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Morning)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-2 years (Morning)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-2 years (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-English",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Education",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (4 years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (2 years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (1.5 years)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (2.5 years)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 years)",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Mangement Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.PHIL. Education",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Linguistics",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Artificial Intelligenece",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Environmental Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Education",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Media Studies",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Banking and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 4 years",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 2.5 years",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 1.5 years",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science (E)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Software Engineering (E)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Artificial Intelligence (E)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 2.5 years (E & W)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. 1.5 years (E & W)",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 2 - years",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 1.5 years",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Management Science",
+          "level": "undergraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil.-Education",
+          "level": "postgraduate",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Artificial Intelligence",
+          "level": "doctoral",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination System",
+          "source_url": "https://www.smiu.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.smiu.edu.pk/"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "https://www.smiu.edu.pk/"
+        },
+        {
+          "text": "Enter your email address to get the latest University news, special events and student activities delivered right to your inbox.",
+          "source_url": "https://www.smiu.edu.pk/"
+        },
+        {
+          "text": "Examination Fee",
+          "source_url": "https://www.smiu.edu.pk/admissions/fee-structure"
+        },
+        {
+          "text": "Intermediate with Science or Equivalent Qualification",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation"
+        },
+        {
+          "text": "Intermediate or Equivalent Qualification",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation"
+        },
+        {
+          "text": "NTS GAT-General with at least 50%",
+          "source_url": "https://www.smiu.edu.pk/admissions/minimum-criteria-and-seat-allocation"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.smiu.edu.pk/"
+        },
+        {
+          "text": "SMIU Scholarships",
+          "source_url": "https://www.smiu.edu.pk/students/scholarships"
+        },
+        {
+          "text": "Khairpur Need Cum Merit Scholarship 2025\u201326",
+          "source_url": "https://www.smiu.edu.pk/students/scholarships"
+        },
+        {
+          "text": "Scholarship Notice",
+          "source_url": "https://www.smiu.edu.pk/students/scholarships"
+        },
+        {
+          "text": "Scholarship Application Form",
+          "source_url": "https://www.smiu.edu.pk/students/scholarships"
+        },
+        {
+          "text": "The scholarship page should contain the notice, downloadable application form, and the Google Form link for submission.",
+          "source_url": "https://www.smiu.edu.pk/students/scholarships"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "SPRING 2024",
+        "Spring 2027",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f7023a1a-64de-52d4-a975-24f52cff6e9e",
+      "directory_index": 198,
+      "canonical_name": "Sir Syed (CASE) Institute of Technology, Islamabad",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "https://case.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://case.edu.pk/",
+      "homepage_title": "Home - Sir Syed CASE Institute of Technology",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.case.edu.pk/CMIS/FORMS/SECUREFORMS/frmStudentLogin.aspx",
+          "http_status": 200,
+          "title": ".:: CASE: Center For Advanced Studies In Engineering ::."
+        },
+        {
+          "category": "programs",
+          "url": "https://case.edu.pk/dvp/",
+          "http_status": 200,
+          "title": "Degree Verification Program - Sir Syed CASE Institute of TechnologyAccessibility ToolsIncrease TextD"
+        },
+        {
+          "category": "fees",
+          "url": "https://case.edu.pk/fee-structure-scholarships/",
+          "http_status": 200,
+          "title": "Fee Structure & Scholarships - Sir Syed CASE Institute of TechnologyAccessibility ToolsIncrease Text"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://case.edu.pk/fee-structure-scholarships/#ZRBF",
+          "http_status": 200,
+          "title": "Fee Structure & Scholarships - Sir Syed CASE Institute of TechnologyAccessibility ToolsIncrease Text"
+        },
+        {
+          "category": "campuses",
+          "url": "https://case.edu.pk/societies-and-clubs/",
+          "http_status": 200,
+          "title": "Societies and Clubs - Sir Syed CASE Institute of TechnologyAccessibility ToolsIncrease TextDecrease "
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD programs",
+          "level": "doctoral",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD faculty from leading universities at home and abroad",
+          "level": "doctoral",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Data Science",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Financial Technology",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Vision Sciences & Optometry",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in English",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Mathematics with Data Science",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Engineering Management",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Microbiology",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Programs",
+          "level": "postgraduate",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (MLT, MIT, VSO, OTT)",
+          "level": "undergraduate",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Student engineers who have represented Pakistan at international robotics competitions.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "The official platform linking graduates across the world \u2014 every alumnus is automatically a member.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "The Center for Advanced Studies in Engineering opens in Islamabad as a national hub for higher learning in engineering.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Proven on international stages",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Academic transcripts (Matric/O-Level and Inter/A-Level for UG; degree transcripts for MS/PhD)",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Grant opportunities and funded projects that connect faculty and students with national research priorities.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "The CASE Robotics Group designs and builds competition robots that have represented Pakistan internationally.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Recognition earned by our students, faculty and alumni \u2014 at home and on international stages.",
+          "source_url": "https://case.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 2,000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 15,000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 25,000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 5000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 1,26,000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 10,000 Per Crd Hr",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 96000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Rs. 78000",
+          "source_url": "https://case.edu.pk/fee-structure-scholarships/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Fee structure & scholarships",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "ZRBF fully funded scholarship",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Requirements, deadlines, fees, scholarships and answers to common questions \u2014 your complete admissions guide.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Review fees, apply for scholarships and complete enrolment.",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "Fees & scholarships \u2192",
+          "source_url": "https://case.edu.pk/"
+        },
+        {
+          "text": "What scholarships and financial aid are available?",
+          "source_url": "https://case.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "See the campus",
+        "Take a guided video tour of our Islamabad campus, labs and student spaces.",
+        "Yes. The institute provides hostel accommodation and transport facilities; both are detailed under Campus Life.",
+        "Funded societies and clubs, sport, community and the facilities that make campus feel like home.",
+        "Sport, culture and community across campus"
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2026",
+        "FALL 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "7560314b-3084-5ed2-be02-4239753115bb",
+      "directory_index": 199,
+      "canonical_name": "Sir Syed University of Engineering & Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.ssuet.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ssuet.edu.pk/",
+      "homepage_title": "Sir Syed University of Engineering and Technology",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.ssuet.edu.pk/ssuet-admissions/studentlogin",
+          "http_status": 200,
+          "title": "Student Login Sir Syed University of Engineering and Technology"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "http_status": 200,
+          "title": "Management of the University - Sir Syed University of Engineering and Technology"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.ssuet.edu.pk/scholarship-and-financial-assistance/",
+          "http_status": 200,
+          "title": "Scholarship and Financial Assistance - Sir Syed University of Engineering and Technology"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.ssuet.edu.pk/wp-content/uploads/Semster_Fee_Challan-fillable.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.ssuet.edu.pk/admissions/undergraduate-admissions/#TI-EC",
+          "http_status": 200,
+          "title": "Undergraduate Admissions 2026 - Sir Syed University of Engineering and Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D. Policy",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS and PhD Reports/Thesis",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS AI Security and Cyber Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Network and Security",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronic Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Robotics and Intelligent Machines",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Security Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Intelligent Systems and Information Security",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Internet of Things",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mobile Communication and Security",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renewable Energy Systems",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Telecommunication Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS in Biomedical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Biomedical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Computer Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Information Security",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Engineering and Information Management",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electronic Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Electronic Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Telecommunication Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Climate Change and Environmental Informatics",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Tech (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bioinformatics",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cloud Computing and Information Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics And Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Gaming and Animation",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business & Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 2.5 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Scholar",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Scholar / Member BOS",
+          "level": "doctoral",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Nasreen Aziz",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Muqadisa Siddique",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Mahvash Arsalan Lodhi",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Huma Anwar Ahmed",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Sana Naz",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Hafsa Nizami",
+          "level": "undergraduate",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Semester Rules & Regulations",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Examination Form",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Cancellation \u2013 Withdrawal \u2013 Counseling Form",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "International Students Admissions",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Latest Issue",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Examination Notifications",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Latest News & Events",
+          "source_url": "https://www.ssuet.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "\u2022 UG Programs: Rs. 3,900/-",
+          "source_url": "https://www.ssuet.edu.pk/admissions/undergraduate-admissions/#TI-EC"
+        },
+        {
+          "text": "\u2022 AIT Graduates (UG Programs): Rs. 1,000/- (collect voucher from Admissions Office)",
+          "source_url": "https://www.ssuet.edu.pk/admissions/undergraduate-admissions/#TI-EC"
+        },
+        {
+          "text": "* PKR 250,000 One-Time Self-Finance Fee + applicable taxes",
+          "source_url": "https://www.ssuet.edu.pk/admissions/undergraduate-admissions/#TI-EC"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Financial Assistance",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "View Scholarships",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Scholarship Spring 2026",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "SEEF Scholarship \u2013 Academic year 2025-26",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Scholarships and Financial Assistance",
+          "source_url": "https://www.ssuet.edu.pk/"
+        },
+        {
+          "text": "Deputy Registrar \u2013 Scholarship & Recovery",
+          "source_url": "https://www.ssuet.edu.pk/about-us/management-of-the-university/#AC"
+        }
+      ],
+      "campus_mentions": [
+        "Sign in to manage your admission details, track progress, and stay connected with your campus updates.",
+        "Campus Life",
+        "Test Mode: On-Campus (SSUET)"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Spring 2026",
+        "Spring 2027",
+        "2025",
+        "2024",
+        "Fall 2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "7b63c226-3605-5b1a-b3e2-c7327ef0ad8e",
+      "directory_index": 200,
+      "canonical_name": "Sohail University, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.sohailuniversity.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://sohailuniversity.edu.pk/",
+      "homepage_title": "SohailUniversity",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://drive.google.com/file/d/1LPGcvb6O_4tGV-XITSuNeyh7nTWU1vCT/view?pli=1",
+          "http_status": 200,
+          "title": "Sohail University Prospectus .pdf - Google Drive"
+        },
+        {
+          "category": "programs",
+          "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=bAnfdXKL5Eibkcv3nYfuOoqwSOH6b2lGi2Z1Bxt4hDRUM05WREtDMEhUTkFEOThSRlA5S0QzVUNMNS4u&route=shorturl",
+          "http_status": 200,
+          "title": "Microsoft Forms"
+        },
+        {
+          "category": "fees",
+          "url": "https://sohailuniversity.edu.pk/newsevents/strict-enforcement-of-examination-fee-submission-deadline/",
+          "http_status": 200,
+          "title": "Strict Enforcement of Examination Fee Submission Deadline \u2013 SohailUniversity"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Pharm-D Graduating Satisfaction Report",
+          "level": "professional",
+          "source_url": "https://sohailuniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Program",
+          "level": "doctoral",
+          "source_url": "https://sohailuniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Program",
+          "level": "postgraduate",
+          "source_url": "https://sohailuniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Korangi : 111-123-789 || Shaheed e Millat : 02134935008-9 || admissions@sohailuniversity.edu.pk",
+          "source_url": "https://sohailuniversity.edu.pk/"
+        },
+        {
+          "text": "UAN: 111-123-789 || Korangi : 021-34922321-2 , Shaheed e Millat : 02134935008 || 02134935009 || admissions@sohailuniversity.edu.pk",
+          "source_url": "https://sohailuniversity.edu.pk/"
+        },
+        {
+          "text": "Strict Enforcement of Examination Fee Submission Deadline",
+          "source_url": "https://sohailuniversity.edu.pk/"
+        },
+        {
+          "text": "GAT (General) TEST RESULT AND PROGRAM OFFERING (Spring 2026)- MBA (11th February 2026 to 20th April 2026)",
+          "source_url": "https://sohailuniversity.edu.pk/"
+        },
+        {
+          "text": "GAT (General) TEST RESULT AND PROGRAM OFFERING (Spring 2026)- MBA For the GAT tests and interviews conducted during 11th February 2026 to 20th April 2026",
+          "source_url": "https://sohailuniversity.edu.pk/"
+        },
+        {
+          "text": "Strict Enforcement of Examination Fee Submission Deadline \u2013 SohailUniversity",
+          "source_url": "https://sohailuniversity.edu.pk/newsevents/strict-enforcement-of-examination-fee-submission-deadline/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024",
+        "2025",
+        "2026",
+        "2026-2027",
+        "2024-2025",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e9d92c2a-b867-51bb-89e1-8d75a232170c",
+      "directory_index": 201,
+      "canonical_name": "South Punjab Institute of Science and Technology, Dera Ghazi Khan",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Dera Ghazi Khan",
+      "configured_url": "https://spist.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://spist.edu.pk/",
+      "homepage_title": "Index of /",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "ffdadb4a-8275-56de-8010-6fb8a2ee9151",
+      "directory_index": 202,
+      "canonical_name": "Sukkur IBA University",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Sukkur",
+      "configured_url": "http://www.iba-suk.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.iba-suk.edu.pk/",
+      "homepage_title": "Sukkur IBA University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "http_status": 200,
+          "title": "Undergraduate Programs - Sukkur IBA University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.iba-suk.edu.pk/admissions/graduate-programs",
+          "http_status": 200,
+          "title": "Graduate Programs - Sukkur IBA University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.iba-suk.edu.pk/Content/pdf/home/SIBA-Student-Fee-Refund-Policy.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.iba-suk.edu.pk/Content/pdf/announcements/Public%20Sector%20Uni%20&%20Ins.pdf",
+          "http_status": 400,
+          "title": "pdf_unreadable"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.iba-suk.edu.pk/Content/assets/img/sliders/Web-slider%20FS-CAMPUSES%202027-02.jpg",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA (Agri-Business)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Software Engineering)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (ACCOUNTING & FINANCE)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Mathematics)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Media & Communication)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE (Electrical Engineering)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Case Study) 2 Years",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Managment Science)",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Applied Mathematics)",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Software Engineering)",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Management)",
+          "level": "doctoral",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Computer Science)",
+          "level": "doctoral",
+          "source_url": "https://www.iba-suk.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Agribusiness)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Media & Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree (AD)",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE-Computer System Engineeering",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 2.5 years Extension",
+          "level": "undergraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/under-graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA 2 years",
+          "level": "postgraduate",
+          "source_url": "https://www.iba-suk.edu.pk/admissions/graduate-programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "Sukkur IBA Executive Development Center Incoordination with Sindh - Sindh HEC",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "International Exchange Program",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "Make a Donation",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "Peoplesoft FSCM",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "National Talent Hunt Program / Foundation Semester",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "International Accreditations",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "FSCM",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "DSpace is a digital library designed by MIT University for E-book Management. About 20,000 E-books are available on Sukkur Digital Library.",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Free career Counselling, Study & Scholarship Opportunities Abroad (Sindh Government Initiative)",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        },
+        {
+          "text": "Financial Aid / Scholarships",
+          "source_url": "https://www.iba-suk.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "CMS (Campus Management System)",
+        "Kandhkot Campus",
+        "Dadu Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2025",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

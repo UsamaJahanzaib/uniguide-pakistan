@@ -1,0 +1,25 @@
+# Environment & secret files
+.env
+.env.*
+!.env.example
+
+# Backups, dumps & private keys
+*.dump
+*.sql
+*.bak
+*.key
+*.pem
+*.log
+
+# Private operational & governance reports
+research/reports/STAGE_2*.md
+research/reports/stage30/
+research/reports/stage31/
+
+# Python & Node artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/

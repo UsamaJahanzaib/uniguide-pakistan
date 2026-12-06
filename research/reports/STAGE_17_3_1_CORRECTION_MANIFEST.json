@@ -1,0 +1,1489 @@
+{
+  "manifest_version": "stage_17_3_1_v1",
+  "generated_at": "2026-12-05",
+  "database_inspected": "uniguide_test_6b (read-only)",
+  "approval_policy": "No correction is approved automatically; every entry requires explicit human review and authorization.",
+  "summary": {
+    "total_correction_proposals": 41,
+    "by_review_status": {
+      "READY_FOR_HUMAN_REVIEW": 20,
+      "NEEDS_MORE_EVIDENCE": 21,
+      "CONFLICTING_OFFICIAL_SOURCES": 0,
+      "NOT_APPLICABLE": 0,
+      "DEFERRED": 0
+    },
+    "by_institution": {
+      "FAST-NUCES": 9,
+      "UAF": 7,
+      "UCP": 11,
+      "COMSATS": 10,
+      "QAU": 4
+    }
+  },
+  "corrections": [
+    {
+      "correction_id": "CORR-FAST-ENG-01",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "45347a27-0937-4f76-9c91-a39031c7f109",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "eligibility_rule_split_pec_engineering",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "minimum_marks_percent": 50.0,
+        "applicant_qualification": "SSC >= 60%, HSSC (FSc/ICS/A-Level) >= 50% with Mathematics (Pre-Med allowed for Computing with additional Math)",
+        "entry_test_weight_percent": 50.0,
+        "official_wording": "SSC >= 60%, HSSC >= 50% with Math; 50% Test + 40% HSSC + 10% SSC."
+      },
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Civil Engineering)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 60.0,
+        "applicant_qualification": "Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics)",
+        "entry_test_name": "FAST-NUCES / SAT / NTS NAT-IE",
+        "merit_weights": {
+          "entry_test_percent": 33.0,
+          "hssc_percent": 50.0,
+          "ssc_percent": 17.0
+        },
+        "pre_medical_allowed": false
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "1. BS (Engineering Programs) ... Eligibility: 1 SSC (Matric) or an equivalent examination 60% minimum marks; 2 HSSC (FSc) or an equivalent examination 60% minimum marks; 3 Courses studied at HSSC or equivalent level Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics). Selection Criteria: Weightage of Admission Test marks 33%, HSSC/equivalent 50%, SSC/equivalent 17%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "DB rule ce2ee93c merges Engineering and Computing at HSSC >= 50% and 50:40:10 weights. Official nu.edu.pk page explicitly separates BS (Engineering Programs) with HSSC >= 60%, SSC >= 60%, and 33:50:17 PEC weights.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-ENG-02",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "1647a482-8729-4c51-a7a5-5909dbdee75e",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "eligibility_rule_split_pec_engineering",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "minimum_marks_percent": 50.0,
+        "applicant_qualification": "SSC >= 60%, HSSC (FSc/ICS/A-Level) >= 50% with Mathematics (Pre-Med allowed for Computing with additional Math)",
+        "entry_test_weight_percent": 50.0,
+        "official_wording": "SSC >= 60%, HSSC >= 50% with Math; 50% Test + 40% HSSC + 10% SSC."
+      },
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Computer Engineering)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 60.0,
+        "applicant_qualification": "Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics)",
+        "entry_test_name": "FAST-NUCES / SAT / NTS NAT-IE",
+        "merit_weights": {
+          "entry_test_percent": 33.0,
+          "hssc_percent": 50.0,
+          "ssc_percent": 17.0
+        },
+        "pre_medical_allowed": false
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "1. BS (Engineering Programs) ... Eligibility: 1 SSC (Matric) or an equivalent examination 60% minimum marks; 2 HSSC (FSc) or an equivalent examination 60% minimum marks; 3 Courses studied at HSSC or equivalent level Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics). Selection Criteria: Weightage of Admission Test marks 33%, HSSC/equivalent 50%, SSC/equivalent 17%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "DB rule ce2ee93c merges Engineering and Computing at HSSC >= 50% and 50:40:10 weights. Official nu.edu.pk page explicitly separates BS (Engineering Programs) with HSSC >= 60%, SSC >= 60%, and 33:50:17 PEC weights.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-ENG-03",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "7128c242-2cc7-49cc-97bb-7b00e0382c07",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "eligibility_rule_split_pec_engineering",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "minimum_marks_percent": 50.0,
+        "applicant_qualification": "SSC >= 60%, HSSC (FSc/ICS/A-Level) >= 50% with Mathematics (Pre-Med allowed for Computing with additional Math)",
+        "entry_test_weight_percent": 50.0,
+        "official_wording": "SSC >= 60%, HSSC >= 50% with Math; 50% Test + 40% HSSC + 10% SSC."
+      },
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Electrical Engineering)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 60.0,
+        "applicant_qualification": "Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics)",
+        "entry_test_name": "FAST-NUCES / SAT / NTS NAT-IE",
+        "merit_weights": {
+          "entry_test_percent": 33.0,
+          "hssc_percent": 50.0,
+          "ssc_percent": 17.0
+        },
+        "pre_medical_allowed": false
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "1. BS (Engineering Programs) ... Eligibility: 1 SSC (Matric) or an equivalent examination 60% minimum marks; 2 HSSC (FSc) or an equivalent examination 60% minimum marks; 3 Courses studied at HSSC or equivalent level Pre-Engg (Chemistry, Mathematics, Physics) OR ICS (Computer Science, Mathematics, Physics). Selection Criteria: Weightage of Admission Test marks 33%, HSSC/equivalent 50%, SSC/equivalent 17%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "DB rule ce2ee93c merges Engineering and Computing at HSSC >= 50% and 50:40:10 weights. Official nu.edu.pk page explicitly separates BS (Engineering Programs) with HSSC >= 60%, SSC >= 60%, and 33:50:17 PEC weights.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-COMP-01",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "fb3279af-56a6-4614-bfbf-59b7394d2c64",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Artificial Intelligence)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics"
+        ],
+        "pre_medical_allowed": true,
+        "deficiency_note": "Pre-medical students who have passed additional maths or are waiting for results are eligible.",
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "2. BS (Computing Programs) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: Mathematics. Computing Domain: Pre-medical students who have passed additional maths or they are waiting for results are eligible to apply for admission in computing programs. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for Computing programs from verified nu.edu.pk section 2 without conflating with Engineering.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-COMP-02",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "63340575-a2d2-4975-b4f5-5704b4218007",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Computer Science)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics"
+        ],
+        "pre_medical_allowed": true,
+        "deficiency_note": "Pre-medical students who have passed additional maths or are waiting for results are eligible.",
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "2. BS (Computing Programs) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: Mathematics. Computing Domain: Pre-medical students who have passed additional maths or they are waiting for results are eligible to apply for admission in computing programs. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for Computing programs from verified nu.edu.pk section 2 without conflating with Engineering.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-COMP-03",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "ba6e4a2d-b6a6-464a-95ed-22b834fd73e9",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Cyber Security)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics"
+        ],
+        "pre_medical_allowed": true,
+        "deficiency_note": "Pre-medical students who have passed additional maths or are waiting for results are eligible.",
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "2. BS (Computing Programs) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: Mathematics. Computing Domain: Pre-medical students who have passed additional maths or they are waiting for results are eligible to apply for admission in computing programs. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for Computing programs from verified nu.edu.pk section 2 without conflating with Engineering.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-COMP-04",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "ef0bc7d2-87bf-48b9-8650-ecd1f9b92fc0",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Data Science)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics"
+        ],
+        "pre_medical_allowed": true,
+        "deficiency_note": "Pre-medical students who have passed additional maths or are waiting for results are eligible.",
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "2. BS (Computing Programs) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: Mathematics. Computing Domain: Pre-medical students who have passed additional maths or they are waiting for results are eligible to apply for admission in computing programs. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for Computing programs from verified nu.edu.pk section 2 without conflating with Engineering.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-COMP-05",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "509988e5-d2bb-4dbf-9259-2cbe4d4e156b",
+      "offering_id": null,
+      "eligibility_rule_id": "ce2ee93c-c616-410c-b7d0-5cef3bb2f883",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Science (Software Engineering)",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics"
+        ],
+        "pre_medical_allowed": true,
+        "deficiency_note": "Pre-medical students who have passed additional maths or are waiting for results are eligible.",
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "2. BS (Computing Programs) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: Mathematics. Computing Domain: Pre-medical students who have passed additional maths or they are waiting for results are eligible to apply for admission in computing programs. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for Computing programs from verified nu.edu.pk section 2 without conflating with Engineering.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-FAST-BBA-01",
+      "institution_id": "76bece51-c043-553e-b3ee-8f94108c82fe",
+      "program_id": "93ce018a-8371-4b56-8daf-623d507f2884",
+      "offering_id": null,
+      "eligibility_rule_id": "4a4a3ce2-b5c7-4d67-af12-b5753edae85c",
+      "scope_level": "program_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "Bachelor of Business Administration",
+        "ssc_min_percent": 60.0,
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [],
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "FAST-NUCES",
+          "SAT",
+          "NTS NAT-IE",
+          "NTS NAT-ICS",
+          "NTS NAT-ICOM",
+          "NTS NAT-IGS"
+        ],
+        "merit_weights": {
+          "entry_test_percent": 50.0,
+          "hssc_percent": 40.0,
+          "ssc_percent": 10.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://www.nu.edu.pk/Admissions/EligibilityCriteria",
+        "title": "Eligibility Criteria (FAST-NUCES Official)",
+        "retrieval_date": "2026-12-05",
+        "last_updated_on_page": "2026-08-10",
+        "verification_method": "direct_http_200"
+      },
+      "official_wording": "3. BBA / BS (Accounting and Finance / Business Analytics / Financial Technology) ... SSC 60% minimum marks; HSSC 50% minimum marks; Courses studied: N.A. Selection Criteria: Test 50%, HSSC 40%, SSC 10%.",
+      "applicable_session": "2026-27 (Last Updated 10-Aug-2026)",
+      "correction_reason": "Populate null structured_criteria for BBA from verified nu.edu.pk section 3.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-01",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "29367e79-5642-476e-828e-46379c965dcd",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": true,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-02",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "8e9e845b-3952-4993-aebb-53faabd74fcb",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": true,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-03",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "6cd3cfef-7ef1-4ae3-befe-0f221a0ea6a2",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": true,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-04",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "52e9b57d-c79a-4a4e-b97b-db9f17c0bd98",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": true,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-05",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "faeb06b4-d563-408f-924f-5abd8ba5580c",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": true,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-06",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "85ac3001-fba5-4345-ab04-94779a6f6f84",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": false,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UAF-UG-07",
+      "institution_id": "498df844-afa7-53a3-88f7-97c7976e9822",
+      "program_id": "d7b34cff-2423-4126-a152-2abdf5e3128a",
+      "offering_id": null,
+      "eligibility_rule_id": "524f3a8a-3017-4268-954a-03a65edc5206",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_math_deficiency",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "30% Matric + 30% Inter-I + 40% UAF Entry Test."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "pre_agriculture_cgpa_alt": 2.2,
+        "math_deficiency_6_credit_hours": false,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 30.0,
+          "entry_test_percent": 40.0
+        }
+      },
+      "evidence_source": {
+        "url": "https://web.uaf.edu.pk/Contents/admissions/un/adm_overview.html",
+        "title": "University of Agriculture, Faisalabad, Pakistan -> Undergraduate Admissions",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_http_200_hub_plus_search_snippet_only"
+      },
+      "official_wording": "DB rule 524f3a8a only records '30% Matric + 30% Inter-I + 40% UAF Entry Test.' and adm_overview.html is a hub page without inline percentage thresholds; search snippets on uaf.edu.pk indicate 50% (550/1100) and 6-cr-hr Math deficiency for Pre-Medical computing.",
+      "applicable_session": "2026-27 (Winter Semester 2026-27)",
+      "correction_reason": "Direct HTTP inspection of adm_overview.html confirmed it is an index page without inline 45% vs 50% text; requires direct retrieval of the UAF 2026-27 Advertisement/Prospectus PDF before changing DB 45.0% to 50.0%.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-COMP-01",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "ff29dab0-e79e-4545-bb0f-ae3f8abacbc8",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics (or 6 cr-hr deficiency in 1st year)"
+        ],
+        "pre_medical_allowed": true,
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/undergraduate/bs-cs-2/",
+        "title": "UCP Official Program Page — Bachelors of Computer Science",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200"
+      },
+      "official_wording": "At least 50% marks in intermediate or equivalent with Mathematics. Note: Students who have not studied Mathematics at the intermediate level must pass the deficiency courses in Mathematics (06 credits) in the first year. Applicants are required to pass the UCP Admission Test.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP BS CS page explicitly states >= 50% with 6-credit-hour Math deficiency.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-COMP-02",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "818ac464-129e-434d-ac8c-3edc1aa72b0e",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics (or 6 cr-hr deficiency in 1st year)"
+        ],
+        "pre_medical_allowed": true,
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/undergraduate/bs-software-engineering/",
+        "title": "UCP Official Program Page — Bachelors of Science in Software Engineering",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page (urllib returned 403); search snippet indicates 50% + 6-cr-hr Math deficiency.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP BS CS page explicitly states >= 50% with 6-credit-hour Math deficiency.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-COMP-03",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "58bfa2d6-8fa8-433b-a9c2-89226efff989",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics (or 6 cr-hr deficiency in 1st year)"
+        ],
+        "pre_medical_allowed": true,
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/undergraduate/bs-artificial-intelligence-2/",
+        "title": "UCP Official Program Page — BS Artificial Intelligence",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page (urllib returned 403); search snippet indicates 50% + 6-cr-hr Math deficiency.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP BS CS page explicitly states >= 50% with 6-credit-hour Math deficiency.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-COMP-04",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "8637e0a2-5ff9-4173-b853-46c6db67ef90",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics (or 6 cr-hr deficiency in 1st year)"
+        ],
+        "pre_medical_allowed": true,
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/undergraduate/bs-data-science/",
+        "title": "UCP Official Program Page — BS Data Science",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page (urllib returned 403); search snippet indicates 50% + 6-cr-hr Math deficiency.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP BS CS page explicitly states >= 50% with 6-credit-hour Math deficiency.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-COMP-05",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "c9bbd61b-840c-4c80-a752-02cf853ab6c0",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "required_subjects": [
+          "Mathematics (or 6 cr-hr deficiency in 1st year)"
+        ],
+        "pre_medical_allowed": true,
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/undergraduate/bs-cyber-security-2/",
+        "title": "UCP Official Program Page — BS Cyber Security",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page (urllib returned 403); search snippet indicates 50% + 6-cr-hr Math deficiency.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP BS CS page explicitly states >= 50% with 6-credit-hour Math deficiency.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-ENG-01",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "303cd1be-3e88-4410-9944-8c01b3eb2c9f",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 60.0,
+        "accepted_streams": [
+          "FSc Pre-Engineering",
+          "ICS (with 1st-sem Chemistry remedial)",
+          "Pre-Medical (40% quota + Math course)",
+          "Relevant DAE",
+          "A-Level (Math, Physics, Chemistry)"
+        ],
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/undergraduate/b-sc-electrical-engineering/",
+        "title": "UCP Official Engineering Page — B.Sc. Electrical Engineering",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200"
+      },
+      "official_wording": "At least 60% marks in F.Sc. Pre-Engineering/Pre-Medical/ ICS with (Maths, Physics & Computer Science/Studies) A levels with (Maths, Physics & Chemistry)/DAE in Electrical/Electronic Technology or equivalent. A total of 40% of seats within the allowed intake are available for pre-medical students...",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP B.Sc. Electrical Engineering page explicitly requires >= 60% marks + PEC/UCP requirements.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-ENG-02",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "acbe4e0c-096f-4e6c-94cc-875b3a24de2b",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 60.0,
+        "accepted_streams": [
+          "FSc Pre-Engineering",
+          "ICS (with 1st-sem Chemistry remedial)",
+          "Pre-Medical (40% quota + Math course)",
+          "Relevant DAE",
+          "A-Level (Math, Physics, Chemistry)"
+        ],
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/undergraduate/b-sc-civil-engineering/",
+        "title": "UCP Official Engineering Page — B.Sc. Civil Engineering",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page; PEC 60% rule expected.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP B.Sc. Electrical Engineering page explicitly requires >= 60% marks + PEC/UCP requirements.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-ENG-03",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "f451a456-09dd-4bd2-859d-631e7149f435",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 60.0,
+        "accepted_streams": [
+          "FSc Pre-Engineering",
+          "ICS (with 1st-sem Chemistry remedial)",
+          "Pre-Medical (40% quota + Math course)",
+          "Relevant DAE",
+          "A-Level (Math, Physics, Chemistry)"
+        ],
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/undergraduate/b-sc-computer-engineering/",
+        "title": "UCP Official Engineering Page — B.Sc. Computer Engineering",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page; PEC 60% rule expected.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP B.Sc. Electrical Engineering page explicitly requires >= 60% marks + PEC/UCP requirements.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-ENG-04",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "03ecaeeb-833d-43e7-939a-ef7e760b8f24",
+      "offering_id": null,
+      "eligibility_rule_id": "bef91fef-e9c5-4e05-837a-cfe90c9f79c0",
+      "scope_level": "program_specific",
+      "field_name": "minimum_marks_percent_and_structured_criteria",
+      "current_value": {
+        "minimum_marks_percent": 45.0,
+        "official_wording": "Per UCP admissions eligibility rules."
+      },
+      "proposed_value": {
+        "minimum_marks_percent": 60.0,
+        "accepted_streams": [
+          "FSc Pre-Engineering",
+          "ICS (with 1st-sem Chemistry remedial)",
+          "Pre-Medical (40% quota + Math course)",
+          "Relevant DAE",
+          "A-Level (Math, Physics, Chemistry)"
+        ],
+        "entry_test_required": true,
+        "accepted_tests": [
+          "UCP Admission Test"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/undergraduate/b-sc-mechanical-engineering/",
+        "title": "UCP Official Engineering Page — B.Sc. Mechanical Engineering",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "search_snippet_only_403_urllib"
+      },
+      "official_wording": "Needs direct browser check of program page; PEC 60% rule expected.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Generic DB rule bef91fef stores 45.0%; official UCP B.Sc. Electrical Engineering page explicitly requires >= 60% marks + PEC/UCP requirements.",
+      "confidence": "MEDIUM",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-LVL-01",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "9974a3ff-5767-48fc-9368-5670a6f089ca",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "programs.level",
+      "current_value": "undergraduate",
+      "proposed_value": "postgraduate",
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/postgraduate/m-sc-electrical-engineering/",
+        "title": "M. Sc. Electrical Engineering - University of Central Punjab",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200"
+      },
+      "official_wording": "At least 2.00/4.00 CGPA or 50% marks from an annual system in a relevant engineering program or equivalent. All candidates are required to pass the UCP Admission Test with a 50% score or the GRE/HAT General/equivalent test with a passing score of 50% followed by an interview by the Graduate Admission Committee.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Program URL is under /postgraduate/, requires 16-year engineering degree + >= 2.00 CGPA + Graduate Admission Committee interview; misclassified as level='undergraduate' in uniguide_test_6b.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-UCP-LVL-02",
+      "institution_id": "9339d853-e25c-544e-9d9d-0d0038cf5af0",
+      "program_id": "c52e7afa-fb89-49f7-8a05-6eb867fe8440",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "programs.level",
+      "current_value": "undergraduate",
+      "proposed_value": "postgraduate",
+      "evidence_source": {
+        "url": "https://ucp.edu.pk/faculty-of-engineering/programmes-2/postgraduate/m-sc-mechanical-engineering-2/",
+        "title": "M. Sc. Mechanical Engineering - University of Central Punjab",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200"
+      },
+      "official_wording": "At least 2.00/4.00 CGPA or 50% marks from an annual system in a relevant engineering program or equivalent. All candidates are required to pass the UCP Admission Test with a 50% score or the GRE/HAT General/equivalent test with a passing score of 50% followed by an interview by the Graduate Admission Committee.",
+      "applicable_session": "Undated on program page (current catalog)",
+      "correction_reason": "Program URL is under /postgraduate/, requires 16-year engineering degree + >= 2.00 CGPA + Graduate Admission Committee interview; misclassified as level='undergraduate' in uniguide_test_6b.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-01",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "2fe874a8-bfaa-46eb-acb9-4f7ed8c9d54e",
+      "offering_id": null,
+      "eligibility_rule_id": "15b84f69-4617-44ef-9514-fe81f10e5a42",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Computer Science",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Atleast 50% marks in Intermediate (HSSC) examination with Mathematics or equivalent qualification with Mathematics, certified by IBCC OR Atleast 50% marks in Intermediate (HSSC) examination with Pre-Medical or equivalent qualification, certified by IBCC. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-02",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "935a7949-d6a9-49b1-acbf-c00fc02ed777",
+      "offering_id": null,
+      "eligibility_rule_id": "1906bf4f-0da0-45e1-b503-e6b384952d00",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Software Engineering",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Atleast 50% marks in Intermediate (HSSC) examination with Mathematics or equivalent qualification with Mathematics, certified by IBCC OR Atleast 50% marks in Intermediate (HSSC) examination with Pre-Medical or equivalent qualification, certified by IBCC. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-03",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "5e92e168-18b1-47a5-bcd7-fde5d6ac586a",
+      "offering_id": null,
+      "eligibility_rule_id": "1954a426-293d-4363-ab92-db6f99dfa4f0",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Artificial Intelligence",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Atleast 50% marks in Intermediate (HSSC) examination with Mathematics or equivalent qualification with Mathematics, certified by IBCC OR Atleast 50% marks in Intermediate (HSSC) examination with Pre-Medical or equivalent qualification, certified by IBCC. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-04",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "8b4d6549-ffe1-4e63-b6c4-f96a287ee4d9",
+      "offering_id": null,
+      "eligibility_rule_id": "eabe6e4f-a5bd-4758-9898-7cd73f669de2",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Data Science",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Atleast 50% marks in Intermediate (HSSC) examination with Mathematics or equivalent qualification with Mathematics, certified by IBCC OR Atleast 50% marks in Intermediate (HSSC) examination with Pre-Medical or equivalent qualification, certified by IBCC. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-05",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "ab35ddb2-eddf-4108-be52-59ef1fd43c29",
+      "offering_id": null,
+      "eligibility_rule_id": "ef548dcc-8aa2-46e2-bcf5-2ed1dd722b47",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Cyber Security",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Atleast 50% marks in Intermediate (HSSC) examination with Mathematics or equivalent qualification with Mathematics, certified by IBCC OR Atleast 50% marks in Intermediate (HSSC) examination with Pre-Medical or equivalent qualification, certified by IBCC. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-LINK-06",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "a46da198-1a3c-4266-bc55-2e4be6572fa5",
+      "offering_id": null,
+      "eligibility_rule_id": "0276891f-f4a4-4dd1-9f59-c45316b4f97f",
+      "scope_level": "program_specific",
+      "field_name": "scope_type_and_structured_criteria",
+      "current_value": {
+        "scope_type": "institution_or_level_wide",
+        "offering_id": null,
+        "structured_criteria": null
+      },
+      "proposed_value": {
+        "scope_type": "program_specific (requires schema/link confirmation — do not attach to offerings without campus check)",
+        "program_title": "BS Business Administration",
+        "minimum_marks_percent": 50.0,
+        "pre_medical_allowed": true,
+        "accepted_tests": [
+          "NTS NAT",
+          "CUI CBT"
+        ]
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "Intermediate or equivalent with minimum 50% marks, from an accredited institution. Valid test score as per COMSATS University policy. Min. 50% marks",
+      "applicable_session": "Undated on admissions.comsats.edu.pk/eligibility?pt=BS (DB cycles: Spring 2027 / 2026-27)",
+      "correction_reason": "DB stores 22 unlinked institution_or_level_wide BS rules; direct browser check of admissions.comsats.edu.pk/eligibility?pt=BS confirms exact program-level wording for this program.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-ENG-01",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "6f5dca4a-0824-4542-9b14-853aa1957724",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "missing_eligibility_rule",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "BS Civil Engineering",
+        "expected_minimum_marks_percent": 60.0,
+        "expected_pec_test_min_percent": 33.0
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal (Program Absent)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "NOT LISTED on admissions.comsats.edu.pk/eligibility?pt=BS (portal currently lists 24 non-engineering/SE-non-eng BS programs). Campus-specific PEC 60% engineering pages on comsats.edu.pk require direct verification.",
+      "applicable_session": "Spring 2027 (2026-27) — unverified on portal",
+      "correction_reason": "Missing from both uniguide_test_6b eligibility_rules and admissions.comsats.edu.pk/eligibility?pt=BS; cannot ingest 60% rule without direct official campus engineering page verification.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-ENG-02",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "b6b63077-2fd1-4935-ab2b-76b08ac96673",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "missing_eligibility_rule",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "BS Computer Engineering",
+        "expected_minimum_marks_percent": 60.0,
+        "expected_pec_test_min_percent": 33.0
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal (Program Absent)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "NOT LISTED on admissions.comsats.edu.pk/eligibility?pt=BS (portal currently lists 24 non-engineering/SE-non-eng BS programs). Campus-specific PEC 60% engineering pages on comsats.edu.pk require direct verification.",
+      "applicable_session": "Spring 2027 (2026-27) — unverified on portal",
+      "correction_reason": "Missing from both uniguide_test_6b eligibility_rules and admissions.comsats.edu.pk/eligibility?pt=BS; cannot ingest 60% rule without direct official campus engineering page verification.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-ENG-03",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "b67ff961-5caa-4582-b343-00389169443e",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "missing_eligibility_rule",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "BS Electrical Engineering",
+        "expected_minimum_marks_percent": 60.0,
+        "expected_pec_test_min_percent": 33.0
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal (Program Absent)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "NOT LISTED on admissions.comsats.edu.pk/eligibility?pt=BS (portal currently lists 24 non-engineering/SE-non-eng BS programs). Campus-specific PEC 60% engineering pages on comsats.edu.pk require direct verification.",
+      "applicable_session": "Spring 2027 (2026-27) — unverified on portal",
+      "correction_reason": "Missing from both uniguide_test_6b eligibility_rules and admissions.comsats.edu.pk/eligibility?pt=BS; cannot ingest 60% rule without direct official campus engineering page verification.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-CUI-ENG-04",
+      "institution_id": "113b2d5c-090e-55be-a086-86c09abe309a",
+      "program_id": "0beac367-d560-48be-8596-713c91b4fa65",
+      "offering_id": null,
+      "eligibility_rule_id": null,
+      "scope_level": "program_specific",
+      "field_name": "missing_eligibility_rule",
+      "current_value": null,
+      "proposed_value": {
+        "program_title": "BS Mechanical Engineering",
+        "expected_minimum_marks_percent": 60.0,
+        "expected_pec_test_min_percent": 33.0
+      },
+      "evidence_source": {
+        "url": "https://admissions.comsats.edu.pk/eligibility?pt=BS",
+        "title": "COMSATS Admission Portal (Program Absent)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "direct_browser_200_spa"
+      },
+      "official_wording": "NOT LISTED on admissions.comsats.edu.pk/eligibility?pt=BS (portal currently lists 24 non-engineering/SE-non-eng BS programs). Campus-specific PEC 60% engineering pages on comsats.edu.pk require direct verification.",
+      "applicable_session": "Spring 2027 (2026-27) — unverified on portal",
+      "correction_reason": "Missing from both uniguide_test_6b eligibility_rules and admissions.comsats.edu.pk/eligibility?pt=BS; cannot ingest 60% rule without direct official campus engineering page verification.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-QAU-BBA-01",
+      "institution_id": "6fcfc0cd-464a-5637-a069-263da43397ce",
+      "program_id": "30b8f9c9-959d-46ba-8fa8-294859492570",
+      "offering_id": "6ebf5afd-ba79-4220-80d6-fe41edbda1ad",
+      "eligibility_rule_id": "9afb8dd8-d6e6-4632-8297-839ad86b03f6",
+      "scope_level": "institution_and_session_specific",
+      "field_name": "structured_criteria",
+      "current_value": null,
+      "proposed_value": {
+        "minimum_marks_percent": 50.0,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 70.0,
+          "entry_test_percent": 0.0
+        },
+        "usat_waived_session": "Fall 2026"
+      },
+      "evidence_source": {
+        "url": "https://qau.edu.pk/message-from-the-admissions-office/",
+        "title": "QAU Admissions Office Message (DB-recorded source; timed out on live HTTP re-fetch)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "db_record_verified_live_timeout"
+      },
+      "official_wording": "Min 50% in HSSC (60% for Pharm-D); 30% SSC + 70% HSSC-I merit; USAT waived for Fall 2026.",
+      "applicable_session": "Fall 2026 (2026-27)",
+      "correction_reason": "No minimum_marks discrepancy; structured_criteria is null and can encode the confirmed 50% HSSC + 30:70 + Fall 2026 USAT waiver.",
+      "confidence": "HIGH",
+      "review_status": "READY_FOR_HUMAN_REVIEW",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-QAU-COMP-01",
+      "institution_id": "6fcfc0cd-464a-5637-a069-263da43397ce",
+      "program_id": "bae90e16-342a-4af0-84d8-ae7988e36e53",
+      "offering_id": "6413ef64-4d91-4227-9558-1a58f8bd924a",
+      "eligibility_rule_id": "9afb8dd8-d6e6-4632-8297-839ad86b03f6",
+      "scope_level": "program_specific",
+      "field_name": "required_subjects_and_pre_medical_policy",
+      "current_value": null,
+      "proposed_value": {
+        "base_minimum_marks_percent": 50.0,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 70.0
+        },
+        "usat_waived_session": "Fall 2026",
+        "math_and_pre_medical_policy": "UNVERIFIED — requires official QAU departmental prospectus"
+      },
+      "evidence_source": {
+        "url": "https://qau.edu.pk/message-from-the-admissions-office/",
+        "title": "QAU Admissions Office Message (DB-recorded source; timed out on live HTTP re-fetch)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "db_record_verified_live_timeout"
+      },
+      "official_wording": "Min 50% in HSSC (60% for Pharm-D); 30% SSC + 70% HSSC-I merit; USAT waived for Fall 2026.",
+      "applicable_session": "Fall 2026 (2026-27)",
+      "correction_reason": "Base 50% and 30:70 confirmed in DB rule 9afb8dd8, but departmental Mathematics / Pre-Medical deficiency rules are not present in DB and qau.edu.pk timed out on live HTTP check.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-QAU-COMP-02",
+      "institution_id": "6fcfc0cd-464a-5637-a069-263da43397ce",
+      "program_id": "7e82bc4a-7689-4c11-9e29-6607ebbc9ad9",
+      "offering_id": "a983ab6b-9832-49e4-8b01-af03918e07e9",
+      "eligibility_rule_id": "9afb8dd8-d6e6-4632-8297-839ad86b03f6",
+      "scope_level": "program_specific",
+      "field_name": "required_subjects_and_pre_medical_policy",
+      "current_value": null,
+      "proposed_value": {
+        "base_minimum_marks_percent": 50.0,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 70.0
+        },
+        "usat_waived_session": "Fall 2026",
+        "math_and_pre_medical_policy": "UNVERIFIED — requires official QAU departmental prospectus"
+      },
+      "evidence_source": {
+        "url": "https://qau.edu.pk/message-from-the-admissions-office/",
+        "title": "QAU Admissions Office Message (DB-recorded source; timed out on live HTTP re-fetch)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "db_record_verified_live_timeout"
+      },
+      "official_wording": "Min 50% in HSSC (60% for Pharm-D); 30% SSC + 70% HSSC-I merit; USAT waived for Fall 2026.",
+      "applicable_session": "Fall 2026 (2026-27)",
+      "correction_reason": "Base 50% and 30:70 confirmed in DB rule 9afb8dd8, but departmental Mathematics / Pre-Medical deficiency rules are not present in DB and qau.edu.pk timed out on live HTTP check.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    },
+    {
+      "correction_id": "CORR-QAU-COMP-03",
+      "institution_id": "6fcfc0cd-464a-5637-a069-263da43397ce",
+      "program_id": "5df60af1-3e7a-41c0-8946-da6c405cd5bc",
+      "offering_id": "393b600f-7b7f-47bd-a151-729fa2b8ee72",
+      "eligibility_rule_id": "9afb8dd8-d6e6-4632-8297-839ad86b03f6",
+      "scope_level": "program_specific",
+      "field_name": "required_subjects_and_pre_medical_policy",
+      "current_value": null,
+      "proposed_value": {
+        "base_minimum_marks_percent": 50.0,
+        "merit_weights": {
+          "ssc_percent": 30.0,
+          "hssc_part1_percent": 70.0
+        },
+        "usat_waived_session": "Fall 2026",
+        "math_and_pre_medical_policy": "UNVERIFIED — requires official QAU departmental prospectus"
+      },
+      "evidence_source": {
+        "url": "https://qau.edu.pk/message-from-the-admissions-office/",
+        "title": "QAU Admissions Office Message (DB-recorded source; timed out on live HTTP re-fetch)",
+        "retrieval_date": "2026-12-05",
+        "verification_method": "db_record_verified_live_timeout"
+      },
+      "official_wording": "Min 50% in HSSC (60% for Pharm-D); 30% SSC + 70% HSSC-I merit; USAT waived for Fall 2026.",
+      "applicable_session": "Fall 2026 (2026-27)",
+      "correction_reason": "Base 50% and 30:70 confirmed in DB rule 9afb8dd8, but departmental Mathematics / Pre-Medical deficiency rules are not present in DB and qau.edu.pk timed out on live HTTP check.",
+      "confidence": "LOW",
+      "review_status": "NEEDS_MORE_EVIDENCE",
+      "requires_human_approval": true
+    }
+  ]
+}

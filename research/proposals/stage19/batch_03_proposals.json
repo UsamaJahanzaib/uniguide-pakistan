@@ -1,0 +1,1988 @@
+{
+  "batch_number": 3,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "54dd5117-fd41-55cf-9e8c-2ec9a672a922",
+      "directory_index": 23,
+      "canonical_name": "Beaconhouse National University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.bnu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.bnu.edu.pk/",
+      "homepage_title": "Beaconhouse National University (BNU)",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.bnu.edu.pk/admissions-criteria",
+          "http_status": 200,
+          "title": "Beaconhouse National University (BNU) Admissions Criteria"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.bnu.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships at Beaconhouse National University (BNU)"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.bnu.edu.pk/fees",
+          "http_status": 200,
+          "title": "Beaconhouse National University (BNU) Fees Information"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.bnu.edu.pk/bnu-program-finder",
+          "http_status": 200,
+          "title": "Beaconhouse National University (BNU)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS in Liberal Arts & Social Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Political Science with Specialization in IR",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Immersive Media (Animation, Games and Visual Effects)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Journalism & Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Theatre, Film & TV",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Film Direction",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Relations & Advertising",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons.)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Intelligence and Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science (Weekend Track)",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Management & Business Computing",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Minor in Data Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality Management",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Applied Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical and Counseling Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Shabana Ahmed",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Aatiqa Sheikh Represents Pakistan at Young Cultural Diplomacy Forum",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Visual Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Journalism and Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Communication and Immersive Media",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Political Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Political Science with Specialization in International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS MS Film Direction (Weekend Program)",
+          "level": "postgraduate",
+          "source_url": "https://www.bnu.edu.pk/admissions-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Somia maqsood",
+          "level": "undergraduate",
+          "source_url": "https://www.bnu.edu.pk/scholarships",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Beaconhouse National University (BNU)",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "Donate",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "Digital Media & Broadcasting,Public Relations & Advertising",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "MS Public Relations & Advertising",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "Data Science, Natural Language Processing, Computer Vision, AI Engineering",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "BNU Earns 2nd Consecutive Nomination for Times Higher Education Awards Asia 2026",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "BNU Nationwide Scholarships",
+          "source_url": "https://www.bnu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "30,000 scholarships",
+          "source_url": "https://www.bnu.edu.pk/scholarships"
+        },
+        {
+          "text": "242,500",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "321,000",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "437,000",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "160,500",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "550,000",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "259,500",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://www.bnu.edu.pk/fees"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "BNU Nationwide Scholarships",
+          "source_url": "https://www.bnu.edu.pk/"
+        },
+        {
+          "text": "Scholarships at Beaconhouse National University (BNU)",
+          "source_url": "https://www.bnu.edu.pk/scholarships"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://www.bnu.edu.pk/scholarships"
+        },
+        {
+          "text": "Note: Graduate program applicants can apply only for Merit and Need-based scholarships.",
+          "source_url": "https://www.bnu.edu.pk/scholarships"
+        },
+        {
+          "text": "Download Scholarship Brochure",
+          "source_url": "https://www.bnu.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "BNU Recognized as Pakistan\u2019s First WWF-Certified EcoSmart Campus",
+        "BNU Campus | December 9, 2026",
+        "Modern Campus, Inspiring",
+        "Hostel Charges On-Campus",
+        "Hostel Charges Outside Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2026-2027",
+        "2027",
+        "Spring 2027",
+        "2024",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "55620633-8362-5d89-a3b7-e19a9b83d8e7",
+      "directory_index": 24,
+      "canonical_name": "Begum Nustrat Bhutto Women University, Sukkur",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Sukkur",
+      "configured_url": "https://www.bnbwu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.bnbwu.edu.pk/",
+      "homepage_title": "BNBWU - The Begum Nusrat Bhutto Women University Sukkur - BNBWU",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.bnbwu.edu.pk/admission-policies/",
+          "http_status": 200,
+          "title": "Admission Policies - The Begum Nusrat Bhutto Women University Sukkur - BNBWU"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Admission Eligibility Criteria - The Begum Nusrat Bhutto Women University Sukkur - BNBWU"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.bnbwu.edu.pk/fees-structure/",
+          "http_status": 200,
+          "title": "Admission Fees Structure - The Begum Nusrat Bhutto Women University Sukkur - BNBWU"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.bnbwu.edu.pk/department-of-management-sciences-technology/",
+          "http_status": 200,
+          "title": "Department of Management Sciences & Technology - The Begum Nusrat Bhutto Women University Sukkur - B"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.bnbwu.edu.pk/a-landmark-achievement-for-womens-education-bnbwu-secures-pkr-10-million-in-fully-funded-scholarships-for-salehpat-students/",
+          "http_status": 200,
+          "title": "A Landmark Achievement For Women\u2019s Education: BNBWU Secures PKR 10 Million In Fully Funded Scholarsh"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Management & Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5 Years Model)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Education",
+          "level": "postgraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physics",
+          "level": "postgraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physics",
+          "level": "doctoral",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (2.5 Year Model)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (HRM/Finance/Marketing)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (Language & Literature/TESOL)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS / BBA Program",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/admission-policies/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT Program / Pharm. D",
+          "level": "professional",
+          "source_url": "https://www.bnbwu.edu.pk/admission-policies/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5 Years Model) Program",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/admission-policies/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Program (MS Education & MS Physics)",
+          "level": "postgraduate",
+          "source_url": "https://www.bnbwu.edu.pk/admission-policies/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (Linguistics / Literature / TESOL)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science and BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics & BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA and BS Management & Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology and BS Genetics",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/eligibility-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (HRM / Finance / Entrepreneurship & Leadership) - 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/department-of-management-sciences-technology/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Management & Technology - 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.bnbwu.edu.pk/department-of-management-sciences-technology/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 2 Years",
+          "level": "postgraduate",
+          "source_url": "https://www.bnbwu.edu.pk/department-of-management-sciences-technology/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of Natural Sciences",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "Examination Rules",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "A Historic Leap Beyond The Stars: BNBWU Joins Nationwide Celebrations of Pakistan\u2019s First Human Space Mission",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "Children At The Heart Of National Development: BNBWU Vice Chancellor Advocates Child Rights, Inclusive Education And A Sustainable Future",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "BNBWU Partners With National Incubation Center Hyderabad And AMX Technologies To Transform Student Innovations Into Startups",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "BNBWU Students and Faculty Gain International Academic Exposure at IBA Karachi\u2019s Sixth Annual Conference",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "BNBWU Brings Quaid-e-Azam\u2019s Vision to Life Through Theatre, Connecting National Ideals with GENZ Challenges",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "BNBWU Global Connect: Bringing the World to Her ClassroomInternational Adjunct Faculty Programme Inaugurated to Advance Women\u2019s Education Beyond Borders",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "A Landmark Achievement For Women\u2019s Education: BNBWU Secures PKR 10 Million In Fully Funded Scholarships For Salehpat Students",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "BNBWU Continues to Expand Financial Support for Deserving Students Through Need-Cum-Merit Scholarship Program 2026",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "Scholarship Awarded",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.bnbwu.edu.pk/"
+        },
+        {
+          "text": "A LANDMARK ACHIEVEMENT FOR WOMEN\u2019S EDUCATION: BNBWU SECURES PKR 10 MILLION IN FULLY FUNDED SCHOLARSHIPS FOR SALEHPAT STUDENTS",
+          "source_url": "https://www.bnbwu.edu.pk/a-landmark-achievement-for-womens-education-bnbwu-secures-pkr-10-million-in-fully-funded-scholarships-for-salehpat-students/"
+        }
+      ],
+      "campus_mentions": [
+        "Life @ Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "de48197a-5143-52d7-a377-a7709b460f64",
+      "directory_index": 25,
+      "canonical_name": "Benazir Bhutto Shaheed University Lyari",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.bbsul.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://bbsul.edu.pk/",
+      "homepage_title": "Benazir Bhutto Shaheed University Lyari, Karachi Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://bbsul.edu.pk/bbsul_admission_portal/",
+          "http_status": 200,
+          "title": "Admissions \u00b7 BBSUL"
+        },
+        {
+          "category": "programs",
+          "url": "https://bbsul.edu.pk/Academics/CS",
+          "http_status": 200,
+          "title": "Department of Computer Science | Benazir Bhutto Shaheed University Lyari, Karachi Sindh Pakistan"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://bbsul.edu.pk/admission/eligibility",
+          "http_status": 200,
+          "title": "Admissions | BBSULK"
+        },
+        {
+          "category": "fees",
+          "url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "http_status": 200,
+          "title": "Admission - Fee Structure | Benazir Bhutto Shaheed University Lyari, Karachi Sindh Pakistan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Pharm-D / DPT",
+          "level": "professional",
+          "source_url": "https://bbsul.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science ( 4-Year - 8 Semester)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Academics/CS",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence ( 4-Year - 8 Semester)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Academics/CS",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Academics/CS",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm-D (Doctor of Pharmacy)",
+          "level": "professional",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-English",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Education (4 Year)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (Honors 4 Year)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Commerce 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Accounting & Finance 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-English 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Education 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Education",
+          "level": "postgraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Science (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Information Technology (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences (Evening)",
+          "level": "postgraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Education (Evening)",
+          "level": "postgraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Islamic Studies 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Accounting & Finance (Evening)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relation",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Media Sciences",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Sports Sciences & Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/admission/eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS IT",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Honors)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5-Year)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5-Year)",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Education",
+          "level": "postgraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sport Sciences",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media Science",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Conference 2026 - Registration Open",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Code of Conduct and Discipline Regulations for Students",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "2. Admission Merit Calculation Criteria",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "The final merit of applicants will be calculated according to the following weightage:",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Deposit the prescribed fee at any designated branch of the following banks:",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Examination Results",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Notification - Dissemination of false/fabricated defamatory news and unauthorized access to computer system or data",
+          "source_url": "https://bbsul.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 3,000/-",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Applicants are required to pay an admission processing fee of Rs. 3,000/- (Rupees Three Thousand Only) to complete their admission application process.",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Pay the processing fee of Rs. 3,000/- through UBL OneLink using the available payment facility.",
+          "source_url": "https://bbsul.edu.pk/"
+        },
+        {
+          "text": "Rs. 3,000",
+          "source_url": "https://bbsul.edu.pk/bbsul_admission_portal/"
+        },
+        {
+          "text": "42,800 PKR",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure"
+        },
+        {
+          "text": "31,000 PKR",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure"
+        },
+        {
+          "text": "41,000 PKR",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure"
+        },
+        {
+          "text": "44,800 PKR",
+          "source_url": "https://bbsul.edu.pk/Admissions/FeeStructure"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Highlights",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "Spring 2027",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "9656728e-de42-5a50-ad4b-7e70010ddf42",
+      "directory_index": 26,
+      "canonical_name": "Benazir Bhutto Shaheed University of Technology & Skill Development, Khairpur Mirs",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Khairpur",
+      "configured_url": "https://www.under%20process.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.under%20process.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "9ba566d2-d402-5c6b-9002-0540480452d1",
+      "directory_index": 27,
+      "canonical_name": "Brains Institute Peshawar",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://brains.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://brains.edu.pk/",
+      "homepage_title": "Home - BRAINS INSTITUTE PESHAWARVisionCore ValuesScreen 7 \u2013 News & NoticesBRAINS Institute Footer",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://brains.edu.pk/academics/",
+          "http_status": 200,
+          "title": "Faculty & Management - BRAINS INSTITUTE PESHAWARBRAINS Institute Footer"
+        },
+        {
+          "category": "admissions",
+          "url": "https://brains.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions - BRAINS INSTITUTE PESHAWARBRAINS Institute Footer"
+        },
+        {
+          "category": "fees",
+          "url": "https://brains.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - BRAINS INSTITUTE PESHAWARBRAINS Institute Footer"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://brains.edu.pk/scholarship-2/",
+          "http_status": 200,
+          "title": "ScholarShip - BRAINS INSTITUTE PESHAWARBRAINS Institute Footer"
+        },
+        {
+          "category": "campuses",
+          "url": "https://brains.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus LIfe - BRAINS INSTITUTE PESHAWARBRAINS Institute Footer"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Acctounting & Finance (ICAP/CAF)",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management",
+          "level": "postgraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Business Administration)",
+          "level": "postgraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in BIM (Building Info Modeling)",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Tunnel Engineering",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Design Engineering",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Management Science",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Bridge Engineering",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in GIS / RS",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Climate Change",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Construction Law & Arbitration",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD BIM & CM",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in AI & Cyber Security",
+          "level": "diploma",
+          "source_url": "https://brains.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Brain\u2019s institute Peshawar at YES 2026 \u2013 First National Convention of Campus-Based Entrepreneurial Societies",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "The event provided an excellent platform to explore entrepreneurship, innovation, and inspiring success stories from successful entrepreneurs.",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Highly Qualified Having National & International Exposure",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Recognition, Accreditation & Regulatory Affiliation",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "\u201cRecognitions and affiliations pertain to specific programs and are subject to the relevant regulatory scope and approval.\u201d",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Examination / Results Announcement",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "National & Global Engagement",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Building collaborations for national relevance and global outlook.",
+          "source_url": "https://brains.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "20,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "150,000 (Varies by Semester)",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "1,200,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "66,000 \u2192 82,500 (varies by semester)",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "636,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "35,000 / 35,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        },
+        {
+          "text": "80,000",
+          "source_url": "https://brains.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship's",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "\u201cSupporting deserving students through need-based and merit scholarships.\u201d",
+          "source_url": "https://brains.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Support",
+          "source_url": "https://brains.edu.pk/admissions/"
+        },
+        {
+          "text": "merit-based scholarships, need-based assistance, and special concessions",
+          "source_url": "https://brains.edu.pk/admissions/"
+        },
+        {
+          "text": "ScholarShip - BRAINS INSTITUTE PESHAWAR",
+          "source_url": "https://brains.edu.pk/scholarship-2/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Brain\u2019s institute Peshawar at YES 2026 \u2013 First National Convention of Campus-Based Entrepreneurial Societies",
+        "Diversified Student Body & Vibrant Campus Life",
+        "Students Start-Up Business Summit 2025 was successfully held at COMSATS University Islamabad, Attock Campus, promoting student innovation and entrepreneurship.",
+        "the dynamic spirit of our campus. As you start or continue your educational journey with us, we eagerly anticipate learning, exploring,",
+        "Campus LIfe - BRAINS INSTITUTE PESHAWAR"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "861fc1ad-5f55-586c-9fdf-dece0cc8f20d",
+      "directory_index": 28,
+      "canonical_name": "Capital University of Science & Technology",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.cust.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://cust.edu.pk/",
+      "homepage_title": "Error 403 Forbidden",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "4b36e6b7-1fad-5760-8ce3-5616762ed999",
+      "directory_index": 29,
+      "canonical_name": "CECOS University of Information Technology & Emerging Sciences",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.cecos.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://cecos.edu.pk/",
+      "homepage_title": "CECOS University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://cecos.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u2013 CECOS University"
+        },
+        {
+          "category": "fees",
+          "url": "https://cecos.edu.pk/tuition-fees/",
+          "http_status": 200,
+          "title": "Tuition Fees \u2013 CECOS University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://cecos.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 CECOS University"
+        },
+        {
+          "category": "programs",
+          "url": "https://cecos.edu.pk/department-of-management-sciences-final-year-projects-showcase/",
+          "http_status": 200,
+          "title": "Department of Management Sciences Final Year Projects Showcase \u2013 CECOS University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://estudiar.vamtam.com/?s=campus",
+          "http_status": 200,
+          "title": "Search Results for \u201ccampus\u201d \u2013 Estudiar"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Sc Engineering (Civil)",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Engineering (Electrical / Mechanical)",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Engineering Technology (Electrical / Civil / Mechanical)",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons)/Accounting and Finance/BS Islamic Banking and Finance",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology (BS MLT)",
+          "level": "undergraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biotechnology / MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://cecos.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "CECOS UNIVERSITY STUDENT ACHIEVES NATIONAL RECOGNITION!",
+          "source_url": "https://cecos.edu.pk/"
+        },
+        {
+          "text": "main navigation",
+          "source_url": "https://cecos.edu.pk/"
+        },
+        {
+          "text": "F.Sc 80% & Minimum 60% score in test",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "F.Sc 75% & Minimum 60% score in test",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "100% 1 seat on the basis of F.Sc marks",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "50% 2 seats on the basis of F.Sc marks",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "25% 2 seats on the basis of F.Sc marks",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "The fee structure is subject to change on inflationary basis / other reasons.",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 500 MILLION",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "Rs.1500/- has to be paid in the following bank accounts of CECOS University",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "Survey Camp Charges Rs. 45000 (22500 each in 5th & 6th Semester)",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Rs 20,000",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Rs 5000",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Rs 30,000",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Rs 55,000",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Rs 25,000",
+          "source_url": "https://cecos.edu.pk/tuition-fees/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://cecos.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://cecos.edu.pk/"
+        },
+        {
+          "text": "Scholarship details",
+          "source_url": "https://cecos.edu.pk/"
+        },
+        {
+          "text": "Of Scholarships disbursal",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "Talent Hunt Scholarships",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        },
+        {
+          "text": "Continuation of Scholarships:",
+          "source_url": "https://cecos.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus",
+        "Search Results for \u201ccampus\u201d \u2013 Estudiar",
+        "The Campus Experience",
+        "Search Results for: campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "FALL 2026",
+        "Fall 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "3edce73f-81fa-5f8b-9a6f-e2a9c787e72d",
+      "directory_index": 30,
+      "canonical_name": "Cholistan University of Veterinary and Animal Sciences, Bahawalpur",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Bahawal Pur",
+      "configured_url": "http://www.cuvas.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.cuvas.edu.pk/",
+      "homepage_title": "CUVAS \u2014 Cholistan University of Veterinary & Animal Sciences, Bahawalpur",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.cuvas.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Admissions Fall 2026 \u2014 CUVAS Bahawalpur"
+        },
+        {
+          "category": "fees",
+          "url": "https://finance.cuvas.edu.pk/",
+          "http_status": 200,
+          "title": "CUVAS BWP Portal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.cuvas.edu.pk/admissions#merit",
+          "http_status": 200,
+          "title": "Admissions Fall 2026 \u2014 CUVAS Bahawalpur"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.cuvas.edu.pk/directorate-academics",
+          "http_status": 200,
+          "title": "Directorate of Academics \u2014 CUVAS Bahawalpur"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.cuvas.edu.pk/campus-life",
+          "http_status": 200,
+          "title": "Campus Life \u2014 CUVAS Bahawalpur"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.cuvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS / BBA",
+          "level": "undergraduate",
+          "source_url": "https://www.cuvas.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "CUVAS Hosts First International Conference on Genes for Dairy Improvement 2026",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "1st International Conference on Genes for Dairy Improvement 2026",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "Latest Updates",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "First International Conference \u00b7 2026 1st International Conference on Genes for Dairy Improvement 2026",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "Merit and waiting lists are published after each entry test. The open merit list is displayed once the cumulative DVM test results are in.",
+          "source_url": "https://www.cuvas.edu.pk/admissions"
+        },
+        {
+          "text": "Intermediate (FSc pre-medical) or equivalent",
+          "source_url": "https://www.cuvas.edu.pk/admissions"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 500",
+          "source_url": "https://www.cuvas.edu.pk/admissions"
+        },
+        {
+          "text": "Rs. 1,500",
+          "source_url": "https://www.cuvas.edu.pk/admissions"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.cuvas.edu.pk/"
+        },
+        {
+          "text": "Hostel dues are paid alongside tuition through the university fee portal. The Financial Aid Office administers scholarships and need-based support.",
+          "source_url": "https://www.cuvas.edu.pk/campus-life"
+        },
+        {
+          "text": "Administers scholarships and need-based assistance. High-achieving students have received Honhaar Scholarship awards on campus.",
+          "source_url": "https://www.cuvas.edu.pk/campus-life"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus life",
+        "Is there transport to campus on test day?",
+        "Campus network, portals and university email",
+        "Campus construction and maintenance",
+        "Campus Life \u2014 CUVAS Bahawalpur"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "6fe220ae-e53e-5622-9cbb-1de2a68a84de",
+      "directory_index": 31,
+      "canonical_name": "City University of Science and Information Technology",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.cityuniversity.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://cityuniversity.edu.pk/",
+      "homepage_title": "City University of Science & Information Technology \u2013 Welcome to CUSIT",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://cu.edu.pk/GTS/",
+          "http_status": 404,
+          "title": "404 Not Found"
+        },
+        {
+          "category": "admissions",
+          "url": "https://cup.edu.pk/registration.php",
+          "http_status": 200,
+          "title": "Registration"
+        },
+        {
+          "category": "programs",
+          "url": "https://cu.edu.pk/ProgramsOffered/",
+          "http_status": 500,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS-Nursing Merit List 2026",
+          "level": "undergraduate",
+          "source_url": "https://cityuniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "I have given my intermediate/ equivalent exams but my result is not announced yet, Am I eligible to apply for admission?",
+          "source_url": "https://cityuniversity.edu.pk/"
+        },
+        {
+          "text": "International Office",
+          "source_url": "https://cityuniversity.edu.pk/"
+        },
+        {
+          "text": "Examination Section",
+          "source_url": "https://cityuniversity.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Goodwill/Cusit Talent Scholarship",
+          "source_url": "https://cityuniversity.edu.pk/"
+        },
+        {
+          "text": "Scholarships Granted",
+          "source_url": "https://cityuniversity.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "By visiting campus or by Telephone / E-mail. Or Students falls under the merit list of that program are being informed by SMS or Call (If required)"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "5657efa5-a225-5df7-918f-d934b4c7e694",
+      "directory_index": 32,
+      "canonical_name": "Commecs Institute of Business & Emerging Sciences",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.commecsinstitute.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://commecsinstitute.edu.pk/",
+      "homepage_title": "CIBES \u2013 CIBES",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://commecsinstitute.edu.pk/admission-process/",
+          "http_status": 200,
+          "title": "Admission Process \u2013 CIBES"
+        },
+        {
+          "category": "fees",
+          "url": "https://commecsinstitute.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 CIBES"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://commecsinstitute.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 CIBES"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA Programme",
+          "level": "undergraduate",
+          "source_url": "https://commecsinstitute.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Programme",
+          "level": "postgraduate",
+          "source_url": "https://commecsinstitute.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination",
+          "source_url": "https://commecsinstitute.edu.pk/"
+        },
+        {
+          "text": "Grading & Examination System",
+          "source_url": "https://commecsinstitute.edu.pk/"
+        },
+        {
+          "text": "Student achieving 50% or above in any discipline in their HSC or equivalent examinations shall be eligible to apply for admission.",
+          "source_url": "https://commecsinstitute.edu.pk/admission-process/"
+        },
+        {
+          "text": "Matric / O Level Certificate Attested Photocopy",
+          "source_url": "https://commecsinstitute.edu.pk/admission-process/"
+        },
+        {
+          "text": "Intermediate / A Level Certificate Attested Photocopy",
+          "source_url": "https://commecsinstitute.edu.pk/admission-process/"
+        },
+        {
+          "text": "Intermediate Mark sheet Attested Photocopy",
+          "source_url": "https://commecsinstitute.edu.pk/admission-process/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "The Qarze Hasna is repayable on mutual convenience of student and Ihsan Trust in monthly installments as low as Rs. 3,000/-.",
+          "source_url": "https://commecsinstitute.edu.pk/scholarships/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://commecsinstitute.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://commecsinstitute.edu.pk/"
+        },
+        {
+          "text": "Scholarship & Endowment",
+          "source_url": "https://commecsinstitute.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 CIBES",
+          "source_url": "https://commecsinstitute.edu.pk/scholarships/"
+        },
+        {
+          "text": "NEED CUM MERIT SCHOLARSHIP",
+          "source_url": "https://commecsinstitute.edu.pk/scholarships/"
+        },
+        {
+          "text": "CIBES need cum merit scholarship will be tied to the results and the disciplinary record of the student.",
+          "source_url": "https://commecsinstitute.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

@@ -1,0 +1,2333 @@
+{
+  "batch_number": 16,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "fabbb767-e32e-5f69-878e-bdacacc2a35a",
+      "directory_index": 160,
+      "canonical_name": "Pakistan Naval Academy",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.paknavy.gov.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.paknavy.gov.pk/",
+      "homepage_title": "PAKISTAN NAVY",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://www.paknavy.gov.pk/"
+        },
+        {
+          "text": "Our Surface Force contains diverse categories of platform capable of carrying out multipurpose operations in the region & beyond",
+          "source_url": "https://www.paknavy.gov.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "f1b70669-07b7-5eb2-93d2-53d6f5194290",
+      "directory_index": 161,
+      "canonical_name": "Peoples University of Medical & Health Sciences for Women",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Nawabshah",
+      "configured_url": "http://www.pumhs.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.pumhs.edu.pk",
+      "homepage_title": "Peoples University of Medical & Health Sciences for Women - Shaheed Benazirabad",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.pumhs.edu.pk/directorateacademics.php",
+          "http_status": 200,
+          "title": "About Directorate of Academics - PUMHSW"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.pumhs.edu.pk/admissionfaculty.php",
+          "http_status": 200,
+          "title": "Faculty & Officers - PUMHSW"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS TECHNOLOGIST",
+          "level": "undergraduate",
+          "source_url": "http://www.pumhs.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination",
+          "source_url": "http://www.pumhs.edu.pk"
+        },
+        {
+          "text": "Apply for Admission - Overseas Foreign National",
+          "source_url": "http://www.pumhs.edu.pk"
+        },
+        {
+          "text": "Examination",
+          "source_url": "http://www.pumhs.edu.pk"
+        },
+        {
+          "text": "All latest notices",
+          "source_url": "http://www.pumhs.edu.pk"
+        },
+        {
+          "text": "Latif Hall",
+          "source_url": "http://www.pumhs.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "Session 2026-27",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "dc3f8d87-d2f1-5876-a505-305a3216fb48",
+      "directory_index": 162,
+      "canonical_name": "Pir Mehr Ali Shah Arid Agriculture University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://www.uaar.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://uaar.edu.pk/",
+      "homepage_title": "PMAS-Arid Agriculture University \u2013 Rawalpindi",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "http://uaar.edu.pk/campus-news/",
+          "http_status": 200,
+          "title": "Campus News \u2013 PMAS-Arid Agriculture University"
+        },
+        {
+          "category": "programs",
+          "url": "https://uaar.edu.pk/academic-council/",
+          "http_status": 200,
+          "title": "Academic Council \u2013 PMAS-Arid Agriculture University"
+        },
+        {
+          "category": "admissions",
+          "url": "http://uaar.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u2013 PMAS-Arid Agriculture University"
+        },
+        {
+          "category": "fees",
+          "url": "https://uaar.edu.pk/wp-content/uploads/2026/10/fee-installment-061026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uaar.edu.pk/src/",
+          "http_status": 200,
+          "title": "Directorate of Financial Assistance and University Advancement \u2013 PMAS-Arid Agriculture University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "ADP Project",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons) Agriculture 4 Years",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forestry 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) Communication for Development (C4D) 2-Years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc/BS/B.Sc (Hons.) in the relevant subject with CGPA of at least 2.50/4.00.",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) Medical Entomology 2-Years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. 2 Years (Morning)- Livestock Management",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil 2 Years (Morning)- Animal Nutrition",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil 2 Years (Morning)- Animal Breeding & Genetics",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics (4-Year) (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (Hons.) (4-Year) (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 Year) (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) Agricultural Economics 2 years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. (Hons.) Hydroponic Agriculture",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons.) 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Business Analytics 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Accounting and Finance 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D(Management Sciences) Morning",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Computer Science) Morning",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons.) Food Science and Technology 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons.) Human Nutrition and Dietetics 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons.) Food Safety and Quality Management 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Food Technology)",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Biochemistry) 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Microbiology) 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Biotechnology) 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Medical Lab Technology) 4 Years (Morning/Evening)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Clinical Psychology) 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Aesthetics & Cosmetology) 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) 2-Years Morning",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Environmental Science) 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) Agri. Soil Science 2 Years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc (Hons.) Soil Survey and Land Evaluation 2 Years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Environmental Sciences 2 Years (Morning)",
+          "level": "postgraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Soil Science) Morning",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Environmental Sciences) Morning",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Remote Sensing and GIS) Morning",
+          "level": "doctoral",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons.) Agriculture (4 Years / Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc (Hons.) Human Nutrition and Dietetics 4 Years (Morning)",
+          "level": "undergraduate",
+          "source_url": "http://uaar.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Public Relations and Publications",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "Office of the Controller of Examinations",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "National Center for Livestock Breeding, Genetics & Genomics",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "Latest news",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "International-standard sports complex would be established at Arid University. Muhammad Hanif Abbasi, Federal Minister for\u2026",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "International Workshop on Project Proposal Development Commenced at PMAS-AAUR",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "A three-day International Workshop on \u201cCapacity Building in Project Proposal Development for Innovative Research &\u2026",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "i. The Controller of Examinations",
+          "source_url": "https://uaar.edu.pk/academic-council/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://uaar.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Assistance Management",
+          "source_url": "https://uaar.edu.pk/src/"
+        },
+        {
+          "text": "Liaison with donor agencies for students\u2019 scholarships, financial assistance, loans etc.",
+          "source_url": "https://uaar.edu.pk/src/"
+        },
+        {
+          "text": "HEC Ehsaas Scholarship",
+          "source_url": "https://uaar.edu.pk/src/"
+        },
+        {
+          "text": "Chief Minister Honhaar Merit Scholarship Program-2025",
+          "source_url": "https://uaar.edu.pk/src/"
+        },
+        {
+          "text": "PEEF Scholarship Program-2025",
+          "source_url": "https://uaar.edu.pk/src/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus News",
+        "Campus life",
+        "Sub Campuses",
+        "Sub Campus Attock",
+        "Sub Campus Khushab",
+        "Campus News \u2013 PMAS-Arid Agriculture University"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "cf4f9ebc-d5c8-55f7-ae04-eb40e4b112d0",
+      "directory_index": 163,
+      "canonical_name": "Preston Institute of Management, Science & Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://pimsat-khi.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://pimsat-khi.edu.pk/",
+      "homepage_title": "Betgaranti | Betgaranti Giri\u015f - Betgaranti Mobil 2026 - 2027",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://pimsat-khi.edu.pk/mba-program/",
+          "http_status": 200,
+          "title": "Master of Business Administration - PIMSAT Karachi"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA & MBA",
+          "level": "postgraduate",
+          "source_url": "https://pimsat-khi.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International accreditations and recognitions",
+          "source_url": "https://pimsat-khi.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Main Campus",
+        "City Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a78652f6-5975-589f-85be-e91650a9c25a",
+      "directory_index": 164,
+      "canonical_name": "Preston University, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.preston.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.preston.edu.pk",
+      "homepage_title": "Preston University Islamabad Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://www.preston.edu.pk/online_admission.php",
+          "http_status": 200,
+          "title": "Apply Online Admission Preston University Islamabad"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.preston.edu.pk/campuses.php",
+          "http_status": 200,
+          "title": "Preston University Islamabad and Kohat Campus"
+        },
+        {
+          "category": "programs",
+          "url": "http://www.preston.edu.pk/courses.php",
+          "http_status": 200,
+          "title": "BS MPhil MS Degree Programs Islamabad Paksitan"
+        },
+        {
+          "category": "eligibility",
+          "url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "http_status": 200,
+          "title": "BS ADP MS MPhil Programs Admission Eligibility 2025"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.preston.edu.pk/fee_structure.php",
+          "http_status": 200,
+          "title": "Fee Structure Preston University Islamabad Kohat"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biology",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Telecommunication",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil Degree Programs",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Computer Science",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Business Administration",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Finance and Accounting",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in International Relations",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Commerce",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Chemistry",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Biotechnology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Mathematics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Nanoscience",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Electronics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil Admissions",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS & MPhil/MS Admissions",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree ADP",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Hons",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS IR",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS NanoScience",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maths",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS MPhil Fee Structure",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MPhil MS Degree Programs Islamabad Paksitan",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MPhil/MS Degree Programs - Preston University",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS ADP MS MPhil Programs Admission Eligibility 2025",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Program Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS IR Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maths Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nanosci",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed Hons",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 4 Years Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA FEE PACKAGE - For Kohat Campus",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology, Economics, IR , Maths Effective August-2025",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology & Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology, Chemistry & Physics - Effective August-2025",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1.5 Years Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Psychology, Economics, Maths, IR",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Bachelor of International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MPhil International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MSc International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MSc International Diplomacy",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "Faculty of Natural & Applied Sciences",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "ADP in International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "Bachelor of Science in International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Library with 12,000+books, periodicals, journals, newspapers audio / video materials and software",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Campus facility built on 2-acre with 100,000 sqft covered area and one-acre plot with 40,000 sq ft covered area",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Library with 25,000+books, periodicals, journals, newspapers, audio /video materials and software",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Rs 10,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 4,300",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 528,900",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 6,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 48,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campuses",
+        "Campus Information",
+        "Our Campus",
+        "City Campus",
+        "Preferred Campus",
+        "Select Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "24f0dad1-f078-5690-bbc7-affbf2a5d0e7",
+      "directory_index": 165,
+      "canonical_name": "Preston University, Kohat",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Kohat",
+      "configured_url": "http://www.preston.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.preston.edu.pk",
+      "homepage_title": "Preston University Islamabad Pakistan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://www.preston.edu.pk/online_admission.php",
+          "http_status": 200,
+          "title": "Apply Online Admission Preston University Islamabad"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.preston.edu.pk/campuses.php",
+          "http_status": 200,
+          "title": "Preston University Islamabad and Kohat Campus"
+        },
+        {
+          "category": "programs",
+          "url": "http://www.preston.edu.pk/courses.php",
+          "http_status": 200,
+          "title": "BS MPhil MS Degree Programs Islamabad Paksitan"
+        },
+        {
+          "category": "eligibility",
+          "url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "http_status": 200,
+          "title": "BS ADP MS MPhil Programs Admission Eligibility 2025"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.preston.edu.pk/fee_structure.php",
+          "http_status": 200,
+          "title": "Fee Structure Preston University Islamabad Kohat"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biology",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Telecommunication",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil Degree Programs",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Computer Science",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Business Administration",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Finance and Accounting",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in International Relations",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Commerce",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Chemistry",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Biotechnology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Mathematics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Nanoscience",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Electronics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil Admissions",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS & MPhil/MS Admissions",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree ADP",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Hons",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS IR",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS NanoScience",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maths",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS MPhil Fee Structure",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MPhil MS Degree Programs Islamabad Paksitan",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MPhil/MS Degree Programs - Preston University",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/courses.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS ADP MS MPhil Programs Admission Eligibility 2025",
+          "level": "postgraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Program Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS IR Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Maths Details",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/admission_eligibility.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nanosci",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed Hons",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 4 Years Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA FEE PACKAGE - For Kohat Campus",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology, Economics, IR , Maths Effective August-2025",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology & Economics",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology, Chemistry & Physics - Effective August-2025",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1.5 Years Fee",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Psychology, Economics, Maths, IR",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Fee Structure",
+          "level": "undergraduate",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Bachelor of International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MPhil International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MSc International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "MSc International Diplomacy",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "Faculty of Natural & Applied Sciences",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "ADP in International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        },
+        {
+          "text": "Bachelor of Science in International Relations",
+          "source_url": "http://www.preston.edu.pk"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Library with 12,000+books, periodicals, journals, newspapers audio / video materials and software",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Campus facility built on 2-acre with 100,000 sqft covered area and one-acre plot with 40,000 sq ft covered area",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Library with 25,000+books, periodicals, journals, newspapers, audio /video materials and software",
+          "source_url": "http://www.preston.edu.pk/campuses.php"
+        },
+        {
+          "text": "Rs 10,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 4,300",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 528,900",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 6,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        },
+        {
+          "text": "Rs 48,000",
+          "source_url": "http://www.preston.edu.pk/fee_structure.php"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campuses",
+        "Campus Information",
+        "Our Campus",
+        "City Campus",
+        "Preferred Campus",
+        "Select Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4e2b5467-c63d-5b39-8b16-960f898c66ff",
+      "directory_index": 166,
+      "canonical_name": "Punjab Tianjin University of Technology, Lahore",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://ptut.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://ptut.edu.pk/",
+      "homepage_title": "PTUT \u2013 PUNJAB TIANJIN UNIVERSITY OF TECHNOLOGY",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://ptut.edu.pk/institute-of-dae-studies-raiwind-road-campus/",
+          "http_status": 200,
+          "title": "INSTITUTE OF DAE STUDIES, RAIWIND ROAD CAMPUS \u2013 PTUT"
+        },
+        {
+          "category": "programs",
+          "url": "https://ptut.edu.pk/academic-regulations/",
+          "http_status": 200,
+          "title": "Academic Regulations \u2013 PTUT"
+        },
+        {
+          "category": "admissions",
+          "url": "https://ptut.edu.pk/online-admission/",
+          "http_status": 200,
+          "title": "Admissions Fall 2026 \u2013 PTUT"
+        },
+        {
+          "category": "fees",
+          "url": "https://beancoffee.ro/product/guatemala/",
+          "http_status": 200,
+          "title": "Guatemala - 84 pct | BeanCoffee"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://celebesscholarpg.com/",
+          "http_status": 200,
+          "title": "Celebes Scholar pg"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Be fair in the award of grades.",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/academic-regulations/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be knowledgeable of his/her administrative responsibilities and rights.",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/academic-regulations/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D STRUCTURE",
+          "level": "doctoral",
+          "source_url": "https://ptut.edu.pk/academic-regulations/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPHIL STRUCTURE",
+          "level": "postgraduate",
+          "source_url": "https://ptut.edu.pk/academic-regulations/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPHIL STUDENTS",
+          "level": "postgraduate",
+          "source_url": "https://ptut.edu.pk/academic-regulations/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Information Security Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Artificial Intelligence (AI) Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Architectural Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Civil Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Mechanical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Garments Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. Mechanical Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc. Electrical Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "https://ptut.edu.pk/online-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Academic Regulations",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://www.chromeplaters.co.uk/",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://stationatfivepoints.com/availability",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://tupungato.tur.ar/la-empresa/",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://portal.latcosa.com/rimax/",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://www.healthcmi.com/acupunctureceusgerdarizonatuscon/",
+          "source_url": "https://ptut.edu.pk/"
+        },
+        {
+          "text": "https://www.liplata.com/tienda/",
+          "source_url": "https://ptut.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 600/-",
+          "source_url": "https://ptut.edu.pk/institute-of-dae-studies-raiwind-road-campus/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Cancellation of scholarships",
+          "source_url": "https://ptut.edu.pk/academic-regulations/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://ptut.edu.pk/online-admission/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://ptut.edu.pk/online-admission/"
+        },
+        {
+          "text": "Scholarships at PTUT 2026-27",
+          "source_url": "https://ptut.edu.pk/online-admission/"
+        }
+      ],
+      "campus_mentions": [
+        "Raiwind Campus",
+        "Campus Stories",
+        "https://www.riseatwestcampus.com/amenities",
+        "https://www.ausbildungcampus.org/",
+        "https://animationcampus.edu.uy/animacion-3d",
+        "https://sajamar.edu.pe/campusvirtual/"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "925cd9d7-fc61-5c63-9969-17d16a1f670e",
+      "directory_index": 167,
+      "canonical_name": "Qarshi University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.qu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://qu.edu.pk/",
+      "homepage_title": "Welcome to Qarshi University \u2013 Qarshi University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://qu.edu.pk/department-of-computer-science/",
+          "http_status": 200,
+          "title": "Department of Computer Science \u2013 Welcome to Qarshi University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://qu.edu.pk/admission-process/",
+          "http_status": 200,
+          "title": "Admission Process \u2013 Welcome to Qarshi University"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://qu.edu.pk/admission-requirements/",
+          "http_status": 200,
+          "title": "Admission Requirements \u2013 Welcome to Qarshi University"
+        },
+        {
+          "category": "fees",
+          "url": "https://qu.edu.pk/fee-structures/",
+          "http_status": 200,
+          "title": "Fee Structures \u2013 Welcome to Qarshi University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://qu.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 Welcome to Qarshi University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science with offered Specializations (BS CS)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science with offered Minors (BS CS)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Associate Degree Program)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language and Literature (BS ELL)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics (BS HND)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology with offered Minors (MLT)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing Merit List",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology with offered Specializations (BS BT)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology with offered Minors (BS BT)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Technology (BS FST)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Science (BS BMS)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology (BS MB)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry (BS BC)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Science (BS ES)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics (BS BA)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance (BS AF)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Finance and Technology (BS Fintech)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology with Counselling (BS CPC)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Programs",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/admission-requirements/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science (ADP CS)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/fee-structures/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Artificial Intelligence (ADP AI)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/fee-structures/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration (ADP BA)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/fee-structures/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Analytics (ADP BA)",
+          "level": "undergraduate",
+          "source_url": "https://qu.edu.pk/fee-structures/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Accredited by National Computing Council (NCEAC)",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "Accredited by National Council for Tibb (NCT)",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "QU Latest News",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "National Council For Tibb",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "Qarshi University\u2019s program, Bachelor of Eastern Medicine System (BEMS) is accredited by National Council for Tibb.",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "Qarshi University is accredited by National Computing Education Accreditation Council NCEAC.",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "Conatct Us",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "QU graduates are keen learners, grounded in Islamic and national heritage who exhibit strong work ethics, integrity, and character.",
+          "source_url": "https://qu.edu.pk/department-of-computer-science/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Admission Fee: PKR 25,000/-",
+          "source_url": "https://qu.edu.pk/admission-process/"
+        },
+        {
+          "text": "Semester System \u2013 PKR 10,000/ Per Semester.",
+          "source_url": "https://qu.edu.pk/admission-process/"
+        },
+        {
+          "text": "Annual System \u2013 PKR 10,000/ Per Year.",
+          "source_url": "https://qu.edu.pk/admission-process/"
+        },
+        {
+          "text": "PKR 85,OOO",
+          "source_url": "https://qu.edu.pk/fee-structures/"
+        },
+        {
+          "text": "PKR 135,000",
+          "source_url": "https://qu.edu.pk/fee-structures/"
+        },
+        {
+          "text": "PKR 120,000",
+          "source_url": "https://qu.edu.pk/fee-structures/"
+        },
+        {
+          "text": "PKR 115,000",
+          "source_url": "https://qu.edu.pk/fee-structures/"
+        },
+        {
+          "text": "PKR 110,000",
+          "source_url": "https://qu.edu.pk/fee-structures/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://qu.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 Welcome to Qarshi University",
+          "source_url": "https://qu.edu.pk/scholarships/"
+        },
+        {
+          "text": "This policy addresses following forms of scholarships that shall be offered to the students:",
+          "source_url": "https://qu.edu.pk/scholarships/"
+        },
+        {
+          "text": "Qarshi Organization Employee\u2019s Children Scholarship",
+          "source_url": "https://qu.edu.pk/scholarships/"
+        },
+        {
+          "text": "MGS& Qarshi Care School Scholarship",
+          "source_url": "https://qu.edu.pk/scholarships/"
+        },
+        {
+          "text": "Merit-based Scholarship",
+          "source_url": "https://qu.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "State of the art new campus facilities and support services provide all the elements to pursue an enriching and rewarding learning experience.",
+        "QU attracts students from a wide range of socio-economic backgrounds which add to cultural diversity and enriches life on campus."
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "b832ba59-b9c3-54cc-a7a7-696e4a75d583",
+      "directory_index": 168,
+      "canonical_name": "Quaid e Azam Institute of Management Sciences Sargodha",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Sargodha",
+      "configured_url": "https://www.qimss.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.qimss.edu.pk/",
+      "homepage_title": "QIMSS - Quaid-e-Azam Institute of Management Sciences Sargodha",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://api.whatsapp.com/send/?phone=923111282930&text=Hi+QIMSS%2C+I+have+an+inquiry+regarding+admissions+and+programs.&type=phone_number&app_absent=0",
+          "http_status": 200,
+          "title": "Share on WhatsApp"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.qimss.edu.pk/apply-online",
+          "http_status": 200,
+          "title": "Apply Online | QIMSS"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.qimss.edu.pk/visit-campus",
+          "http_status": 200,
+          "title": "Visit QIMSS Campus - Location & Offline Admissions | QIMSS"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.qimss.edu.pk/admissions?tab=programs",
+          "http_status": 200,
+          "title": "Admissions 2026 - Apply Now | QIMSS"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.qimss.edu.pk/#scholarships",
+          "http_status": 200,
+          "title": "QIMSS - Quaid-e-Azam Institute of Management Sciences Sargodha"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.qimss.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.qimss.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "This vision reflects QIMS's belief access to education, knowledge creation, national integration, and innovation-driven progress.",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "State-of-the-art lecture halls equipped with latest technology for an enhanced learning experience",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "QIMS Sargodha offers a combination of affordability, quality, and opportunity that sets us apart",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Partnerships with local and national industries, providing internships, projects, and job placements.",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "It is a platform to learn, grow, and launch your career",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "\ud83d\udcf0 Latest News",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Delegation",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "QIMSS Delegation Presents Souvenir of City of Eagles to Chairman HEC Islamabad",
+          "source_url": "https://www.qimss.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Assistance",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Merit-Based Scholarships",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Up to 10% of enrolled students receive scholarships annually",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Contact our Financial Aid Office to learn more about available scholarships and assistance programs",
+          "source_url": "https://www.qimss.edu.pk/"
+        },
+        {
+          "text": "Affordability & Scholarships",
+          "source_url": "https://www.qimss.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Apply Onsite (Visit Campus)",
+        "Offline admissions & campus location",
+        "Campus Facilities",
+        "Explore the campus",
+        "Campus Life",
+        "Campus & Student Life"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "d10b56d9-07ca-54d0-b899-cd1da358c4e6",
+      "directory_index": 169,
+      "canonical_name": "Quaid-e-Awam University of Engineering, Sciences & Technology",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Nawabshah",
+      "configured_url": "http://www.quest.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.quest.edu.pk/",
+      "homepage_title": "QUEST - Quaid-e-Awam University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.quest.edu.pk/secure-dashboard/department_login/",
+          "http_status": 200,
+          "title": "Department Login | QUEST Nawabshah"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.quest.edu.pk/apply-now/",
+          "http_status": 200,
+          "title": "QUEST - Quaid-e-Awam University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.quest.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "QUEST - Quaid-e-Awam University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.quest.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "QUEST - Quaid-e-Awam University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Physics/Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.quest.edu.pk/apply-now/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Students",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Examination Results",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Gather all necessary documents, including academic transcripts, personal statement, and recommendation letters.",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Investigating cutting-edge algorithms and data-driven solutions, our AI Lab tackles real-world challenges in healthcare, robotics, and more.",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Tap into international journals, research databases, and academic publications powered by HEC Pakistan.",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "QUEST\u2019s robotics club triumphs at the national robotics competition, showcasing advanced AI and design.",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "International Publication",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Minimum 60% in HSC-II (excluding Hifz-ul-Quran). Grace marks not counted.",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "58,500",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "29,250",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "48,500",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "33,650",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "29,250 / 42,350",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "PKR 6,000 (3 Cr. hrs), PKR 4,000 (2 Cr. hrs), PKR 3,000 (Practical)",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "PKR 2,750 (per exam), PKR 2,000 (migration)",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        },
+        {
+          "text": "Self-Finance: Higher fees apply (e.g., B.E Civil: PKR 1,155,000; BS CS/AI: PKR 630,000).",
+          "source_url": "https://www.quest.edu.pk/apply-now/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Financial AID",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Empowering students with financial aid and merit-based scholarships.",
+          "source_url": "https://www.quest.edu.pk/"
+        },
+        {
+          "text": "Scholarship Programs",
+          "source_url": "https://www.quest.edu.pk/scholarships/"
+        },
+        {
+          "text": "2. UNIVERSITY MERIT SCHOLARSHIP",
+          "source_url": "https://www.quest.edu.pk/scholarships/"
+        },
+        {
+          "text": "4. FATA BALUCHISTAN MERIT SCHOLARSHIP",
+          "source_url": "https://www.quest.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Committed to an eco-friendly campus with renewable energy and green initiatives.",
+        "Explore Campus Life",
+        "Stay updated with campus news, events, and announcements.",
+        "Modern computing facilities and robust technical support for all campus needs.",
+        "Efficient transport services connecting campus and city areas."
+      ],
+      "sessions_detected": [
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

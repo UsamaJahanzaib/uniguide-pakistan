@@ -1,0 +1,2814 @@
+{
+  "batch_number": 12,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "da43a17a-ad15-5787-a645-01a82a4ee2ad",
+      "directory_index": 116,
+      "canonical_name": "Liaquat University of Medical & Health Sciences",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Jamshoro",
+      "configured_url": "http://www.lumhs.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://lumhs.edu.pk/home/",
+      "homepage_title": "Liaquat University of Medical & Health Sciences (LUMHS) - Jamshoro",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "http_status": 200,
+          "title": "Liaquat University of Medical & Health Sciences (LUMHS)"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "http_status": 200,
+          "title": "Liaquat University of Medical & Health Sciences (LUMHS)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBBS & BDS",
+          "level": "professional",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS HIMS",
+          "level": "undergraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS / BDS MDCAT",
+          "level": "professional",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business & Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS. Biomedical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Biomedical Sciences",
+          "level": "postgraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Nursing",
+          "level": "postgraduate",
+          "source_url": "https://lumhs.edu.pk/home/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS / BDS",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS/ BDS session 2026 - 27",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS course under UDP Self Finance",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Course",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "bds - Provisional merit information of candidates",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS - Provisional merit information of candidates",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS & BDS Prospectus",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS and BDS",
+          "level": "professional",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree/ diploma Programmes (Academic Year 2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree & Diploma Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree & Diploma Programs held on (",
+          "level": "postgraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Degree Diploma Prospectus 2026-27",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Generic)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Molecular Biology & Genetics (BSMBG)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Science in Forensic Biology (BSFB)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology (BSMIT)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology (BSMLT)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Technology (Neurosciences) BSMTN",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health Informatics and Management System (BSHIMS)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business and Information Technology (BSBIT)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology Program (BSPSY)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Audiology & Speech Language Therapy (BSASLT)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Occupational Therapy (BS OT)",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS. Nursing (Generic (04) Years",
+          "level": "undergraduate",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Gateway to a Brighter Future",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "Computerized Examination Center",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "MBBS / BDS MDCAT",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "International MPH",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "National CancerCon'26",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "6th International Dental Conference 2026",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "4th International Nursing Research Conference",
+          "source_url": "https://lumhs.edu.pk/home/"
+        },
+        {
+          "text": "National Conference on Quality Assurance in Higher Education (Qcon'25)",
+          "source_url": "https://lumhs.edu.pk/home/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs.675,000/-",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php"
+        },
+        {
+          "text": "total of Rs. 3,500",
+          "source_url": "https://www.lumhs.edu.pk/admissions/mbbs-bds.php"
+        },
+        {
+          "text": "Rs. 5000/",
+          "source_url": "https://www.lumhs.edu.pk/admissions/undergraduate_admission.php"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "at Iqra University, Main Campus, Karachi.",
+        "LIMHS Thatta Campus (For all over Pakistan)"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024",
+        "session 2026",
+        "Session 2026-27",
+        "SESSION 2026-27"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "01315f1c-3e4b-5e54-9f0b-1b8d4d15e863",
+      "directory_index": 117,
+      "canonical_name": "Malir University of Science & Technology, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.maliruniversity.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://maliruniversity.edu.pk/",
+      "homepage_title": "Home - Malir University of Science & Technology",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://maliruniversity.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions - Malir University of Science & TechnologyProgram RequirementsFAQ"
+        },
+        {
+          "category": "fees",
+          "url": "https://maliruniversity.edu.pk/admissions/#FreeStructure",
+          "http_status": 200,
+          "title": "Admissions - Malir University of Science & TechnologyProgram RequirementsFAQ"
+        },
+        {
+          "category": "programs",
+          "url": "https://maliruniversity.edu.pk/admissions/#Program",
+          "http_status": 200,
+          "title": "Admissions - Malir University of Science & TechnologyProgram RequirementsFAQ"
+        },
+        {
+          "category": "campuses",
+          "url": "https://maliruniversity.edu.pk/our-campus/",
+          "http_status": 200,
+          "title": "Our Campus - Malir University of Science & Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Generic)",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Sciences (MLT)",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health.",
+          "level": "undergraduate",
+          "source_url": "https://maliruniversity.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Department",
+          "source_url": "https://maliruniversity.edu.pk/"
+        },
+        {
+          "text": "Intermediate in any discipline (Pre-Medical / Pre-Engineering / Arts / Commerce / Humanities) with at least 50% marks.",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "Intermediate (HSSC) Pre-Medical or equivalent with 50% or more marks",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "HSSC (Pre-Medical) or equivalent with minimum 50% marks.",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "HSSC (Pre-Medical) with at least 50% marks with having Biology.",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "Regulatory Compliance",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "5. Are there specific intermediate stream requirements for each program?",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        },
+        {
+          "text": "Malir University proudly celebrated 77th Independence Day, with a vibrant event, honoring our nation\u2019s spirit.",
+          "source_url": "https://maliruniversity.edu.pk/our-campus/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "8. Does Malir University offer free education or scholarships?",
+          "source_url": "https://maliruniversity.edu.pk/admissions/"
+        }
+      ],
+      "campus_mentions": [
+        "Our Campus",
+        "2. Where is the campus located?",
+        "10. What kind of library and campus facilities are available?",
+        "Our Campus - Malir University of Science & Technology"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b66c9135-ea4c-5ac2-86fe-e5f9afd0f3bd",
+      "directory_index": 119,
+      "canonical_name": "Metropolitan University Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.metropolitanuniversity.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.metropolitanuniversity.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "98f1c0f5-9079-54cb-bb5e-b59d2dbb061d",
+      "directory_index": 120,
+      "canonical_name": "Millennium Institute of Technology and Entrepreneurship, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://mite.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://mite.edu.pk/",
+      "homepage_title": "Millennium Institute of Technology and Entrepreneurship - MiTE Karachi",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://mite.edu.pk/examination-department-mite/",
+          "http_status": 200,
+          "title": "Examination Department | MiTE Karachi"
+        },
+        {
+          "category": "admissions",
+          "url": "https://mite.edu.pk/online-admission-query/",
+          "http_status": 200,
+          "title": "Online Admission Query - Mite"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "http_status": 200,
+          "title": "Best University for BBA in Karachi - Mite"
+        },
+        {
+          "category": "fees",
+          "url": "https://mite.edu.pk/fee-structure-scholarships/",
+          "http_status": 200,
+          "title": "MiTE Fee Structure & Scholarships | MiTE University Karachi"
+        },
+        {
+          "category": "campuses",
+          "url": "https://mite.edu.pk/vt/index.html",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science Program",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Computer Science Program",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Computer Science (ADP-CS)",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-CS",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-FD",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA/ADP",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/examination-department-mite/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-AF",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/examination-department-mite/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-1101",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-1201",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2202",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2001",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2212",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2002",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2203",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3401",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3214",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3301",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3206",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3104",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-2102",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3103",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3302",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3207",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-3303",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-XXXX",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-4105",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-4502",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-4601",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-4501",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 415",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 416",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 417",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 418",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 419",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 421",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 422",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 424",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 425",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 426",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 427",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 428",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 429",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 430",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 431",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 432",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 433",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 434",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 435",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 437",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 438",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 439",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 440",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 441",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 442",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 443",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 444",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 445",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 446",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 447",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 448",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 449",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 450",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 451",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 452",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 453",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 454",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 455",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 456",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 457",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 458",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 459",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 460",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 461",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 462",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4226",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4602",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 46023",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4604",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4605",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4606",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4607",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4608",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS 4609",
+          "level": "postgraduate",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (CS)",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Acc Finance",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computing",
+          "level": "undergraduate",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Department",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "Transnational Programmes \u2013 TMUC",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "3rd MiTE International Conference on Evolving Technologies in Computing (MICETC)",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "Program approved by the National Computing Education Accreditation Council (NCEAC)",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "MiTE is approved by Government of Sindh and is recognized by both provincial and federal regulatory bodies (HEC) of Pakistan.",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "Examination Department | MiTE Karachi",
+          "source_url": "https://mite.edu.pk/examination-department-mite/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://mite.edu.pk/examination-department-mite/"
+        },
+        {
+          "text": "Welcome to the Examination Department at MiTE!",
+          "source_url": "https://mite.edu.pk/examination-department-mite/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 10,000.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 20,000.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 8,000.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 6,500.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 218,960.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 233,460.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 12,880.00",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "Rs. 231,840.00",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Fee Structure & Scholarships",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "Scholarships Policies",
+          "source_url": "https://mite.edu.pk/"
+        },
+        {
+          "text": "Consult MITE Admission Counsellors today for Academic and Scholarship Opportunities Available.",
+          "source_url": "https://mite.edu.pk/examination-department-mite/"
+        },
+        {
+          "text": "*Please note that the awarding of scholarships is subject to the approval of the competent authority.",
+          "source_url": "https://mite.edu.pk/bachelor-of-business-administration-bbahons/#eligibility"
+        },
+        {
+          "text": "MiTE Fee Structure & Scholarships | MiTE University Karachi",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://mite.edu.pk/fee-structure-scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "MiTE Campus Tour"
+      ],
+      "sessions_detected": [
+        "Spring 2026",
+        "2026",
+        "2024",
+        "Session 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "efd1f417-b090-5cdf-82d4-143757898360",
+      "directory_index": 121,
+      "canonical_name": "Minhaj University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.mul.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.mul.edu.pk/en/",
+      "homepage_title": "Minhaj University Lahore | Admissions - BS, MPhil & PhD Programs",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.mul.edu.pk/en/academic-council",
+          "http_status": 200,
+          "title": "Academic Council - Minhaj University Lahore"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.mul.edu.pk/en/fee-calculator",
+          "http_status": 200,
+          "title": "Fee Calculator - Minhaj University Lahore"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "http_status": 200,
+          "title": "Scholarships And Fee Concession - Minhaj University Lahore"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.mul.edu.pk/en/admission-guide",
+          "http_status": 200,
+          "title": "Admission Guidance - Minhaj University Lahore"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.mul.edu.pk/en/campus-facilities",
+          "http_status": 200,
+          "title": "Minhaj University Lahore | Admissions - BS, MPhil & PhD Programs"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Programs",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology and Entomology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Information System & Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Artificial intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Accounting and Taxation",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate degree in Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Bioinformatics",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Media Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Education",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in English",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Islamic Banking and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Mass Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Political Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree In Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Com (4 Year)",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Com (Associate Degree in Commerce)",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Chemical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics and Cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bioinformatics",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry & Industrial Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Plant Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology and Forensic Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Defense and Strategic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS E-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics and Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics and Financial Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Accounting and Taxation",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Digital Media Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Multimedia Arts- Animation",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Management",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information System & Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Financial Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Library & Information Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics & Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Peace and Conflict Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics & Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Accounting and Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Applied Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Biochemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Botany",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Clinical Nutrition",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Criminology & Criminal Justice System",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Economics",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Education",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English (Applied Linguistics)",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English (Literature)",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Food Science & Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil History",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Halal Food Safety Management",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Theology and Religious Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil International Relations",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Library & Information Science",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Management Science",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pakistan Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Peace and Counter Terrorism",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Physics",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Political Science",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Sociology",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Statistics",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Urdu",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Zoology",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Professional) 2 Year",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Executive",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Banking & Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Studies (Specialization in Islamic Commercial Jurisprudence)",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Agriculture Business and Marketing",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD in Data Analytics",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Mass Communication",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Biochemistry",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Economics",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Education",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. English Linguistics",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Food Science & Technology",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. International Relations",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Islamic Economics and Finance",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Library & Information Science",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Management Science",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Political Science",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Sociology",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Autism Spectrum Disorder",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Computational Linguistics",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Corpus Linguistics",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma in Halal, Food Safety and Audits",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Halal Standards and Mangement Systems",
+          "level": "diploma",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Fee Calculator",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Directorate of International Qualifications",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Farid-e-Millat Research Institute",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "International Center for Research in Islamic Economics",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "International Center of Excellence",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Regulate the conduct of teaching, research and publication",
+          "source_url": "https://www.mul.edu.pk/en/academic-council"
+        },
+        {
+          "text": "Regulate the admission of students to the courses of studies and examinations in the University",
+          "source_url": "https://www.mul.edu.pk/en/academic-council"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "25,000+",
+          "source_url": "https://www.mul.edu.pk/en/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aids & Scholarships",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Scholarships & Financial Aids",
+          "source_url": "https://www.mul.edu.pk/en/"
+        },
+        {
+          "text": "Direct the award of studentships, scholarships, exhibitions, medals and prizes",
+          "source_url": "https://www.mul.edu.pk/en/academic-council"
+        },
+        {
+          "text": "Scholarships And Fee Concession - Minhaj University Lahore",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession"
+        },
+        {
+          "text": "Scholarship Calculator",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession"
+        },
+        {
+          "text": "Prof. Dr. Tahir ul Qadri Scholarship (for one semester only)",
+          "source_url": "https://www.mul.edu.pk/en/scholarships-and-fee-concession"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Facilities",
+        "Campus Tour",
+        "Alumni of MUL (Township/ Model Town Campus) and Recognized Minhaj Colleges",
+        "Campus",
+        "Smart Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "2f9866d2-71c8-542c-a44f-46834ac45aa5",
+      "directory_index": 122,
+      "canonical_name": "Mir Chakar Khan Rind University of Technology, Dera Ghazi Khan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Dera Ghazi Khan",
+      "configured_url": "http://www.mcut.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.mcut.edu.pk/",
+      "homepage_title": "Mir Chakar Khan Rind University of Technology D. G. Khan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.mcut.edu.pk/department-detail/NDUzNg==/department-of-computing-and-it",
+          "http_status": 200,
+          "title": "Mir Chakar Khan Rind University of Technology D. G. Khan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Scienece",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mechanical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology and Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renewable Energy Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiology and Imaging Technology (05 Semester)",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology (05 Semester)",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health Care Management",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Architectural Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Water Resource Management",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Disaster Management",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Remote Sensing and GIS",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Petroleum Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health & Safety Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Energy Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion and Design",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Total Qulaity Manaegment",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fire Saftey Management",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Adminstration",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Adminstration",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS project Management",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media Sciences",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.mcut.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "http://www.mcut.edu.pk/"
+        },
+        {
+          "text": "Latest Updates",
+          "source_url": "http://www.mcut.edu.pk/"
+        },
+        {
+          "text": "Stay updated with our latest news and achievements",
+          "source_url": "http://www.mcut.edu.pk/"
+        },
+        {
+          "text": "HEC Nomination",
+          "source_url": "http://www.mcut.edu.pk/"
+        },
+        {
+          "text": "Related Departments Not Found",
+          "source_url": "http://www.mcut.edu.pk/department-detail/NDUzNg==/department-of-computing-and-it"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Facility",
+          "source_url": "http://www.mcut.edu.pk/"
+        },
+        {
+          "text": "Mir Chakar Khan Rind University of Technology, Dera Ghazi Khan offers a range of scholarships...",
+          "source_url": "http://www.mcut.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Mir Chakar Khan Rind University of Technology, Dera Ghazi Khan provides on-campus medical services...",
+        "Explore our campus life through our photo gallery"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b102c9cd-7ef9-59f0-b4a7-ae0b1ddea0bb",
+      "directory_index": 123,
+      "canonical_name": "Mir Chakar Khan Rind University, Sibi Balochistan",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Sibi",
+      "configured_url": "https://www.mckru.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.mckru.edu.pk/",
+      "homepage_title": "ERR:RemoteProtocolError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "institution_id": "d6a24e66-a4be-51a1-a65c-06040e291fdb",
+      "directory_index": 124,
+      "canonical_name": "Mirpur University of Science & Technology",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Mirpur",
+      "configured_url": "http://www.must.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://must.edu.pk/",
+      "homepage_title": "MUST",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://must.edu.pk/apply-online-admission/",
+          "http_status": 200,
+          "title": "Apply Online Admission \u2013 MUST"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.coursera.org/programs/mirpur-university-of-science-and-technology-om7sw?currentTab=CATALOG",
+          "http_status": 200,
+          "title": "Mirpur University of Science and Technology | Coursera"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://cms.must.edu.pk/",
+          "http_status": 200,
+          "title": "CUOnline:: Login"
+        },
+        {
+          "category": "campuses",
+          "url": "https://must.edu.pk/must-mirpur-ajk-announces-its-9th-convocation-2026-scheduled-for-december-17-2026-at-city-campus-of-the-university/",
+          "http_status": 200,
+          "title": "MUST, Mirpur AJ&K announces its 9th Convocation 2026 scheduled for December 17, 2026 at City Campus "
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Asia Latif In Charge",
+          "level": "undergraduate",
+          "source_url": "https://must.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Abida Bibi Security Guard",
+          "level": "undergraduate",
+          "source_url": "https://must.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Kousar Iqbal Babysitter",
+          "level": "undergraduate",
+          "source_url": "https://must.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Zanib Noor Babysitter",
+          "level": "undergraduate",
+          "source_url": "https://must.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Dean Faculty of Natural & Applied Sciences",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural & Applied Sciences",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "Department of International Relations (MUST Pallandri)",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "University Graduate Admission Test (UGAT-II)",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "MUST, Mirpur AJK has signed a (MoU) with National Commission for Human Development (NCHD)",
+          "source_url": "https://must.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://must.edu.pk/"
+        },
+        {
+          "text": "MUST Signed MoU with Professional Education Foundation (PEF) for Undergraduate Scholarships",
+          "source_url": "https://must.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "MUST, Mirpur AJ&K announces its 9th Convocation 2026 scheduled for December 17, 2026 at City Campus of the University",
+        "Free Hepatitis C Screening Camp at City Campus of the University on Thursday, December 03, 2026",
+        "Campuses",
+        "Campus Societies",
+        "For Campus",
+        "MUST, Mirpur AJ&K announces its 9th Convocation 2026 scheduled for December 17, 2026 at City Campus of the University \u2013 MUST"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "4cdcd181-901c-5025-b542-1b4a927569e0",
+      "directory_index": 125,
+      "canonical_name": "Mohi-ud-Din Islamic University",
+      "sector": "private",
+      "province": "AJK",
+      "city": "Nerian Sharif",
+      "configured_url": "http://www.miu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.miu.edu.pk/",
+      "homepage_title": "MIUMIU",
+      "discovered_subpages": [
+        {
+          "category": "fees",
+          "url": "https://miu.edu.pk/cms/assets/images/MIU_Challan.xlsx",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "admissions",
+          "url": "https://miu.edu.pk/stportal/login",
+          "http_status": 200,
+          "title": "MIU"
+        },
+        {
+          "category": "programs",
+          "url": "https://miu.edu.pk/Admission/Detail/4",
+          "http_status": 200,
+          "title": "MIU"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://miu.edu.pk/Admission/Detail/12",
+          "http_status": 200,
+          "title": "MIU"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://miu.edu.pk/Admission/Eligibility/",
+          "http_status": 200,
+          "title": "MIU"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PHD Programs",
+          "level": "doctoral",
+          "source_url": "http://www.miu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Programs",
+          "level": "postgraduate",
+          "source_url": "http://www.miu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.miu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Program is offered at MIU Mirpur Campus",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science and Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies with Specialization in Qruan and Uloom ul Quran",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies with Specialization in Dars e Nizami",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Hons Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science and Physical Education Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MLT",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies Fifth",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Fifth Semester",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree or BA",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Midwifery",
+          "level": "undergraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Math",
+          "level": "doctoral",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://miu.edu.pk/Admission/Eligibility/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Donate",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Treat Donation As",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Pvolupttem accusantium doloremque laudantium, totam erspiciatis unde omnis iste natus error .",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "doloremque laudan tium, totam ersps uns iste natus",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "A-Levels/ HSSC (Part-II) result awaiting candidates can apply for admission in UG programs.",
+          "source_url": "https://miu.edu.pk/stportal/login"
+        },
+        {
+          "text": "Academic Regulations",
+          "source_url": "https://miu.edu.pk/Admission/Detail/4"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Scheme",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Need-Based Scholarship",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "http://www.miu.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarship is available",
+          "source_url": "https://miu.edu.pk/Admission/Detail/12"
+        }
+      ],
+      "campus_mentions": [
+        "CAMPUSES",
+        "BS Psychology Program is offered at MIU Mirpur Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "d0da0537-772c-538e-a4ce-f46970dd6fc0",
+      "directory_index": 126,
+      "canonical_name": "Muhammad Ali Jinnah University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.jinnah.edu",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://jinnah.edu/",
+      "homepage_title": "Error 403 Forbidden",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    }
+  ]
+}

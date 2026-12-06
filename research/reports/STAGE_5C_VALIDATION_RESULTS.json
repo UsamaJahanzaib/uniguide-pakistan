@@ -1,0 +1,226 @@
+{
+  "task3_publication_gates": [
+    {
+      "gate_id": 1,
+      "name": "Recognized active universities",
+      "sql": "SELECT COUNT(*) FROM institutions WHERE operational_status = 'active' AND verification_status = 'official_listed';",
+      "actual_count": 267
+    },
+    {
+      "gate_id": 2,
+      "name": "Recognized physical campuses (Stage 1 sub-campuses/constituent)",
+      "sql": "SELECT COUNT(*) FROM campuses WHERE is_main_campus = FALSE AND hec_recognition_status = 'recognized' AND operational_status = 'active';",
+      "actual_count": 125
+    },
+    {
+      "gate_id": 3,
+      "name": "Universities with unresolved/needs_review recognition status",
+      "sql": "SELECT COUNT(*) FROM institutions WHERE verification_status = 'needs_review';",
+      "actual_count": 18
+    },
+    {
+      "gate_id": 4,
+      "name": "Programs offered at a specific campus (COMSATS Lahore)",
+      "sql": "SELECT COUNT(*) FROM program_offerings o JOIN campuses c ON o.campus_id = c.record_id JOIN institutions i ON o.institution_id = i.record_id WHERE i.canonical_name LIKE 'COMSATS%' AND c.normalized_name = 'Lahore';",
+      "actual_count": 51
+    },
+    {
+      "gate_id": 5,
+      "name": "Program offerings with unresolved campus relationships (campus_id IS NULL)",
+      "sql": "SELECT COUNT(*) FROM program_offerings WHERE campus_id IS NULL AND campus_resolution_status = 'unresolved_campus';",
+      "actual_count": 20
+    },
+    {
+      "gate_id": 6,
+      "name": "Currently accredited programs (status_normalized='accredited', excluding expired)",
+      "sql": "SELECT COUNT(*) FROM program_accreditations WHERE status_normalized = 'accredited' AND verification_status != 'expired';",
+      "actual_count": 6414
+    },
+    {
+      "gate_id": 7,
+      "name": "Restricted, expired, withdrawn, fake, or non-accredited programs",
+      "sql": "SELECT COUNT(*) FROM program_accreditations WHERE status_normalized IN ('not_accredited', 'fake_unrecognized', 'expired', 'suspended_or_stopped', 'noc_declined_or_withdrawn');",
+      "actual_count": 361
+    },
+    {
+      "gate_id": 8,
+      "name": "Current admissions (open AND deadline >= 2026-12-02)",
+      "sql": "SELECT COUNT(*) FROM admission_cycles WHERE admission_status = 'open' AND application_deadline_date >= DATE '2026-12-02';",
+      "actual_count": 13
+    },
+    {
+      "gate_id": 9,
+      "name": "Historical / stale / closed admissions (closed OR open with deadline < 2026-12-02)",
+      "sql": "SELECT COUNT(*) FROM admission_cycles WHERE admission_status = 'closed' OR (admission_status = 'open' AND application_deadline_date < DATE '2026-12-02');",
+      "actual_count": 30
+    },
+    {
+      "gate_id": 10,
+      "name": "Current/recent fee schedules (academic_session ~ 2025/2026/2027)",
+      "sql": "SELECT COUNT(*) FROM fee_schedules WHERE academic_session ~ '(2025|2026|2027)';",
+      "actual_count": 792
+    },
+    {
+      "gate_id": 11,
+      "name": "Stale or undated fee schedules (session < 2025 or NULL)",
+      "sql": "SELECT COUNT(*) FROM fee_schedules WHERE academic_session IS NULL OR academic_session !~ '(2025|2026|2027)';",
+      "actual_count": 1
+    },
+    {
+      "gate_id": 12,
+      "name": "Scholarships (all institution-level; check missing/undated deadline)",
+      "sql": "SELECT COUNT(*) FROM scholarships;",
+      "actual_count": 226
+    },
+    {
+      "gate_id": 13,
+      "name": "Suspended institutions (must be blocked)",
+      "sql": "SELECT COUNT(*) FROM institutions WHERE operational_status = 'suspended';",
+      "actual_count": 5
+    },
+    {
+      "gate_id": 14,
+      "name": "Classification-pending institutions",
+      "sql": "SELECT COUNT(*) FROM institutions WHERE institution_type = 'classification_pending';",
+      "actual_count": 59
+    }
+  ],
+  "task4_history_preservation_tests": [
+    {
+      "test": "fee_session_change",
+      "old_preserved": true,
+      "logged": true
+    },
+    {
+      "test": "admission_deadline_extended",
+      "old_value_logged": "2026-12-15",
+      "new_value": "2026-12-31",
+      "logged": true
+    },
+    {
+      "test": "accreditation_expired",
+      "old_value_logged": "accredited",
+      "new_value": "expired",
+      "logged": true
+    },
+    {
+      "test": "campus_recognition_changed",
+      "old_value_logged": "recognized",
+      "new_value": "restricted",
+      "logged": true
+    },
+    {
+      "test": "university_name_changed",
+      "old_value_logged": "Abasyn University",
+      "new_value": "Renamed Test University",
+      "logged": true
+    }
+  ],
+  "task4_post_rollback_change_log_count": 1368,
+  "task5_reconciliation_all_17_match": true,
+  "task5_reconciliation_tables": [
+    {
+      "table": "sources",
+      "csv_rows": 1605,
+      "pg_rows": 1605,
+      "match": true
+    },
+    {
+      "table": "accreditation_bodies",
+      "csv_rows": 16,
+      "pg_rows": 16,
+      "match": true
+    },
+    {
+      "table": "institutions",
+      "csv_rows": 285,
+      "pg_rows": 285,
+      "match": true
+    },
+    {
+      "table": "campuses",
+      "csv_rows": 500,
+      "pg_rows": 500,
+      "match": true
+    },
+    {
+      "table": "departments",
+      "csv_rows": 726,
+      "pg_rows": 726,
+      "match": true
+    },
+    {
+      "table": "programs",
+      "csv_rows": 2621,
+      "pg_rows": 2621,
+      "match": true
+    },
+    {
+      "table": "program_offerings",
+      "csv_rows": 3152,
+      "pg_rows": 3152,
+      "match": true
+    },
+    {
+      "table": "eligibility_rules",
+      "csv_rows": 182,
+      "pg_rows": 182,
+      "match": true
+    },
+    {
+      "table": "admission_cycles",
+      "csv_rows": 61,
+      "pg_rows": 61,
+      "match": true
+    },
+    {
+      "table": "fee_schedules",
+      "csv_rows": 793,
+      "pg_rows": 793,
+      "match": true
+    },
+    {
+      "table": "fee_components",
+      "csv_rows": 2562,
+      "pg_rows": 2562,
+      "match": true
+    },
+    {
+      "table": "scholarships",
+      "csv_rows": 226,
+      "pg_rows": 226,
+      "match": true
+    },
+    {
+      "table": "program_accreditations",
+      "csv_rows": 10788,
+      "pg_rows": 10788,
+      "match": true
+    },
+    {
+      "table": "qualifications",
+      "csv_rows": 4734,
+      "pg_rows": 4734,
+      "match": true
+    },
+    {
+      "table": "recognition_records",
+      "csv_rows": 500,
+      "pg_rows": 500,
+      "match": true
+    },
+    {
+      "table": "fact_verifications",
+      "csv_rows": 285,
+      "pg_rows": 285,
+      "match": true
+    },
+    {
+      "table": "change_log",
+      "csv_rows": 1368,
+      "pg_rows": 1368,
+      "match": true
+    }
+  ],
+  "task5_on_conflict_do_nothing_silently_discards_source_updates": true
+}

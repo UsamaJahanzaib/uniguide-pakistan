@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: uniguide-pakistan-preview-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: preview
+      - key: GOVERNANCE_POLICY
+        value: SINGLE_OWNER
+      - key: SINGLE_OWNER_EMAIL
+        value: usamajahanzaib81@gmail.com
+      - key: RATE_LIMIT_ENABLED
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false

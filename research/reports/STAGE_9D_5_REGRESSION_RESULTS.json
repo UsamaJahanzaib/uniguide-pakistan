@@ -1,0 +1,20 @@
+{
+  "alembic_version": "0005_stage9b_app_role",
+  "total_17_tables": 30404,
+  "institution_states": {
+    "draft": 285
+  },
+  "published_institutions": 0,
+  "fk_orphans": {
+    "campuses": 0,
+    "programs": 0,
+    "fee_components": 0
+  },
+  "public_ro_checks": {
+    "select_pub_view_ok": true,
+    "read_users_blocked": true,
+    "write_inst_blocked": true,
+    "delete_inst_blocked": true,
+    "ddl_blocked": true
+  }
+}

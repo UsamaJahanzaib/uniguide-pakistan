@@ -1,0 +1,37 @@
+{
+  "db_raw_programs": 2621,
+  "db_exact_duplicates": 115,
+  "db_distinct_programs": 2506,
+  "db_potential_dup_groups": 139,
+  "db_offerings_total": 3152,
+  "db_unresolved_offerings": 20,
+  "db_elig_scopes": {
+    "institution_or_level_wide": 134,
+    "offering_specific": 48
+  },
+  "db_users_by_role_active": [
+    [
+      "researcher",
+      false,
+      7
+    ],
+    [
+      "reviewer",
+      false,
+      7
+    ]
+  ],
+  "s19_batches_raw_programs": 4361,
+  "s19_batches_noise": 131,
+  "s19_batches_exact_dups": 0,
+  "s19_batches_valid_programs": 4230,
+  "s19_batches_pot_dup_groups": 240,
+  "pre_recovery_valid_total_6736": 6736,
+  "r86_recovered_programs": 280,
+  "rb10_total_programs": 362,
+  "rb10_non_overlapping_programs": 192,
+  "s20_valid_stage19_plus_recovery": 4702,
+  "post_recovery_valid_total_7208": 7208,
+  "difference_7208_minus_6736": 472,
+  "combined_potential_dup_groups": 397
+}

@@ -1,0 +1,61 @@
+{
+  "database_engine_tested": "SQLite 3.49.1 (PostgreSQL not installed in local environment)",
+  "test_db_path": "c:\\Users\\USAMA\\Desktop\\UniGuide- Project\\UniGuide_Pakistan_Project\\research\\staging\\stage5_test.db",
+  "table_counts": {
+    "sources": 1605,
+    "accreditation_bodies": 16,
+    "institutions": 285,
+    "campuses": 500,
+    "departments": 726,
+    "programs": 2621,
+    "program_offerings": 3152,
+    "eligibility_rules": 182,
+    "admission_cycles": 61,
+    "fee_schedules": 793,
+    "fee_components": 2562,
+    "scholarships": 226,
+    "program_accreditations": 10788,
+    "qualifications": 4734,
+    "recognition_records": 500,
+    "fact_verifications": 285,
+    "change_log": 1103
+  },
+  "publication_safety_queries": {
+    "active_official_institutions": 267,
+    "blocked_or_needs_review_institutions": 18,
+    "study_center_or_ssc_marked_recognized": 0,
+    "offerings_with_valid_campus_fk": 3132,
+    "offerings_unresolved_null_campus": 20,
+    "pnmc_fake_marked_official": 0,
+    "naeac_not_accredited_count": 54,
+    "expired_or_stopped_accreditations": 90,
+    "nust_nulled_urls": 0
+  },
+  "checks": [
+    {
+      "check": "sqlite_all_tables_loaded_exact_counts",
+      "status": "PASS",
+      "detail": "17/17 tables matched exact CSV counts"
+    },
+    {
+      "check": "sqlite_foreign_key_check",
+      "status": "PASS",
+      "detail": "0 FK violations"
+    },
+    {
+      "check": "sqlite_transaction_rollback",
+      "status": "PASS",
+      "detail": "mid=286, after_rollback=285"
+    },
+    {
+      "check": "sqlite_idempotent_repeat_import",
+      "status": "PASS",
+      "detail": "All 17 table counts unchanged after repeat import"
+    },
+    {
+      "check": "publication_safety_sql_gates",
+      "status": "PASS",
+      "detail": "{\"active_official_institutions\": 267, \"blocked_or_needs_review_institutions\": 18, \"study_center_or_ssc_marked_recognized\": 0, \"offerings_with_valid_campus_fk\": 3132, \"offerings_unresolved_null_campus\": 20, \"pnmc_fake_marked_official\": 0, \"naeac_not_accredited_count\": 54, \"expired_or_stopped_accreditations\": 90, \"nust_nulled_urls\": 0}"
+    }
+  ]
+}

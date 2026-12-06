@@ -1,0 +1,2319 @@
+{
+  "batch_number": 8,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "60bb4bcf-4315-5956-a810-8f243aad8d82",
+      "directory_index": 74,
+      "canonical_name": "ILMA University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.ibt.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.ibt.edu.pk",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "5ec36832-371d-5d00-8566-d99763dca05a",
+      "directory_index": 75,
+      "canonical_name": "Imperial College of Business Studies",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.imperial.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://imperial.edu.pk/",
+      "homepage_title": "ICBS",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://imperial.edu.pk/department-of-mechanical-engineering-technology/",
+          "http_status": 200,
+          "title": "Department of Mechanical Engineering Technology \u2013 ICBS"
+        },
+        {
+          "category": "admissions",
+          "url": "https://imperial.edu.pk/admissions-overview/",
+          "http_status": 200,
+          "title": "Admissions Overview \u2013 ICBS"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://imperial.edu.pk/admission-criteria/",
+          "http_status": 200,
+          "title": "Admission Criteria \u2013 ICBS"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://imperial.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 ICBS"
+        },
+        {
+          "category": "fees",
+          "url": "https://imperial.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 ICBS"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Sc Civil Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Mechanical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Biomedical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (BS CS)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Urdu",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Urdu",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Urdu",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Political Science",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English Linguistics",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Pakistan Studies",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pakistan Studies",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (ADP)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Thermal Fluid Engineering (UET Lahore)",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/department-of-mechanical-engineering-technology/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admissions-overview/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Mechanical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Software Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Civil Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Architectural Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Garment Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Aircraft Maintenance Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Fashion Design & Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Textile Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Computer Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electronics Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Pak. Studies",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/admission-criteria/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-English Linguistic",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Urdu",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP-Pak. Studies",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-Post ADP (Business Administration Graduate)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA-Post ADP (Non-Business Graduate)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science-Post ADP",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Linguistic-Post ADP",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies-Post ADP",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (BSCS)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science (BSDS)",
+          "level": "undergraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Business Graduate) (1.5yrs)",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (Non-Business Graduate) (2yrs)",
+          "level": "postgraduate",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pak. Studies",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Political Science",
+          "level": "doctoral",
+          "source_url": "https://imperial.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "50% marks in F.Sc. (Pre-Engineering) or Equivalent Qualification A-level / ICS / DAE (Excluding sports and Hafiz-e-Quran).",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "50% marks in F.Sc. (Pre-Engineering, Pre-Medical) or Equivalent Qualification A-level / ICS / DAE / B.Sc. (Excluding sports and Hafiz-e-Quran)",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "12 years of education or equivalent to Intermediate.",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "2 years of education or equivalent to Intermediate.",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "12 years of education or equivalent to Intermediate with minimum 50% marks.",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "The students who have not studied Mathematics at intermediate level have to pass deficiency courses of Mathematics (06 credit hours) in first two semesters.",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "12 years of education or equivalent to Intermediate with Math and minimum 50% marks.",
+          "source_url": "https://imperial.edu.pk/admission-criteria/"
+        },
+        {
+          "text": "1. Top five position holders (HSSC Exams) from any Board within the province of Punjab",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://imperial.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 ICBS",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarship for Postgraduate Programs",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        },
+        {
+          "text": "Those students, who require need-based scholarships, should submit an application on prescribed form to the Deputy Treasurer along with the following documents:",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        },
+        {
+          "text": "After the scrutiny of applications and interview, the Scholarship Committee will recommend percentage of Scholarship.",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        },
+        {
+          "text": "emails/phone calls and display on the notice board, the % age of scholarship",
+          "source_url": "https://imperial.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "For Advise Visit campus between",
+        "Visit campus between"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "0b7eb335-4bf4-529e-9b02-a4edffeea28a",
+      "directory_index": 76,
+      "canonical_name": "Indus University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.indus.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.indus.edu.pk/",
+      "homepage_title": "Indus University | The Top-Ranked University in KarachiPDF Notices",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.indus.edu.pk/academiccouncil.php",
+          "http_status": 200,
+          "title": "Indus University | The Top-Ranked University in Karachi"
+        },
+        {
+          "category": "admissions",
+          "url": "https://indus.edu.pk/pdf/Prospectus%20Department%20of%20International%20Qualifications.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.indus.edu.pk/criteria.php",
+          "http_status": 200,
+          "title": "Indus University | The Top-Ranked University in Karachi"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.indus.edu.pk/fee.php",
+          "http_status": 200,
+          "title": "Indus University | The Top-Ranked University in Karachi"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://indus.edu.pk/fee.php",
+          "http_status": 200,
+          "title": "Indus University | The Top-Ranked University in Karachi"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree in Fashion (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Textile Design (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Interior Design (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Media and Communication Studies (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Marketing (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.E.Tech Civil",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.E.Tech Mechanical",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.E.Tech Electrical",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.E.Tech Electronics",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Business Analytics (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Data Analyst (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Islamic Banking and Finance (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Supply Chain Management (2 Years)",
+          "level": "undergraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Media Studies",
+          "level": "postgraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "http://www.indus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Sheema Haider (QEC)",
+          "level": "undergraduate",
+          "source_url": "https://www.indus.edu.pk/academiccouncil.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Sana Gull",
+          "level": "undergraduate",
+          "source_url": "https://www.indus.edu.pk/academiccouncil.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Sawera Khalid",
+          "level": "undergraduate",
+          "source_url": "https://www.indus.edu.pk/academiccouncil.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Transnational Programmes",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Department of International Qualifications",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Examination Notices",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "okay, it\u2019s coronation day!! \ud83c\udf93 [ convocation indus 15th convo big day grad graduation ] #indus #indusuniversity #cornation #convocation",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Congratulation all friend",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "International Foundation Year Programme (LRN, UK) (Business, Computing, Fashion & Textile)",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Pearson BTEC Higher Nationals (HN) (Computing, Business, Fashion & Textile, Film & TV)",
+          "source_url": "http://www.indus.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR. 25,000/-",
+          "source_url": "https://www.indus.edu.pk/fee.php"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Fee Structure & Scholarships",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Student Financing and Scholarships",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": ": We offer need-based and merit-based scholarships, ensuring quality education is accessible to students from all backgrounds.",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Fee Structure & Scholarship",
+          "source_url": "http://www.indus.edu.pk/"
+        },
+        {
+          "text": "Fee Structure & Scholarship Policy",
+          "source_url": "https://www.indus.edu.pk/fee.php"
+        },
+        {
+          "text": "Scholarship Policy",
+          "source_url": "https://www.indus.edu.pk/fee.php"
+        }
+      ],
+      "campus_mentions": [
+        "Modern Campus Facilities",
+        "4. Dr. Rubina Qasim, Assistant Professor/Acting Principal, Dow Institute of Nursing and Midwifery, Ojha campus, Dow University of Health Sciences, Karachi."
+      ],
+      "sessions_detected": [
+        "2024",
+        "2024-2025",
+        "2025",
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "79303dab-b0b8-5df5-93b9-c9777de12fb9",
+      "directory_index": 77,
+      "canonical_name": "Indus Valley School of Art & Architecture",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.indusvalley.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://indusvalley.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "8f956c06-2cce-5524-848e-168073b8fd80",
+      "directory_index": 78,
+      "canonical_name": "Information Technology University of the Punjab",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.itu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.itu.edu.pk/",
+      "homepage_title": "ERR:ConnectTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectTimeout)"
+    },
+    {
+      "institution_id": "1f05d4c5-d078-5ab9-b0b2-76767b3292cb",
+      "directory_index": 79,
+      "canonical_name": "Institute for Art and Culture",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.iac.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.iac.edu.pk",
+      "homepage_title": "IAC",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://www.iac.edu.pk/Admission",
+          "http_status": 200,
+          "title": "Admission"
+        },
+        {
+          "category": "programs",
+          "url": "http://www.iac.edu.pk/Degree%20Programs",
+          "http_status": 200,
+          "title": "Degree Programs"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.iac.edu.pk/prospectus.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.iac.edu.pk/Fee-Structure",
+          "http_status": 200,
+          "title": "Fee Structure"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.iac.edu.pk/Scholarships",
+          "http_status": 200,
+          "title": "Scholarships & Financial Aid"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Construction Management",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Computer Science",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs (ADP)",
+          "level": "postgraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs (ADP) - Fee Summary",
+          "level": "postgraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Interior Design",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Construction Management",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Graphic Design",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Fashion Design",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Textile Design",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Computer Science",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program in Film & Tv",
+          "level": "undergraduate",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller Examination Office",
+          "source_url": "http://www.iac.edu.pk"
+        },
+        {
+          "text": "Regulations",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "For incoming students achieving 75% to 95%+ marks in Intermediate, A-Level, or equivalent qualifications.",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "For athletes with National Gold (50%), Silver (35%), Bronze (25%), or National Championship participation (10%).",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "Assistance for children and blood relatives (siblings) of IAC faculty and staff members.",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "National Endowment and Punjab Government scholarships for eligible talented students across Pakistan.",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "Based on marks obtained in Intermediate (FA / FSc / ICS / I.COM / DAE Computer and other equivalents) or A-Levels (after 12 years of education).",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "National Gold Medal",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "1,992,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "20,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "2,032,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "1,255,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "1,295,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "1,380,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "1,420,000",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        },
+        {
+          "text": "1,251,500",
+          "source_url": "http://www.iac.edu.pk/Fee-Structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "http://www.iac.edu.pk"
+        },
+        {
+          "text": "Scholarships & Financial Assistance",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "All concessions and scholarships apply exclusively to the",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "Single Scholarship Rule",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "one internal IAC scholarship",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        },
+        {
+          "text": "Available Scholarships & Concessions",
+          "source_url": "http://www.iac.edu.pk/Scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Explore our institution, academic programs, faculty, campus life & much more!",
+        "Virtual Campus Tour",
+        "Campus Life",
+        "Visit the Admissions & Financial Aid Office on campus or contact us:"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2025",
+        "2025",
+        "Fall 2026",
+        "FALL 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "189a0bad-104d-5f9e-9a25-6a3f72f49fb9",
+      "directory_index": 80,
+      "canonical_name": "Institute of Business Administration",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.iba.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.iba.edu.pk/",
+      "homepage_title": "Home - IBA Karachi",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.iba.edu.pk/academic-calendar.php",
+          "http_status": 200,
+          "title": "Academic Calendar 2026-27"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.iba.edu.pk/fee-structure.php",
+          "http_status": 200,
+          "title": "Fee Structure for 2026-27 (Fall 2026 Admission)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://onlineadmission.iba.edu.pk/",
+          "http_status": 200,
+          "title": "IBA | ONLINE ADMISSION PORTAL"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.iba.edu.pk/iba-karachi-hosted-thinkfest-on-campus.php",
+          "http_status": 200,
+          "title": "IBA Karachi Hosted ThinkFest on Campus"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBA Program",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Program",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Computer Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics & Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Social Sciences & Liberal Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS - Economics & Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA-Morning",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Program Full-Time",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS- Journalism",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Mathematics & Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Banking & Finance",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Marketing",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS General Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Linkages",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "IBA Karachi Hosted the Fifth International Conference on \u201cTransforming Business in the Age of Global Uncertainty\u201d",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "IBA Karachi Organized Sixth Annual International CBERCON 2026 on \u201cBeyond Polycrisis: Pathways Towards a Sustainable Economic Future....",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "We invite you to tour both campuses, explore the latest developments firsthand, and share your feedback.",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "International Partnerships and Accreditation",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "The academic calendar consists of teaching days, examination timelines, result deadlines, holidays, etc., during the academic year.",
+          "source_url": "https://www.iba.edu.pk/academic-calendar.php"
+        },
+        {
+          "text": "Shah Latif",
+          "source_url": "https://www.iba.edu.pk/academic-calendar.php"
+        },
+        {
+          "text": "discussed child marriage in Pakistan, focusing on legislative progress, continuing challenges, and legal complexities. A subsequent session featuring",
+          "source_url": "https://www.iba.edu.pk/iba-karachi-hosted-thinkfest-on-campus.php"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "22,000+",
+          "source_url": "http://www.iba.edu.pk/"
+        },
+        {
+          "text": "31,500",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "39,400",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "4,000,000",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "34,850",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "24,800",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "125,000",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        },
+        {
+          "text": "50,000 for Graduate Programs",
+          "source_url": "https://www.iba.edu.pk/fee-structure.php"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Life at IBA",
+        "IBA hosted ThinkFest on Campus",
+        "VIRTUAL CAMPUS TOUR",
+        "We invite you to tour both campuses, explore the latest developments firsthand, and share your feedback.",
+        "Purpose-Built, On-Campus Hostels for Male and Female Students"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "2025",
+        "Fall 2026",
+        "Spring 2027",
+        "Fall 2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "17b4af88-5ebe-570e-a22e-9844a5b853b3",
+      "directory_index": 81,
+      "canonical_name": "Institute of Business Management",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.iobm.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://iobm.edu.pk/",
+      "homepage_title": "Institute of Business Management \u2013 We Are Limitless",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://iobm.edu.pk/admissions-home/",
+          "http_status": 200,
+          "title": "admissions-home \u2013 Institute of Business Management"
+        },
+        {
+          "category": "programs",
+          "url": "https://iobm.edu.pk/program-duration/",
+          "http_status": 200,
+          "title": "Program Duration \u2013 Institute of Business Management"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://iobm.edu.pk/admission-requirement/",
+          "http_status": 200,
+          "title": "Admission Requirement \u2013 Institute of Business Management"
+        },
+        {
+          "category": "fees",
+          "url": "https://iobm.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Institute of Business Management"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://iobm.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 Institute of Business Management"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics and Finance",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital & Neuromarketing",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Business Intelligence and Analytics",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. Honors (1.5 years)",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. Honors (2.5 years)",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business and Psychology",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics and Economics",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics & Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics and Computational Finance",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Actuarial Science and Risk Management",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Management",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Statistics and Scientific Computing",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Engineering Management",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics and Scientific Computing",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Economics",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Business Management",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Environment and Energy Management",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Education",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Economics",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Statistics and Scientific Computing",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics and Scientific Computing",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Fellowship Program",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be The Change You Want To See In This World",
+          "level": "undergraduate",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Fellowship",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/M.Phil.",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/program-duration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Weekday Programs",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/program-duration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Weekend/Evening/ Specialized Programs",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/program-duration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil Programs",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://iobm.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (offered on Weekends/Evening)",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil",
+          "level": "postgraduate",
+          "source_url": "https://iobm.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Examination Policies",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Office of International Cooperation",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Stay informed with the latest happenings and important announcements at IoBM.",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "IoBM Pays Tribute to its Late Founder-President with Launch of The Journey",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Shahjehan s. karim (late)",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Gather Documents",
+          "source_url": "https://iobm.edu.pk/admissions-home/"
+        },
+        {
+          "text": "What is the criteria for A-Level and O-Level students?",
+          "source_url": "https://iobm.edu.pk/admissions-home/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Aptitude test fee of Rs. 3,000/- will need to submitted to collect the admit card. Click Here for Details",
+          "source_url": "https://iobm.edu.pk/admissions-home/"
+        },
+        {
+          "text": "The credit transfer processing fee is Rs. 10,000 per course (3 credit hours)",
+          "source_url": "https://iobm.edu.pk/program-duration/"
+        },
+        {
+          "text": "One- time Admission fees, non-refundable and non- transferable, of Rs.50,000/= will be charged.",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        },
+        {
+          "text": "10,000.00",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        },
+        {
+          "text": "29,400.00",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        },
+        {
+          "text": "176,400.00",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        },
+        {
+          "text": "186,400.00",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        },
+        {
+          "text": "31,800.00",
+          "source_url": "https://iobm.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Fees & Scholarships",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Types of scholarships",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Empowering Dreams Through Scholarships",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Merit, Need-Based, and Sports Scholarships to help you reach your goals",
+          "source_url": "https://iobm.edu.pk/"
+        },
+        {
+          "text": "Explore Scholarships",
+          "source_url": "https://iobm.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Off-Campus",
+        "Exuberant Campus"
+      ],
+      "sessions_detected": [
+        "SPRING 2027",
+        "2026",
+        "Fall 2025",
+        "Spring 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "a8456a5f-58d8-598b-8365-17467e5b65bd",
+      "directory_index": 82,
+      "canonical_name": "Institute of Management Science",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.imsciences.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://imsciences.edu.pk/",
+      "homepage_title": "IMSciences \u2013 management education with public spirit and market dynamism",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.imsciences.edu.pk/",
+          "http_status": 200,
+          "title": "Home | IMSciences Admission Portal"
+        },
+        {
+          "category": "programs",
+          "url": "https://imsciences.edu.pk/academic-committee/",
+          "http_status": 200,
+          "title": "Academic Committee \u2013 IMSciences"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://imsciences.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 IMSciences"
+        },
+        {
+          "category": "campuses",
+          "url": "https://imsciences.edu.pk/students/",
+          "http_status": 200,
+          "title": "Students \u2013 IMSciences"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Faculty Members",
+          "level": "doctoral",
+          "source_url": "https://imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (Language and Literature)",
+          "level": "undergraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality and Tourism",
+          "level": "undergraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (For Business Graduates)",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (For Non-Business Graduates)",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Economics",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Governance & Public Policy",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS IB&F",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Project Management",
+          "level": "postgraduate",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD CS",
+          "level": "doctoral",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Economics",
+          "level": "doctoral",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD MGT",
+          "level": "doctoral",
+          "source_url": "https://admissions.imsciences.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Highly qualified faculty having national and international exposure",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "Inter/national Linkages",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "Name and Designation",
+          "source_url": "https://imsciences.edu.pk/academic-committee/"
+        },
+        {
+          "text": "Two Subject Experts in Business Administration/Computer Science/related disciplines (Section-12 (vi))",
+          "source_url": "https://imsciences.edu.pk/academic-committee/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://imsciences.edu.pk/scholarships/"
+        },
+        {
+          "text": "5. International Cultural Exchange Programs:",
+          "source_url": "https://imsciences.edu.pk/scholarships/"
+        },
+        {
+          "text": "There has been a significant increase in the number international cultural exchange programs and their beneficiary students at the Institute as follows.",
+          "source_url": "https://imsciences.edu.pk/scholarships/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "Scholarships (Rs. in Millions)",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://imsciences.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 IMSciences",
+          "source_url": "https://imsciences.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarship Programs",
+          "source_url": "https://imsciences.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Diversified student body & vibrant campus life",
+        "Campus Mail",
+        "Experience Vibrant Campus Life at IM|Sciences, Peshawar",
+        "Excursions and Off-Campus Tours"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b0eba3d3-e5e3-5a3d-916a-6862e8797dc1",
+      "directory_index": 83,
+      "canonical_name": "Institute of Management Sciences",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.pakaims.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://pakaims.edu.pk/",
+      "homepage_title": "Home - Pak Aims",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://pakaims.edu.pk/apply-for-admission/",
+          "http_status": 200,
+          "title": "Apply For Admission - Pak Aims"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://pakaims.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships Plan - Pak Aims"
+        },
+        {
+          "category": "programs",
+          "url": "https://pakaims.edu.pk/academic-policies/",
+          "http_status": 200,
+          "title": "Academic Policies - Pak Aims"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD (Management Sciences) - NOC Awarded ADMISSIONS OPEN FOR FALL 2025",
+          "level": "doctoral",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Management Science)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Computer Science)",
+          "level": "doctoral",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (CS)",
+          "level": "doctoral",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Business & Information Technology)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Accounting & Finance)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Accounting & Finance)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Management Science",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Management Science)",
+          "level": "doctoral",
+          "source_url": "https://pakaims.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS - IT (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS - CS (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS - SE (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Com Hons (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Com (2 Years)",
+          "level": "undergraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Executive (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (3.5 Years)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil - CS (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil MS (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest Announcements",
+          "source_url": "https://pakaims.edu.pk/"
+        },
+        {
+          "text": "[forminator_form id=\"7053\"]",
+          "source_url": "https://pakaims.edu.pk/"
+        },
+        {
+          "text": "Nationality*",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/"
+        },
+        {
+          "text": "Matric*",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/"
+        },
+        {
+          "text": "Matric",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/"
+        },
+        {
+          "text": "Intermediate*",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/"
+        },
+        {
+          "text": "F.Sc",
+          "source_url": "https://pakaims.edu.pk/apply-for-admission/"
+        },
+        {
+          "text": "1. Scholarship is awarded in the shape of fee reduction calculated on the basis of credit hours taken by a student in the previous semester.",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "There will be no admission fee for the alumni but an amount of Rs 10,000 (non-refundable) will be charged from Alumni as Registration Fee.",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        },
+        {
+          "text": "Make-up exam fee is Rs. 2500/-",
+          "source_url": "https://pakaims.edu.pk/academic-policies/"
+        },
+        {
+          "text": "Rs 500",
+          "source_url": "https://pakaims.edu.pk/academic-policies/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://pakaims.edu.pk/"
+        },
+        {
+          "text": "Scholarships Plan - Pak Aims",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        },
+        {
+          "text": "IMS Scholarships",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        },
+        {
+          "text": "The minimum CGPA requirement for the continuation of scholarship is 3.00 for Masters & 3.25 for MS/MPhil programs.",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        },
+        {
+          "text": "1. Scholarship is awarded in the shape of fee reduction calculated on the basis of credit hours taken by a student in the previous semester.",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        },
+        {
+          "text": "2. Scholarship will not be implemented on Research Thesis.",
+          "source_url": "https://pakaims.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "The IMS Building - Welcome to Our Campus",
+        "Campus Life",
+        "Misbehaving with a staff member on or outside the campus."
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2025",
+        "FALL 2025",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

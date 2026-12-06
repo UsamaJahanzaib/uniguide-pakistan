@@ -1,0 +1,360 @@
+{
+  "batch_id": "STAGE22_REVIEW_BATCH_01",
+  "created_at": "2026-12-06",
+  "total_proposals": 14,
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "schema_validated": true,
+  "proposals": [
+    {
+      "queue_type": "institution_identity",
+      "entity_type": "institution",
+      "institution_id": "89d23007-b225-5e54-9634-1d9393a51af4",
+      "institution_name": "Al-Karam International Institute, Bhera",
+      "title": "Resolve rename/upgrade claim: Al-Karam International University",
+      "previous_value": {
+        "canonical_name": "Al-Karam International Institute, Bhera",
+        "institution_type": "classification_pending"
+      },
+      "proposed_value": {
+        "claimed_name_on_site": "Al-Karam International University",
+        "claimed_charter": "Federal Chartered University (HEC & PBC)"
+      },
+      "source_url": "https://akii.edu.pk/admission-regulations/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2026",
+      "evidence_status": "CONFLICTING_OFFICIAL_EVIDENCE",
+      "evidence_excerpt": "Al-Karam International University \u2014 A Federal Chartered University recognized by HEC & PBC.",
+      "unresolved_conflicts": "HEC directory snapshot lists 'Al-Karam International Institute, Bhera' while official site uses 'University'. Requires HEC charter gazette verification.",
+      "reviewer_notes": "Do not rename canonical_name until HEC charter notification is attached.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "institution_identity",
+      "entity_type": "institution",
+      "institution_id": "2b80887d-fbb8-5709-aebb-3fa4f4d93b74",
+      "institution_name": "Ali Bin Usman Institute, Multan",
+      "title": "Confirm DAI charter classification under Act IV of 2026",
+      "previous_value": {
+        "institution_type": "classification_pending",
+        "verification_status": "official_listed"
+      },
+      "proposed_value": {
+        "institution_type": "dai",
+        "charter_act": "Ali Bin Usman Institute, Multan Act 2025 (IV of 2026)"
+      },
+      "source_url": "https://www.abui.edu.pk/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Chartered Degree Awarding Institute under Ali Bin Usman Institute, Multan Act 2025 (IV of 2026), HEC recognized.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Verify Act IV of 2026 wording before changing classification_pending.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "campus",
+      "entity_type": "campus",
+      "institution_id": "089c5a44-7f1c-5b3f-9f49-39a748d06a21",
+      "institution_name": "Al-Kawthar University, Karachi",
+      "title": "Verify Main Campus (Karachi) and Rashidabad Campus (HEC NOC 18-08-2026)",
+      "previous_value": {
+        "hec_recognition_status": "unverified",
+        "campuses_known": 1
+      },
+      "proposed_value": {
+        "main_campus": "ST-9, Block 7, Gulshan-e-Iqbal, Karachi",
+        "sub_campus": "Rashidabad Campus (HEC NOC 18-08-2026)"
+      },
+      "source_url": "https://alkawthar.edu.pk/contact/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Main Campus: ST-9, Block 7, Gulshan-e-Iqbal, Karachi. Rashidabad Campus granted HEC NOC (notice dated 18-08-2026) to commence BS programs.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Cross-check Rashidabad NOC in HEC campuses directory.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "campus",
+      "entity_type": "program_offering",
+      "institution_id": "3f29d034-a1b0-5fa5-9850-cd272f6aa462",
+      "institution_name": "University of Engineering & Technology, Lahore",
+      "title": "Resolve 9 unresolved_campus offerings at UET Model Town Campus - P6",
+      "previous_value": {
+        "campus_resolution_status": "unresolved_campus",
+        "raw_campus_name": "UET Model Town Campus - P6 / P6 Model Town"
+      },
+      "proposed_value": {
+        "action": "Verify whether P6 Model Town is an HEC-recognized sub-campus or constituent site of Lahore Main Campus"
+      },
+      "source_url": "https://uet.edu.pk/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2026",
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "evidence_excerpt": "9 offerings (5 ADP Computing/SE/DS/CS/Cyber + 4 M.Sc. AI/CS/DS/InfoSec) carry raw_campus_name 'UET Model Town Campus - P6'.",
+      "unresolved_conflicts": "Campus recognition evidence for Model Town P6 not yet linked.",
+      "reviewer_notes": "Do not guess campus mapping; verify HEC recognition first.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "program",
+      "entity_type": "program",
+      "institution_id": "cfd4366e-a0c8-5fef-a945-e5a5a038cf94",
+      "institution_name": "Abasyn University",
+      "title": "Import 65 Peshawar Campus programs (37 UG, 22 Grad, 6 PhD)",
+      "previous_value": {
+        "db_programs": 0
+      },
+      "proposed_value": {
+        "campus": "Peshawar Campus",
+        "undergraduate": 37,
+        "graduate": 22,
+        "doctoral": 6,
+        "sample": [
+          "BSCS",
+          "BSSE",
+          "BSAI",
+          "BE Electrical Engineering",
+          "Pharm-D (5-Yr)",
+          "MSCS",
+          "PhD Computer Science"
+        ]
+      },
+      "source_url": "https://www.abasyn.edu.pk/programs",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "34 UG on /programs (+3 on admissions portal), 22 on /graduateprograms, 6 PhD on /postgraduateprograms & /fee-structure (Peshawar Campus).",
+      "unresolved_conflicts": "Islamabad Campus not listed on www.abasyn.edu.pk; restrict offerings to Peshawar Campus.",
+      "reviewer_notes": "Verify PEC/PCP accreditation links before publishing.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "program",
+      "entity_type": "program",
+      "institution_id": "567cea44-6035-58ae-9506-d83c2c001b22",
+      "institution_name": "Ali Institute of Education",
+      "title": "Import 3 verified 1-Year Postgraduate Diplomas (exclude 3 placeholder cards)",
+      "previous_value": {
+        "db_programs": 0
+      },
+      "proposed_value": {
+        "diploma_programs": [
+          "Post Graduate Diploma in Education Leadership and Management (PGDELM)",
+          "Post Graduate Diploma in Education (PGDE)",
+          "Postgraduate Diploma In Early Childhood Education (PGD-ECE)"
+        ]
+      },
+      "source_url": "https://aie.edu.pk/1-year-post-graduate-diploma-programs/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "PGDELM, PGDE, and PGD-ECE are listed as HEC-recognized 1-Year Postgraduate Diplomas; 3 other cards contain healthcare placeholder text and were excluded.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Preserve strictly as 'diploma' level, separate from UG.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "eligibility",
+      "entity_type": "eligibility_rule",
+      "institution_id": "cfd4366e-a0c8-5fef-a945-e5a5a038cf94",
+      "institution_name": "Abasyn University",
+      "title": "Structured eligibility criteria for UG (50% / 60%) & Graduate programs",
+      "previous_value": {
+        "db_rules": 0
+      },
+      "proposed_value": {
+        "ug_general_min_pct": 50,
+        "ug_eng_pharm_dpt_min_pct": 60,
+        "result_awaiting_allowed": true,
+        "grad_min_cgpa": 2.0,
+        "grad_min_pct": 50,
+        "grad_entry_test": "GRE / Departmental GAT"
+      },
+      "source_url": "https://www.abasyn.edu.pk/eligibility-criteria",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Min 50% marks for BS programs; min 60% for Engineering / Pharm-D / DPT (result-awaiting HSSC candidates eligible); Grad: 16-yr schooling with min CGPA 2.0/4.0 or 50% + GRE/GAT.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Separate UG vs Grad rules by program level during structured import.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "eligibility",
+      "entity_type": "eligibility_rule",
+      "institution_id": "089c5a44-7f1c-5b3f-9f49-39a748d06a21",
+      "institution_name": "Al-Kawthar University, Karachi",
+      "title": "Structured eligibility with Pre-Medical Math deficiency conditional rule",
+      "previous_value": {
+        "db_rules": 0
+      },
+      "proposed_value": {
+        "computing_bba_health_min_pct": 50,
+        "pre_med_in_computing": "CONDITIONAL (2 extra Math deficiency courses)",
+        "pre_eng_in_mlt_mit": "CONDITIONAL (2 extra Biology deficiency courses)"
+      },
+      "source_url": "https://alkawthar.edu.pk/eligibility-criteria/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Min 50% HSSC/DAE for Computing/BBA/A&F/Allied Health; Pre-Med accepted in IT/AI/CySec/SE/DS with 2 extra Math courses; Pre-Eng accepted in MLT/MIT with 2 extra Bio courses.",
+      "unresolved_conflicts": "English & B.Ed Hons list 45% in prose vs 40 in table column \u2014 keep 45% or mark NEEDS_MANUAL_VERIFICATION.",
+      "reviewer_notes": "Models CONDITIONAL math_deficiency_remedial cleanly.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "admission_cycle",
+      "institution_id": "e7b21968-bcf9-5ab6-8feb-2af919aead30",
+      "institution_name": "Abdul Wali Khan University",
+      "title": "Record Spring 2027 admission cycle announcement (portal SSL unavailable)",
+      "previous_value": {
+        "db_admission_cycles": 0
+      },
+      "proposed_value": {
+        "academic_session": "Spring 2027",
+        "admission_status": "announced",
+        "announced_date": "2026-12-05",
+        "portal_status": "ERR_CERT_AUTHORITY_INVALID"
+      },
+      "source_url": "https://awkum.edu.pk/admissions/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Spring 2027",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Admissions Spring 2027 announced Dec 5, 2026 on awkum.edu.pk; admissions.awkum.edu.pk failed SSL validation.",
+      "unresolved_conflicts": "Exact Spring 2027 deadline behind unreachable admission portal.",
+      "reviewer_notes": "Record as 'announced' with portal caveat; do not invent deadline.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "admission_cycle",
+      "institution_id": "861fc1ad-5f55-586c-9fdf-dece0cc8f20d",
+      "institution_name": "Capital University of Science & Technology",
+      "title": "Record Spring 2027 online admissions cycle (CUST Islamabad)",
+      "previous_value": {
+        "db_admission_cycles": 0
+      },
+      "proposed_value": {
+        "academic_session": "Spring 2027",
+        "admission_status": "open",
+        "portal_url": "https://online-admissions.cust.edu.pk/"
+      },
+      "source_url": "https://cust.edu.pk/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Spring 2027",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Online admissions portal https://online-admissions.cust.edu.pk/ active for Spring 2027 intake.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Recovered via headless browser (automated HTTP returned 403).",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "fee_schedule",
+      "institution_id": "89d23007-b225-5e54-9634-1d9393a51af4",
+      "institution_name": "Al-Karam International Institute, Bhera",
+      "title": "Import 2026 Semester-1 Fee Schedule (72,000 PKR total)",
+      "previous_value": {
+        "db_fee_schedules": 0
+      },
+      "proposed_value": {
+        "academic_session": "2026",
+        "currency": "PKR",
+        "tuition": 55000,
+        "registration": 5000,
+        "exams": 5000,
+        "admission_processing_one_time": 2000,
+        "security_one_time": 5000,
+        "total_first_semester": 72000
+      },
+      "source_url": "https://akii.edu.pk/fee-structure/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "FEE STRUCTURE 2026: Admission Processing 2000, Security 5000, Registration 5000, Exams 5000, Tuition 55,000, Total 1st Semester 72,000.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Exact component breakdown verified from official page.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "fee_schedule",
+      "institution_id": "2501bdc8-e524-5dcf-80e5-b81dc93339b0",
+      "institution_name": "Adam Institute of Social & Management Science (AISMS), Karachi",
+      "title": "Reconcile conflicting Fee Structure session (<title> 2024-25 vs heading 2026-27)",
+      "previous_value": {
+        "db_fee_schedules": 0
+      },
+      "proposed_value": {
+        "currency": "PKR",
+        "tuition_per_semester": 60000,
+        "admission_fee": 5000,
+        "security_deposit": 5000,
+        "exam_fee_per_semester": 5000,
+        "session_conflict": [
+          "2024-25 (<title>)",
+          "2026-27 (heading)"
+        ]
+      },
+      "source_url": "https://aisms.edu.pk/FeeStructure",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "2024-25 / 2026-27 (CONFLICT)",
+      "evidence_status": "CONFLICTING_OFFICIAL_EVIDENCE",
+      "evidence_excerpt": "Page <title> reads 'Fee Structure 2024-25', while page heading reads 'Fee Structure 2026-27' (Tuition 60,000/sem).",
+      "unresolved_conflicts": "HTML <title> and H1 heading list different academic years.",
+      "reviewer_notes": "Confirm with AISMS admissions office or mark HISTORICAL_OFFICIAL until verified.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "scholarship",
+      "institution_id": "cfd4366e-a0c8-5fef-a945-e5a5a038cf94",
+      "institution_name": "Abasyn University",
+      "title": "Import Abasyn Merit & Govt Employee Child Tuition Waivers",
+      "previous_value": {
+        "db_scholarships": 0
+      },
+      "proposed_value": {
+        "merit_65_plus_waiver_pct": 70,
+        "merit_60_to_65_waiver_pct": 50,
+        "continuation_cgpa": 2.7,
+        "govt_employee_child_waiver_pct": 30
+      },
+      "source_url": "https://www.abasyn.edu.pk/scholarship",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "70% tuition waiver for >=65% HSSC, 50% for >60% to <65% (continues with min CGPA 2.70); 30% waiver for children of Govt. Employees.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Applies to eligible BS programs listed on /scholarship.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "queue_type": "admissions_fees_scholarships",
+      "entity_type": "scholarship",
+      "institution_id": "089c5a44-7f1c-5b3f-9f49-39a748d06a21",
+      "institution_name": "Al-Kawthar University, Karachi",
+      "title": "Import Al-Kawthar Admission-Test Merit Scholarships (10%\u201350%) & Qarz-e-Hasna",
+      "previous_value": {
+        "db_scholarships": 0
+      },
+      "proposed_value": {
+        "test_60_plus": "10%",
+        "test_70_plus": "20%",
+        "test_80_plus": "30%",
+        "test_90_plus": "50%",
+        "need_based": "3 installments + Qarz-e-Hasna"
+      },
+      "source_url": "https://alkawthar.edu.pk/undergraduate-admissions/",
+      "retrieval_date": "2026-12-06",
+      "academic_session": "Fall 2026",
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "evidence_excerpt": "Admission-Test Merit Scholarships: 60+=10%, 70+=20%, 80+=30%, 90+=50%; Need-Based Financial Assistance & Qarz-e-Hasna.",
+      "unresolved_conflicts": null,
+      "reviewer_notes": "Note homepage advertises 'up to 90%'; table specifies 10%\u201350% test tiers.",
+      "review_decision": "PENDING_HUMAN_REVIEW"
+    }
+  ]
+}

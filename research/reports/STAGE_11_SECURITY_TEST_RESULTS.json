@@ -1,0 +1,17 @@
+{
+  "stage": "STAGE_11",
+  "unit_pytest_passed": 6,
+  "unit_pytest_failed": 0,
+  "integration_checks": {
+    "sqli_safe_200": true,
+    "xss_safe_json_200": true,
+    "request_size_limit_413": true,
+    "unhandled_exception_masks_stack_trace_500": true,
+    "docs_disabled_in_production_404": true,
+    "refresh_rotation_and_reuse_401": true,
+    "logout_and_post_logout_401": true,
+    "lockout_after_5_failures_423": true,
+    "rbac_401_403_200": true,
+    "ready_redis_down_503": true
+  }
+}

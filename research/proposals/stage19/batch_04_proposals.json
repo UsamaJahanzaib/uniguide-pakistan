@@ -1,0 +1,1589 @@
+{
+  "batch_number": 4,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "a613a910-fb56-5668-8a8e-e6dc5e1d9ecb",
+      "directory_index": 34,
+      "canonical_name": "Dadabhoy Institute of Higher Education",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.dadabhoy.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://dadabhoy.edu.pk/",
+      "homepage_title": "DIHE",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://dadabhoy.pk/admission-form/admission.php",
+          "http_status": 200,
+          "title": "DIHE Admission Form"
+        },
+        {
+          "category": "programs",
+          "url": "https://dadabhoy.edu.pk/wp-content/uploads/2026/10/Academic-Calendar-Fall-2026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "https://dadabhoy.edu.pk/wp-content/uploads/2026/07/Fee-Structure-Fall-2026-27-1.jpg",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.google.com/maps/place/Dadabhoy+Institute+of+Higher+Education+-+Main+Campus/@24.872479,67.073524,16z/data=!4m6!3m5!1s0x3eb33ebc35bf48a1:0xf4959c12b7475284!8m2!3d24.8724793!4d67.0735236!16s%2Fg%2F11bz_0g8z1!5m1!1e1?hl=en&entry=ttu&g_ep=EgoyMDI0MTExMi4wIKXMDSoASAFQAw%3D%3D",
+          "http_status": 200,
+          "title": "Google Maps"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "LLB (4 Years)",
+          "level": "professional",
+          "source_url": "https://dadabhoy.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (BM)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA 2",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (4 Years Bachelors in Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (2 Years Bachelors in Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (BM) (2 Years Associate Degree Program Business Management)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (DM) (2 Years Associate Degree Program Digital Marketing)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (E) (2 Years Associate Degree Program Entrepreneurship)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (IBF) (2 Years Associate Degree Program Islamic Banking and Finance)",
+          "level": "undergraduate",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Policy",
+          "source_url": "https://dadabhoy.edu.pk/"
+        },
+        {
+          "text": "Enjoying with Edura best learning platform",
+          "source_url": "https://dadabhoy.edu.pk/"
+        },
+        {
+          "text": "Education can be thought of as the transmission of the values and accumulated knowledge of a society. In this sense, it is equivalent.",
+          "source_url": "https://dadabhoy.edu.pk/"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "https://dadabhoy.edu.pk/"
+        },
+        {
+          "text": "Matric/'O' Level/Equivalent",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php"
+        },
+        {
+          "text": "Intermediate/'A' Level/Equivalent",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php"
+        },
+        {
+          "text": "LAT (Law Admission Test)",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php"
+        },
+        {
+          "text": "Three (3) attested photocopies of the Matric Marks Sheet or Equivalence Certificate.",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Two (02) Blank E-Stamp Paper of Rs.200/= for undertaking",
+          "source_url": "https://dadabhoy.pk/admission-form/admission.php"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://dadabhoy.edu.pk/"
+        },
+        {
+          "text": "Scholarships and Financial aid",
+          "source_url": "https://dadabhoy.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Main Campus, SNPA-17/B, Block 3,"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2025",
+        "2024",
+        "2024-2025",
+        "2025-2026",
+        "2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "6142369c-1690-5db7-a8bf-a04a439f54d2",
+      "directory_index": 35,
+      "canonical_name": "Dar-ul-Madina International University, Islamabad",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "https://www.dmiu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://dmiu.edu.pk/",
+      "homepage_title": "DMIU \u2013 Dar-ul-Madina International University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://dmiu.edu.pk/admission-dmiu/",
+          "http_status": 200,
+          "title": "Admission DMIU \u2013 DMIU"
+        },
+        {
+          "category": "programs",
+          "url": "https://dmiu.edu.pk/policy-of-graduate-education/",
+          "http_status": 200,
+          "title": "Policy of Graduate Education \u2013 DMIU"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://dmiu.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Eligibility Criteria \u2013 DMIU"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://dmiu.edu.pk/scholarship-policy/",
+          "http_status": 200,
+          "title": "Scholarship Policy \u2013 DMIU"
+        },
+        {
+          "category": "campuses",
+          "url": "https://dmiu.edu.pk/news-updates/",
+          "http_status": 200,
+          "title": "News & Updates \u2013 DMIU"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Arabic Studies",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (Subject Specific)",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Arabic",
+          "level": "undergraduate",
+          "source_url": "https://dmiu.edu.pk/admission-dmiu/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "DMIU \u2013 Dar-ul-Madina International University",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Coordinators Disable",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Academic & Examination Rules",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Stay updated with the latest news and announcements regarding DMIU admissions, examinations, visits, meetings, and other important events.",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Educational Delegation",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Delegation from Imam al-A'zam University, Iraq",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Coordinators Disability",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "The candidates with at least 45% marks in FA / FSc / ICom / ICS, A Level examination or equivalent are eligible to apply for all programs.",
+          "source_url": "https://dmiu.edu.pk/eligibility-criteria/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Policy",
+          "source_url": "https://dmiu.edu.pk/"
+        },
+        {
+          "text": "Scholarship Policy \u2013 DMIU",
+          "source_url": "https://dmiu.edu.pk/scholarship-policy/"
+        }
+      ],
+      "campus_mentions": [
+        "More About Campus News",
+        "Campus Events",
+        "Campus Location"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e7f445bc-8138-5930-ae19-30bd3e94d2a6",
+      "directory_index": 36,
+      "canonical_name": "Dawood University of Engineering & Technology",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.duet.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://duet.edu.pk/",
+      "homepage_title": "Dawood University of Engineering & Technology, Karachi",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.duet.edu.pk/",
+          "http_status": 200,
+          "title": "Admission Pro"
+        },
+        {
+          "category": "programs",
+          "url": "https://duet.edu.pk/faculty-departments",
+          "http_status": 200,
+          "title": "Faculties | Dawood University of Engineering & Technology"
+        },
+        {
+          "category": "fees",
+          "url": "https://duet.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure | Dawood University of Engineering & Technology"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://duet.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships | Dawood University of Engineering & Technology"
+        },
+        {
+          "category": "campuses",
+          "url": "https://duet.edu.pk/about-duet/historic-profile",
+          "http_status": 200,
+          "title": "Historic Profile | Dawood University of Engineering & Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BE / BS / B.Arch",
+          "level": "undergraduate",
+          "source_url": "https://duet.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Undergraduate Regulations",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Postgraduate Regulations",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Regulations",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Admissions, examinations, research or careers \u2014 the relevant office responds by email.",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Regulations \u00b7 Schedule \u00b7 Results",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Explore examinations",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Related",
+          "source_url": "https://duet.edu.pk/faculty-departments"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "48,000",
+          "source_url": "https://duet.edu.pk/fee-structure"
+        },
+        {
+          "text": "95,000",
+          "source_url": "https://duet.edu.pk/fee-structure"
+        },
+        {
+          "text": "55,000",
+          "source_url": "https://duet.edu.pk/fee-structure"
+        },
+        {
+          "text": "60,000",
+          "source_url": "https://duet.edu.pk/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Academic Calendar \u00b7 University Policies \u00b7 Scholarships",
+          "source_url": "https://duet.edu.pk/"
+        },
+        {
+          "text": "Scholarships | Dawood University of Engineering & Technology",
+          "source_url": "https://duet.edu.pk/scholarships"
+        },
+        {
+          "text": "HEC Need Based Scholarship",
+          "source_url": "https://duet.edu.pk/scholarships"
+        },
+        {
+          "text": "Provincial scholarship for domiciled students of Sindh studying professional degrees.",
+          "source_url": "https://duet.edu.pk/scholarships"
+        },
+        {
+          "text": "Merit Scholarships",
+          "source_url": "https://duet.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Slide 1 of 5: DUET main campus building.",
+        "Explore the campus",
+        "Campuses"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "828e8981-2c55-5ac9-8d7f-4113632b1dfb",
+      "directory_index": 37,
+      "canonical_name": "Denning Institute of Technology and Entrepreneurship, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://denning.edu.pk/dite/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://dite.edu.pk",
+      "homepage_title": "Home - Denning Institute Of Technology & Entrepreneurship (DITE)",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://dite.edu.pk/campus-tour/",
+          "http_status": 200,
+          "title": "Campus Tour - Denning Institute Of Technology & Entrepreneurship (DITE)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://denerp.denningportal.com/admission.php",
+          "http_status": 200,
+          "title": "Denning Admissions Portal \u00b7 2027-2028"
+        },
+        {
+          "category": "programs",
+          "url": "https://dite.edu.pk/national-program",
+          "http_status": 200,
+          "title": "National Program - Denning Institute Of Technology & Entrepreneurship (DITE)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Data Science & Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://dite.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://dite.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "4-Year National Degree Programs",
+          "source_url": "https://dite.edu.pk"
+        },
+        {
+          "text": "3-Year International Degree Programs",
+          "source_url": "https://dite.edu.pk"
+        },
+        {
+          "text": "International Foundation Program",
+          "source_url": "https://dite.edu.pk"
+        },
+        {
+          "text": "International Program",
+          "source_url": "https://dite.edu.pk"
+        },
+        {
+          "text": "Intermediate",
+          "source_url": "https://dite.edu.pk/campus-tour/"
+        },
+        {
+          "text": "BA Hons. Business International Progression",
+          "source_url": "https://dite.edu.pk/campus-tour/"
+        },
+        {
+          "text": "National Programs",
+          "source_url": "https://dite.edu.pk/campus-tour/"
+        },
+        {
+          "text": "Transnational Programs",
+          "source_url": "https://dite.edu.pk/campus-tour/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Tour",
+        "Campus Tour - Denning Institute Of Technology & Entrepreneurship (DITE)",
+        "Apply to Denning Institute of Technology & Entrepreneurship and Denning College. For admissions queries, visit any Denning campus or call"
+      ],
+      "sessions_detected": [
+        "2027-2028",
+        "Spring 2027",
+        "Fall 2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "c95de2bc-4df4-5cca-819a-8b9bfb04e052",
+      "directory_index": 38,
+      "canonical_name": "DHA Suffa University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.dsu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.dsu.edu.pk/",
+      "homepage_title": "Home Suffa - DHA Suffa University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.dsu.edu.pk/research-and-academic-collaboration/",
+          "http_status": 200,
+          "title": "Research and Academic Collaboration - DHA Suffa University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.dsu.edu.pk/admission-info/",
+          "http_status": 200,
+          "title": "Admission Info - DHA Suffa University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.dsu.edu.pk/financial-assistance/",
+          "http_status": 200,
+          "title": "Financial Assistance - DHA Suffa University"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.dsu.edu.pk/admission-merit-criteria/",
+          "http_status": 200,
+          "title": "Admission Merit Criteria - DHA Suffa University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.dsu.edu.pk/dha-main-campus/",
+          "http_status": 200,
+          "title": "dha main campus - DHA Suffa University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance (BS-AF)",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Financial Technology (FinTech)",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD PSYCHOLOGY",
+          "level": "doctoral",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Clinical Psychology",
+          "level": "doctoral",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE/ BS / BBA",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / ME / MPhil / MBA Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE / BS",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA, BS(AF), BS(BAP), BS(FIN-TECH)",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(PSY), BS(IR), BS(ENG)",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/admission-info/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Arshia Haqqani",
+          "level": "undergraduate",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "BS International Relations",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "MPhil International Relations",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "Admission Regulations",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "Latest News From DHA Suffa University",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "(Relationship Manager) / Askari Bank",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "The University of Colorado, USA allocated a funding of Rs. 0.2m for joint research in natural language processing.",
+          "source_url": "https://www.dsu.edu.pk/research-and-academic-collaboration/"
+        },
+        {
+          "text": "Passed MDCAT with 50% marks or above",
+          "source_url": "https://www.dsu.edu.pk/admission-info/"
+        },
+        {
+          "text": "Passed the aptitude/entry test with 50% marks or above",
+          "source_url": "https://www.dsu.edu.pk/admission-info/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "King Abdul Aziz University, Jeddah has agreed to undertake joint research in Virtual 3D Computing and provide a research grant of SR 15,000.",
+          "source_url": "https://www.dsu.edu.pk/research-and-academic-collaboration/"
+        },
+        {
+          "text": "100% Admission Fee waiver (Rs 15,000/-)",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship/Fee Waivers",
+          "source_url": "https://www.dsu.edu.pk/"
+        },
+        {
+          "text": "Scholarship / Fee Waivers",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        },
+        {
+          "text": "DSU Fee Waivers / Scholarships Options",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        },
+        {
+          "text": "10% Scholarship on Tuition Fee.",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        },
+        {
+          "text": "Scholarships for DHA City Campus Programs :",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        },
+        {
+          "text": "Merit-Based Scholarships",
+          "source_url": "https://www.dsu.edu.pk/financial-assistance/"
+        }
+      ],
+      "campus_mentions": [
+        "Main Campus",
+        "DCK Campus",
+        "DSU MAIN CAMPUS",
+        "DHA CITY KARACHI (DCK) CAMPUS",
+        "Admission Test Date (On Campus)",
+        "Candidates randomly selected from online test participants will be invited for on-campus physical interviews."
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4c51ca95-0259-5d1c-813e-89a8c4014fe9",
+      "directory_index": 39,
+      "canonical_name": "DOW University of Health Sciences",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.duhs.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.duhs.edu.pk/",
+      "homepage_title": "Dow University of Health Sciences \u2013 To Heal | To Educate | To Discover",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.duhs.edu.pk/admissions-and-programs/",
+          "http_status": 200,
+          "title": "Admissions and Programs \u2013 Dow University of Health Sciences"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.duhs.edu.pk/wp-content/uploads/2025/06/DOCTORAL-ADMISSION-COMMITTEE-TOR.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Faculty Evaluation Committee",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Healthcare Management and Leadership",
+          "level": "postgraduate",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Biochemistry",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Histopathology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Medical Genetics",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Medical Microbiology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Molecular Medicine",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Molecular Pathology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pathology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacology (BMS)",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Physiology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacology (PS)",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacognosy",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmaceutical Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacy Practice",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Public Health",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Medical Education",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Medical Technology",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Nursing (Split-Site)",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (DMC)",
+          "level": "professional",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (DIMC)",
+          "level": "professional",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (DDC)",
+          "level": "professional",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (DIDC)",
+          "level": "professional",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (DIKIOHS)",
+          "level": "professional",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences 2-Year",
+          "level": "postgraduate",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacology (Pharmaceutical Sciences)",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Pharmacology (Medical Sciences)",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Physical Therapy",
+          "level": "doctoral",
+          "source_url": "https://www.duhs.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "DOWMinate",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Dow International Medical College",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Dow International Dental College",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Diploma in Pharmaceutical Regulatory Sciences",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Dow International Dental College (DIDC)",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Donate",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Obtain a globally respected degree from Dow University of Health Sciences, renowned for its international rankings.",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.duhs.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Grants & Scholarships",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Announcement of Scholarships for Allied Health Sciences Students \u2013 Deadline: 7 December 2026",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": ": Announcement of Scholarships for Allied Health Sciences Students \u2013 Deadline: 7 December 2026",
+          "source_url": "https://www.duhs.edu.pk/"
+        },
+        {
+          "text": "Financial Aid / Scholarships",
+          "source_url": "https://www.duhs.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Dow University of Health Sciences (Ojha Campus)"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2024-2027",
+        "2025-2026",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "15b25b5c-3d5d-5924-86d0-a415b6db0507",
+      "directory_index": 40,
+      "canonical_name": "Emaan Institute of Management & Sciences, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.emaan.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.emaan.edu.pk/",
+      "homepage_title": "Emaan Institute",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "3de60a04-540d-5081-8451-a54696db1555",
+      "directory_index": 41,
+      "canonical_name": "Emerson University, Multan",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "https://eum.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://eum.edu.pk/",
+      "homepage_title": "Emerson University Multan \u2013 A Public Sector University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://eum.edu.pk/undergraduate-education-policy/",
+          "http_status": 200,
+          "title": "Undergraduate Education Policy \u2013 Emerson University Multan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.eum.edu.pk/application/index.php",
+          "http_status": 200,
+          "title": "Emerson University Multan"
+        },
+        {
+          "category": "fees",
+          "url": "https://eum.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Emerson University Multan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://eum.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 Emerson University Multan"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://eum.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Eligibility Criteria \u2013 Emerson University Multan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Morning Program (4 Year & 5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Evening Program (4 Year & 5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA, MS/ M.Phil.& PhD Program",
+          "level": "doctoral",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA / MPA / MBA Executive",
+          "level": "postgraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil. Program",
+          "level": "postgraduate",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Program",
+          "level": "doctoral",
+          "source_url": "https://eum.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Merit Determination",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "LATEST NEWS",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "APPLY NOW MERIT DETERMINATION EIGIBILITY CRITERIA FEE STRUCTURE",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "Examination Fee",
+          "source_url": "https://eum.edu.pk/fee-structure/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "CM Honhaar Scholarship",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "BEEF Scholarship 2025-2026",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "Saeeda Rasheed Welfare Trust Scholarship 2026",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "PEEF Master Level Scholarship 2025-26",
+          "source_url": "https://eum.edu.pk/"
+        },
+        {
+          "text": "The PEEF allocated annual scholarship quota for Master\u2019s Level...",
+          "source_url": "https://eum.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2027",
+        "2026",
+        "Fall 2026",
+        "2025-2026",
+        "2025",
+        "2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "1ba31b9e-9c94-58c7-aaf3-41360f0a6949",
+      "directory_index": 42,
+      "canonical_name": "Faisalabad Medical University, Faisalabad",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Faisalabad",
+      "configured_url": "http://www.pmc.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.pmc.edu.pk/",
+      "homepage_title": "Faisalabad Medical University, Faisalabad",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.pmc.edu.pk/Administrative-Dep.aspx",
+          "http_status": 200,
+          "title": "Faisalabad Medical University, Faisalabad"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "http_status": 200,
+          "title": "Faisalabad Medical University, Faisalabad"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.pmc.edu.pk/www.apmcfmu.com",
+          "http_status": 403,
+          "title": "Request blocked \u00b7 COMSATS Shield"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS Allied Hospital",
+          "level": "postgraduate",
+          "source_url": "http://www.pmc.edu.pk/Administrative-Dep.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS DHQ Hospital",
+          "level": "postgraduate",
+          "source_url": "http://www.pmc.edu.pk/Administrative-Dep.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Govt. General Hospital, GM Abad",
+          "level": "postgraduate",
+          "source_url": "http://www.pmc.edu.pk/Administrative-Dep.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS / BDS or equivalent qualification",
+          "level": "professional",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Vision Sciences",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Radiography and Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Theater Technology",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Renal Dialysis",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Respiratory Therapy",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programmes",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Allied Health Sciences Programmes",
+          "level": "undergraduate",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "LATEST NEWS",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "Morning Coordination Meeting at Faisalabad Medical University",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "Morning Coordination Meeting Held at FMU to Address Issues of Hospitals and Colleges",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "FMU Vice Chancellor Attends International Symposium on Breast Cancer Awareness at GCUF",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "Joint Coordination Meeting Held for P-GET 2026",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "World Anatomy Day Celebrated at FMU with Art Competition and Cake-Cutting Ceremony",
+          "source_url": "http://www.pmc.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor Visits Examination Hall at Faisalabad Medical University",
+          "source_url": "http://www.pmc.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 5,000",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": "Rs. 75,000 per annum",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": "Rs. 10,000",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": "Rs. 2,000 per application",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": ", with the Rs. 2,000 admission fee. Candidates may generate the fee voucher from the FMU Fee Section.",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": "Rs. 125,000 per semester",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        },
+        {
+          "text": "Rs. 40,000 per semester",
+          "source_url": "http://www.pmc.edu.pk/Admissions.aspx"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Vice Chancellor Conducts Campus Round to Review Facilities and Academic Environment at FMU",
+        "STUDENT SUPPORT & CAMPUS SERVICES",
+        "Essential university services supporting student welfare, communication and campus life."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Session 2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "a3c6111b-56ca-5d5f-b4b1-38aefa5143a8",
+      "directory_index": 43,
+      "canonical_name": "Fatima Jinnah Medical University, Lahore",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.fjmu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.fjmu.edu.pk/",
+      "homepage_title": "FATIMA JINNAH MEDICAL UNIVERSITY, LAHORE",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.fjmu.edu.pk/",
+          "http_status": 200,
+          "title": "FJMU Admissions"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.fjmu.edu.pk/academic-council/",
+          "http_status": 200,
+          "title": "Academic Council \u2014 Statuary Bodies \u2013 FATIMA JINNAH MEDICAL UNIVERSITY, LAHORE"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://admissions.fjmu.edu.pk/notices",
+          "http_status": 200,
+          "title": "Notices & merit lists \u00b7 FJMU Admissions"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBBS (admission through UHS)",
+          "level": "professional",
+          "source_url": "http://www.fjmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Forms",
+          "level": "professional",
+          "source_url": "http://www.fjmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MD, M.Phil, PhD",
+          "level": "doctoral",
+          "source_url": "http://www.fjmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Midwifery",
+          "level": "undergraduate",
+          "source_url": "https://admissions.fjmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Anatomy",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Excellence in medical education, research and compassionate patient care.",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Certificate in Health Professions Education 12TH BATCH CHPE \u2013 OSTE EXAMINATION AT FJMU",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "For latest admission notices",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Results: MBBS 1st to 4th Professional Examinations (Supplementary 2024)",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Latest from Facebook",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Regulations",
+          "source_url": "http://www.fjmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "13,000+",
+          "source_url": "http://www.fjmu.edu.pk/"
+        },
+        {
+          "text": "Rs. 500",
+          "source_url": "https://admissions.fjmu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "http://www.fjmu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "2024",
+        "Session 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

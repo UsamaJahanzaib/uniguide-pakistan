@@ -1,0 +1,1054 @@
+{
+  "batch_number": 22,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "3868206f-9ef7-5451-b7c4-a07e1ab2d116",
+      "directory_index": 225,
+      "canonical_name": "University of Azad Jammu & Kashmir",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Muzaffarabad",
+      "configured_url": "http://www.ajku.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uajk.edu.pk/",
+      "homepage_title": "The University of Azad Jammu & Kashmir \u2013 Muzaffarabad",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://umis.ajku.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Online Admissions"
+        },
+        {
+          "category": "programs",
+          "url": "https://uajk.edu.pk/botany/",
+          "http_status": 200,
+          "title": "Botany \u2013 The University of Azad Jammu & Kashmir \u2013 Muzaffarabad"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uajk.edu.pk/admission-procedure/",
+          "http_status": 200,
+          "title": "Merit :List Fall 2026 \u2013 The University of Azad Jammu & Kashmir \u2013 Muzaffarabad"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://uajk.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Eligibility Criteria \u2013 The University of Azad Jammu & Kashmir \u2013 Muzaffarabad"
+        },
+        {
+          "category": "fees",
+          "url": "https://uajk.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 The University of Azad Jammu & Kashmir \u2013 Muzaffarabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Technology Program",
+          "level": "undergraduate",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS / Bcom / BFA Programs",
+          "level": "undergraduate",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT / Medical Technologies",
+          "level": "professional",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB 4 Years",
+          "level": "professional",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB 4 Years Affliated Collages",
+          "level": "professional",
+          "source_url": "https://uajk.edu.pk/fee-structure/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Department of Public Relations",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Examination Department",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Donate To UAJK",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "10th International & 19th National Conference of Botanical Society of Pakistan",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Examination Related",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "10th International and 19th National Conference of the Botanical Society of Pakistan (INCPS-2026).",
+          "source_url": "https://uajk.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 3,000",
+          "source_url": "https://uajk.edu.pk/admission-procedure/"
+        },
+        {
+          "text": "PKR 1,000 per extra program",
+          "source_url": "https://uajk.edu.pk/admission-procedure/"
+        },
+        {
+          "text": "PKR 1,000",
+          "source_url": "https://uajk.edu.pk/admission-procedure/"
+        },
+        {
+          "text": "PKR 200 per additional program",
+          "source_url": "https://uajk.edu.pk/admission-procedure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Student Financial Assistance / Scholarships",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Students Scholarship Fund",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Appeal for Generous Support to the Students Scholarship Fund",
+          "source_url": "https://uajk.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://uajk.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "UAJK Intercampus Sports Championship Kicks Off",
+        "UAJK Improves Learning Facilities at Jehlum Valley Campus.",
+        "Campuses",
+        "The University operates across four campuses:",
+        "Main Campus (Muzaffarabad)",
+        "King Abdullah Campus (Chattar Klass)"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4139e946-dc00-56a9-8d7c-db8f4b31c6df",
+      "directory_index": 227,
+      "canonical_name": "University of Baltistan, Skardu",
+      "sector": "public",
+      "province": "Gilgit_Baltistan",
+      "city": "Skardu",
+      "configured_url": "http://www.uobs.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.uobs.edu.pk",
+      "homepage_title": "ERR:RemoteProtocolError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "institution_id": "bdbff45e-d9f9-5e59-9afe-ed72191172f1",
+      "directory_index": 228,
+      "canonical_name": "University of Buner",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Bunair",
+      "configured_url": "https://www.ubuner.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ubuner.edu.pk/",
+      "homepage_title": "University of Buner",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.ubuner.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Admissions | University of Buner"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.ubuner.edu.pk/admissions/postgraduate",
+          "http_status": 200,
+          "title": "Post-Graduate Programs | University of Buner"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS/MS/MPhil/PhD Programs Brochure 2025",
+          "level": "doctoral",
+          "source_url": "https://www.ubuner.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Programs PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.ubuner.edu.pk/admissions/postgraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences PhD in Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.ubuner.edu.pk/admissions/postgraduate",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "EXAMINATIONS",
+          "source_url": "https://www.ubuner.edu.pk/"
+        },
+        {
+          "text": "Examination System",
+          "source_url": "https://www.ubuner.edu.pk/"
+        },
+        {
+          "text": "Examination Staff",
+          "source_url": "https://www.ubuner.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.ubuner.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a976e95f-1584-5d71-a27b-7d710d698000",
+      "directory_index": 230,
+      "canonical_name": "University of Chakwal, Chakwal",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Chakwal",
+      "configured_url": "http://uoc.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uoc.edu.pk/",
+      "homepage_title": "University of Chakwal (UOC) | Admissions, Programs & Academic Excellence",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uoc.edu.pk/admissions.php",
+          "http_status": 200,
+          "title": "Admissions | UOC"
+        },
+        {
+          "category": "programs",
+          "url": "https://uoc.edu.pk/offices/directorate-of-academics",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "eligibility",
+          "url": "https://uoc.edu.pk/admissions-eligibility.php",
+          "http_status": 200,
+          "title": "Eligibility Criteria | UOC"
+        },
+        {
+          "category": "fees",
+          "url": "https://uoc.edu.pk/fee-structure.php",
+          "http_status": 200,
+          "title": "Fee Structure | UOC"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uoc.edu.pk/scholarships.php",
+          "http_status": 200,
+          "title": "Scholarships | UOC"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electronics Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Mechatronics Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Petroleum & Gas Engineering",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Bachelor of Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be enrolled as a regular student at the University of Chakwal.",
+          "level": "undergraduate",
+          "source_url": "https://uoc.edu.pk/scholarships.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "International Relations",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Merit Calculator",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Examination Info",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "CGPA Calculator",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "National Research Program",
+          "source_url": "https://uoc.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Chief Minister Honhaar Scholarship Initiative",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Chief Minister's Honhaar Scholarship Program 2026",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "From Struggle to Success | An Inspiring Journey Made Possible by the Honhaar Scholarship",
+          "source_url": "https://uoc.edu.pk/"
+        },
+        {
+          "text": "Providing scholarships and financial assistance to talented and deserving students for quality education.",
+          "source_url": "https://uoc.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Management System (CMS)",
+        "Campus Support Services",
+        "Campus Life",
+        "Campus News",
+        "From Campus To Career | Google Career Certificates Roadshow 2026"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2ec8bef0-f15d-50c8-b5f7-29eb619f225f",
+      "directory_index": 231,
+      "canonical_name": "University of Chenab, Gujrat",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Gujrat",
+      "configured_url": "https://uchenab.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uchenab.edu.pk/",
+      "homepage_title": "The University of Chenab, Gujrat | Uchenab",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "38ca7f20-1517-5264-8b9a-412d1baacad5",
+      "directory_index": 232,
+      "canonical_name": "University of Child Health Sciences, Lahore",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.chich.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://chich.edu.pk/",
+      "homepage_title": "Children Hospital Lahore",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://chich.edu.pk/post-graduate-trainings",
+          "http_status": 200,
+          "title": "Children Hospital Lahore"
+        },
+        {
+          "category": "admissions",
+          "url": "https://chich.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Children Hospital Lahore"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://uchs.edu.pk/eligibility-criteria/",
+          "http_status": 200,
+          "title": "Eligibility Criteria \u2013 University of Child Health Sciences, Lahore"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS in Paediatric Surgery",
+          "level": "postgraduate",
+          "source_url": "https://chich.edu.pk/post-graduate-trainings",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Histopathology",
+          "level": "postgraduate",
+          "source_url": "https://chich.edu.pk/post-graduate-trainings",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Fellowship in Neonatology",
+          "source_url": "https://chich.edu.pk/post-graduate-trainings"
+        },
+        {
+          "text": "The Institute of Foeto-maternal and Neonatal Medicine",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "a) Matriculation or equivalent securing a minimum of 60% marks.",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "b) FSc (Pre-Medical) or equivalent securing a minimum of 60% marks.",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "a) Matriculation or equivalent securing a minimum of 60% marks",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "FOREIGN / INTERNATIONAL SEATS",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        },
+        {
+          "text": "MERIT CALCULATION",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://uchs.edu.pk/eligibility-criteria/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024",
+        "Session 2024-2025",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "10185b12-e373-5259-983e-d6b0ac035e0d",
+      "directory_index": 233,
+      "canonical_name": "University of Chitral",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Chitral",
+      "configured_url": "http://www.uoch.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uoch.edu.pk/",
+      "homepage_title": "University of Chitral - Khyber Pakhtunkhwa Pakistan",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "893ed009-538d-5db7-a954-25fdcef251fe",
+      "directory_index": 234,
+      "canonical_name": "University of Education",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.ue.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.ue.edu.pk/",
+      "homepage_title": "University of Education | Truth, The Ultimate Virtue",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ue.edu.pk/office.php?id=112",
+          "http_status": 200,
+          "title": "Examination Department"
+        },
+        {
+          "category": "campuses",
+          "url": "https://ue.edu.pk/campus.php?id=48",
+          "http_status": 200,
+          "title": "University of Education Attock Campus"
+        },
+        {
+          "category": "admissions",
+          "url": "https://ue.edu.pk/admissions/2027/",
+          "http_status": 200,
+          "title": "Admission 2027"
+        },
+        {
+          "category": "fees",
+          "url": "https://ue.edu.pk/allfeestructure.php",
+          "http_status": 200,
+          "title": "Fee Structure"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://ue.edu.pk/fao/scholarships.php",
+          "http_status": 200,
+          "title": "Financial Aid Office"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "M.Phil/Ph.D. students are not eligible for award of UEMBS.",
+          "level": "doctoral",
+          "source_url": "https://ue.edu.pk/fao/scholarships.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Department",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Public Relation Office",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Alumni Relations",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Rules and Regulations",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Admissions (International)",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Public Defense Examination of PhD Urdu - Mr. Adnan Ahmad Khan and Mr. Rana Hannan Mahmood ...",
+          "source_url": "http://www.ue.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "UE Holds 12th Convocation at Expo Centre; 10,296 Graduates Awarded Degrees by Governor of the Punjab on November 27, 2025",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "EHSAAS Scholarships will cover 100% of the university tuition fee and a stipend @ Rs. 40,000/- per annum.",
+          "source_url": "https://ue.edu.pk/fao/scholarships.php"
+        },
+        {
+          "text": "In addition to the tuition fee, every grantee will be paid Rs.6000/- stipend per month for the complete program.",
+          "source_url": "https://ue.edu.pk/fao/scholarships.php"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Chief Minister's Laptop & Honhaar Scholarship Ceremony 2025 | Highlights & Student Recognition",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "List of all Scholarships",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "Ehsaas Scholarship Program",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "PEEF Scholarship",
+          "source_url": "http://www.ue.edu.pk/"
+        },
+        {
+          "text": "List of Scholarships",
+          "source_url": "https://ue.edu.pk/fao/scholarships.php"
+        },
+        {
+          "text": "Lists of Scholarships Disbursed (Year-wise)",
+          "source_url": "https://ue.edu.pk/fao/scholarships.php"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Attock Campus",
+        "Bank Road Campus, Lahore",
+        "DG Khan Campus",
+        "Faisalabad Campus",
+        "Jauharabad Campus"
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "98745a63-f363-5bb1-b046-fc21fa56a4a8",
+      "directory_index": 236,
+      "canonical_name": "University of Engineering & Technology (UET), Mardan",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Mardan",
+      "configured_url": "http://www.uetmardan.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uetmardan.edu.pk/uetm/",
+      "homepage_title": "UET Mardan",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.uetmardan.edu.pk/uetm/Admissions/applicationprocess",
+          "http_status": 200,
+          "title": "UET Mardan"
+        },
+        {
+          "category": "programs",
+          "url": "https://uetmardan.edu.pk/associate/",
+          "http_status": 200,
+          "title": "Online Admissions | UET Mardan"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.uetmardan.edu.pk/uetm/Department/programsandeligibilitycriteria",
+          "http_status": 200,
+          "title": "UET Mardan"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uetmardan.edu.pk/uetm/Admissions/bsfee",
+          "http_status": 200,
+          "title": "UET Mardan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uetmardan.edu.pk/uetm/Admissions/admissiontest",
+          "http_status": 200,
+          "title": "UET Mardan"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Repository",
+          "level": "doctoral",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "DEPARTMENT OF NATURAL SCIENCES AND HUMANITIES",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "EXAMINATION",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "DEPARTMENT OF Natural Sciences and Humanities",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "Natural Sciences & Humanities Department",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "\u00bb Late Course Registration Form",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "\u00bb Alternate Elective Course Form",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "Inauguration of the National Outreach Program for Faculty at UET Mardan",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        },
+        {
+          "text": "ETEA test Results of the Qualified Candidates for the Position of Deputy Director Finance",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://www.uetmardan.edu.pk/uetm/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2aa21646-8be0-5524-a06e-a7aec2111967",
+      "directory_index": 238,
+      "canonical_name": "University of Engineering & Technology, Taxila",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://www.uettaxila.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uettaxila.edu.pk/",
+      "homepage_title": "University of Engineering and Technology Taxila",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.uettaxila.edu.pk/AcademicCouncil.aspx",
+          "http_status": 200,
+          "title": "Academic Council | University of Engineering and Technology, Taxila"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uettaxila.edu.pk/",
+          "http_status": 200,
+          "title": "University of Engineering and Technology Taxila"
+        },
+        {
+          "category": "eligibility",
+          "url": "http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php",
+          "http_status": 200,
+          "title": "UET Taxila Undergraduate Admissions"
+        },
+        {
+          "category": "fees",
+          "url": "http://admissions.uettaxila.edu.pk/Fees.php",
+          "http_status": 404,
+          "title": "404 Not Found"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://admissions.uettaxila.edu.pk/Merit_List.php",
+          "http_status": 404,
+          "title": "404 Not Found"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Rules, Regulations & Statutes",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations Office",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "International Linkages",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "The Central Library of the University plays a vital role in dissemination of knowledge.",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Metropolitan International United College, Kohistan Enclave",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "- Affilation Committee",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "for submission of application processing fee Rs. 1500/-",
+          "source_url": "http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php"
+        },
+        {
+          "text": "(Rs. 1450/- Application Processing Fee + Rs. 50/- TCS Charges)",
+          "source_url": "http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php"
+        },
+        {
+          "text": "Rs. 1700/-",
+          "source_url": "http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php"
+        },
+        {
+          "text": "Rs. 1450/-",
+          "source_url": "http://admissions.uettaxila.edu.pk/ProcedureAndRequirements.php"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "How to Apply for the Chief Minister\u2019s Honhaar Undergraduate Scholarship Program 2026",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Chief Minister\u2019s Honhaar Undergraduate Scholarship Program 2026",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "Chief Minister's Honhaar Undergraduate Scholarship Program",
+          "source_url": "https://www.uettaxila.edu.pk/"
+        },
+        {
+          "text": "(g) frame Regulations for the award of studentships, scholarships, exhibitions, medals and prizes;",
+          "source_url": "https://www.uettaxila.edu.pk/AcademicCouncil.aspx"
+        }
+      ],
+      "campus_mentions": [
+        "On Campus Facilities",
+        "Strengthening and UpGradation of UET Taxila and its Sub Campus",
+        "Sub-Campuses",
+        "Sub-Campus PD Khan",
+        "Hostel accommodation is available at campus for students.",
+        "Explore Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026",
+        "2027",
+        "2025-2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

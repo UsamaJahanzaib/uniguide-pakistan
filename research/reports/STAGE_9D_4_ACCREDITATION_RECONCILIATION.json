@@ -1,0 +1,12 @@
+{
+  "stage": "STAGE_9D_4",
+  "audited_scope_count": 314,
+  "unaudited_out_of_scope_count": 10474,
+  "approved_count": 0,
+  "executed_count": 0,
+  "status": "NO_MUTATIONS_AUTHORIZED",
+  "summary_by_approval_status": {
+    "NEEDS_MORE_EVIDENCE": 120,
+    "DEFERRED": 194
+  }
+}

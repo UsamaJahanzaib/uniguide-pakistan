@@ -1,0 +1,971 @@
+﻿register_category,institution_raw,province,city,seats_morning,seats_evening,program,status_raw,source_url,retrieved_at
+Recognized,"Akson College of Pharmacy, Mirpur.",AJ&K,Mirpur,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,Mohi ud Din Islamic Institute of Pharmaceutical Sciences,AJ&K,Mirpur,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"University of Poonch, Rawalakot",AJ&K,Mirpur,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, University of Balochistan",Balochistan,Quetta,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Sardar Bahadur Khan Women's University, Quetta",Balochistan,Quetta,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Abasyn University, Islamabad",Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,Capital University of Science and Technology,Federal,Islamabad,150,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Hamdard University, Islamabad",Federal,Islamabad,75,75,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,IBADAT International University,Federal,Islamabad,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,Quaid-i-Azam University,Federal,Islamabad,200,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Riphah Institute of Pharmacy, Riphah International University, G-7",Federal,Islamabad,160,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Shifa College of Pharmaceutical Sciences, ShifaTameer-i-Millat University",Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,Abbotabad University of Science & Technology. Abbotabad,KPK,Abbotabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Abdul Wali Khan University, Mardan.",KPK,Mardan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, Abasyn University, Peshawar",KPK,Peshawar,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, COMSATS Institute of Information Technology, Abbotabad.",KPK,Abbotabad,160,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, Kohat University of Science & Technology",KPK,Kohat,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, University of Malakand, Batkhela, Malakand",KPK,Batkhela,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, University of Peshawar, Peshawar.",KPK,Peshawar,60,60,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Gomal University, Dera Ismail Khan.",KPK,Dera ismail khan,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=1,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Sarhad University, Peshawar.",KPK,Peshawar,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Pakistan Institute of Professional Studies, Abbotabad",KPK,Abbotabad,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Shaheed Benazir Bhutto University, Sheringal, Dir Upper, KPK",KPK,dir upper,40,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"University of Swabi, Swabi",KPK,Swabi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Women Institute of Learning, Abbotabad",KPK,Abbotabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,Al-hamd college of health sciences,Punjab,Bhakkar,Only 100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Bahauddin Zakriya University,Multan",Punjab,Multan,100,100,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Cadson College of Pharmacy, Kharian(Gujrat)",Punjab,Kharian,75,75,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"College of Pharmacy, Government College University, Faisalabad",Punjab,Faislabad,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, Lahore College for Women University, Lahore.",Punjab,Lahore,140,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmaceutical Sciences, Lahore University of Biological and Applied Sciences (formerly Lahore Pharmacy College), Lahore",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy The University of Faisalabad, Faisalabad.",Punjab,Faislabad,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Islamia University, Bahawalpur.",Punjab,Bahawalpur,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, University of Lahore, Lahore Campus, Lahore.",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, University of Sargodha",Punjab,Sargodha,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Forman Christian College, Lahore",Punjab,Lahore,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Grand Asian University, Sialkot",Punjab,Sialkot,100,100,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Hajvery University, Lahore",Punjab,Lahore,75,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Institute of Pharmaceutical Sciences, University of Veterinary and Animal Sciences, Lahore",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Institute of Pharmacy, Gulab Devi Educational Complex, Lahore.",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=2,2026-11-27T16:37:19+05:00
+Recognized,"Lahore College of Pharmaceutical Sciences, Lahore.",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Leads University, Lahore.",Punjab,Lahore,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Margalla college of pharmacy, Rawalpindi",Punjab,Rawalpindi,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Rashid Latif College of Pharmacy, Lahore",Punjab,Lahore,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Riphah Institute of Pharmaceutical Sciences, Sahiwal",Punjab,Sahiwal,-,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Superior University, Lahore.",Punjab,Lahore,"50 + 55 of two sections, annually",-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"University of Agriculture, Faisalabad",Punjab,Faislabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,University of Central Punjab,Punjab,Lahore,"4 sections of 50, annually",-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"University of Chenab, Gujrat(formerly University of Lahore, Gujrat Campus",Punjab,Gujrat,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"University of Punjab (PUCP), Lahore",Punjab,Lahore,160,150,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Yusra Institute of Pharmaceutical Sciences, Rawalpindi",Punjab,Rawalpindi,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Benazir Bhutto Shaheed University, Layari, Karachi",Sindh,Karachi,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"College of Pharmacy, DOW University of Health Sciences, Karachi.",Sindh,Karachi,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Department of Pharmacy, Federal Urdu University, Karachi.",Sindh,Karachi,60,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Hamdard University, Karachi.",Sindh,Karachi,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Jinnah University for Women, Karachi.",Sindh,Karachi,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, University of Karachi, Karachi.",Sindh,Karachi,200,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Faculty of Pharmacy, Ziauddin University, Karachi.",Sindh,Karachi,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Institute of Pharmaceutical Sciences, Baqai Medical University, Karachi.",Sindh,Karachi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Jinnah College of Pharmacy, Sohail University, Karachi Change of name is also required ( previous name is School of Pharmacy, Jinnah Medical & Dental College, Karachi.)",Sindh,Karachi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=3,2026-11-27T16:37:19+05:00
+Recognized,"Jinnah Sindh Medical University, Karachi",Sindh,Karachi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Liaquat University of Medical and Health Sciences, Jamshoro",Sindh,Jamshoro,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Nazeer Hussain University, Karachi",Sindh,Karachi,70,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Peoples University of Health Sciences, Nawabshah",Sindh,Nawabshah,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Salim Habib University, Karachi",Sindh,Karachi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Shah Abdul Latif University, Khairpur",Sindh,Khairpur,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Shaheed Benazir Bhutto Dewan University, Karachi",Sindh,Karachi,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+Recognized,"Shaheed Mohtarma Benazir Bhutto Medical University, Larkana",Sindh,Larkana,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Recognized&page=4,2026-11-27T16:37:19+05:00
+NOC,Five Pak Institute of Health Sciences,AJ&K,Mirpur,60 seats only,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,Mirpur University Science and Technology (MUST),AJ&K,Mirpur,40,40,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,University of Balochistan Mastung Campus,Balochistan,Mastung,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,University of Balochistan Pishin Campus,Balochistan,Pishin,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Bashir Institute of Health Sciences, Islamabad",Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Department of Pharmacy National Excellence Institute (NEI), Islamabad",Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Department of Pharmacy, Iqra University, H-9 Campus",Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Federal Urdu University of Arts,Science & Technology",Federal,Islamabad,50 Morning,50 Evening,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"HBS College of Pharmacy, Islamabad",Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,Health Services academy,Federal,Islamabad,40,40,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Iqra Institute of Health Sciences, Islamabad",Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"IQRA University, Chak Shahzad Campus",Federal,Islamabad,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,My University,Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,Nazar College of Pharmacy,Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Pace and Kedge Institute of Health Sciences, Islamabad",Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,Prime Institute of Health Sciences,Federal,Islamabad,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Rawal College of Pharmacy, Islamabad",Federal,Islamabad,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Riphah International University, Gulberg Green,",Federal,Islamabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Sarhad University of Science & Technology, Islamabad Campus",Federal,Islamabad,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,Abbotabad College of Pharmacy & Allied Health Sciences Abbotabad,KPK,Abbotabad,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=1,2026-11-27T16:37:19+05:00
+NOC,"Akbar Institute of Medical Sciences & Pharmacy College, Mansehra",KPK,Mansehra,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Aman Ullah Khan College of Pharmacy Nowshera,KPK,Nowshehra,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Amanullah khan medical institute,KPK,Nowshera,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Bacha Khan University, Charsadda",KPK,Charsada,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Buraq Institute of Health Sciences, Karak",KPK,Karak,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"CECOS University, Peshawar",KPK,Peshawar,200,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"City University of Science & Information Technology (CUSIT), Peshawar",KPK,Peshawar,75,75,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Department of Pharmaceutical Sciences, Pak-Austria Fachhochschule Institute of Applied Sciences & Technology, Khanpur Road, Mang, Haripur.",KPK,Haripur,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Department of Pharmacy, Hazara University, Mansehra",KPK,Mansehra,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Fatma College of Professional Sciences, Swat",KPK,Swat,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Frontier College of Pharmacy, Abbotabad",KPK,Abbotabad,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Frontier institute of Medical Sciences, Haripur",KPK,Haripur,50,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Haripur College of Pharmacy, Haripur",KPK,haripur,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Huria College of Pharmacy, Mansehra",KPK,Mansehra,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"IHS School of Pharmacy, Mardan",KPK,mardan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Institute of health sciences & professional studies,KPK,Peshawar,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Iqra national university,KPK,Peshawar,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Khubaib institute of medical sciences & nursing,KPK,Haripur,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Khyber Medical University, Peshawar",KPK,Peshawar,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,"Medicaid College of Pharmacy, Chakdara, Dir Lower",KPK,Dir Lower,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=2,2026-11-27T16:37:19+05:00
+NOC,Qurtaba University of Science and IT Dera Ismail Khan,KPK,D.I khan,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Qurtuba University of Science and IT, Peshawar Campus",KPK,Peshawar,60,40,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Swabi College of Pharmacy, Swabi",KPK,swabi,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,Swat College of Pharmaceutical Sciences Swat,KPK,swat,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"The Professional Institute of Health Sciences, Mardan",KPK,Mardan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Vertex Institute of Sciences and Technology, Abbotabad",KPK,Abbotabad,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Vertex Institute of Sciences and Technology, Mardan",KPK,Mardan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Abbas Institute of Medical Sciences, Layyah",Punjab,Layyah,50,50,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,Advance institute of medical sciences Multan,Punjab,Multan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"AIMS International College of Pharmacy, Arifwala Campus.",Punjab,Arifwala,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"AIMS International College of Pharmacy, Okara Campus.",Punjab,Okara,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Akbar Institute of Medical Sciences, Bahawalpur",Punjab,Bahawalpur,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Akhtar Saeed College of Pharmaceutical Sciences, Lahore.",Punjab,Bahria town campus,130,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Akhtar Saeed College Of Pharmacy, Canal Campus,Lahore",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Akhtar Saeed College of Pharmacy, Rawalpindi Campus",Punjab,Rawalpindi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,Al shifa educational complex of health sciences Multan,Punjab,Multan,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Al-Raziq College of Pharmacy, Sargodha",Punjab,Sargodha,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Al-Shifa Institute of Health Sciences, Narowal",Punjab,Narowal,100,60,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,Alliant College of Professional Studies,Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,Alliant College of Professional Studies. Faisalabad,Punjab,Faisalabad,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=3,2026-11-27T16:37:19+05:00
+NOC,"Allied College of Health Sciences, Jalal Campus",Punjab,Multan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"American Institute of Medical Sciences, Rajanpur",Punjab,Rajanpur,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,Apex group of colleges,Punjab,Gujranwala,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Arcturus College, Narowal",Punjab,Narowal,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Askari Institute of Health Sciences, Rawalpindi",Punjab,Rawalpindi,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Atlas College of Health Sciences, Gujranwala",Punjab,Gujranwala,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,Bahawal college of health sciences arifwala,Punjab,Arifwala Pakpattan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Bahawalpur College of Pharmacy, Bahawalpur",Punjab,Bahawalpur,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Bakhtawar Amin College of Pharmaceutical Sciences, Multan",Punjab,Multan,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Bright International College, Lahore",Punjab,Lahore,50,50,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Command College of Pharmacy, Sahiwal",Punjab,Sahiwal,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Comsats Institute of Information Technology, Lahore Campus",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Darsons institute of Science & Technology, Gujranwala",Punjab,Gujranwala,150,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Darsons institute of Science & Technology, Gujrat",Punjab,Gujrat,100,70,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Dawood Institute of Medical Sciences, Gujranwala",Punjab,Gujranwala,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Department of Pharmacy, RIPHAH International University, Faisalabad",Punjab,Faisalabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Doctor Institute of Health Sciences, Chack 41 N.B, Tehsil & District Sargodha",Punjab,Sargodha,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Ehsan College of Health Sciences & Professional Studies,Sahiwal.",Punjab,Sahiwal,90,90,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Excelsior Institute of Pharmaceutical Sciences, Attock",Punjab,attock,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,Gazi national college of nursing and allied health sciences,Punjab,Dera ghazi khan,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=4,2026-11-27T16:37:19+05:00
+NOC,"Government College University, Lahore",Punjab,Lahore,50,50,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Grand College of Pharmacy, Sialkot",Punjab,Sialkot,60,60,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Habib Institute of Health Sciences,",Punjab,Mian Channu,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Hamza College of Pharmaceutical & Allied Health Sciences, Lahore",Punjab,Lahore,50,50,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"ILM College of Pharmaceutical Sciences, Sargodha",Punjab,Sargodha,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Imran Idrees College of Pharmacy, Sialkot",Punjab,Sialkot,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Institute of Life Sciences, Shakargarh",Punjab,Shakargarh,80,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"International Institute of Sciences, Arts and Technology",Punjab,Gujranwala,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"International Institute of Technology, Culture & Health Sciences, Gujranwala",Punjab,Gujranwala,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Islamic International Institute of Medical Sciences, Multan",Punjab,Multan,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"ISMA Institute of Pharmaceutical Sciences, Gujrat",Punjab,gujrat,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Johar Institute of Professional Studies, Lahore",Punjab,Lahore,150,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,KAIMS International Institute Multan,Punjab,Multan,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Khaldunia College of Pharmacy, Lahore Cantonment",Punjab,Lahore,70,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Khalid Mehmood Institute of Medical Sciences, Sialkot",Punjab,Sialkot,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,Khalida memorial institute of allied sciences sialkot,Punjab,Sialkot,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Khera Institute of Modern Sciences & Technology, Multan",Punjab,Multan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,Laeeque rafiq institute of health sciences Multan,Punjab,Multan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,Lahore College of Pharmacy & Allied Health Sciences,Punjab,Lahore,75,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Lahore Institute of Professional Studies, Lahore",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=5,2026-11-27T16:37:19+05:00
+NOC,"Legend College, Multan",Punjab,Multan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Lords College of Pharmacy, Lahore",Punjab,Lahore,100,100,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Lyallpur College of Pharmaceutical Sciences, Main Abdullah Pull, Samandri Road,Faisalabad.",Punjab,Faisalabad,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Lyallpur Institute of Advanced Studies (LIAS), Faisalabad (Lyallpur College of Pharmacy)",Punjab,Faisalabad,100,60,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"M Islam College of Pharmacy, Gujranwala",Punjab,Gujranwala,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Madina College of Pharmacy, University of Faisalabad, Faisalabad (New Campus)",Punjab,Faisalabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,Medi international college sheikhpura,Punjab,sheikhupura,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,Mian Meer College of Pharmacy,Punjab,Jhang,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,Milestone Institute of Arts and Science Chakwal Kalar Kahar,Punjab,Chakwal,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Minhaj University, Lahore",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Modern Institute of Medical Sciences, Taxila",Punjab,Taxila,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Mukabbir College of Pharmacy, Gujrat",Punjab,Gujart,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Muslim Institute of Education & Health Sciences, Gujranwala Road, Hafizabad",Punjab,Hafizabad,80,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"New Indus Institute of Medical Sciences, Mianwali",Punjab,Mianwali,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Niazi Medical and Dental College, Sargodha",Punjab,Sargodha,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Nishtar Medical University, Multan",Punjab,Multan,50,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Obaid Noor Institute of Medical Sciences, Mainwali",Punjab,Mianwali,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Oxford College of Medical Sciences, Mandi Bahuddin",Punjab,Mandi Bahuddin,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,Qarshi university,Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Quaid-e-Azam College of Pharmacy, Pattoki",Punjab,Pattoki,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=6,2026-11-27T16:37:19+05:00
+NOC,"Quaid-e-Azam College of Pharmacy, Sahiwal",Punjab,Sahiwal,2 Sections of 50 annually,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,Radiant institute of professional studies,Punjab,Lahore,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,Rai institute of medical sciences,Punjab,Sargodha,75,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Rashid Latif Khan University, Lahore.",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Riphah International University, Gulberg Campus, Lahore",Punjab,Lahore,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Riphah International University, Raiwind Campus, Lahore",Punjab,Lahore,100,100,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Royal Institute of Health Sciences, Lahore",Punjab,Lahore,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Royal Institute of Medical Sciences, (RIMS), Multan",Punjab,Multan,140,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Sahara College of Pharmacy & Allied Health Sciences, Narowal",Punjab,Narowal,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Salaar College of Pharmacy, Sheikhupura",Punjab,Sheikhupura,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Sargodha College of Medical Sciences, Sargodha",Punjab,Sargodha,50,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"School of Pharmacy, Multan University Of Science & Technology",Punjab,Multan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"School of Pharmacy, University of Management & Technology, Lahore",Punjab,Lahore,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Shahida Islam Medical Complex (Pvt.) Ltd., Lodhran",Punjab,lodhran,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Sialkot Institute of Science and Technology, Sialkot",Punjab,Sialkot,50,50,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Smart Institute of Medical Sciences, Bhakkar",Punjab,Bhakkar,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"South Punjab Healthcare Institute of Professional Studies, Jalalpur Pirwala (Multan)",Punjab,Multan,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Southern Punjab Institute of Health Sciences, Multan",Punjab,Multan,100,60,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,Swedish College of Pharmacy & Allied Health Sciences,Punjab,Rahim Yar Khan,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Swedish Institute of Medical Sciences, Wah Cantt",Punjab,Rawalpindi,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=7,2026-11-27T16:37:19+05:00
+NOC,"Tahseen Ahmad Cheema Institute, Bahawalpur",Punjab,Bahawalpur,50,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,The Education City Institute of Medical Sciences,Punjab,Daska,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"The Green International University, Lahore",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"The Next Institute of Science and Technology, Multan",Punjab,Multan,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"The University of Chakwal, Chakwal",Punjab,Chakwal,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"Times Institute, Multan",Punjab,Multan,100,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,Universal Institute of Health Sciences,Punjab,Rahim Yar Khan,-,-,Pharm-D,NOC Withdrawn,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,University College Multan Institute of Health Sciences,Punjab,Multan,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,University of Central Punjab,Punjab,Lahore,"4 sections,50annualy",-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"University of Health Sciences, Lahore",Punjab,Lahore,-,-,Pharm-D,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"University of Lahore, Sargodha campus",Punjab,Sargodha,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,University of Narowal,Punjab,Narowal,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"University of Rawalpindi, Rawalpindi",Punjab,Rawalpindi,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"University of Science and Technology, Lahore",Punjab,Lahore,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,University of Sialkot,Punjab,Sialkot,100,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"University of South Asia, Lahore",Punjab,Lahore,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,University of southern punjab,Punjab,Multan,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,Vital college of pharmacy,Punjab,Gujranwala,-,-,Pharm-D,NOC Withdrawn,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"Women University, Multan",Punjab,Multan,50,50,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,"Yashfeen College of Pharmacy, Lahore",Punjab,Lahore,80,80,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=8,2026-11-27T16:37:19+05:00
+NOC,Bhatai Institute of Pharmaceutical Sciences,Sindh,Mirpur Khas,70,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,"EduCareer Sindh Institute, Sukkar",Sindh,Sukkur,80,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,Horizon institute of health sciences,Sindh,Karachi,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,"Indus College of Pharmacy, The University of Modern Sciences, Tando Muhammad Khan",Sindh,Tando Muhammad Khan,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,"Iqra University, Karachi",Sindh,Karachi,100,100,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,Isra University,Sindh,Hyderabad,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,Pakistan Institute of Pharmaceutical & Health Sciences,Sindh,Karachi,70,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,"Sindh University, Jamshoro",Sindh,Jamshoro,100,100,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,"The Bhurgri Institute of Pharmacy, Matli, Badin",Sindh,"Matli, Badin",70,-,Pharm-D,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+NOC,Ziauddin University,Sindh,Sukkur,60,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=NOC&page=9,2026-11-27T16:37:19+05:00
+Pharm-D (Unclassified Recognized/NOC),"USWA Institute of Higher Education, Islamabad",Federal,-,50,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Pharm-D&page=2,2026-11-27T16:37:19+05:00
+Pharm-D (Unclassified Recognized/NOC),"Issa Institute of Medical Health Sciences, Gujranwala",Punjab,Gujranwala,100,-,Pharm-D,Active,https://pcpisb.gov.pk/institutions?type=Pharm-D&page=7,2026-11-27T16:37:19+05:00
+Post Graduate,"Abasyn University, Peshawar",,,As per HEC Policy,,(M.Phil/Ph.D) in Pharmaceutics only.,Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Baqai Medical University, Karachi",,,As per HEC Policy,,"M.Phil Pharmaceutics, Ph.D Pharmaceutics, M.Phil Pharmacology, M. Phil Pharmaceutical Chemistry, Ph.D Pharmaceutical Chemistry, M. Phil Pharmacognosy",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Dow University of Health Sciences, Karachi",,,As per HEC Policy,,"M.Phil Pharmacology, Ph.D Pharmacology, M.Phil Pharmacy Practise, M. Phil Pharamcognosy, M.Phil Pharmaceutics, M.Phil Pharmacutical Chemistry",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Faculty of Pharmacy, Jinnah University for Women, Karachi",,,As per HEC Policy,,"Approved Programs for Postgraduate (M.Phil/ Ph.D)Pharmaceutics, Pharmacology, Pharmacognosy, Pharmaceutical Chemistry.",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Hamdard University, Islamabad",,,As per HEC Policy,,"M. Phil Pharmacy Practice, Ph.D Pharmacy Practice",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Ibadat International University, Islamabad",,,As per HEC Policy,,"M.Phil Program in Pharmacology, M.Phil in Pharmaceutics",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Lahore University of Biological & Applied Sciences,Lahore",,,As per HEC Policy,,"M.Phil in Pharmacology, Pharmacy Practice and Pharmaceutical Chemistry, M.Phil in Pharmacognosy, M.Phil in Pharmaceutics",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Riphah International University, Islamabad",,,As per HEC Policy,,-,Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Salim Habib University, Karachi",,,As per HEC Policy,,(M.Phil/Ph.D) in Pharmacology only.,Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"Shifa Tameer-e-Millat University, Islamabad",,,As per HEC Policy,,(M.Phil) in Pharmacology only.,Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"The Superior College, Lahore",,,As per HEC Policy,,"(M.Phil Pharmaceutics), M.Phil in Pharmacology",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"University of Sindh, Jamshoro",,,As per HEC Policy,,"M.Phil Pharmaceutics, Ph.D Pharmaceutics, M.Phil Pharmacology,Ph.D Pharmacology,Postgraduate (M.Phil/Ph.D) in Pharmacy Practice only, Pharmacognosy, Pharmaceutical Chemistry",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Post Graduate,"University of Veterinary & Animal Sciences, Lahore",,,As per HEC Policy,,"M.Phil Program in Pharmacology, M.Phil Program in Pharmaceutical Chemistry",Active (PG Listed),https://pcpisb.gov.pk/post-grad-institutions,2026-11-27T16:33:46+05:00
+Technician (Register B),Abdul Ghani Institute of Medical Sciences Muzaffarabad AJ&K,AJ&K,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahad College of Health Sciences, Alipur, Muzaffargarh",AJ&K,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Asia Institute of Pharmacy Technician, Muzaffargarh",AJ&K,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Awais Institute of Medical Sciences, Alipur, Muzafargarh",AJ&K,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bhatai Institute of Pharmacetical Sciences, Mirpur Kas",AJ&K,-,-,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Divine College of Pharmacy and Medical Sciences, Barnala, AJ&K",AJ&K,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Federal Institute of Health Sciences, Muzaffarabad",AJ&K,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamza Institute of Health Sciences, Muzaffargarh",AJ&K,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muzafargarh Institute of Health Sciences, Muzaffargarh",AJ&K,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Regal College of Pharmacy, Hajira",AJ&K,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Roman Institute of Medical Sciences, Muzaffargarh",AJ&K,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Saints College of Health Sciences, Mirpur AJ&K",AJ&K,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),The Kashmir Institute of Medical Sciences Muzaffarabad AJ&K,AJ&K,-,60,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Uzair Institute of Medical Sciences, Muzaffargarh",AJ&K,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Fateh Institute of Health Sciences, Lane-7, PArk Road, Chattha Bakhtawar Islamabad",Federal,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ali College of Pharmacy Technician, Bhara Kahu, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aman Medical Institute, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"City Institute of Health Sciences, Islamabad",Federal,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"DAKSON Institute of Health Sciences, Bhara Kahu, Islamabad",Federal,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Doctor's Institute of Medical Sciences, Islamabad",Federal,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=1,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hafeez Institute of Medical Sciences (Pvt) Ltd., Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Harmain Institute of Health Sciences, Islamabad",Federal,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Health & Management Sciences, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Islamabad Institute of Health Sciences, Chak Shazad, Islamabad",Federal,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khadija Institute of Medical Sciences, Islamabad",Federal,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mahnoor Institute of Health Sciences, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Millat College of Pharmacy Technicians, Ghouri Town VIP, Islamabad",Federal,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Institute of Health Sciences, Islamabad",Federal,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Medical Technologies, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Prime Institute of Health Sciences, Islamabad",Federal,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sarhad University of Science & Technology,Islamabad Campus",Federal,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shahbaz College of Pharmacy Technician, Bhara Kohu, Islamabad",Federal,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),Uswa Institute of Higher Education Islamabad,Federal,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vertex College of Science & Technology, Islamabad",Federal,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Hayat Institute of Medical Sciences and Technology, Gilgit",Gilgit Baltistan,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jinnah College of Pharmacy, Gahkuch Gilgit Baltistan",Gilgit Baltistan,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Institute of Health Sciences, Skardu",Gilgit Baltistan,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rana Muhammad Hussain Institute of Medical Sciences and Technology, Gilgit Baltistan",Gilgit Baltistan,Harpan Dass Chilas District Diamer,180,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abbottabad College of Pharmacy & Allied Health Sciences, Abbottabad",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abbottabad Institute of Pharmacy & Nursing, Batkhela, Malakand",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=2,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abdullah College of Pharmacy and Allied Health Sciences, Saidu Sharif, Swat",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad Medical Institute, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Akbar Institute of Medical Sciences & College of Pharmacy, Mansihra",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Biruni College of Pharmacy, Guljaba Kabal, Swat",KPK,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Burhan College of Nursing & Allied Health Sciences, Bannu",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Haram Institute of Medical Sciences, Haripur",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Haram Institute of Medical Sciences, Kohat",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Mumtaz Institute of Medical Sciences, Bannu",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Alfarabi College of Pharmacy, Timergara, Lower Dir",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allama Iqbal College of Pharmacy & Allied Health Sciences, Mardan",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied Institute of Medical & Management Sciences, Charsadda",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ambassadar Medical Institute, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"APEX Institute of Medical Sciences, Dera Ismail Khan",KPK,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Arham Institute of Medical Sciences and Nursing, Mingora, Swat",KPK,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Asian Institute of Medical Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Babal Madina Institute of Medical Sciences, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bajur College of Pharmacy & Health Sciences, Khar Bajur",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bannu College of Medical Technologies, Bannu",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bannu Institute of Health Sciences, Bannu",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Barki College of Medical Sciences, Peshawar",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=3,2026-11-27T17:15:11+05:00
+Technician (Register B),"Batkhela College of Medical & Allied Sciences, Batkhela, Malakand",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Boston Institute of Allied Health Sciences, Karak",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Buraq Institute of Health Sciences, Karak",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Candle College of Science & Technology, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Capital College of Pharmacy and Health Sciences, Peshawar",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"CBIT Nursing & Allied Health Sciences College, Batkhela",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Central College of Nursing & Health Sciences, Saidu Sharif, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Chakdara Pharmacy Institute (CPI), Dir Lower",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Charsadda Institute of Medical Sciences, Charsadda",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Crown College of Medical Sciences, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Daman Medical Institute, Dera Ismail Khan",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dawaa College of Pharmacy Near GPGC Khar, Bajaur",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dawood Institute of Medical Sciences, Mardan",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dir Paramedical College & Allied Health Science, Timargara, (Lower Dir)",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Doctor s Institute of Medical & Allied Health Sciences, Mardan",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dr. Lailma Institute of Medical Sciences, Peshawar",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Eagle College of Pharmaceutical & Allied Health Sciences, Swat",KPK,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Eagle Pharmacuetical College, Langar Road, Khwaza Khela, Swat",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Falcon College of Health Sciences, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),Farabi College of Nursing & Health Sciences Charsadda,KPK,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=4,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima College of Pharamaceutical Sciences, Kot Charbagh, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima College of Professional Sciences, Kanju, Swat",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fazal College of Health Sciences, Buner",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Focus Institute of Medical Sciences, Dargai Phatak (Malakand)",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Frontier Institute of Medical Sciences, Abbottabad.",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Frontier Institute of Medical Sciences, Saidu Sharif, (Swat).",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Frontier Institute of Modern Sciences, Mansehra",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ghazali Institute of Medical Sciences, Peshawar",KPK,-,130,130,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ghazi Institute of Medical Sciences, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Global Health College of Pharmacy, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gohar Institute of Medical Sciences, Havelian Abbottabad",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gomal Institute of Medical Sciences, Dera Ismail Khan",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gomal University, Dera Ismail Khan (Category-B Program)",KPK,-,-,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Halmark College of Pharmacy & Allied Health Sciences, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamdard Paramedical Institute, Buner",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hashir Institute of Medical Science, Haripur",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hasnain Medical Institute, Battagram",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hassan College of Nursing & Allied Health Sciences, Swat",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hazara Institute of Medical Sciences, Battagram",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hazara Institute of Medical Sciences, Swabi",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=5,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hazra Institute of Medical Sciences, Bhattagram",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hazra Institute of Medical Sciences, Swabi",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hira College of Pharmacy, Dargai, Malakand",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hope COllege of Pharmacy and Health Sciences, Dir City, Dir Upper",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Huria College of Pharmacy and Allied Health Sciences, Mansehra",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ikram Institute of Health Sciences, Lower Dir",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Imperial College of Pharmacy & Allied Health Sciences, Peshawar",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Info World College of Technology, Batkhela, Malakand.",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Health Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Paramedical and Management Sciences, Charsada",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Islamia Medical Institute, Takht Bhai Mardan",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ismail Institute of Health Sciences, Matta, Swat",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jamal Paramedical College of Nursing & Allied Health Sciences, Timergara, Dir Lower",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Janbar Institute of Medical Sciences, Swat",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jawad Institute of Medical & Allied Health Sciences, Dera Ismail Khan.",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jawad Medical Institute, Derra Pezu, Lakki Marwat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kabal Institute of Medical Sciences, Aligrama, Swat",KPK,-,150,150,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kamyab Institute of Medical Sciences, Nowshera",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Katlang College of Pharmacy, Mardan",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khalil College of Pharmacy, Charsadda",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=6,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khubaib Institute of Medical Sciences, Haripur",KPK,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khyber College of Pharmacy & Allied Health Sciences, Bannu",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khyber Pakhtunkhwa Institute of Medical Sciences, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kingsway Institute of Medical & Allied Health Sciences, Mardan",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"KP Institute of Pharmacy, Swabi",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lady Lamp College of Pharmacy, Timergara, Dir Lower",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lakki Institute of Medical Sciences, Lakki Marwat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lamar Medical Center and Medical Institute, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lawaghar Institute of Medical Sciences, Karak",KPK,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Liaquat Institute of Nursing & Health Sciences, Batkhela, Malakand",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Madyan Institute of Medical Sciences, Madyan, Swat",KPK,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Maidan College of Nursing & Allied Health Sciences, Lower Dir",KPK,Lower Dir,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mardan Institute of Sciences (MIS), Mardan",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mashaal Institute of Health Sciences, Kabal, Swat",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"MD Dannen Pharmacy College Bajur, Timergara, Dir Lower",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Medicaid College of Nursing & Allied Health Sciences, Chakdara",KPK,-,50,50,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Meraki Institute of Medical Sciences, Mardan",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Metanoia College of Pharmacy, Takht bai Mardan",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"MIT College of Pharmacy, Charsadda",KPK,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"Murad Memorial Health & Nursing College, Charsadda",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=7,2026-11-27T17:15:11+05:00
+Technician (Register B),"NAPS National Academy of Professional Studies, Swat",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"National Institute of Education, College of Pharmacy, Timergara, Dir Lower",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"National Institute of Health & Management Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"National Institute of Medical Scienes, Kohat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Okasha Institute of Medical Sciences, Karak",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Institute of Medical Sciences, Kohat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Medical Institute, Bunir",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Medical & Management Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Professional Studies, Abbottabad.",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Panjkora College of Pharmacy, Timergara, Dir Lower",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Patriotic College of Health Sciences, Swat",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pearl Institute of Medical Sciences, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Peshawar Institute of Health Education, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Peshawar Institute of Medical & Management Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Peshawar Institute of Medical Studies, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pine Hills Institute of Nursing & Allied Health Sciences, Abbottabad.",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Planet College of Pharmacy, Timergara",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Premier Institute of Health & Management Sciences, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Professional Institute of Medical Sciences, Karak",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rabbani Institute of Health Sciences, Swat",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=8,2026-11-27T17:15:11+05:00
+Technician (Register B),"Reflex College of Pharmacy & Health Sciences, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rise Education System, Batkhela",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Science & Technology, Bannu",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rumi Medical Institute, Peshawar",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Salah Medical & Pharmacy Institute, Swabi",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Salah Medical and Pharmacy Institute, Battagram",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sarhad College of Pharmacy, Peshawar",KPK,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sarhad Institute of Health Sciences (Sarhad University), Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"School of Health Sciences, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"School of Medical & Management Sciences, Buner",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Seena Institute of Pharmacy & Allied Health Sciences, Swabi",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shaheed Benazir Bhutto University, Sheringal, Dir (Upper)",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shifa College of Pharmacy, Malakand.",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"SIHET College of Health Sciences, Koza-DoroshKhela, Matta, (Swat)",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"SN College of Pharmacy, Totakan, Malakand",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Superior Institute of Medical Sciences, Swat",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Swabi College of Pharmacy & Allied Health Sciences, Swabi",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Swabi College of Pharmacy Nursing & Health Sciences, Swabi",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Swat College of Health Sciences, Matta, (Swat).",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"Swat College of Science & Technology, Swat",KPK,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=9,2026-11-27T17:15:11+05:00
+Technician (Register B),"TariqJee Pharmacy & Paramedic Institute, Peshawar",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Hamdard Paramedical Institute, Bunir",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Hayat College of Medical Sciences, Dera Ismail Khan",KPK,-,85,85,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Ideal College of Pharmacy & Allied Health Sciences, Tank",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Mardan College of Pharmacy, Mardan",KPK,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Peshawar Medical Institute, Timergara",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Pioneer College of Pharmacy, Swabi",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Professional College of Pharmacy, Mardan",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Universe College of Nursing and Allied Health Sciences, Peshawar",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Timergara Institute of Pharmacy, Timergara, Dir Lower",KPK,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Udhyana College of Nursing & Health Sciences, Swat",KPK,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Universal Academy of Health Sciences & Technology, Kark",KPK,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Valley Heart Institute of Medical Sciences, Swat",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vertex College of Science and Technology, Peshawar",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vertex Institute of Science & Technology, Mardan",KPK,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Xcito School of Nursing & Allied Health Sciences, Chakdara",KPK,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zar College of Pharmacy, Bannu",KPK,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"A-Shiblee Institute of Medical Sciences, Sheikhupura",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abaidullah Institute of Health Sciences Haveli Lakha, Okara",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abaidullah Institute of Health Sciences, Pakpattan",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=10,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abbas Institute of Medical Sciences, Layyah",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abdul Wahid Institute ofMedical Sciences, Sheikhupura",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abdullah Institute of Medical Sciences, Jhang",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abrar Shakir Institute of Science & Technology,Attock",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ace Institute of Health Sciences, Lahore.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ace Institute of Medical Sciences, Bahawalpur",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Adnan Idris Institute of Medical Sciences, Sialkot",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Afro-Asian Institute, Lahore",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Afro-Asian Institute, Lahore",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Afzal Institute of Health Sciences, Lahore",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Agile Institute of Rehabilition Sciences, Bahawalpur",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad College of Health Sciences, KhanPur, Bagga Sher, (Muzaffargarh)",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad Institute of Health Sciences, Kot Addu",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad Institute of Health Sciences, Taunsa",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad Institute of Medical Sciences, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmad Institute of Professional Studeis, Bhakkar",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmed College of Pharmacy & Institute of Allied Medical Sciences, Gujrat",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmed College of Pharmacy & Institute of Allied Medical Sciences, TTS",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ahmed College of Pharmacy Technician, Gujranwala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aiman Institute of Medical Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=11,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aiman Institute of Medical Sciences, Sialkot",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aiman Institute of Pharmacy Technician, Lahore.",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aims Colleges, Faisalabad",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aims International College of Pharmacy, Lahore",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"AIMS Shifa Institute of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Akbar Institute of Medical Sciences, Bahawalpur",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Akfa Institute , Dera Ghazi Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Akhtar Institute of Medical Sciences, Mianwali",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"AKS College of Health Sciences, Sargodha",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Aziz College of Paramedical & Pharmaceutical Sciences, Muridkay, Sheikhpura",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Hamd College of Pharmacy Technician, Jhang",Punjab,Jhang,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Hamd College of Pharmacy Technician, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Rehman College of Health Sciences, Bhakkar",Punjab,-,80,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Buraq Institute of Health Sciences, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Habib Institute of Health Sciences, Gujrat",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Habib Institute of Medical Sciences, Raiwind Lahore",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Habib Institute of Medical Sciences,Raiwind Lahore",Punjab,-,55,55,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Hadi College of Sciences, Mian Channu Khanewal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Harmain Institute of Health Sciences, Gujranwala",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Ikram College of Health Sciences, Khushab",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=12,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Jannat Institute of Medical Sciences, Sialkot",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Kabir Institute of Para Medical Sciences, Kabirwala, Khanewal",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Karam College of Health Sciences, Sargodha",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Karam College of Health Sciences, Sargodha",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Manara Institute of Skills & Knowledge, Daska, Sailkot",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Minara College of Pharmacy Technician, Multan.",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Mustafa Institute of Health Sciences, Hyderabad",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Noor Institute of Health Sciences, Dokota, Mailsi",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Qalam College of Health Sciences, Faisalabad",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Razi Institute of Pharmacy, Lahore",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Rehman College of Health Sciences, Chiniot",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Rehman College of Health Sciences, Joharabad (Khushab)",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Rehman College of Health Sciences, Sargodha",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Sadiq Institute of Life Sciences, Bahawalnagar",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Shafay Pharmacy College, Layyah",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Shifa College of Pharmacy Technician, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Shifa Institute of Health Sciences, Narowal",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Syed Institute of Medical Sciences, Gojra Toba Tek Singh",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al-Yousaf Institute of Health Sciences, Arifwala, Pakpattan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aleena Institute of Medical Sciences, Layyah",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=13,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ali Health Sciences, Sahiwal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ali Institute of Allied Health Professional, Jhang",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ali Medical Sciences, Sahiwal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied College of Health Sciences, Khanewal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied College of Health Sciences, Multan",Punjab,Multan,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied College of Pharmacy Technician, Lahore",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied Institute of Medical Science, Gujranwala",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied Institute of Medical Sciences, Gujrat",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied Institute of Medical Sciences, Mandi Bahuddin",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"American Institute of Medical Sciences, Jampur (Rajanpur)",Punjab,-,35,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"American Rising Star Institute of Health Sciences, Lahore",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Anjuman Muhammadan Educational Society (Mohammadan Institute of Health Sciences), Sahiwal",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Anmol College of Allied Health Sciences, Mianwali",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Apex College of Pharmacy, Sargodha",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aqsa Institute Of Medical Science, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aqsa Institute of Medical Sciences, Haroonabad (Bahawalnagar)",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aqsa Institute of Professional Studies, Bhalwal Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aqsa Institute of Professional Studies, Faisalabad",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"AR Institute of Health Sciences, Hazro, Attock",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Arcturus College of Pharmaceutical Sciences, Narowal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=14,2026-11-27T17:15:11+05:00
+Technician (Register B),"Asia College of Health Sciences, Arifwala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Asian Institute of Life Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Asian Institute of Pharmacy and Health Sciences, Lahore",Punjab,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Askari Institute of Pharmaceutical Sciences, Rawalpindi",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aspire School of Pharmacy, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Atlantic Institute of Medical Sciences, Depalpur, Okara",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Attock Institute of Medical Sciences, Attock",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Attock Institute of Medical Sciences, Attock Cantt",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Auspak Institute of Education & Health Sciences, Sargodha",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Avempace college of Health Sciences, Bhakkar",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Avicenna Institute of Medical Sciences, Dera Ghazi Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Awais Institute of Professional Studies, Mandi Bahauddin",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"AWK Institute of Health Sciences, Sheikhupura",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Axis Institute of Health Sciences, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayaan Institute of Medical Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Institute of Medical Sciences, 18-Hazari, Jhang",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Institute of Medical Sciences, Bhakkar",Punjab,-,55,55,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Institute of Medical Sciences, Garh Mor, Ahmed Pur Sial, Jhang",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Institute of Medical Sciences, Kabirwala, Khanewal",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Institute of Medical Sciences, Kot Addu",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=15,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayan Safdar Institute of Professional Studies, Bhakkar",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayat Institute of Medical Sciences, Muzaffargarh",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ayesha College of Pharmacy Technician & Allied Health Sciences, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Azhar Institute of Medical Sciences, Kot Addu, Muzaffargarh",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Azhar Institute of Medical Sciences, Taunsa Shareef, D.G Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bahauddin Zakariya College of Pharmacy and Management Sciences, New Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"BahauddinZakriya Institute of Pharmacy Technician, Multan.",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bahawal College of Health Sciences, Arifwala, Pakpattan",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bahawal College of Health Sciences, Vehari",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bahawalpur Paramedical & Pharmacy College, Bahawalpur",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bentley Institute of Health Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bhakkar Institute of Health Sciences, Bhakkar",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bismillah College of Health Sciences, Ali Pur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bismillah College of Health Sciences, Multan",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"BMC College of Health Education, Sargodha",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Boston Institute of Medical Sciences, Kasur",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bright Institute of Allied Sciences, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bright Institute of Health Sciences, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bulleh Shah Medical College of Pharmacy, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Cambridge International College of Allied Health Sciences, Jaranwala",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=16,2026-11-27T17:15:11+05:00
+Technician (Register B),"Caprice College of Allied Medical Sciences, Jhang",Punjab,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Central College of Pharmacy & Health Sciences, Rahim Yar Khan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Champion College of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Chenab Institute of Health Sciences, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Chenab Institute of Medical Sciences, Sialkot",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"City Institute of Medical Sciences, Rawalakot",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"City Institute of Medical Sciences, Rawalpindi",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"City Paramedical Institute, Multan",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Clini Care Institute of Medical Sciences, Faisalabad",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"College of Medical Sciences, (Pharmacy Technician), Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Creative College of Pharmacy Technician & Allied Health Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Danish Allied Health Institute, Lahore",Punjab,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Daniyal College of Health Sciences, Chichawatni",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Danyal College of Pharmaceutical Sciences, Dinga, Kharian",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dar-Al-Mustafa Institute of Life Science, Bahawalnagar",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dawood Institute of Medical Sciences, Gujranwala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Direction College of Medical Sciences, Layyah",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Doctor's Institute of Pharmaceutical Sciences, Dera Ghazi Khan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),Doctors College of Health Sciences Multan,Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dr Yasin Institute of Paramedical Scienses,Layyah",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=17,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dr. Yahya Institute of Medical Sciences, Layyah",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Dunyapur Unique College of Pharmacy, Dunyapur",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Edu-Hub College of Health Sciences, Lahore",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ehsan College of Health Sciences, Pakpattan Sharif",Punjab,-,120,120,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ehsan College of Health Sciences, Rahim Yar Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ehsan College of Health Sciences, Sahiwal",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ehsan Zia College of Health Sciences & Professinol Studies, Sahiwal",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ehsan Zia College of Health Sciences & Professional Studies, RYK",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Eman Institute of Health Sciences, Muzaffargarh",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Excel College of Health Sciences, Bahawalnagar",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Excel College of Health Sciences, Bahawalnagar",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Excel College of Health Sciences, Hasilpur, Bahawalpur",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Faisalabad Institute of Health Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Falcon Institute of Medical Sciences, Jhelum",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Falcon Institute of Medical Sciences, Sohawa, Jhelum",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Faran College of Pharmacy Technician, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fareed Institute of Health Sciences, Khanpur, Rahim Yar Khan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima College of Allied Health Sciences, Toba Tek Singh",Punjab,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima College of Medical & Health Sciences, Khanewal",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima Institute of Health Sciences, Cheecha Watni, Sahiwal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=18,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima Institute of Health Sciences, Sargodha",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fatima Pharmacy College, Pirmahal Toba Tek Singh",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Federal Institute of Health Sciences, Lahore.",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Fiqr-e-Iqbal College of Pharmacy & Health Siences, Wazirabad",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Frontier Institute of Allied Health Sciences, Arifwala Pakpattan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Frontier Institute of Medical Sciences, Haripur.",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ghausia Institute of Medical Sciences, Depalpur, Okara",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ghulam Rasool Institute of Health Sciences, Jhang",Punjab,-,PCP Stopped Further Intake,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Global College of Medical Sciences, Faisalabad",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Global College of Pharmacy, Gujranwala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gomal Institute of Medical Sciences, Darya Khan, Bhakkar",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Grace College of Pharmacy & Health Sciences, Khan Pur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Grace College of Pharmacy & Health Sciences, Rahim yar Khan",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Grace Neil Medical Institute, Rawalpindi",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Grand Institute of Medical Sciences (GIMS), Jhang",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Grand Institute of Medical Sciences (GIMS), Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),Gujranwala College of Pharmacy Technician & Health,Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gujranwala Institute of Medical & Emerging Sciences, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gujrat Institute of Professional Studies, Gujrat",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Habib Institute of Health Sciences, Mian Channu, Khanewal",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=19,2026-11-27T17:15:11+05:00
+Technician (Register B),"Habib Institute, Mian Channu (Khanewal) (for Seats Enhancement)",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hajvery University Pharmacy College, Shiekhupura",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Haleema Institute of Sciences, Multan Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hameeda Rasheed Institute of Sciences & Technology, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamza College of Health Sciences, Sargodha",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamza College of Health Sciences, Sheikhupura",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamza Institute of Medical Sciences, Mandi Bahauddin",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hamza Institute of Nursing and Allied Health Sciences, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Haris Institute of Medical Sciences, Kabirwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hassan Education Institute of Health Sciences, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hassan Institute of Allied Health Sciences, Lahore",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hassan Institute of Health Sciences, Rahim Yar Khan",Punjab,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Health Education College, Joharabad, Khushab",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hearts International College of Medicine, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Heba College of Health Sciences, Sargodha",Punjab,-,PCP Stopped Further Intake-letter,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Heritage College of Nursing & Health Sciences, Chishtian",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Horizon College of Pharmacy, Hassan Abdal",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hussain College of Health Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hussain College of Medical Sciences, Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hussain College of Pharmacy, Technician & Allied Health Sciences, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=20,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hussain Institute of Medical Sciences, Sanawan, Kot Addu, Muzaffargarh",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"IBL College Bhagtanwala, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ibn-e-Seena College of Paramedical Health Sciences, Sargodha",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ibrahim Institute of Paramedical Sciences, Haroonabad",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ilex College of Health Sciences, Bahawalpur",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Imperial College of Pharmacy Technician, Burewala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Imperial College of Pharmacy Technician, Sahiwal.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Indus Institute of Medical Sciences, Kot Addu",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics College of Allied Health Sciences, Gujrat",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics College of Health Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics College, Arifwala, Pakpattan",Punjab,-,-,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics Group of College, Okara",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics Group of College, Pakpattan Campus, Arifwala",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Informatics Group of Colleges, Bahawalnagar",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Inspire College of Medical Sciences, Gujranwala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Life Sciences, Narowal",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Life Sciences, Shakargarh",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Institute of Research & Advanced Studies of Pharmacy, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Iqbal Institute of Health Sciences, Tandlianwala, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Iqra Institute of Health Sciences, Gojra",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=21,2026-11-27T17:15:11+05:00
+Technician (Register B),"Irshad College of Health Sciences Renalakhurd, Okara",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Islamic International Institute of Pharmaceutical Sciences, Multan",Punjab,-,140,140,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Iteehad College of Pharmacy and Health Sciences, Rahim Yar Khan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ittehad College of Pharmacy & Health Sciences, Sadiq Abad",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ittehad College of Pharmacy and Health Sciences, Khanpur",Punjab,-,105,105,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jaffar Institute of Allied Health Sciences, Multan",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jhang Institute of Professional Studies, Gojra Road, Jhang",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),Jhelum College of Pharmacy Jhelum,Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jhelum Institute of Health Sciences, Jhelum",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jinnah Institute of Medical Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jinnah Institute of Medical Sciences, Sheikhupura",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Johar Institute of Professional Studies, Lahore",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"KAIMS International Institute, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kamal Din Sroya Institute of Health Sciences, Basti Malook, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kamyab Institute of Medical Sciences (KIMS), Kot Addu",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kamyab Institute of Medical Sciences (KIMS), Rawalpindi",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kamyab Institute of Medical Sciences (KIMS), Wah Cantt",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kasur College of Pharmacy, Kasur",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khair Pur College of Health Sciences, Khairpur Tamewali, Bahawalpur",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khalid Institute of Allied & Health Sciences, Zafarwal",Punjab,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=22,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khawaja Hassan Basri College of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khurshid Latif College of Pharmacy, Fateh Jang",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"King Abdullah College of Health Sciences, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"King Faisal Institute of Medical Sciences, Muzaffargarh",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Health Sciences, Bahawalpur",Punjab,-,45,45,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Health Sciences, Lodhran",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Health Sciences, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Pharmacy Technician, Borewala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Pharmacy Technician, Sahiwal.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kinniard College of Health Sciences, Sahiwal",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kot Addu Institute of Medical Sciences, Kot Addu",Punjab,-,45,45,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Laeeque Rafiq Institute of Pharmacy, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lahore College of Pharmaceutical Sciences, Lahore.",Punjab,-,100,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lahore College of Pharmacy Technician, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lahore Institute of Sciences & Technology, Lahore",Punjab,-,-,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lallypur institute of advanced studies, Faisalabad",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Layyah College of Pharmacy Technician, Layyah",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Layyah School of Pharmacy, Layyah",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Leads College, Khushab",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Legend College, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=23,2026-11-27T17:15:11+05:00
+Technician (Register B),"Life Care Institute of Pharmacy & Medical Sciences, Daska",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Life College of Professional Studies, (Sahiwal), Sargodha",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lodhran College of Pharmacy, Lodhran",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Lyallpur Institute of Management & Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Madina College of Health Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Madina Institute of Medical Sciences, Dina, Jehlum",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Maqbool Begum Memorial Allied Health Sciences Institute, Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Maryam Institute of Health Sciences, Jaranwala (Faisalabad)",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Masab Paramedical College, Bhakkar",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mayo College of Allied & Pharmaceutical Sciences, Lahore",Punjab,-,130,130,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Medi International College of Pharmacy & Allied Health Science, Sheikhupura",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mehran Institute of Health Sciences, Khairpur Tamewali, Bahawalpur",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Millat College of Health Science, Rahim Yar Khan",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Minsa Medical Institute of Health Sciences, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Mohammadan College of Health Sciences, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Moomal Institute of Pharmaceutical & Health Sciences, Hyderabad",Punjab,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),Muhammad Ali College of Professional studies Attock,Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muhammad Institute of Medical & Allied Sciences, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Multan College of Pharmacy, Multan.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Musa College of Health Sciences, Jhang",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=24,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Group of College for Health Sciences, Shah kot, Nankana Sahib",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Institute of Education & Health Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Institute of Education & Health Sciences, Hafizabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Institute of Education and Health Sciences, Hafizabad",Punjab,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Institute of Education, Pindi Bhattian (Hafizabad)",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muslim Institute of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"National Institute of Medical Sciences, Layyah",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"National Para-medical college, Bahawalpur",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Nauman Idris Institute of Medical Sciences, Sialkot",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),New Advance College of Allied Health Sciences Lahore,Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Niaz College of Pharmacy, Lahore",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Nobel Institute Medical Sciences, Mandi Bahauddin",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Noble College of Pharmacy (NCP), Bahawalpur",Punjab,-,40,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Noor College of Pharmacy & Health Sciences, Nankana Sahib",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Noor Fatima College of Medical Sciences, Vehari",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Noorani Institute of Pharmaceutical Sciences, Jehlum",Punjab,-,45,45,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Obaid Noor Institute Medical, Mianwali",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Onims Medical Institute, Mianwali",Punjab,-,110,110,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Oriental College of Allied Health Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"Oxford International College of Health Sciences, Sheikhupura",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=25,2026-11-27T17:15:11+05:00
+Technician (Register B),"PACE Institute of Health Sciences, Faisalabad",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Institute of Pharmaceutical Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Para Medical College, Chiniot",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak Pearl Institute of Medical Sciences, Mianwali",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak-Australian College of Pharmacy Technician, Lahore",Punjab,-,95,95,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pak-Australian Institute, Lahore",Punjab,-,95,95,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Pharmacy,Sahiwal",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakpattan Institute of Health Sciences, Pakpattan",Punjab,-,120,120,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Paramount Institute of Health Sciences, Multan",Punjab,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pasban College of Health Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pearl Institute of Medical Sciences, Mianwali",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"PharmaWorld Institute, Lahore.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Prime Institute of Medical Sciences, Burewala (Vehari)",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Prime Institute of Medical Sciences, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Prime Institute of Paramedical and Health Sciences, Rahim Yar Khan",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Professional College of Pharmaceutical Sciences, Okara",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Professional Health Sciences, Chiniot",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Providence Institute of Health Sciences, Sargodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"PSE College of Pharmaceutical Sciences, Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab College of Health Sciences, Chakwal",Punjab,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=26,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab College of Health Sciences, Talagang",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Insititute of Medical Sciences,Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical & Health Sciences, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences Daska, Sialkot",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Mandi Bahauddin",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Phalia, Mandi Bahauddin",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Shiekhupura",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Medical Sciences, Tandianwala Faisalabad",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute Of Pharmacy, Toba Tek Singh",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Punjab Institute of Professional Studies, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Qaim Institute of Medical Sciences, Mianwali",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Qasar-e-Danish Institute Health Sciences, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Quaid-e-Azam Institute of Health Sciences, Jaranwala, Faisalabad",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Quaid-e-Azam Institute of Health Sciences, Okara",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Quaid-e-Azam Institute of Health Sciences, Pattoki",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Quest College of Pharmacy Technician, Faisalabad",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Raeesa College of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=27,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rahber Institute of Medical Sciences, Sialkot",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rahim Yar Khan Institute of Health Sciences, Rahim Yar Khan",Punjab,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Raja Fateh Muhammad Wonhar Welfare Hospital & Paramedical College, Kallar Kahar",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rehan Institute of Allied Health Sciences, Dera Ghazi Khan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rehana College of Pharmacy Technician, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rehman College of Pharmacy, Fazil Pur (Rajan Pur)",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rehman Institute of Allied Health Sciences, Osh Shareef, Bahawalpur",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Rehman Institute of Allied Health Sciences, Rahim Yar Khan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"RIMS College of Pharmacy, DG Khan",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"RIMS College, Multan (Previously ""Multan College of Pharmacy and Management Sciences, Multan"")",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal College of Pharmacy Technician and Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Health & Allied Sciences, Attock",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Health & Allied Sciences, Attock",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Health Sciences, Rahim Yar Khan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Medical Sciences, Multan",Punjab,-,-,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Safia Ijaz Institute of Health Sciences, Faisalabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sahara College of Life Sciences, Pasrur",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Saich Institute of Medical Sciences, Faisalabad",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Saien Ayub Institute of Health Sciences, Kahutta Rawalpindi",Punjab,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Samina Matloob Institute of Health Sciences, Lodhran",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=28,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sanabil Institute of Health Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sanabil Institute of Health Sciences, Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Scholars Institute of Pharmacy, Multan",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Scholars Institute of Professional Studies, Lahore",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Scientific Ilm College of Health Sciences, Bahawalnagar",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shah Rukn-e-Alam College of Health Sciences, Multan",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shahbaz College of Pharmacy Technician, Lahore.",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shaheen Institute of Pharmaceutical Sciences, Sarghodha",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shahida Islam College of Health Sciences, Lodhran",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shamim Ramzan College of Health Sciences, Raiwind Lahore",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shams College of Health Sciences, Vehari",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shan Institute of Medical Sciences, Multan",Punjab,-,25,25,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shan Latif Institute of Medical Sciences, Muzaffargarh",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sharif College of Pharmacy Technician, Gujranwala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shehansha Medical College of Pharmacy Technician, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sheharyaar Institute of Medical Sciences, Lahore",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sheharyaar Institute of Medical Sciences, Lahore",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sheikhupura Healthcare Institute of Professional Studies, Sheikhupura",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shifa Institute of Allied & Health Sciences, Kahror Pacca, Lodhran",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shine College of Pharmacy, Ghujranwala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=29,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shuja College of Pharmacy, Shujabad, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Siddique Institute of Medical Sciences, Multan",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sigma College of Health Sciences, Mailsi, Vehari",Punjab,-,85,85,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Singapore School of Paramedics, Chishtian, Bahawalnagar",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sir Syed Institute of Health Sciences, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sirat-e-Mustaqeem Institute of Pharmacy Services (SMIPS), Gujranwala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Smart Institute of Medical Sciences, Bhakkar",Punjab,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"South Punjab College of Pharmacy Technician, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"South Punjab Institute of Medical Sciences, Bahawalpur",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"South Punjab Institute of Medical Sciences, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"SP (Southern Punjab) College of Allied Health Sciences, Burewala",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"St. Mary s College of Education & Advance Studies, Gujranwala",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),Star Institute of Pharmacy and Allied Health Sciences Attock,Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sultan College of Pharmacy, Burewala",Punjab,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sun Rise Institute of Pharmacy Technician, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Surrya Azeem Institute of Allied Health Sciences, Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sutlej College of Allied Health Sciences, Bahawalpur",Punjab,-,85,85,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Tayyiba Institute of Health Sciences, Lodhran",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"Thal Institute of Paramedics, Laiyyeh.",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"The future College of Pharmacy, Lahore",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=30,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Future Institute of Health Sciences, Multan",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Guardian College of Health Sciences, Layyah",Punjab,-,55,55,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Guardian College of Pharmaceutical Sciences, Layyah",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Guyton Institute of Medical Sciences, Sheikhupura",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Learner's City College of Pharmacy & Health Sciences, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Limit Institute of Health Sciences, Sahiwal",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Ocean Institute, Lahore",Punjab,Lahore,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Physio College of Pharmacy Shujabad, Multan",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Physio College of Pharmacy, Multan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Quaid-e-Azam Institute of Medical & Health Sciences, Lahore",Punjab,-,90,90,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Quaid-e-Azam Institute of Medical & Health Sciences, Okara",Punjab,-,85,85,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Rise Institute, Dera Ghazi Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Scope College of Helath Sciences, Mailsi",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"UCM Institute of Health Sciences, Multan",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"UK Institute of Pharmacy, Kasur",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"United College of Pharmacy & Health Sciences, Ahmad Pur East",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"United Institute of Health Sciences, Lahore",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"Univeral Institute of Health Sciences (UIHS), Bahawalpur",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"Universal College of Pharmacy, Gujar Khan",Punjab,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"Universal Institute of Health Sciences, Khanpur(RYK)",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=31,2026-11-27T17:15:11+05:00
+Technician (Register B),"Universal South Asia College, Mandi Bahauddin",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vintage Institute of Health Sciences, Bahawalpur",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vintage Institute of Health Sciences, Jaranwala (Faisalabad)",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vital College of Pharmacy Technician, Marri Road, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Vital College of Pharmacy Technician, Sialkot bypass road, Gujranwala",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wah College of Health Sciences, Wah Cantt",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wah College of Health Sciences, Wah Cantt",Punjab,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wahid Jannat Institute of Medical Sciences, Dera Ghazi Khan",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wali College of Pharmacy, Vehari",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wali Muhammad Institute of Medical Sciences Phool Nager, Kasur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Wazirabad College of Pharmacy & Health Sciences, Wazirabad (Gujranwala)",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Yashfeen College of Allied Health Sciences, Lahore",Punjab,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Yazman Institute of Pharmacy, Mandi Yazman (Bahawalpur)",Punjab,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Yousaf College of Pharmacy Technician and Health Sciences, Lahore.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Yousaf Health Sciences & Technician College, Bahawalpur",Punjab,-,80,80,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zain Zakriya Institute of Health Sciences, Muzaffargarh",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zainab Fatima College of Medical Sciences, Daultala, Gujar Khan, Rawalpindi",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zainab Fatima College of Medical Sciences, Jhang",Punjab,-,60,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zainab Insititute of Allied Health Sciences, Lahore",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zam Zam College of Health Education, Hafizabad",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=32,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zietech College of Health Sciences, Gujranwala",Punjab,-,70,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zohaan College of Pharmacy Technician, Mailsi, Vehari",Punjab,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zohra Institute of Health Sciences, Rawalpindi.",Punjab,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abdali Institute, Baldia Town, Karachi",Sindh,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Abdullah College of Health Sciences, Pasrur",Sindh,-,65,65,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Bhurgri Institute of Pharmacy, Matli (Badin)",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Blessing Institute of Medical Sciences (BIMS), Sukkur",Sindh,-,30,30,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Blessing Institute of Medical Sciences, Karachi.",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"British institute of health sciences, Karachi",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"EduCareer Sindh Institute, Sukkur",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Gharo College of Pharmacy and Health Sciences, Gharo, District Thatha Sindh",Sindh,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ghazi Institute of Sciences for Health, Karachi",Sindh,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Ikhlas Institute of Pharmaceutical Sciences, Karachi",Sindh,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jinnah University for Women, Karachi",Sindh,-,40,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Health Sciences, Rajanpur",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Modern College of Nursing & Allied Health Sciences, KarachiLahore",Sindh,-,60,60,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Pharmaceutical & Health Sciences, Karachi",Sindh,-,-,70,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Pakistan Institute of Pharmacy & Health Sciences, Karachi",Sindh,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Patriotic College of Health Sciences, karachi",Sindh,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shaheed Benazir Bhutto Dewan University, Karachi",Sindh,-,-,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=33,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sindh Institute of Medical and Allied Sciences, Karachi",Sindh,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"University of Sindh, Jamshoro",Sindh,-,100,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Zia-Ud-Din University, Karachi (Category-B Program)",Sindh,-,-,100,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Al-shifa institute of health sciences mianwali,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Ahmad Hassan Institute,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Aims Shifa Institute of Health Sciences,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Al Ameen Medical Institute, Charsadda,",-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Al aziz college of allied heatlh sciences muzaffargarh,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Ali insitute of health sciences mianwali,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allama Iqbal College of Pharmacy,lahore",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Allied Institute of Medical Science & Technology, Gilgit",-,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Aman Ullah Khan Medical & Nursing Institute,Abbottabad",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Bright Institute of Nursing,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),British college of allied health sciences toba tek singh,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"City Para Medical Institute ,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Faizan college of nursing & allied sciences battagram,-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),Farabi college of health sciences sargodha,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Federal Institute of Health Sciences,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Haleema Institute of Sciences,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hangu College of Nursing speen Khawri Chowk Bypass District Hangu,",-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=34,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hazara Institute of Medical Sciences,battagram",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Hearts International College of Medicine,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Helping Hand Institute of Rehabilitation Sciences,-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Ibn-e-sina institute of allied health sciences kasur,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Iqra Medical Institute, Charsadda,",-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Jaffar Institute of Allied Health Sciences,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Karak institute of medical sciences karak,-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Khawaja Hassan Basri College of Health Sciences,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Kings College of Health Sciences,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Montgomery college of medical sciences sahiwal,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Muhammad Institute of Medical & Allied Health Sciences,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Multan Institute of Pharmaceutical & Professional Studies,-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Muslim model science college faisalabad,-,-,75,75,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Pearl institute of medical sciences mianwali,-,-,40,40,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Pharma World Institute,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Pionneer college of health sciences bahawalnagar,-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Quaid e Azam Institute of Nursing & Allied Health Sciences,lahore",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Raeesa College of Health Sciences,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Royal Institute of Health SCIENCES,LAHORE",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),Saeed elahi institute of health sciences sialkot,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=35,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sahiwal College of Health Sciences,sahiwal",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"Scholar College ,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"Science College of Pharmacy Technician,kohat",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),Scope College of Nursing & Health Sciences,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),Shahbaz College of Nursing,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"SHAMS College of Pharmacy Sadar Colony Takar Road Takht Bahi, Mardan,",-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shan Institute of Medical Sciences,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"Shifa Institute of Medical Sciences,swat",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),Sigma institute of health sciences multan,-,-,50,-,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"Sir Syed Institute of Health Sciences,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),South Punjab College of Pharmacy Technician,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"South Punjab Healthcare Institute of Professional Studies,multan",-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),"The Future Institute of Health Sciences,multan",-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),The Pak Institute of Medical Science,-,-,-,-,Technician,Stoppage of Admissions,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),U.k institute of pharmacy & health sciences kasur,-,-,35,35,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),University of agriculture faisalabad,-,-,50,50,Technician,Active,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00
+Technician (Register B),Zain Institute of Medical Health Sciences,-,-,-,-,Technician,Show Cause Notice issued,https://pcpisb.gov.pk/institutions?type=technician&page=36,2026-11-27T17:15:11+05:00

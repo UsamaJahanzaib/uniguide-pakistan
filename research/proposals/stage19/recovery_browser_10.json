@@ -1,0 +1,16 @@
+{
+  "retrieval_date": "2026-12-06",
+  "extraction_method": "Headless browser recovery (subagent 78b0b7c1-4d41-42d8-8e4c-2c26978c7c99)",
+  "institutions": [
+    {"directory_index": 28, "canonical_name": "Capital University of Science & Technology", "status": "RECOVERED", "programs_count": 51, "url": "https://cust.edu.pk/"},
+    {"directory_index": 59, "canonical_name": "Government College University, Lahore", "status": "RECOVERED", "programs_count": 120, "url": "https://gcu.edu.pk/"},
+    {"directory_index": 57, "canonical_name": "Government College University, Faisalabad", "status": "RECOVERED_FACULTIES_AND_PDF_LINKS", "programs_count": 11, "url": "https://gcuf.edu.pk/"},
+    {"directory_index": 78, "canonical_name": "Information Technology University of the Punjab", "status": "RECOVERED", "programs_count": 19, "url": "https://itu.edu.pk/"},
+    {"directory_index": 77, "canonical_name": "Indus Valley School of Art & Architecture", "status": "RECOVERED", "programs_count": 7, "url": "https://indusvalley.edu.pk/"},
+    {"directory_index": 51, "canonical_name": "Ghazi University, Dera Ghazi Khan", "status": "RECOVERED", "programs_count": 76, "url": "https://www.gudgk.edu.pk/"},
+    {"directory_index": 90, "canonical_name": "Islamia College Peshawar", "status": "SOURCE_UNAVAILABLE", "programs_count": 0, "url": "https://icp.edu.pk/", "notes": "HTTP 522 Cloudflare timeout / QUIC error"},
+    {"directory_index": 63, "canonical_name": "Greenwich University", "status": "RECOVERED", "programs_count": 34, "url": "https://www.greenwich.edu.pk/"},
+    {"directory_index": 74, "canonical_name": "ILMA University", "status": "RECOVERED", "programs_count": 24, "url": "https://ilmauniversity.edu.pk/"},
+    {"directory_index": 17, "canonical_name": "Bacha Khan University", "status": "RECOVERED", "programs_count": 20, "url": "https://www.bkuc.edu.pk/"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "etl_timestamp": "2026-12-01T22:15:00Z",
+  "programs_deduplicated_count": 2621,
+  "programs_merged_count": 531,
+  "campus_resolution_breakdown": {
+    "verified_main_campus": 2386,
+    "verified_stage1_sub_campus": 575,
+    "virtual_online": 14,
+    "unresolved_campus": 20,
+    "verified_city_site_of_main": 157
+  },
+  "campus_review_116_breakdown": {
+    "verified_main_campus": 93,
+    "unresolved_campus": 20,
+    "verified_stage1_sub_campus": 3
+  },
+  "recognition_status_breakdown": {
+    "recognized": 392,
+    "suspended": 19,
+    "unverified": 13,
+    "not_applicable": 51,
+    "restricted": 25
+  },
+  "synthesized_main_campuses_breakdown": {
+    "('synthesized_main_campus_placeholder', 'unverified')": 260,
+    "('documented_stage3_main_campus', 'unverified')": 20,
+    "('synthesized_main_campus_placeholder', 'suspended')": 5
+  },
+  "unresolved_records_count": 84,
+  "rejected_records_count": 0,
+  "etl_change_log_rows": 1311
+}

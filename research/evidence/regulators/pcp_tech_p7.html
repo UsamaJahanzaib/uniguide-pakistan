@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Pharmacy Technician Registry - Pharmacy Council of Pakistan</title>
+    <meta name="description" content="Official Website of Pharmacy Council of Pakistan (PCP) - Statutory Regulatory Body under Pharmacy Act 1967. Regulating pharmacy education, licensing, and professional standards across Pakistan.">
+    <meta name="keywords" content="Pharmacy Council of Pakistan, PCP, Pharmacist Registration, Pharm.D Accreditation, Pharmacy Act 1967, Category A, Category B">
+
+    <!-- Favicon -->
+    <link href="https://pcpisb.gov.pk/images/pcp.png" rel="icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Swiper Slider CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="https://pcpisb.gov.pk/css/style.css" rel="stylesheet">
+<script id="browser-logger-active">
+(function() {
+    const ENDPOINT = 'https://pcpisb.gov.pk/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+<body>
+
+    <style>
+        .mainNavMenu {
+
+        }
+    </style>
+    <!-- ======= Top Utility Bar ======= -->
+    <div class="top-utility-bar">
+        <div class="container d-flex flex-wrap justify-content-end align-items-center">
+            <div class="d-flex align-items-center">
+                <span><i class="fa-solid fa-phone me-1 text-warning"></i> (051) 9204191 / 9218995</span>
+                <span class="utility-divider">|</span>
+                <span><i class="fa-solid fa-envelope me-1 text-warning"></i> info@pcpisb.gov.pk</span>
+                <span class="utility-divider d-none d-md-inline">|</span>
+                <span class="d-none d-md-inline"><i class="fa-solid fa-clock me-1 text-warning"></i> Mon - Fri: 8:30 AM
+                    - 4:30 PM</span>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- ======= Main Header ======= -->
+    <header id="mainHeader">
+        <div class="container-fluid">
+            <div class="header-container">
+                <!-- Brand Section -->
+                <a href="https://pcpisb.gov.pk" class="brand-section">
+                    <img src="https://pcpisb.gov.pk/images/pcp.png" alt="PCP Logo" class="brand-logo-img">
+                    <div class="brand-titles">
+                        <h1 class="brand-main-title">Pharmacy Council of Pakistan</h1>
+                        <span class="brand-urdu-sub">فارمیسی کونسل پاکستان</span>
+                        <p class="brand-gov-sub">Ministry of National Health Services Regulations &amp; Coordination</p>
+                    </div>
+                </a>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" id="mobileNavToggle" type="button" aria-label="Toggle navigation"
+                    aria-controls="mainNavMenu" aria-expanded="false">
+                    <i class="bi bi-list" id="toggleNavIcon"></i>
+                </button>
+
+                <!-- Navbar Menu -->
+                <ul class="navbar-nav-custom" id="mainNavMenu">
+                    <li class=""><a href="https://pcpisb.gov.pk">Home</a></li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk#about" aria-haspopup="true" aria-expanded="false">About PCP <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <a href="https://pcpisb.gov.pk/vision-and-mandate"><i class="bi bi-arrow-right-short text-success"></i> Vision & Mandate</a>
+                            <!-- <a href="https://pcpisb.gov.pk#cases"><i class="bi bi-arrow-right-short text-success"></i> Statutory Decisions &amp; Cases</a> -->
+                            <a href="https://pcpisb.gov.pk/management"><i class="bi bi-arrow-right-short text-success"></i> Executive Leadership</a>
+                            <a href="https://pcpisb.gov.pk/about-us/members"><i class="bi bi-arrow-right-short text-success"></i> PCP Members</a>
+                            <a href="https://pcpisb.gov.pk#provincial"><i class="bi bi-arrow-right-short text-success"></i> Provincial Councils</a>
+                            <a href="https://pcpisb.gov.pk/functions"><i class="bi bi-arrow-right-short text-success"></i> Functions</a>
+
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk#regulations" aria-haspopup="true" aria-expanded="false">Regulations <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Pharmacy Act 1967 (Amended)</a>
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Pharm.D Curriculum &amp; Exam Rules</a>
+                            <a href="#"><i class="bi bi-file-earmark-pdf text-danger"></i> Accreditation Standards</a>
+                            
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <div class="nav-dropdown-row">
+                            <a href="https://pcpisb.gov.pk" aria-haspopup="true" aria-expanded="false">Institutions <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="dropdown-panel">
+                            <div class="nested-dropdown">
+                                <a href="javascript:void(0)" class="nested-dropdown-toggle d-flex justify-content-between align-items-center" aria-haspopup="true" aria-expanded="false">
+                                    <span><i class="bi bi-check2-circle text-primary me-1"></i>Pharm-D</span>
+                                    <i class="bi bi-chevron-right nested-chevron" aria-hidden="true"></i>
+                                </a>
+                                <div class="dropdown-panel">
+                                    <a href="https://pcpisb.gov.pk/institutions?type=Recognized"><i class="bi bi-check2-circle text-primary me-1"></i>Recognized</a>
+                                    <a href="https://pcpisb.gov.pk/institutions?type=NOC"><i class="bi bi-check2-circle text-primary me-1"></i>NOC</a>
+                                </div>
+                            </div>
+                            <a href="https://pcpisb.gov.pk/institutions?type=technician"><i class="bi bi-check2-circle text-primary me-1"></i>Technician </a>
+                            <a href="https://pcpisb.gov.pk/post-grad-institutions"><i class="bi bi-check2-circle text-primary me-1"></i> Post Graduate</a>
+                            <!-- <a href="https://pcpisb.gov.pk"><i class="bi bi-check2-circle text-primary me-1"></i> Post Doctorate</a> -->
+                        </div>
+                    </li>
+                    <li><a href="https://pcpisb.gov.pk#notices">Announcements &amp; Notices</a></li>
+                    <!-- <li><a href="https://pcpisb.gov.pk#cases">Cases &amp; Decisions</a></li> -->
+                    <li><a href="https://pcpisb.gov.pk/faqs">FAQs</a></li>
+                    <li><a href="https://pcpisb.gov.pk#contact">Contact</a></li>
+                    <li>
+                        <a href="https://pcpisb.gov.pk/admin/login" class="btn-portal-login">
+                            <i class="fa-solid fa-fingerprint"></i>
+                            <span>Online Portal</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <img src="https://pcpisb.gov.pk/images/Ministry-of-Health-logo.png" alt="Government of Pakistan" class="header-government-logo">
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+            <!-- Colorful Transition Divider -->
+    <span class="colorful-divider"></span>
+
+    <section class="py-5" style="background-color: #f8f9fa;">
+        <div class="container institutions-container">
+
+            <div class="text-center mb-5">
+                <span class="badge bg-success bg-opacity-10 text-success fw-bold px-3 py-2 rounded-pill mb-3">
+                    <i class="fa-solid fa-school me-1"></i> Official Directory
+                </span>
+                <h2 class="fw-bold text-dark" style="font-family: 'Raleway', sans-serif;">
+                    Pharmacy Technician Registry
+                </h2>
+                <p class="text-muted fs-5">List of recognized institutions across Pakistan for pharmacy education.</p>
+            </div>
+
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <!-- Filter & Search Header -->
+                <div class="card-header bg-white border-bottom p-4">
+                    <form action="https://pcpisb.gov.pk/institutions" method="GET"
+                        class="row g-3 justify-content-center align-items-center">
+                                                    <input type="hidden" name="type" value="technician">
+                                                <div class="col-md-4">
+                            <div class="input-group input-group-lg shadow-sm">
+                                <span class="input-group-text bg-white border-end-0 text-muted"><i
+                                        class="fa-solid fa-search"></i></span>
+                                <input type="text" name="search" class="form-control border-start-0 ps-0"
+                                    placeholder="Search institutions..." value="">
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <select name="province" class="form-select form-select-lg shadow-sm" onchange="this.form.submit()">
+                                <option value="">All Provinces</option>
+                                                                                                    <option value="AJ&amp;K" >AJ&amp;K</option>
+                                                                    <option value="Balochistan" >Balochistan</option>
+                                                                    <option value="Federal" >Federal</option>
+                                                                    <option value="Gilgit Baltistan" >Gilgit Baltistan</option>
+                                                                    <option value="KPK" >KPK</option>
+                                                                    <option value="Punjab" >Punjab</option>
+                                                                    <option value="Sindh" >Sindh</option>
+                                                            </select>
+                        </div>
+                                                <div class="col-md-3">
+                            <select name="active_status" class="form-select form-select-lg shadow-sm" onchange="this.form.submit()">
+                                <option value="">All Statuses</option>
+                                <option value="Active" >Active</option>
+                                <option value="Stoppage of Admissions" >Stoppage of Admissions</option>
+                                <option value="Show Cause Notice issued" >Show Cause Notice issued</option>
+                                <option value="NOC Withdraw" >NOC Withdrawn</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2 d-flex gap-2">
+                            <button type="submit" class="btn btn-lg text-white fw-semibold shadow-sm w-100"
+                                style="background-color: #064E3B;">Filter</button>
+                                                    </div>
+                    </form>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive institutions-table-wrapper">
+                        <table class="table table-hover align-middle mb-0 institutions-table">
+                            <thead style="background-color: #064E3B; color: white;">
+                                <tr>
+                                    <th scope="col" class="py-3 px-2 border-0 align-middle">Institution Name</th>
+                                    <th scope="col" class="py-3 px-2 border-0 text-center align-middle">Province</th>
+                                    <th scope="col" class="py-3 px-2 border-0 text-center align-middle">City</th>
+                                    <th scope="col" class="py-3 px-1 border-0 text-center align-middle">
+                                        <span>Seats<br><small class="opacity-75" style="font-size: 0.75rem;">(Morning)</small></span>
+                                    </th>
+                                    <th scope="col" class="py-3 px-1 border-0 text-center align-middle">
+                                        <span>Seats<br><small class="opacity-75" style="font-size: 0.75rem;">(Evening)</small></span>
+                                    </th>
+                                    <th scope="col" class="py-3 px-2 border-0 text-center align-middle">Program</th>
+                                    <th scope="col" class="py-3 px-2 border-0 text-center align-middle">Status</th>
+                                    <th scope="col" class="py-3 px-2 border-0 text-center align-middle">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Khubaib Institute of Medical Sciences, Haripur
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            90</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            90</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Khubaib+Institute+of+Medical+Sciences%2C+Haripur#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Khyber College of Pharmacy &amp; Allied Health Sciences, Bannu
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Khyber+College+of+Pharmacy+%26+Allied+Health+Sciences%2C+Bannu#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Khyber Pakhtunkhwa Institute of Medical Sciences, Peshawar
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Khyber+Pakhtunkhwa+Institute+of+Medical+Sciences%2C+Peshawar#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Kingsway Institute of Medical &amp; Allied Health Sciences, Mardan
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Kingsway+Institute+of+Medical+%26+Allied+Health+Sciences%2C+Mardan#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                KP Institute of Pharmacy, Swabi
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=KP+Institute+of+Pharmacy%2C+Swabi#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Lady Lamp College of Pharmacy, Timergara, Dir Lower
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Lady+Lamp+College+of+Pharmacy%2C+Timergara%2C+Dir+Lower#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Lakki Institute of Medical Sciences, Lakki Marwat
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Lakki+Institute+of+Medical+Sciences%2C+Lakki+Marwat#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Lamar Medical Center and Medical Institute, Peshawar
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Lamar+Medical+Center+and+Medical+Institute%2C+Peshawar#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Lawaghar Institute of Medical Sciences, Karak
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            40</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            40</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Lawaghar+Institute+of+Medical+Sciences%2C+Karak#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Liaquat Institute of Nursing &amp; Health Sciences, Batkhela, Malakand
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Liaquat+Institute+of+Nursing+%26+Health+Sciences%2C+Batkhela%2C+Malakand#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Madyan Institute of Medical Sciences, Madyan, Swat
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            25</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            25</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Madyan+Institute+of+Medical+Sciences%2C+Madyan%2C+Swat#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Maidan College of Nursing &amp; Allied Health Sciences, Lower Dir
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            Lower Dir</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            -</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Maidan+College+of+Nursing+%26+Allied+Health+Sciences%2C+Lower+Dir#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Mardan Institute of Sciences (MIS), Mardan
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Mardan+Institute+of+Sciences+%28MIS%29%2C+Mardan#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Mashaal Institute of Health Sciences, Kabal, Swat
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            80</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            80</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Mashaal+Institute+of+Health+Sciences%2C+Kabal%2C+Swat#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                MD Dannen Pharmacy College Bajur, Timergara, Dir Lower
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            60</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=MD+Dannen+Pharmacy+College+Bajur%2C+Timergara%2C+Dir+Lower#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Medicaid College of Nursing &amp; Allied Health Sciences, Chakdara
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-danger bg-opacity-10 text-danger border border-danger-subtle px-2 py-1">
+                                                    Stoppage of Admissions
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Medicaid+College+of+Nursing+%26+Allied+Health+Sciences%2C+Chakdara#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Meraki Institute of Medical Sciences, Mardan
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            50</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Meraki+Institute+of+Medical+Sciences%2C+Mardan#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Metanoia College of Pharmacy, Takht bai Mardan
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            80</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            80</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Metanoia+College+of+Pharmacy%2C+Takht+bai+Mardan#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                MIT College of Pharmacy, Charsadda
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            100</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            100</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=MIT+College+of+Pharmacy%2C+Charsadda#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                    <tr>
+                                        <td class="py-3 px-2 align-middle">
+                                            <a href="#"
+                                                class="fw-semibold text-dark text-uppercase text-decoration-none inst-name-link"
+                                                data-bs-toggle="modal" data-bs-target="#institutionDetailModal">
+                                                Murad Memorial Health &amp; Nursing College, Charsadda
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            KPK</td>
+                                        <td class="py-3 px-2 text-secondary align-middle text-center text-nowrap">
+                                            -</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-1 text-secondary align-middle text-center">
+                                            70</td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                                                                            <span
+                                                    class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Technician
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-secondary text-center align-middle">
+                                                                                            <span class="badge rounded-pill bg-success bg-opacity-10 text-success border border-success-subtle px-2 py-1">
+                                                    Active
+                                                </span>
+                                                                                    </td>
+                                        <td class="py-3 px-2 text-center align-middle">
+                                            <a href="https://pcpisb.gov.pk?institution=Murad+Memorial+Health+%26+Nursing+College%2C+Charsadda#complaints"
+                                                class="btn btn-sm btn-outline-danger rounded-pill btn-complaint px-2 py-1">
+                                                <i class="fa-solid fa-triangle-exclamation me-1"></i> Complaint
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                                    <div class="card-footer bg-white border-top-0 p-4 d-flex justify-content-center">
+                        <nav class="d-flex justify-items-center justify-content-between">
+        <div class="d-flex justify-content-between flex-fill d-sm-none">
+            <ul class="pagination">
+                
+                                    <li class="page-item">
+                        <a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=6" rel="prev">&laquo; Previous</a>
+                    </li>
+                
+                
+                                    <li class="page-item">
+                        <a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=8" rel="next">Next &raquo;</a>
+                    </li>
+                            </ul>
+        </div>
+
+        <div class="d-none flex-sm-fill d-sm-flex align-items-sm-center justify-content-sm-between">
+            <div class="small text-muted">
+                Showing
+                <span class="fw-semibold">121</span>
+                to
+                <span class="fw-semibold">140</span>
+                of
+                <span class="fw-semibold">717</span>
+                results
+            </div>
+
+            <div>
+                <ul class="pagination">
+                    
+                                            <li class="page-item">
+                            <a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=6" rel="prev" aria-label="&laquo; Previous">&lsaquo;</a>
+                        </li>
+                    
+                    
+                                            
+                        
+                        
+                                                                                                                        <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=1">1</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=2">2</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=3">3</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=4">4</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=5">5</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=6">6</a></li>
+                                                                                                                                <li class="page-item active" aria-current="page"><span class="page-link">7</span></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=8">8</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=9">9</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=10">10</a></li>
+                                                                                                                                
+                                                    <li class="page-item disabled" aria-disabled="true"><span class="page-link">...</span></li>
+                        
+                        
+                                                                    
+                        
+                        
+                                                                                                                        <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=35">35</a></li>
+                                                                                                                                <li class="page-item"><a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=36">36</a></li>
+                                                                                                        
+                    
+                                            <li class="page-item">
+                            <a class="page-link" href="https://pcpisb.gov.pk/institutions?type=technician&amp;page=8" rel="next" aria-label="Next &raquo;">&rsaquo;</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </nav>
+
+                    </div>
+                            </div>
+
+            <div class="text-center mt-5">
+                <a href="https://pcpisb.gov.pk#services" class="btn btn-outline-success rounded-pill px-4 py-2 fw-semibold">
+                    <i class="fa-solid fa-arrow-left me-1"></i> Back to Homepage
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal fade" id="institutionDetailModal" tabindex="-1" aria-labelledby="institutionDetailModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden">
+                <div class="modal-header border-0 bg-light px-4 pt-4 pb-3">
+                    <h5 class="modal-title fw-bold text-dark" id="institutionDetailModalLabel">
+                        <i class="fa-solid fa-building-columns me-2 text-success"></i> Institute Report
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body px-4 py-4 text-center">
+                    <div class="mb-3">
+                        <span
+                            class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success bg-opacity-10 text-success"
+                            style="width: 72px; height: 72px;">
+                            <i class="fa-solid fa-circle-info fs-3"></i>
+                        </span>
+                    </div>
+                    <p class="mb-0 fs-5 text-dark fw-medium lh-lg">
+                        Detailed Institute Report will be available after the development of portal which is under process
+                    </p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center px-4 pb-4 pt-0">
+                    <button type="button" class="btn btn-success rounded-pill px-4 fw-semibold"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <!-- ======= OFFICIAL FOOTER ======= -->
+    <footer id="contact" class="pcp-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Col 1: About & Info -->
+                    <div class="col-lg-4 col-md-6 footer-brand">
+                        <h4>Pharmacy Council of Pakistan</h4>
+                        <p>
+                            A statutory regulatory body under the Ministry of National Health Services Regulations &amp;
+                            Coordination, established pursuant to the Pharmacy Act 1967.
+                        </p>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Office No. 304(A), 3rd Floor, Evacuee Trust Complex, Agha Khan Road, F-5/1, Islamabad,
+                                Pakistan</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>(051) 9204191 / (051) 9218995</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>info@pcp.gov.pk</span>
+                        </div>
+                        <div class="footer-social-row">
+                            <a href="https://www.facebook.com/share/19UfEAaHGM/" class="footer-social-btn"
+                                title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="footer-social-btn" title="Twitter / X"><i
+                                    class="fa-brands fa-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/pcpislamabad?stkn=MTBsY2Jib2tiaTBnYg=="
+                                class="footer-social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="footer-social-btn" title="YouTube"><i
+                                    class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Col 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-widget-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Home</a></li>
+                            <li><a href="https://pcpisb.gov.pk#about"><i class="bi bi-chevron-right"></i> About PCP</a>
+                            </li>
+                            <li><a href="https://pcpisb.gov.pk#services"><i class="bi bi-chevron-right"></i>
+                                    E-Services</a></li>
+                            <li><a href="https://pcpisb.gov.pk#notices"><i class="bi bi-chevron-right"></i> Public
+                                    Notices</a></li>
+                            
+                            <li><a href="https://pcpisb.gov.pk#events"><i class="bi bi-chevron-right"></i> Workshops</a>
+                            </li>
+                            <li><a href="https://www.hec.gov.pk/english/Pages/default.aspx"><i class="bi bi-chevron-right"></i> HEC for Degree Equivalence</a>
+                            </li>
+                            
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Statutory Regulations -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-widget-title">Regulations</h5>
+                        <ul class="footer-links">
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Pharmacy Act 1967
+                                    (Amended)</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Pharm.D Regulations
+                                    2005</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Register-B
+                                    Regulations</a>
+                            </li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Minimum Requirement
+                                    for
+                                    est. of Pharm.D Institutes</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Minimum Requirement
+                                    for
+                                    est. of Register 'B' Institutes</a></li>
+                            <li><a href="https://pcpisb.gov.pk"><i class="bi bi-chevron-right"></i> Assessment Form for
+                                    Pharm.D NOC</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 4: Downloads & Portal -->
+                    <div class="col-lg-3 col-md-6">
+                        
+                        <iframe width="350px" height="350px"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.5!2d73.048!3d33.722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919047e08429773%3A0xb591ad350850748b!2sPharmacy%20Council%20of%20Pakistan!5e0!3m2!1sen!2spk!4v1700000000000"
+                            width="100%" height="180" style="border:0; border-radius:8px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright -->
+        <div class="footer-bottom">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="mb-0">&copy; 2026 <strong>Pharmacy Council of Pakistan</strong>. All Rights
+                    Reserved. Official
+                    Portal | Developed by <a class="m-0 p-0" href="https://css.net.pk" target="_blank">COMSATS Software
+                        Solutions</a></p>
+                <div class="mt-2 mt-md-0">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Disclaimer</a>
+                    <a href="#contact">Contact Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<style>
+
+</style>
+    <!-- ======= Floating Complaint Button ======= -->
+    <a href="https://pcpisb.gov.pk#complaints" class="floating-complaint-btn" title="Lodge a Complaint">
+        <i class="fa-solid fa-headset"></i>
+        <span class="btn-text">Lodge a Complaint</span>
+    </a>
+
+    <!-- ======= Back to Top Button ======= -->
+    <button class="scroll-to-top" id="scrollToTopBtn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper Slider JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Interactive Logic -->
+    <script>
+        // ── Back to Top Visibility & Smooth Scroll ──
+        const topBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', function () {
+            if (topBtn) {
+                if (window.scrollY > 250) {
+                    topBtn.classList.add('visible');
+                } else {
+                    topBtn.classList.remove('visible');
+                }
+            }
+        });
+
+        if (topBtn) {
+            topBtn.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // ── Mobile Navigation Toggle ──
+        const mobileToggle = document.getElementById('mobileNavToggle');
+        const mainNavMenu = document.getElementById('mainNavMenu');
+        const toggleIcon = document.getElementById('toggleNavIcon');
+        const compactNav = window.matchMedia('(max-width: 1199px)');
+
+        function closeMobileMenu() {
+            if (!mainNavMenu || !mobileToggle) {
+                return;
+            }
+
+            mainNavMenu.classList.remove('show');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            if (toggleIcon) {
+                toggleIcon.className = 'bi bi-list';
+            }
+
+            mainNavMenu.querySelectorAll('.dropdown.open, .nested-dropdown.open').forEach(function (dropdown) {
+                dropdown.classList.remove('open');
+                dropdown.querySelector('.nav-dropdown-row > a, a.nested-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+            });
+        }
+
+        if (mobileToggle && mainNavMenu) {
+            mobileToggle.addEventListener('click', function () {
+                const isExpanded = mainNavMenu.classList.toggle('show');
+                mobileToggle.setAttribute('aria-expanded', String(isExpanded));
+                if (toggleIcon) {
+                    toggleIcon.className = isExpanded ? 'bi bi-x' : 'bi bi-list';
+                }
+            });
+        }
+
+        // ── Mobile Dropdowns Accordion ──
+        const dropdownLinks = document.querySelectorAll('.navbar-nav-custom .dropdown > .nav-dropdown-row > a, .navbar-nav-custom .nested-dropdown > a.nested-dropdown-toggle');
+        dropdownLinks.forEach(function (dropdownLink) {
+            dropdownLink.addEventListener('click', function (event) {
+                if (compactNav.matches) {
+                    event.preventDefault();
+                    const dropdown = this.closest('.dropdown, .nested-dropdown');
+                    const isExpanded = dropdown.classList.toggle('open');
+                    this.setAttribute('aria-expanded', String(isExpanded));
+
+                    if (isExpanded) {
+                        const parentPanel = dropdown.closest('.dropdown-panel');
+                        const context = parentPanel ? parentPanel : mainNavMenu;
+                        context.querySelectorAll('.dropdown.open, .nested-dropdown.open').forEach(function (otherDropdown) {
+                            if (otherDropdown !== dropdown && !dropdown.contains(otherDropdown) && !otherDropdown.contains(dropdown)) {
+                                otherDropdown.classList.remove('open');
+                                otherDropdown.querySelector('.nav-dropdown-row > a, a.nested-dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+                            }
+                        });
+                    }
+                }
+            });
+        });
+
+        if (mainNavMenu) {
+            mainNavMenu.querySelectorAll('a').forEach(function (navLink) {
+                navLink.addEventListener('click', function () {
+                    if (compactNav.matches && !this.closest('.nav-dropdown-row') && !this.classList.contains('nested-dropdown-toggle')) {
+                        closeMobileMenu();
+                    }
+                });
+            });
+        }
+
+        compactNav.addEventListener('change', function (event) {
+            if (!event.matches) {
+                closeMobileMenu();
+            }
+        });
+
+        // ── Active Navigation State on Scroll ──
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section[id], header[id]');
+            const navLinks = document.querySelectorAll('.navbar-nav-custom > li');
+            let currentSection = '';
+
+            sections.forEach(function (sec) {
+                const secTop = sec.offsetTop - 100;
+                if (window.scrollY >= secTop) {
+                    currentSection = sec.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(function (li) {
+                li.classList.remove('active');
+                const link = li.querySelector('a');
+                if (link && link.getAttribute('href') === '#' + currentSection) {
+                    li.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,795 @@
+{
+  "batch_number": 18,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "188e8c2d-d56a-5a03-8811-d250e5b60616",
+      "directory_index": 182,
+      "canonical_name": "Shaheed Benazir Bhutto City University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.sbbcu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.sbbcu.edu.pk",
+      "homepage_title": "SBBCU",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.sbbcu.edu.pk/department.html",
+          "http_status": 200,
+          "title": "SBBCU"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.sbbcu.edu.pk/pdf/admission-policy.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "campuses",
+          "url": "http://www.sbbcu.edu.pk/final-pictures-sbbcu-2016.compr.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus"
+      ],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "ab6da509-d3bc-53dc-8155-06cb9fbf374c",
+      "directory_index": 183,
+      "canonical_name": "Shaheed Benazir Bhutto Dewan University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://Under%20construction",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://Under%20construction",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "63298b9e-d706-5001-8d1a-58e55a7abe88",
+      "directory_index": 184,
+      "canonical_name": "Shaheed Benazir Bhutto University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Upper Dir",
+      "configured_url": "http://www.sbbu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.sbbu.edu.pk/",
+      "homepage_title": "Shaheed Benazir Bhutto University, Sheringal",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.sbbu.edu.pk/departments/agriculture/index.php",
+          "http_status": 200,
+          "title": "Department of Agriculture - Shaheed Benazir Bhutto University, Sheringal"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.sbbu.edu.pk/admission/mainindex.php",
+          "http_status": 200,
+          "title": "Admission advertisment for Programs - Shaheed Benazir Bhutto University, Sheringal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.sbbu.edu.pk/admission/index.php",
+          "http_status": 200,
+          "title": "Downloads Section - Shaheed Benazir Bhutto University, Sheringal"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/M.Phil Merit Lists 2026",
+          "level": "postgraduate",
+          "source_url": "https://www.sbbu.edu.pk/admission/index.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Merit Lists 2026",
+          "level": "undergraduate",
+          "source_url": "https://www.sbbu.edu.pk/admission/index.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Rule and Regulations",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "Statutes & Regulations",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "EXAMINATION SECTION",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "Admission Criteria: F.Sc. (Pre-Medical and Pre-Engineering)",
+          "source_url": "https://www.sbbu.edu.pk/departments/agriculture/index.php"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "ONLINE ADMISSION LINK FOR M.Phil/Ph.D (Entry Test 2026-V)(Fresh Apply: Rs. 1500 Already applied but missed the admission test: Rs.500.)",
+          "source_url": "https://www.sbbu.edu.pk/admission/mainindex.php"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "21-10-2026 THE UNIVERSITY IS PLEASED TO ANNOUNCE THE NEED-BASED SCHOLARSHIP FOR THE ACADEMIC YEAR 2026\u201327.",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "14-07-2026 SIR RAHIM SHAH AKHUNKHAIL FOUNDATION SCHOLARSHIP (2025-26) .",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "03-07-2026 CIRCULAR FOR KARWAN E ILAM FOUNDATION SCHOLARSHIP (2026-27) this is gramatically are correct .",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "18-06-2026 INTERVIEW FOR DISTRICT ZAKAT SCHOLARSHIP DIR UPPER REVISED FOR MPHIL AND PH.D.",
+          "source_url": "https://www.sbbu.edu.pk/"
+        },
+        {
+          "text": "21-05-2026 RECOMMENDED STUDENTS FOR ZAKAT SCHOLARSHIP DIR UPPER (2025-26).",
+          "source_url": "https://www.sbbu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "28f7054d-f170-5160-9511-6a50e22dc4b5",
+      "directory_index": 185,
+      "canonical_name": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Nawabshah",
+      "configured_url": "http://www.sbbuvas.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://sbbuvas.edu.pk/",
+      "homepage_title": "SBBUVAS",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "c7dc4f90-e0c6-5651-b1c2-492f07f04ad0",
+      "directory_index": 186,
+      "canonical_name": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Nawabshah",
+      "configured_url": "http://http://www.sbbusba.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://http://www.sbbusba.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "d3c6e1e5-5c45-53a2-9e6f-b71293e8c124",
+      "directory_index": 188,
+      "canonical_name": "Shaheed Mohtarma Benazir Bhutto Medical University",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Larkana",
+      "configured_url": "http://www.smbbmu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.smbbmu.edu.pk/",
+      "homepage_title": "Shaheed Mohtarma Benazir Bhutto Medical University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.smbbmu.edu.pk/",
+          "http_status": 200,
+          "title": "Admissions - SMBB Medical University Larkana - Home"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.smbbmu.edu.pk/campuses/bibi-aseefa-dental-college-larkana",
+          "http_status": 200,
+          "title": "Shaheed Mohtarma Benazir Bhutto Medical University"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.smbbmu.edu.pk/campuses/department-of-pharmacy",
+          "http_status": 200,
+          "title": "Shaheed Mohtarma Benazir Bhutto Medical University"
+        },
+        {
+          "category": "fees",
+          "url": "https://finex.smbbmu.edu.pk/web/fees/online",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.smbbmu.edu.pk/index.php/news/details/eligibility-criteria-for-prime-ministers-fee-reimbursement-scheme",
+          "http_status": 500,
+          "title": "Shaheed Mohtarma Benazir Bhutto Medical University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBBS/BDS",
+          "level": "professional",
+          "source_url": "https://www.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHARM-D/DPT",
+          "level": "professional",
+          "source_url": "https://www.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Scholarships (Foreign/Split/Local)",
+          "level": "doctoral",
+          "source_url": "https://www.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Medical Technology",
+          "level": "undergraduate",
+          "source_url": "https://admissions.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS course (Five year plan)",
+          "level": "professional",
+          "source_url": "https://admissions.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS course (Four year plan).",
+          "level": "professional",
+          "source_url": "https://admissions.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm-D course (Five year plan)",
+          "level": "professional",
+          "source_url": "https://admissions.smbbmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "The First International Conference on Emerging Trends in Basic Medical Sciences",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Result of Postgraduate Degree & Diploma (Theory and Viva Voce) Examination March, 2026 held in the M...",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Time Table for MD Medicine Part-II Clinical Examination Session March-2026",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Result Postgraduate Degree (Theory and Viva Voce) Examination March, 2026 held in the Month of July,...",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Result of Postgraduate Degree (Theory) Examinations Session March-2026 held in the month of July 202...",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Examination Certificate Fees Challan",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        },
+        {
+          "text": "Provisional List of Candidates Applied for Admission MBBS/BDS Session 2026-27 on vacant seats of Overseas Pakistanis / Foreign Nationals",
+          "source_url": "https://admissions.smbbmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Ph.D Scholarships (Foreign/Split/Local)",
+          "source_url": "https://www.smbbmu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2025",
+        "2024",
+        "2026",
+        "2027",
+        "Session 2026-27",
+        "Session 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "cdf53b9d-190f-581e-9580-686cb8a5189f",
+      "directory_index": 189,
+      "canonical_name": "Shaheed Zulfikar Ali Bhutto Institute of Science & Technology",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://szabist.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://szabist.edu.pk/",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "fe5e79ad-f610-57ca-8391-518d73bb6e87",
+      "directory_index": 190,
+      "canonical_name": "Shaheed Zulfiqar Ali Bhutto Medical University",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.szabmu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.szabmu.edu.pk/",
+      "homepage_title": "Shaheed Zulfiqar Ali Bhutto Medical University (SZABMU)",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "http_status": 200,
+          "title": "Admissions | Shaheed Zulfiqar Ali Bhutto Medical University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.szabmu.edu.pk/admission/postgraduate-road-map",
+          "http_status": 200,
+          "title": "Admissions | Shaheed Zulfiqar Ali Bhutto Medical University"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.szabmu.edu.pk/news/4052",
+          "http_status": 200,
+          "title": "Provisional Merit List for Persons with Different Abilities of MBBS & BDS Admission Session 2026-27 "
+        },
+        {
+          "category": "fees",
+          "url": "https://exams.szabmu.edu.pk/feechallan.aspx",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/MD/MDS Part-1 Examinations 2026",
+          "level": "undergraduate",
+          "source_url": "http://www.szabmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS AHS 3rd and 6th Summer VIVA VOCE Examination",
+          "level": "undergraduate",
+          "source_url": "http://www.szabmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Burn Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Ophthalmology)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Cardiac Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Orthopedic Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (ENT)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Paediatric Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (General Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Plastic Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Neuro Surgery)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Urology)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Obstetrics & Gynaecology)",
+          "level": "postgraduate",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS/BDS degree with detail marks certificates of all professional",
+          "level": "professional",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS/BDS Attempts certificates of all professional",
+          "level": "professional",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D each Semester Exam fee",
+          "level": "doctoral",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS/BDS/AHS/Nursing Migration processing Fee - Rs.8,000",
+          "level": "professional",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "International Collaboration",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "MS/MD/MDS Part-1 Examinations 2026",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "Date Sheet - MBBS and BDS First Professional Annual Examination 2026",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "Revised Date Sheet - MBBS Second Professional Annual Examination 2026",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "Revised Date sheet - BDS Final Professional Examination",
+          "source_url": "http://www.szabmu.edu.pk/"
+        },
+        {
+          "text": "Revised Date sheet - BDS Third and Final Professional Examination",
+          "source_url": "http://www.szabmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 2000/-",
+          "source_url": "https://www.szabmu.edu.pk/admission/postgraduate-admission"
+        },
+        {
+          "text": "Final Examination - Rs.20,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Mid Term Assessment - Rs.8,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Thesis Submission - Rs.20,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Thesis Re-Submission - Rs.5,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Provisional Certificate - Rs.5,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Transcript Fee - Rs.5,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        },
+        {
+          "text": "Paper Rechecking Fee - Rs.3,000",
+          "source_url": "https://exams.szabmu.edu.pk/feechallan.aspx"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.szabmu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "Session 2026-27",
+        "Spring 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "dafcc82f-bf89-5db8-8a61-4051f2d62487",
+      "directory_index": 191,
+      "canonical_name": "Shaheed Zulfiqar Ali Bhutto University of Law",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.szabul.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.szabul.edu.pk/",
+      "homepage_title": "Szabul",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.szabul.edu.pk/admissionannounce.html",
+          "http_status": null,
+          "title": "ERR:ReadTimeout"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.szabul.edu.pk/feestructure.html",
+          "http_status": 200,
+          "title": "Fee Structure"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "SZABUL: ALL TUTORIAL EXAMINATION OF FALL-2023 ARE POSTPONED DUE TO FORECAST OF TORRENTIAL RAINFAILL, POSTPONED PAPERS WILL BE CONDUCTED AS PER ATTACHED SCHEDULE",
+          "source_url": "https://www.szabul.edu.pk/"
+        },
+        {
+          "text": "SZABUL: FINAL EXAMINATION RESULTS FALL-2023 BS(CRIMINOLOGY) (All Semester)",
+          "source_url": "https://www.szabul.edu.pk/"
+        },
+        {
+          "text": "SZABUL: FINAL EXAMINATION SCHEDULE TUTORIALS COURSES AND CLASH PAPER FALL-2023",
+          "source_url": "https://www.szabul.edu.pk/"
+        },
+        {
+          "text": "SZABUL: FINAL EXAMINATION RESULTS FALL-2023 BBA (All Semester)",
+          "source_url": "https://www.szabul.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2024"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "0c97c914-7d2d-5de0-981e-d56dc38ced8c",
+      "directory_index": 192,
+      "canonical_name": "Shifa Tameer-e-Millat University",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.stmu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://stmu.edu.pk/",
+      "homepage_title": "Shifa Tameer-e-Millat University (STMU) Islamabad",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://stmu.edu.pk/academic-council/",
+          "http_status": 200,
+          "title": "ACADEMIC COUNCIL - Shifa Tameer-e-Millat University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://stmu.edu.pk/admissions-2022-2023/",
+          "http_status": 404,
+          "title": "Page Not Found - Shifa Tameer-e-Millat University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MBBS Program outcomes",
+          "level": "professional",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Admissions",
+          "level": "professional",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Nutrition Program",
+          "level": "postgraduate",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Clinical Nutrition Program",
+          "level": "doctoral",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Curriculum and Assessment",
+          "level": "professional",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS Admissions 2023-2024",
+          "level": "professional",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Dentistry",
+          "level": "doctoral",
+          "source_url": "https://stmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Shifa Tameer-e-Millat University (STMU) Islamabad",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Vision and Mission \u2013 Shifa Tameer-e-Millat University",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "STMU Act and Regulation",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Senate",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Accreditations (Regulators)",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Shifa Tameer-e-Millat University (STMU)",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "Tameer-e-Millat Foundation",
+          "source_url": "https://stmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://stmu.edu.pk/"
+        },
+        {
+          "text": "(i) regulate the award of studentships, scholarships, exhibitions, medals and prizes;",
+          "source_url": "https://stmu.edu.pk/academic-council/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Tour",
+        "Campus Life"
+      ],
+      "sessions_detected": [
+        "2024",
+        "Spring 2026",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

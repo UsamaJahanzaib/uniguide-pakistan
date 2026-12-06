@@ -1,0 +1,42 @@
+{
+  "health_200": true,
+  "ready_up_200": true,
+  "ready_redis_down_503": true,
+  "empty_search_200": true,
+  "missing_slug_404": true,
+  "invalid_uuid_422": true,
+  "sqli_safe_200": true,
+  "xss_safe_json_200": true,
+  "pagination_sort_ok": true,
+  "auth_me_200": true,
+  "rbac_jobs_401_403_200": true,
+  "refresh_rotation_and_reuse_401": true,
+  "logout_and_post_logout_401": true,
+  "lockout_after_5_failures": true,
+  "local_performance_and_query_counts": {
+    "universities_list": {
+      "ms": 9.31,
+      "sql_queries": 3
+    },
+    "university_detail": {
+      "ms": 15.7,
+      "sql_queries": 4
+    },
+    "programs_list": {
+      "ms": 14.18,
+      "sql_queries": 3
+    },
+    "university_campuses": {
+      "ms": 11.24,
+      "sql_queries": 5
+    },
+    "compare": {
+      "ms": 36.45,
+      "sql_queries": 28
+    },
+    "auth_login": {
+      "ms": 237.75,
+      "sql_queries": 3
+    }
+  }
+}

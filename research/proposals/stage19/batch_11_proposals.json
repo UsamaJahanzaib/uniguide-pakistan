@@ -1,0 +1,1913 @@
+{
+  "batch_number": 11,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "b0fdf831-8054-5b65-a474-17e187342626",
+      "directory_index": 106,
+      "canonical_name": "Kinnaird College for Women",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.kinnaird.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://kinnaird.edu.pk/",
+      "homepage_title": "Kinnaird College For Women",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://kinnaird.edu.pk/academic-administration/",
+          "http_status": 200,
+          "title": "Academic Administration \u2013 Kinnaird College For Women"
+        },
+        {
+          "category": "admissions",
+          "url": "https://kinnaird.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u2013 Kinnaird College For Women"
+        },
+        {
+          "category": "fees",
+          "url": "https://kinnaird.edu.pk/fees-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Kinnaird College For Women"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://kinnaird.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 Kinnaird College For Women"
+        },
+        {
+          "category": "campuses",
+          "url": "https://kinnaird.edu.pk/campus-life-2/",
+          "http_status": 200,
+          "title": "Campus Life \u2013 Kinnaird College For Women"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PHD Programs Offered",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Biotechnology (Quaid-i-Azam University, Islamabad)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Applied Statistics (NCBA&E, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Clinical Psychology (University of the Punjab, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Clinical Psychology (University of the Punjab, Lahore)",
+          "level": "postgraduate",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biological Sciences (University of the Punjab, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry (University of the Punjab, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD International Relations (University of the Punjab, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Saima Jabbar",
+          "level": "undergraduate",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Fine Arts (Lahore College for Women University, Lahore)",
+          "level": "postgraduate",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu (University of Education, Lahore)",
+          "level": "doctoral",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be enrolled as a student for the current academic Year (2026-27)",
+          "level": "undergraduate",
+          "source_url": "https://kinnaird.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be enrolled as a student for the current academic semester (Spring 2025)",
+          "level": "undergraduate",
+          "source_url": "https://kinnaird.edu.pk/scholarships/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Intermediate",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "Intermediate Admissions",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "F.A. / F.Sc. / G.Sc. / I.C.S. / I.COM",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "Journal of Natural and Applied Sciences Pakistan",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "Intermediate Groups Offered",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "3rd International Conference on Science, Technology and Innovation",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "PhD International Relations (University of the Punjab, Lahore)",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/"
+        },
+        {
+          "text": "MPhil International Relations (Kinnaird College for Women, Lahore)",
+          "source_url": "https://kinnaird.edu.pk/academic-administration/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "2. Family monthly income should be less than Rs 300,000 (Affidavit Required) (Download Sample Affidavit)",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        },
+        {
+          "text": "Have declared monthly income of their parents (from all sources) is equal to or less than Rs. 60,000/-",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        },
+        {
+          "text": "The student will be funded for the 2 years of the study program and will cover the tuition fee (up to PKR 200,000 of one M.Phil student every year.",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "CM Honhaar Undergraduate Scholarship Disbursement Ceremony",
+          "source_url": "https://kinnaird.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 Kinnaird College For Women",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        },
+        {
+          "text": "HEC Need Based Scholarship for Undergraduate Students 2026-27",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        },
+        {
+          "text": "Download Scholarship Application Form",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        },
+        {
+          "text": "To be eligible for the Scholarship Program, applicants must meet the following criteria:",
+          "source_url": "https://kinnaird.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Inspiring Campus Life",
+        "Admissions Handbooks are available and can be submitted at Kinnaird College Campus Gate No. 02 from 10:00 am to 02:00 pm from June 29, 2026 \u2013 July 10, 2026.",
+        "Travel to and from home to university two times a year for students staying in on-campus hostels",
+        "Campus Life \u2013 Kinnaird College For Women",
+        "Kinnaird College for Women's campus life is a dynamic blend of academic rigor, cultural diversity, and personal growth."
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "2025",
+        "Spring 2025",
+        "Fall 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "bd5f586a-74a0-50b1-b815-4795bc0bf71d",
+      "directory_index": 107,
+      "canonical_name": "Kohat University of Science and Technology",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Kohat",
+      "configured_url": "http://www.kust.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.kust.edu.pk/kust/index.html",
+      "homepage_title": "",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "5ff49694-2c59-5fcd-b29b-f2ba4b3738aa",
+      "directory_index": 108,
+      "canonical_name": "Kohsar University, Murree",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "https://www.kum.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.kum.edu.pk/",
+      "homepage_title": "Kohsar University Murree - Serve to Solve",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "7263847e-9c1d-577e-ac26-f8a16931224c",
+      "directory_index": 109,
+      "canonical_name": "Lahore College for Women University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.lcwu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.lcwu.edu.pk/",
+      "homepage_title": "Lahore College for Women, Lahore - Admissions & Merit Lists",
+      "discovered_subpages": [
+        {
+          "category": "fees",
+          "url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php",
+          "http_status": 200,
+          "title": "LCWU Intermediate 2026"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.lcwu.edu.pk/news-aug2020/5544-admission-notice-fall-2026-b-arch.html",
+          "http_status": 200,
+          "title": "Admission Notice Fall 2026- (B.ARCH.)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS,MS & PhD Fee",
+          "level": "doctoral",
+          "source_url": "https://www.lcwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS, MS & PhD Fee (Fall 2026) - Fee Portal",
+          "level": "doctoral",
+          "source_url": "https://www.lcwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Provisional Applicants - Phase 2",
+          "level": "postgraduate",
+          "source_url": "https://www.lcwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Provisional Applicants- Phase 2",
+          "level": "doctoral",
+          "source_url": "https://www.lcwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Provisional Selected 2nd Merit Lists - Phase 1",
+          "level": "postgraduate",
+          "source_url": "https://www.lcwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS- Admission Notice (Fall 2026) (Phase II)",
+          "level": "undergraduate",
+          "source_url": "https://www.lcwu.edu.pk/news-aug2020/5544-admission-notice-fall-2026-b-arch.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS- Admission Notice (Fall 2026)",
+          "level": "undergraduate",
+          "source_url": "https://www.lcwu.edu.pk/news-aug2020/5544-admission-notice-fall-2026-b-arch.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Ph.D- Admission Notice (Fall 2026)",
+          "level": "doctoral",
+          "source_url": "https://www.lcwu.edu.pk/news-aug2020/5544-admission-notice-fall-2026-b-arch.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Intermediate Supplymentary Fee",
+          "source_url": "https://www.lcwu.edu.pk/"
+        },
+        {
+          "text": "F.A / F.Sc. Intermediate Supply Fee (Regular)",
+          "source_url": "https://www.lcwu.edu.pk/"
+        },
+        {
+          "text": "F.A / F.Sc. Intermediate Supply Fee (Self Support)",
+          "source_url": "https://www.lcwu.edu.pk/"
+        },
+        {
+          "text": "LCWU Intermediate 2026",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        },
+        {
+          "text": "F.A / F.Sc. Intermediate Supply Fee Records",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        },
+        {
+          "text": "Fee should be deposited in either of the designated bank branches listed on the challan.",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        },
+        {
+          "text": "jannat khurram",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        },
+        {
+          "text": "jannat fatima",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 1,050",
+          "source_url": "https://intermediate.lcwu.edu.pk/feesupply/datasupplyr26.php"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campuses",
+        "Faculty Portal (On Campus)",
+        "Faculty Portal 2022 (On Campus)",
+        "Student Portal (On Campus)"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "FALL 2026",
+        "2025",
+        "2024",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4526e7dd-5c10-505c-b604-f473f9ca3955",
+      "directory_index": 110,
+      "canonical_name": "Lahore Garrison University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://lgu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://lgu.edu.pk/",
+      "homepage_title": "Lahore Garrison University",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://lgu.edu.pk/campus-facilities",
+          "http_status": 200,
+          "title": "Campus Facilities | Lahore Garrison University | Lahore Garrison University"
+        },
+        {
+          "category": "fees",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfORmybP4We-lnX0PSP_L2se9kEf0bxfunrzcWk11NY53smSw/viewform?usp=send_form",
+          "http_status": 200,
+          "title": "\ud83d\udccb LGU Website Feedback & Suggestions"
+        },
+        {
+          "category": "admissions",
+          "url": "https://lgu.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Admissions at LGU | Lahore Garrison University | Lahore Garrison University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://lgu.edu.pk/admissions/scholarships",
+          "http_status": 200,
+          "title": "Scholarships & Financial Assistance | Lahore Garrison University | Lahore Garrison University"
+        },
+        {
+          "category": "programs",
+          "url": "https://lgu.edu.pk/departments/department-of-artificial-intelligence",
+          "http_status": 200,
+          "title": "Department of Artificial Intelligence | Lahore Garrison University | Lahore Garrison University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://lgu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Data Science",
+          "level": "postgraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Computer Science",
+          "level": "doctoral",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Analytics",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology (Digital Forensics and Cyber Crime Investigation)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology (Crime Scene Investigation)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology (Financial Crime Investigation)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media and Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (Accounting and Finance)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (Bachelor of Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Media and communication studies",
+          "level": "postgraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Management Science",
+          "level": "doctoral",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Mathematics and Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics (Weekend)",
+          "level": "doctoral",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (English)",
+          "level": "undergraduate",
+          "source_url": "https://lgu.edu.pk/admissions",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Internationalization",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "navigate",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "International Collaboration",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "Latest from LGU",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "Stay updated with the latest news, research breakthroughs, campus events, and community highlights.",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "LGU proudly welcomed its Women Taekwondo Team after their outstanding victories at two national championships.",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "Platforms for scholarly research contributions.",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "State-of-the-art computer laboratories equipped with the latest technology and software to support practical learning and research.",
+          "source_url": "https://lgu.edu.pk/campus-facilities"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://lgu.edu.pk/"
+        },
+        {
+          "text": "Merit & Need-Based Scholarships Available",
+          "source_url": "https://lgu.edu.pk/admissions"
+        },
+        {
+          "text": "Explore Scholarships & Aid",
+          "source_url": "https://lgu.edu.pk/admissions"
+        },
+        {
+          "text": "Does LGU offer scholarships or financial aid?",
+          "source_url": "https://lgu.edu.pk/admissions"
+        },
+        {
+          "text": "Scholarships & Financial Assistance | Lahore Garrison University | Lahore Garrison University",
+          "source_url": "https://lgu.edu.pk/admissions/scholarships"
+        },
+        {
+          "text": "Scholarships & Financial Assistance",
+          "source_url": "https://lgu.edu.pk/admissions/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Facilities",
+        "Campus Documentary",
+        "Explore Campus",
+        "Stay updated with the latest news, research breakthroughs, campus events, and community highlights.",
+        "Complete guide to student life, academic policies, and campus resources.",
+        "Experience the LGU Campus"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "96abae92-c00e-55e1-8e9b-b4c143a8d536",
+      "directory_index": 111,
+      "canonical_name": "Lahore Leads University",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.leads.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://leads.edu.pk/",
+      "homepage_title": "Lahore Leads University - main campusSticky Floating AI Agent (Demo)",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://leads.edu.pk/",
+          "http_status": null,
+          "title": "ERR:ReadTimeout"
+        },
+        {
+          "category": "programs",
+          "url": "https://leads.edu.pk/wp-content/uploads/2026/11/student-hand-book-academic-policy.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "admissions",
+          "url": "https://leads.edu.pk/admission/",
+          "http_status": 200,
+          "title": "Admission - Leads UniversitySticky Floating AI Agent (Demo)"
+        },
+        {
+          "category": "fees",
+          "url": "https://leads.edu.pk/tuition-fees/",
+          "http_status": 200,
+          "title": "Tuition & Fees - Leads UniversitySticky Floating AI Agent (Demo)"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://leads.edu.pk/wp-content/uploads/2023/08/Need-Based-Scholarship-Farm.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "be entertained if the grade is less than",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Programs",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business & Information Systems",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education & Sports Sciences",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology (Clinical)",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Strategic Security & Peace Studies",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geopolitics & Geostrategy",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mass Communication",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (4 Years)",
+          "level": "professional",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology & Security Studies",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5/Weekend/Evening)",
+          "level": "postgraduate",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Urdu",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D English",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Education",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Psychology",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Management Science",
+          "level": "doctoral",
+          "source_url": "https://leads.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Collaboration",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "2nd International Islamic Tourism Conference",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "3rd International Conference",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "The University is offering distinctive academic programs in a number of discplines by imparting latest pedagogical developments.",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "International Linkage",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "Our International",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "Lahore Leads University Welcomes International Guest from Japan for ICT 2026",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "1.5 In addition, fee waivers to position holders of BISE examination / Diploma holders are admissible in the first semester as follows:",
+          "source_url": "https://leads.edu.pk/admission/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 25,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 65,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 7,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 292,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 99,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 428,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 80,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "PKR 352,000",
+          "source_url": "https://leads.edu.pk/admission/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Need Based Scholarship Form",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "Merit Based Scholarship Form",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://leads.edu.pk/"
+        },
+        {
+          "text": "Invest in your future without the financial worry. Contact our Admissions Office today to learn more about the eligibility criteria and secure your scholarship!",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "https://leads.edu.pk/admission/"
+        },
+        {
+          "text": "Merit Scholarship for First Semester Students",
+          "source_url": "https://leads.edu.pk/admission/"
+        }
+      ],
+      "campus_mentions": [
+        "Lahore Leads University - main campus",
+        "Campuses",
+        "Lahore Campus",
+        "Islamabad Campus",
+        "Lahore Leads University, Islamabad Campus Service road G12 near metro station G13, Srinagar Highway Islamabad, Islamabad, Pakistan",
+        "Lahore Leads University, Islamabad Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "01dce2ac-23d6-5583-901f-0c36c31be601",
+      "directory_index": 112,
+      "canonical_name": "Lahore School of Economics",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.lahoreschoolofeconomics.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.lahoreschoolofeconomics.edu.pk/",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "c0ccd4c4-8501-5f7f-a2ea-1c0eaf788240",
+      "directory_index": 113,
+      "canonical_name": "Lahore University of Biological and Applied Sciences",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://ubas.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://ubas.edu.pk/",
+      "homepage_title": "Lahore University of Biological & Applied Sciences - UBAS",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://ubas.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions Open Spring 2027 | Apply to Lahore UBAS"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://ubas.edu.pk/scholarship-policy/",
+          "http_status": 200,
+          "title": "Scholarship Policy - UBAS"
+        },
+        {
+          "category": "fees",
+          "url": "https://ubas.edu.pk/wp-content/uploads/2024/09/Disability-Form-UBAS.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "programs",
+          "url": "https://ubas.edu.pk/academic-council/",
+          "http_status": 200,
+          "title": "Academic Council - UBAS"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Cosmetology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography & Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Operation Theatre Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Ultrasound and Sonography",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Hygiene",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Science",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Genetics and Molecular Biology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Generic)",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmacy Practice",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacy Practice",
+          "level": "doctoral",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Human Nutrition & Dietetics",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physical Therapy",
+          "level": "doctoral",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Pharmacy Practice",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography and Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Human Nutrition & Dietetics",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Ultrasound & Sonography",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://ubas.edu.pk/admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Kiran Zia",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/academic-council/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Razia Bano",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/academic-council/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Irum Sohail",
+          "level": "undergraduate",
+          "source_url": "https://ubas.edu.pk/academic-council/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Exam Regulations",
+          "source_url": "https://ubas.edu.pk/"
+        },
+        {
+          "text": "Career Beyond Borders: International Scholarships for Future Physiotherapists",
+          "source_url": "https://ubas.edu.pk/"
+        },
+        {
+          "text": "FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "90% or Higher Marks in FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "85% Marks in FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "80% Marks in FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "75% Marks in FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "80% or Higher Marks in FA/FSc",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "UBAS Scholarship Policy",
+          "source_url": "https://ubas.edu.pk/"
+        },
+        {
+          "text": "Scholarship Policy",
+          "source_url": "https://ubas.edu.pk/"
+        },
+        {
+          "text": "Career Beyond Borders: International Scholarships for Future Physiotherapists",
+          "source_url": "https://ubas.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://ubas.edu.pk/admissions/"
+        },
+        {
+          "text": "Scholarship Policy - UBAS",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://ubas.edu.pk/scholarship-policy/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Mosque",
+        "Explore Our Campus",
+        "ON-CAMPUS"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026",
+        "2024",
+        "Spring 2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2f5b0bf1-6162-5a95-960c-41df87b9e933",
+      "directory_index": 114,
+      "canonical_name": "Lahore University of Management Sciences",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.lums.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.lums.edu.pk/",
+      "homepage_title": "Welcome to LUMS | LUMS",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.lums.edu.pk/application/?utm_source=Website&utm_medium=QuickLink_Button&utm_term=QuickLink_Button&utm_content=Apply&utm_campaign=Organic_Website_Admission27",
+          "http_status": 200,
+          "title": "LUMS Online Admission"
+        },
+        {
+          "category": "campuses",
+          "url": "https://lums.edu.pk/campus-health",
+          "http_status": 200,
+          "title": "Campus Health | Welcome to LUMS"
+        },
+        {
+          "category": "programs",
+          "url": "https://lums.edu.pk/programme-finder",
+          "http_status": 200,
+          "title": "Programme Finder | Welcome to LUMS"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://financial-aid.lums.edu.pk",
+          "http_status": 200,
+          "title": "Welcome to Financial Aid | Financial Aid"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Be the Architect of Change",
+          "level": "undergraduate",
+          "source_url": "https://www.lums.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics and Mathematics (Joint Major)",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biology",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Digital and Embedded Systems",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Economics",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Financial Management",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Healthcare Management and Innovation",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physics",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Supply Chain and Retail Management",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Technology Management and Entrepreneurship",
+          "level": "postgraduate",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biology",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemical and Environmental Engineering",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physics",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Faculty Members",
+          "level": "doctoral",
+          "source_url": "https://lums.edu.pk/programme-finder",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Donate",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "National Outreach Programme",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Alumni Relations",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Gates Foundation Leaders Visit LUMS National AI Hub",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Donate Now",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "National Outreach Programme (NOP)",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "DARE-RC International Education Summit 2026 - EDCON26 at LUMS sets priorities for education reform in Pakistan",
+          "source_url": "https://www.lums.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Our 17,000 alumni have gone on to become trailblazers in their respective fields and industries. Click through and explore stories of their global impact.",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Our 15,578 alumni have gone on to become trailblazers in their respective fields and\u2026",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "22,794",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "The annual IPD coverage limit is Rs. 600,000 per student, and the daily room-rent limit is Rs. 20,000, subject to the terms and conditions of the policy.",
+          "source_url": "https://lums.edu.pk/campus-health"
+        },
+        {
+          "text": "The services for walk-in clinic from its senior registrar shall be with a fee of PKR 750/- (timings: from 10 am to 4 pm).",
+          "source_url": "https://lums.edu.pk/campus-health"
+        },
+        {
+          "text": "PKR 3,500",
+          "source_url": "https://lums.edu.pk/campus-health"
+        },
+        {
+          "text": "Rs. 10,000",
+          "source_url": "https://lums.edu.pk/campus-health"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aid and Scholarships",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Merit Scholarships for Top Ranked UG Applicants",
+          "source_url": "https://www.lums.edu.pk/"
+        },
+        {
+          "text": "Financial Aid & Scholarships",
+          "source_url": "https://lums.edu.pk/programme-finder"
+        },
+        {
+          "text": "Scholarships for Top Ranked UG Applicants",
+          "source_url": "https://financial-aid.lums.edu.pk"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Health",
+        "Visit the Campus",
+        "Read the latest issue of Campus Stories!",
+        "https://lums.edu.pk/sites/default/files/2026-10/Campus%20Story-May2026%20JD-Single.pdf",
+        "campus mail",
+        "Campus Health | Welcome to LUMS"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2027",
+        "2027",
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "3e98ee2e-f084-5ef2-a326-06ec39c594ad",
+      "directory_index": 115,
+      "canonical_name": "Lasbela University of Agriculture, Water & Marine Sciences",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Lasbella",
+      "configured_url": "http://www.luawms.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.luawms.edu.pk/",
+      "homepage_title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.luawms.edu.pk/Administration/ControllerOfExamination",
+          "http_status": 200,
+          "title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.luawms.edu.pk/Admission/Prospectus",
+          "http_status": 200,
+          "title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.luawms.edu.pk/Admission/AdmissionRequirements",
+          "http_status": 200,
+          "title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "http_status": 200,
+          "title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.luawms.edu.pk/Scholarships",
+          "http_status": 200,
+          "title": "Lasbela University of Agriculture, Water and Marine Sciences (LUAWMS)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS PROGRAMS FEE",
+          "level": "postgraduate",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CIVIL ENGG. PROGRAM FEE",
+          "level": "undergraduate",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA PROGRAM FEE",
+          "level": "undergraduate",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/ M.PHIL PROGRAMS FEE",
+          "level": "postgraduate",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD PROGRAM FEE",
+          "level": "doctoral",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS and MS/M.Phil 2K26 (1st Semester), Balochistan domicile.",
+          "level": "postgraduate",
+          "source_url": "https://www.luawms.edu.pk/Scholarships",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Form",
+          "level": "undergraduate",
+          "source_url": "https://www.luawms.edu.pk/Scholarships",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Form",
+          "level": "postgraduate",
+          "source_url": "https://www.luawms.edu.pk/Scholarships",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations Department",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "Senate",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "Anatomy and Histology",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "LUAWMS Delegation Visits Shandong University Marine College to Strengthen Academic and Research Collaboration",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "Three-Day Lecture on Theories of International Relations",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "LUAWMS Delegation Visits Marine College, Shandong University, Weihai",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "LUAWMS Delegation Visits GML Guangzhou to Strengthen Research Collaboration",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "LUAWMS Delegation Visits Shandong University, Weihai, China to Strengthen Research Collaboration",
+          "source_url": "https://www.luawms.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Application processing fee of Rs. 3000/- (Non-Refundable) deposited through Bank draft / pay order/LUAWMS account.",
+          "source_url": "https://www.luawms.edu.pk/Admission/AdmissionRequirements"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "22,350",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "29,350",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "16,000",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "21,000",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "13,000",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        },
+        {
+          "text": "32,600",
+          "source_url": "https://www.luawms.edu.pk/Admission/FeeStructure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Financial Assistance",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.luawms.edu.pk/"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://www.luawms.edu.pk/Scholarships"
+        },
+        {
+          "text": "HEC Undergraduate Scholarships 2026 (Batch-V) Applications Open for Balochistan & Erstwhile FATA Students",
+          "source_url": "https://www.luawms.edu.pk/Scholarships"
+        },
+        {
+          "text": "HEC Undergraduate Scholarships - Phase III, Batch V",
+          "source_url": "https://www.luawms.edu.pk/Scholarships"
+        },
+        {
+          "text": "HEC Scholarship Portal",
+          "source_url": "https://www.luawms.edu.pk/Scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Video Tour of LUAWMS Main Campus",
+        "Introductory video of LUAWMS Main Campus",
+        "Our Campuses"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

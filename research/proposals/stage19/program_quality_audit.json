@@ -1,0 +1,176 @@
+{
+  "raw_db_programs": 2621,
+  "raw_stage19_programs": 4361,
+  "raw_combined_total": 6982,
+  "stage19_noise_or_invalid": 131,
+  "stage19_noise_samples": [
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "MBBS & BDS Fee Structures",
+      "level": "professional",
+      "source_url": "http://www.baqai.edu.pk/",
+      "batch": 2
+    },
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "DPT-Physical Therapy & Rehabilitation Medicine Fee Structures",
+      "level": "professional",
+      "source_url": "http://www.baqai.edu.pk/",
+      "batch": 2
+    },
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "BS Nursing Fee Structures",
+      "level": "undergraduate",
+      "source_url": "http://www.baqai.edu.pk/",
+      "batch": 2
+    },
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "BS Medical Laboratory Sciences Fee Structures",
+      "level": "undergraduate",
+      "source_url": "http://www.baqai.edu.pk/",
+      "batch": 2
+    },
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "MBBS Fee Structure",
+      "level": "professional",
+      "source_url": "http://www.baqai.edu.pk/fee-structure-mbbs-bds",
+      "batch": 2
+    },
+    {
+      "dir_idx": 22,
+      "institution": "Baqai Medical University",
+      "title": "BDS Fee Structure",
+      "level": "professional",
+      "source_url": "http://www.baqai.edu.pk/fee-structure-mbbs-bds",
+      "batch": 2
+    },
+    {
+      "dir_idx": 31,
+      "institution": "City University of Science and Information Technology",
+      "title": "BS-Nursing Merit List 2026",
+      "level": "undergraduate",
+      "source_url": "https://cityuniversity.edu.pk/",
+      "batch": 3
+    },
+    {
+      "dir_idx": 46,
+      "institution": "Forman Christian College",
+      "title": "PhD Fee Structure",
+      "level": "doctoral",
+      "source_url": "https://www.fccollege.edu.pk/tuition-fee/",
+      "batch": 5
+    },
+    {
+      "dir_idx": 49,
+      "institution": "Gandhara University",
+      "title": "MBBS / BDS Prospectus",
+      "level": "professional",
+      "source_url": "https://gandhara.edu.pk/fee-structure/",
+      "batch": 5
+    },
+    {
+      "dir_idx": 62,
+      "institution": "Grand Asian University, Sialkot",
+      "title": "Be a Part of the GAUS Family",
+      "level": "undergraduate",
+      "source_url": "https://gaus.edu.pk/",
+      "batch": 6
+    },
+    {
+      "dir_idx": 62,
+      "institution": "Grand Asian University, Sialkot",
+      "title": "MS Office",
+      "level": "postgraduate",
+      "source_url": "https://gaus.edu.pk/page/summer-skills-development-program",
+      "batch": 6
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2026-27",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2025-26",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2024-25",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2023-24",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2022-23",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2021-22",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "MBBS Fee Structure 2020-21",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "BDS Fee Structure 2026-27",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    },
+    {
+      "dir_idx": 66,
+      "institution": "Hamdard University",
+      "title": "BDS Fee Structure 2025-26",
+      "level": "professional",
+      "source_url": "https://www.hamdard.edu.pk/fee-structure/",
+      "batch": 7
+    }
+  ],
+  "stage19_exact_duplicates": 0,
+  "stage19_valid_after_noise_exact": 4230,
+  "stage19_potential_norm_dup_groups": 240,
+  "db_exact_duplicates": 115,
+  "db_potential_norm_dup_groups": 139,
+  "missing_86_total": 86,
+  "missing_source_unavailable": 38,
+  "missing_other": 48
+}

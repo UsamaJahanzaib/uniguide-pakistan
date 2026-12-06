@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        
+         <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+        <meta name="author" content="">
+<!--        <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0'/>-->
+        <title>PCATP</title>
+          <link rel="shortcut icon" href="img/logo.png">
+        <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet"  />
+        <link href="bootstrap/fonts/Montserrat.css" rel="stylesheet"  />
+        <link href="bootstrap/css/page_navbar.css" rel="stylesheet" />
+        <link href="bootstrap/css/media.css" rel="stylesheet" />
+        <link href="bootstrap/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+        <link href="bootstrap/animation.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link href="https://cdn.jsdelivr.net/lightgallery/1.3.9/css/lightgallery.min.css" rel="stylesheet">
+         <link rel="stylesheet" href="bootstrap/css/bootstrap-select.min.css">
+
+    </head>
+    <style>
+		a:hover {
+  color: white;
+}
+		.lg-sub-html {
+    background-color: rgb(9 122 37 / 86%);
+    padding-top: 0.5cm;
+    padding-bottom: 0.5cm;
+		}
+		.lg-sub-html {
+    bottom: 0;
+    color: #EEE;
+    font-size: 19px;
+    font-weight: 700;
+		}
+        div.dataTables_wrapper div.dataTables_length select {
+    width: auto;
+    display: inline-block;
+    background-color: #10354d;
+}
+        .sidebar {
+            margin: 0;
+            padding: 0;
+            width: 206px;
+            /*            width: 280px;*/
+            background-color: #f1f1f1;
+            position: fixed;
+            height: 100%;
+            overflow: auto;
+/*        font-family: 'Montserrat', sans-serif;*/
+            background-color: #222933
+                
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 4px;
+            text-decoration: none !important;
+/*           font-family: 'Montserrat', sans-serif;*/
+            margin-left: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 17px;
+        }
+        .sidebar a:hover:not(.active) {
+            background-color: #222933;
+            color: white !important;
+        }
+
+        div.content {
+            margin-left: 200px;
+            padding: 1px 16px;
+            height: 1000px;
+        }
+
+        @media screen and (max-width: 700px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+            .sidebar a {
+                float: left;
+                text-decoration: none !important;
+                color: white !important;
+            }
+            div.content {margin-left: 0;}
+        }
+
+        @media screen and (max-width: 400px) {
+            .sidebar a {
+                text-align: center;
+                float: none;
+                text-decoration: none !important;
+                color: white !important;
+            }
+        }
+        a{
+            color: white;
+        }
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+/*  background: #3B5998;*/
+  color: white;
+  text-align: left;
+}
+
+.fa-twitter {
+/*  background: #55ACEE;*/
+  color: white;
+  text-align: left;
+}
+body{
+  overflow-x: hidden !important;  
+}
+   
+    .underline {
+  border-bottom: 5px solid currentColor;
+  width: 141px
+}
+ .laptop-hr{
+        margin-top: -42px;
+    margin-bottom: 7px;
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-left: 44px;
+    width: 68%;
+}
+.mobile-hr{
+   margin-top: -11px;
+    margin-bottom: 7px;
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-left: 44px;
+    width: 68%;  
+}
+.btn-primary {
+        color: #ffffff;
+        background-color: transparent;
+        border-color: #ffffff;
+        font-size: 17px;
+        font-weight: 400;
+        border-radius: 0px;
+    }
+    
+    
+    .modal-login {
+		width: 761px;
+	}
+	.modal-login .modal-content {
+		padding: 20px;
+		border-radius: 5px;
+		border: none;
+	}
+	.modal-login .modal-header {
+		border-bottom: none;
+        position: relative;
+		justify-content: center;
+	}
+	.modal-login h4 {
+		text-align: center;
+		font-size: 26px;
+	}
+    .modal-login .form-group {
+        margin-bottom: 20px;
+    }
+	.modal-login .form-control, .modal-login .btn {
+		min-height: 40px;
+		border-radius: 30px; 
+        font-size: 15px;
+        transition: all 0.5s;
+	}
+    .modal-login .form-control {
+        font-size: 13px;
+    }
+    .modal-login .form-control:focus {
+        border-color: #3d6279;
+    }
+	.modal-login .hint-text {
+		text-align: center;
+		padding-top: 10px;
+	}
+	.modal-login .close {
+        position: absolute;
+		top: -5px;
+		right: -5px;
+	}
+	.modal-login .btn {
+		background: #3d6279;
+		border: none;
+		line-height: normal;
+	}
+	.modal-login .btn:hover, .modal-login .btn:focus {
+		background: #8753ff;
+	}
+	.modal-login .hint-text a {
+		color: #999;
+	}
+	.trigger-btn {
+		display: inline-block;
+		margin: 100px auto;
+	}
+	
+  
+    
+	.modal-banner .hint-text {
+		text-align: center;
+		padding-top: 10px;
+	}
+	.modal-banner .close {
+        position: absolute;
+		top: -9px;
+		right: -9px;
+        color:white;
+	}
+	.modal-banner {
+		margin-top:10%;
+	}
+</style>
+    <body>
+         <div class="container-fulid">
+<div id="myModal" class="modal fade">
+	<div class="modal-dialog modal-login">
+            <div class="modal-content" style="color: #1e3d51;background-color: #d3d9e4c4;margin-top: 218px;">
+			<div class="modal-header">				
+				<h4 class="modal-title" style="font-family: 'Montserrat', sans-serif;font-weight: 500;text-decoration: underline">LOGIN</h4>
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+			</div>
+			<div class="modal-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <form action="" class="form-horizontal" method="post" enctype="multipart/form-data">
+					<div class="form-group">
+                                            <input type="email" class="form-control" name="email" placeholder="Email" required="required">
+					</div>
+					<div class="form-group">
+						<input type="password" class="form-control" name="password" placeholder="Password" required="required">
+					</div>
+					<div class="form-group">
+                                            <input type="submit" class="btn btn-primary btn-block btn-lg" name="submit" value="Sign in">
+					</div>
+                                    <p class="hint-text small" ><a href="member-email.php?action=forgot" style="color:black !important">Forgot your password?</a>  
+				</form>	
+                                </div>
+                                <div class="col-md-1"></div>
+                                <div class="col-md-5">
+                                    <h5 class="hint-text" style="font-family: 'Montserrat', sans-serif;;text-align: justify;">Already a Registered Member! <br><br><a href="member-email.php?action=forgot" style="color:black !important;text-decoration: underline;">Generate Credentials</a></a><br><br><br><br><br><br>
+                                </div>
+                                
+                            </div>
+							
+                           
+                        </div>
+		</div>
+	</div>
+</div>
+
+
+</div>
+        <div class="sidebar hidden-sm hidden-xs ">
+            <div class="navbar-brand navbar-brand-centered ">
+                <a href="index.php"><img src="img/logo.png" class="navbar-brand page-scroll" style="width: 126%;height: auto;margin-top: -61px;margin-left: -31px;"></a>
+            </div>
+            <br><br>
+            <div class="" style="margin-top: 161px;font-family: 'Montserrat', sans-serif;">
+                <a href="about.php">About PCATP</a>
+                <a href="architects.php">Registered Members</a>
+                <a href="registered-firms.php">Registered Firms</a>
+                <a href="registered-contractors.php">Registered Contractors</a>
+<!--           <a href="pcatp-registered-firms.php">PCATP Registered Firms</a>-->
+                <a href="academic.php">Validation and Accreditation</a>
+                <a href="continuous-professional-development.php">Professional Development Board </a>
+                <a href="competition-rules-procedures.php">Design Competitions</a>
+                <a href="new-event.php" id="blink" style="color: yellow">News & Events</a>
+                <a href="gallery.php">Gallery</a>
+                <a href="advertise.php">Advertise</a>
+		<a href="careers_job.php">Employment Opportunity</a>
+                <a href="contact.php">Contact Us / Complaint Box</a>
+                <a href="register.php">Registration Forms</a>
+                <a href="exams.php" id="blink" style="color: yellow"><b>Examinations</b></a>
+				<a href="#myModal"  data-toggle="modal">Member Area</a>
+               <script type="text/javascript">
+    var blink = document.getElementById('blink');
+
+    setInterval(function () {
+        blink.style.opacity = 
+            (blink.style.opacity == 0 ? 1 : 0);
+    }, 600); 
+</script>
+            </div>
+<div class="row" style="margin-left:0px;margin-right: 0px;margin-top: 8px;">
+    <div class="col-md-1" style="    width: 25.333333%;">
+       <a href="https://m.facebook.com/PCATP.Official/" target="_blank" class="fa fa-facebook" style="font-size: 17px;"></a>
+
+    </div>
+     <div class="col-md-1" style="width: 25.333333%;">
+         <a href="https://www.instagram.com/pcatpoffical/" class="fa fa-instagram" target="_blank" style="font-size: 17px;"></a>
+
+    </div>
+	<div class="col-md-1" style="width: 25.333333%;">
+         <a href="https://whatsapp.com/channel/0029Vb9wCfpEgGfIfoHRMH2u" class="fa fa-whatsapp" target="_blank" style="font-size: 17px;"></a>
+
+    </div>
+</div>
+
+
+        </div>
+        
+
+
+
+
+       <style>
+           
+            .sidenav {
+                height: 100%;
+                width: 0;
+                position: fixed;
+                z-index: 1;
+                top: 0;
+                left: 0;
+                background-color: #111;
+                overflow-x: hidden;
+                transition: 0.5s;
+                padding-top: 60px;
+            }
+
+            /*.sidenav a {
+              padding: 8px 8px 8px 32px;
+              text-decoration: none;
+              font-size: 25px;
+              color: #818181;
+              display: block;
+              transition: 0.3s;
+            }*/
+
+            .sidenav a, .dropdown-btn {
+                padding: 0px 8px 8px 32px;
+                text-decoration: none;
+                font-size: 14px;
+                color: #818181;
+                display: block;
+                transition: 0.3s;
+            }
+            .sidenav a:hover {
+                color: #f1f1f1;
+            }
+
+            .sidenav .closebtn {
+                position: absolute;
+                top: 0;
+                right: -2px;
+                font-size: 50px;
+                margin-left: 50px;
+            }
+            /* Add an active class to the active dropdown button */
+            /*            .active {
+                            background-color: green;
+                            color: white;
+                        }*/
+
+            /* Dropdown container (hidden by default). Optional: add a lighter background color and some left padding to change the design of the dropdown content */
+            .dropdown-container {
+                display: none;
+                background-color: #222933;
+                padding-left: 8px;
+            }
+
+            @media screen and (max-height: 450px) {
+                .sidenav {padding-top: 15px;}
+                .sidenav a {font-size: 18px;}
+            }
+            .navbar-brand {
+                float: left;
+                height: 50px;
+                padding: 15px 15px;
+                font-size: 18px;
+                line-height: 20px;
+                margin-bottom: 97px;
+            }
+            @media only screen and (min-width : 320px) and (max-width : 480px) {
+                body{
+                    background-color:#11354d !important;    background-image: none !important;
+                }
+            }
+             .modal-login {
+		width: 761px;
+	}
+	.modal-login .modal-content {
+		padding: 20px;
+		border-radius: 5px;
+		border: none;
+	}
+	.modal-login .modal-header {
+		border-bottom: none;
+        position: relative;
+		justify-content: center;
+	}
+	.modal-login h4 {
+		text-align: center;
+		font-size: 26px;
+	}
+    .modal-login .form-group {
+        margin-bottom: 20px;
+    }
+	.modal-login .form-control, .modal-login .btn {
+		min-height: 40px;
+		border-radius: 30px; 
+        font-size: 15px;
+        transition: all 0.5s;
+	}
+    .modal-login .form-control {
+        font-size: 13px;
+    }
+    .modal-login .form-control:focus {
+        border-color: #3d6279;
+    }
+	.modal-login .hint-text {
+		text-align: center;
+		padding-top: 10px;
+	}
+	.modal-login .close {
+        position: absolute;
+		top: -5px;
+		right: -5px;
+	}
+	.modal-login .btn {
+		background: #3d6279;
+		border: none;
+		line-height: normal;
+	}
+	.modal-login .btn:hover, .modal-login .btn:focus {
+		background: #8753ff;
+	}
+	.modal-login .hint-text a {
+		color: #999;
+	}
+	.trigger-btn {
+		display: inline-block;
+		margin: 100px auto;
+	}
+	
+  
+    
+	.modal-banner .hint-text {
+		text-align: center;
+		padding-top: 10px;
+	}
+	.modal-banner .close {
+        position: absolute;
+		top: -9px;
+		right: -9px;
+        color:white;
+	}
+	.modal-banner {
+		margin-top:10%;
+	}
+        </style>
+        <!--</head>-->
+    <body>
+
+        <div id="mySidenav" class="sidenav hidden-md hidden-lg" >
+            <div class="navbar-brand navbar-brand-centered ">
+                <a href="index.php"><img src="img/logo.png" class="navbar-brand page-scroll" style="width: 108%;height: auto;margin-top: -127px;margin-left: -33px;" ></a>
+            </div>
+            <br><br><br>
+            <a href="javascript:void(0)" class="closebtn hidden-md hidden-lg" onclick="closeNav()">&times;</a>
+<!--            <a href="index.php">Home</a>-->
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">About Us 
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="about.php">About PCATP</a>
+                <a href="about-pcatp.php">Ordinance</a>
+                <a href="executive_committees.php">Executive Committees</a>
+<!--                <a href="general_meeting.php">Annual General Meeting</a>-->
+                <a href="AGM.php">AGM</a>
+            </div>
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">Registered Members 
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="architects.php">Architects</a>
+                <a href="town-planners.php">Town planners</a>
+<!--                <a href="sample_douc.php">Renewal Fee Structure</a>-->
+            </div>
+            
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">Registered Firms
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="registered-firms.php">Architectural Firms</a>
+                <a href="town-planning-firms.php">Town planning Firms</a>
+				<a href="ea-ep-farim.php">AE / PE Firms</a>
+				<a href="https://pcatp.org.pk/EC2021/">PCATP Election Portal 2021-2023</a>
+				    <a href="registered_firms_docu.php">Document /Forms</a>
+                
+
+            </div>
+            
+            
+            <a href="registered-contractors.php">Registered Contractors</a>
+            <a href="exams.php">Registration Examination</a>            
+<button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">Validation and Accreditation
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="academic.php">Guide</a>
+                <a href="accreditation-fee.php">Fee Structure</a>
+                <a href="accredited-programs.php">Professional Institutions</a>
+                <a href="approved-architecture-journals.php">Approved Architects Journals</a>
+				<a href="proforma.php">Proforma</a>
+            </div>
+            
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">Professional Development Board
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="continuous-professional-development.php">Continuous Professional Development</a>
+                <a href="architecture-competency-exam.php">Architecture Competency Exam</a>
+           
+            </div>
+            
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">Design Competitions
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="competition-rules-procedures.php">Rules & Procedures</a>
+                <a href="competition-cost.php">Cost</a>
+                <a href="competitions.php">Competitions</a>
+            </div>
+            
+
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">News & Events
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="new-event.php">News</a>
+                <a href="events-calendar.php">Events Calendar</a>
+                <a href="notices.php">Notices</a>
+<!--                <a href="news.php">Career</a>-->
+            </div>
+
+            <button class="dropdown-btn" style="background-color: transparent;border: none;color: white;">EXAMINATIONS
+                <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-container">
+                <a href="exams.php"> B.Arch Exams</a>
+                <a href="exams.php">B.CRP Exams</a>
+            </div>
+            
+
+
+            <a href="gallery.php">Gallery</a>
+          <!--  <a href="advertise.php">Advertise</a>-->
+			<a href="careers_job.php">Employment Opportunity</a>
+            <a href="contact.php">Contact Us  / Complaint Box</a>
+            <a href="register-moblie.php">FORMS</a>
+<a href="exams.php"><b>EXAMINATION</b></a>
+<a href="member-login.php">Member Area</a>
+			<li style="    display: -webkit-inline-box;">
+                     <a href="https://m.facebook.com/PCATP.Official/" target="_blank" class="fa fa-facebook" style="font-size: 33px;"></a>
+                      <a href="https://www.instagram.com/pcatpoffical/"  target="_blank" class="fa fa-instagram" style="font-size: 33px;"></a>
+				 <a href="https://whatsapp.com/channel/0029Vb9wCfpEgGfIfoHRMH2u" class="fa fa-whatsapp" target="_blank" style="font-size: 17px;"></a>
+                       
+                </li>
+                <br>
+        </div>
+        
+        <span class="hidden-md hidden-lg" style="font-size:40px;cursor:pointer;margin-left: 17px;color:white" onclick="openNav()">&#9776;</span>
+        
+       
+        <!--<span class="hidden-md hidden-lg" style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>-->
+        <script>
+            function openNav() {
+                document.getElementById("mySidenav").style.width = "265";
+            }
+
+            function closeNav() {
+                document.getElementById("mySidenav").style.width = "0";
+            }
+        </script>
+        <script>
+            /* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
+            var dropdown = document.getElementsByClassName("dropdown-btn");
+            var i;
+
+            for (i = 0; i < dropdown.length; i++) {
+                dropdown[i].addEventListener("click", function () {
+                    this.classList.toggle("active");
+                    var dropdownContent = this.nextElementSibling;
+                    if (dropdownContent.style.display === "block") {
+                        dropdownContent.style.display = "none";
+                    } else {
+                        dropdownContent.style.display = "block";
+                    }
+                });
+            }
+        </script>
+
+
+<style>
+    body{
+  overflow-x: hidden !important;  
+  overflow-y: hidden !important;
+}
+/*.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}*/
+.news-badge {
+  display: inline-block;
+  background-color: yellow;
+  color: black;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-right: 5px;
+  animation: blink 1s step-start 0s infinite;
+  vertical-align: middle;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+	
+	 </style>
+<div class="row hidden-sm hidden-xs" style="margin-left: 190px">
+    <div class="col-lg-12 ">
+       <marquee scrollamount="10" style="background-color: #222933;font-size: 19px;padding-top: 0.2cm;padding-bottom: 0.2cm;" onmouseover="this.stop();"  onmouseout="this.start();">
+  <span class="news-badge" title="News">News</span><a title="PRELIMINARY NOTICE OF THE ANNUAL GENERAL MEETING (AGM) 2026" href="../document/Preliminary Notice. AGM 2026.pdf">PRELIMINARY NOTICE OF THE ANNUAL GENERAL MEETING (AGM) 2026</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="news-badge" title="News">News</span><a title="Result Update3 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Exam held on 17Jan26 - Result Declaration Update 3.pdf">Result Update3 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="news-badge" title="News">News</span><a title="Notification for Appointment of Registrar PCATP" href="../document/Notification - PCATP-Registrar.pdf">Notification for Appointment of Registrar PCATP</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Result Update2 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Exam held on 17Jan26 - Result Declaration Update 2.pdf">Result Update2 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Notification - Extension in Renewal Surcharge 10%" href="../document/Notification - Extension in Renewal Surcharge of only 10 percent.pdf">Notification - Extension in Renewal Surcharge 10%</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Result Update1 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Result Notification Update1 NABE Exam Arch 17JanAug26.pdf">Result Update1 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22" href="../document/NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22.pdf">NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Notification for Life Membership" href="../document/Notification for Life Membership.pdf">Notification for Life Membership</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="China-Pakistan Sustainable Development & Technology Partnership Forum." href="../document/China-Pakistan Sustainable Development & Technology Partnership Forum.pdf">China-Pakistan Sustainable Development & Technology Partnership Forum</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion" href="../document/PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion.pdf">PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Result of Non-Accredited Batches Exam held on 23-8-2025 at Karachi - Lahore - Islamabad and Online" href="../document/ResultExamBArch23Aug25ISB_LHR_KHI_Online.pdf">Result of Non-Accredited Batches Exam held on 23-8-2025 at Karachi - Lahore - Islamabad and Online</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti" href="../document/Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti.pdf">Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a title="Pakistan-China Green &amp; Low-Carbon Summit 2025" href="gallery-detail.php?image_id=90">Pakistan-China Green &amp; Low-Carbon Summit 2025</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="../gallery-detail.php?image_id=89"><strong>Chairman PCATP</strong> Advocates for Exclusive Insurance Benefits for Members</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="gallery-detail.php?image_id=87">The Chairman (PCATP) participated in closing ceremony of int l symposium at Architecture Department, UET Lahore</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="gallery-detail.php?image_id=86"><strong>PCATP and IAP </strong>Hold Collaborative Fellowship Dinner Honoring Gandharas Legacy on April 19, 2025 | Islamabad</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="gallery-detail.php?image_id=85"><strong>Earth Day 2025:</strong> From the Chairman PCATP &amp; Executive Committee (2025&ndash;2027)</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="gallery-detail.php?image_id=84">Chairman Ar. Ejaz Ahmed Qadri met Soneri Bank officials at PCATP Head Office.</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a href="gallery-detail.php?image_id=83">Meeting on Way Forward for Rawalpindi Housing Society</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a title="The 130th PCATP Executive Committee Meeting (2025&ndash;2027) was held on April 8, 2025, in Islamabad." href="gallery-detail.php?image_id=81">The 130th PCATP Executive Committee Meeting (2025&ndash;2027) was held on April 8, 2025, in Islamabad.</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a title="PCATP Chairman Meets Director General RDA to Discuss Collaboration and Support for RDA" href="../document/PCATP Chairman Meets DG RDA.pdf">PCATP Chairman Meets Director General RDA to Discuss Collaboration and Support for RDA.</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a title="Revised Notification of Newly Elected EC 2025-2027" href="../document/Revised Notification of Newly Elected EC 2025-2027.pdf">Revised Notification of Newly Elected EC 2025-2027</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a title="Notification - Relevant Master Disciplines for Specialization in Architecture" href="../document/Notification - Relevant Master Disciplines for Specialization in Architecture.pdf">Notification - Relevant Master Disciplines for Specialization in Architecture</a><span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <a title="News Archive" href="../archive.php">News Archive</a> <span style="color: white"> &nbsp;&nbsp;&nbsp;&nbsp;⇒ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> 
+</marquee>
+    </div>
+</div>
+
+
+<div class="col-lg-11 col-md-11 hidden-sm hidden-xs" style="margin-left: 191px;overflow-x: hidden !important;  overflow-y: hidden !important;">
+   
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+  <!-- Indicators -->
+  <ol class="carousel-indicators">
+    <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#myCarousel" data-slide-to="1"></li>
+    <li data-target="#myCarousel" data-slide-to="2"></li>
+	<li data-target="#myCarousel" data-slide-to="3"></li>
+	<li data-target="#myCarousel" data-slide-to="4"></li>
+	  <li data-target="#myCarousel" data-slide-to="5"></li>
+	  <li data-target="#myCarousel" data-slide-to="6"></li>
+	  <li data-target="#myCarousel" data-slide-to="7"></li>
+	  <li data-target="#myCarousel" data-slide-to="8"></li>
+	  <li data-target="#myCarousel" data-slide-to="9"></li>
+  </ol>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="item active">
+      <img src="img/silder/Slide01.jpeg" alt="Slide 1">
+    </div>
+
+    <div class="item">
+      <img src="img/silder/Slide02.jpg" alt="Slide 2">
+    </div>
+
+    <div class="item">
+      <img src="img/silder/Slide03.jpg" alt="Slide 3">
+    </div>
+      <div class="item">
+      <img src="img/silder/Slide04.jpg" alt="Slide 4">
+    </div>
+      <div class="item">
+      <img src="img/silder/Slide05.jpg" alt="Slide 5">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide06.jpg" alt="Slide 6">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide07.jpg" alt="Slide 7">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide08.jpg" alt="Slide 8">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide09.jpg" alt="Slide 9">
+    </div>
+  </div>
+
+  
+</div>
+    
+</div>
+<div class="col-lg-12 col-md-12 hidden-md hidden-lg">
+    <p style="color: white;">PAKISTAN COUNCIL OF ARCHITECTS AND TOWN PLANNERS</p>
+        
+<div id="myCarousel" class="carousel slide" data-ride="carousel">
+  <!-- Indicators -->
+  <ol class="carousel-indicators">
+    <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#myCarousel" data-slide-to="1"></li>
+    <li data-target="#myCarousel" data-slide-to="2"></li>
+    <li data-target="#myCarousel" data-slide-to="3"></li>
+    <li data-target="#myCarousel" data-slide-to="4"></li>
+	 <li data-target="#myCarousel" data-slide-to="5"></li>
+	  <li data-target="#myCarousel" data-slide-to="6"></li>
+	  <li data-target="#myCarousel" data-slide-to="7"></li>
+	  <li data-target="#myCarousel" data-slide-to="8"></li>
+	  <li data-target="#myCarousel" data-slide-to="9"></li>  
+  </ol>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="item active">
+      <img src="img/silder/Slide01.jpeg" alt="Slide 1">
+    </div>
+
+    <div class="item">
+      <img src="img/silder/Slide02.jpg" alt="Slide 2">
+    </div>
+
+    <div class="item">
+      <img src="img/silder/Slide03.jpg" alt="Slide 3">
+    </div>
+      <div class="item">
+      <img src="img/silder/Slide04.jpg" alt="Slide 4">
+    </div>
+      <div class="item">
+      <img src="img/silder/Slide05.jpg" alt="Slide 5">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide06.jpg" alt="Slide 6">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide07.jpg" alt="Slide 7">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide08.jpg" alt="Slide 8">
+    </div>
+	   <div class="item">
+      <img src="img/silder/Slide09.jpg" alt="Slide 9">
+    </div>
+  </div>
+</div>
+
+</div>
+	<div class="col-sm-12 col-xs-12 hidden-md hidden-lg">
+    <P class="underline" style=" margin-top: 56px;color: white;font-family: 'Montserrat', sans-serif;font-size: 18px;">Latest News</P>
+    <hr class="mobile-hr">
+
+<marquee class="hidden-md hidden-lg" onmouseover="this.stop();"  onmouseout="this.start();" behavior="scroll" align="center" direction="up" height="250" scrollamount="1" scrolldelay="30" truespeed="" onmouseover="this.stop()" onmouseout="this.start()" >
+                <div>
+					                     <span class="contentheading" style="color:white">
+                       
+                            <a title="PRELIMINARY NOTICE OF THE ANNUAL GENERAL MEETING (AGM) 2026" href="../document/Preliminary Notice. AGM 2026.pdf">PRELIMINARY NOTICE OF THE ANNUAL GENERAL MEETING (AGM) 2026</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Result Update3 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Exam held on 17Jan26 - Result Declaration Update 3.pdf">Result Update3 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Notification for Appointment of Registrar PCATP" href="../document/Notification - PCATP-Registrar.pdf">Notification for Appointment of Registrar PCATP</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Result Update2 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Exam held on 17Jan26 - Result Declaration Update 2.pdf">Result Update2 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Notification - Extension in Renewal Surcharge 10%" href="../document/Notification - Extension in Renewal Surcharge of only 10 percent.pdf">Notification - Extension in Renewal Surcharge 10%</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Result Update1 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online" href="../document/Result Notification Update1 NABE Exam Arch 17JanAug26.pdf">Result Update1 of Non-Accredited Batches Exam held on 17-Jan-2026 at Karachi - Lahore - Islamabad and Online</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22" href="../document/NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22.pdf">NOTIFICATION-Revised Registration and Renewal and Late Penalty Fee Structure effective 28Mar22</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Notification for Life Membership" href="../document/Notification for Life Membership.pdf">Notification for Life Membership</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="China-Pakistan Sustainable Development & Technology Partnership Forum." href="../document/China-Pakistan Sustainable Development & Technology Partnership Forum.pdf">China-Pakistan Sustainable Development & Technology Partnership Forum</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion" href="../document/PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion.pdf">PCATP Hosts IFC-World Bank Group for Green Building and Resilience Discussion</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Result of Non-Accredited Batches Exam held on 23-8-2025 at Karachi - Lahore - Islamabad and Online" href="../document/ResultExamBArch23Aug25ISB_LHR_KHI_Online.pdf">Result of Non-Accredited Batches Exam held on 23-8-2025 at Karachi - Lahore - Islamabad and Online</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti" href="../document/Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti.pdf">Notification Regarding Resignation of EC member Ar. Mahjabeen Bugti</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a title="Pakistan-China Green &amp; Low-Carbon Summit 2025" href="gallery-detail.php?image_id=90">Pakistan-China Green &amp; Low-Carbon Summit 2025</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="../gallery-detail.php?image_id=89"><strong>Chairman PCATP</strong> Advocates for Exclusive Insurance Benefits for Members</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="gallery-detail.php?image_id=87">The Chairman (PCATP) participated in closing ceremony of int l symposium at Architecture Department, UET Lahore</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="gallery-detail.php?image_id=86"><strong>PCATP and IAP </strong>Hold Collaborative Fellowship Dinner Honoring Gandharas Legacy on April 19, 2025 | Islamabad</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="gallery-detail.php?image_id=85"><strong>Earth Day 2025:</strong> From the Chairman PCATP &amp; Executive Committee (2025&ndash;2027)</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="gallery-detail.php?image_id=84">Chairman Ar. Ejaz Ahmed Qadri met Soneri Bank officials at PCATP Head Office.</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a href="gallery-detail.php?image_id=83">Meeting on Way Forward for Rawalpindi Housing Society</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a title="The 130th PCATP Executive Committee Meeting (2025&ndash;2027) was held on April 8, 2025, in Islamabad." href="gallery-detail.php?image_id=81">The 130th PCATP Executive Committee Meeting (2025&ndash;2027) was held on April 8, 2025, in Islamabad.</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a title="PCATP Chairman Meets Director General RDA to Discuss Collaboration and Support for RDA" href="../document/PCATP Chairman Meets DG RDA.pdf">PCATP Chairman Meets Director General RDA to Discuss Collaboration and Support for RDA.</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a title="Revised Notification of Newly Elected EC 2025-2027" href="../document/Revised Notification of Newly Elected EC 2025-2027.pdf">Revised Notification of Newly Elected EC 2025-2027</a></p>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <a title="Notification - Relevant Master Disciplines for Specialization in Architecture" href="../document/Notification - Relevant Master Disciplines for Specialization in Architecture.pdf">Notification - Relevant Master Disciplines for Specialization in Architecture</a>                      
+                    </span><br><br>
+                                        <span class="contentheading" style="color:white">
+                       
+                            <p><a title="News Archive" href="../archive.php">News Archive</a></p>                      
+                    </span><br><br>
+                    </div></marquee>
+
+<!-------- popup image------->
+	<!--<div id="myModal1" class="modal fade in" role="dialog" style="background: rgba(240, 248, 255, 0.18);">
+  <div class="modal-dialog modal-banner modal-lg">
+       <div class="modal-body">  
+        <a href="https://pcatp.org.pk/EC2023" target="_blank"><img src='' class="img-responsive" alt=""></a>
+        <p><a href="#" class="closeButton" data-dismiss="modal">Close</a></p>
+      </div>
+  </div>
+</div>-->
+	<!------End------->
+<script src="bootstrap/js/jquery-3.2.1.js"></script>
+<script src="bootstrap/js/bootstrap.min.js"></script>
+<script src="bootstrap/js/jquery.dataTables.min.js"></script>
+<script src="bootstrap/js/bootstrap-select.min.js"></script>
+<script src="bootstrap/js/dataTables.bootstrap4.min.js"></script>
+<script src="bootstrap/js/gallery/lightgallery-all.min.js"></script>
+        <script src="bootstrap/js/gallery/jquery.mousewheel.min.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $('#lightgallery').lightGallery();
+            });
+        </script>
+<script>
+//    $(document).ready(function () {
+//        $('#example').DataTable();
+//    });
+    $(document).ready(function() {
+    $('#example').DataTable( {
+//        "paging":   false,
+        "ordering": false,
+"lengthMenu": [[100, 150, -1], [100, 150, "All"]]
+    } );
+} );
+</script>
+<script>
+    $('.nav-link').on('click', function () {
+        $('.active-link').removeClass('active-link');
+        $(this).addClass('active-link');
+    });
+</script>
+<!---------------------moblie viwe--------------------->
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "260px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+</script>
+<!---------------------------end----------------->
+<script>
+    
+    $("#slideshow > div:gt(0)").hide();
+
+setInterval(function() {
+  $('#slideshow > div:first')
+    .fadeOut(1000)
+    .next()
+    .fadeIn(1000)
+    .end()
+    .appendTo('#slideshow');
+}, 5000);  
+
+$("#slideshow_mob > div:gt(0)").hide();
+
+setInterval(function() {
+  $('#slideshow_mob > div:first')
+    .fadeOut(500)
+    .next()
+    .fadeIn(500)
+    .end()
+    .appendTo('#slideshow_mob');
+}, 5000);  
+</script>
+	<!--<script>
+    $(document).ready(function(){
+        $("#myModal1").modal('show');
+    });
+    
+</script>-->
+</body>

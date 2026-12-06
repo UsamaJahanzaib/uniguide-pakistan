@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" href="/ThemeContent/images/PMDC Logo-Green.png" type="image/x-icon">
+    <link rel="icon" href="/ThemeContent/images/PMDC Logo-Green.png" type="image/x-icon">
+    <title>Pakistan Medical and Dental Council - Public Dental Colleges</title>
+
+    <!--  Google Font CSS  -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!--  Bootstrap CSS  -->
+    <link href="/ThemeContent/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+
+    <!-- Font awsome CSS -->
+    <link href="/ThemeContent/css/all.css" rel="stylesheet" type="text/css">
+
+    <!--  Owl Carousel CSS  -->
+    <link href="/ThemeContent/css/owl.carousel.css" rel="stylesheet" type="text/css">
+
+    <!--  Bxslider CSS  -->
+    <link href="/ThemeContent/css/jquery.bxslider.css" rel="stylesheet" type="text/css">
+
+    <!--  Custom CSS  -->
+    <link href="/ThemeContent/css/styles.css" rel="stylesheet" type="text/css">
+    <link href="/css/toastr.min.css" rel="stylesheet" type="text/css">
+    <link href="/css/carousel-style.css" rel="stylesheet" type="text/css">
+    <link href="https://cdn.datatables.net/1.12.1/css/dataTables.bootstrap5.min.css" rel="stylesheet" type="text/css">
+    <link href="/css/site.css" rel="stylesheet" type="text/css">
+    <link href="/css/c-style.css" rel="stylesheet" type="text/css">
+
+
+
+
+    <!--Google Fonts-->
+    <!--link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <!--Stylesheets-->
+    <style media="screen">
+
+
+        .popup {
+            background-color: #ffffff;
+            /*width: 420px;*/
+            padding: 5px 20px;
+            position: absolute;
+            transform: translate(-50%,-50%);
+            left: 50%;
+            top: 60%;
+            border-radius: 8px;
+            font-family: "Poppins",sans-serif;
+            display: none;
+            text-align: center;
+            border: solid 5px #1aabe9;
+        }
+
+            .popup button {
+                display: block;
+                margin: 0 0 10px auto;
+                background-color: transparent;
+                font-size: 20px;
+                color: #000000;
+                background: #ffffff;
+                border-radius: 100%;
+                width: 30px;
+                height: 30px;
+                border: none;
+                outline: none;
+                cursor: pointer;
+            }
+
+            .popup h4 {
+                margin-top: -20px;
+            }
+
+            .popup p {
+                font-size: 14px;
+                text-align: justify;
+                margin: 20px 0;
+                line-height: 25px;
+            }
+
+        .popup a {
+            display: block;
+            width: 150px;
+            position: relative;
+            margin: 10px auto;
+            text-align: center;
+                background-color: #1aabe9;
+            border-radius: 20px;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 0;
+        }
+
+        .popup img
+        {
+
+        }
+
+
+        .dropdown-submenu {
+            position: relative;
+        }
+
+            /* hide submenu initially */
+            .dropdown-submenu > .dropdown-menu {
+                top: 0;
+                left: 100%;
+                margin-top: -1px;
+                opacity: 0;
+                transform: translateX(10px);
+                transition: all 0.3s ease;
+                display: block;
+                visibility: hidden;
+            }
+
+            /* show ONLY direct child submenu */
+            .dropdown-submenu:hover > .dropdown-menu {
+                opacity: 1;
+                transform: translateX(0);
+                visibility: visible;
+            }
+
+
+        .close_menu {
+            position: absolute; /* position relative to menu container */
+            top: -40px; /* adjust as needed */
+            right: 10px; /* adjust as needed */
+            z-index: 9999; /* higher than the menu */
+        }
+
+        #topMenuWrapper {
+            position: relative; /* make menu the reference for absolute positioning */
+            z-index: 1000; /* menu itself */
+        }
+
+
+
+
+
+
+        /* Show dropdown on hover (desktop only) */
+        @media (min-width: 992px) {
+
+            .main_menu_list .dropdown:hover > .dropdown-menu {
+                display: block;
+            }
+
+            .dropdown-menu {
+                display: none;
+            }
+
+            `
+            /* Submenu positioning */
+            .dropdown-submenu {
+                position: relative;
+            }
+
+            .dropdown-submenu .dropdown-menu {
+                left: 100%;
+                top: 0;
+            }
+
+            .dropdown-submenu:hover > .dropdown-menu {
+                display: block;
+            }
+        }
+
+    </style>
+
+
+</head>
+
+<script language="javascript">
+
+    document.addEventListener('click', function(e) {
+      const menuWrapper = document.querySelector('.main_menu');
+
+      // If click is outside the menu
+      if (!menuWrapper.contains(e.target)) {
+        // Close all dropdown menus
+        menuWrapper.querySelectorAll('.dropdown-menu.show').forEach(menu => {
+          menu.classList.remove('show');
+        });
+      }
+    });
+
+
+            document.querySelectorAll('.dropdown-submenu > a').forEach(item => {
+                item.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const submenu = document.querySelector(this.getAttribute('data-bs-target'));
+                    submenu.classList.toggle('show');
+
+                    // optional: close sibling submenus at the same level
+                    const siblings = Array.from(this.parentElement.parentElement.children)
+                        .filter(li => li !== this.parentElement)
+                        .map(li => li.querySelector('.dropdown-menu.collapse'));
+                    siblings.forEach(s => s?.classList.remove('show'));
+                });
+            });
+</script>
+
+
+<body class="Customscrollbar" id="style-7">
+    <header b-xd8vmh0iet>
+        <div b-xd8vmh0iet class="container_large">
+            <div b-xd8vmh0iet class="header_row">
+                <div b-xd8vmh0iet class="head_left_col">
+                    <div b-xd8vmh0iet class="logo">
+                        <a b-xd8vmh0iet href="/">
+                            <img src="/ThemeContent/images/PMDC Logo-Green.png" class="img-fluid desktop_logo" alt="">
+                            <img src="/ThemeContent/images/PMDC Logo-Green.png" class="img-fluid mobile_logo" alt="">
+                        </a>
+                        </a>
+                    </div>
+                </div>
+                <div b-xd8vmh0iet class="head_right_col">
+                    <div b-xd8vmh0iet class="head_top">
+                        <a b-xd8vmh0iet href="/"><h2 b-xd8vmh0iet style="font-weight:600;">Pakistan Medical and Dental Council</h2></a>
+                        <div b-xd8vmh0iet class="head_top_quick_links">
+
+
+
+                            <div b-xd8vmh0iet b-uqi2nkv6u9 class="search-box">
+                                <button b-xd8vmh0iet b-uqi2nkv6u9 class="btn-search"><i b-xd8vmh0iet b-uqi2nkv6u9 class="fas fa-search"></i></button>
+                                <input b-xd8vmh0iet b-uqi2nkv6u9 type="text" class="input-search" id="searchBox" placeholder="  Type to Search...">
+                            </div>
+
+                            <div b-xd8vmh0iet class="head_social_links" style="display:block;">
+                                <a b-xd8vmh0iet href="https://x.com/pmdcofficial" target="_blank"><i b-xd8vmh0iet class="fa-brands fa-twitter"></i></a>
+                                <a b-xd8vmh0iet href="https://www.facebook.com/PakMedicalCommission" target="_blank"><i b-xd8vmh0iet class="fa-brands fa-facebook-f"></i></a>
+                                <div b-xd8vmh0iet class="hamburger_icon"><button b-xd8vmh0iet type="button" id="menu_icon"><i b-xd8vmh0iet class="fa-solid fa-bars"></i></button></div>
+                            </div>
+
+                            <ul b-xd8vmh0iet>
+
+
+                                <!--<li><a href="#">033-1100-6191</a></li> b-xd8vmh0iet-->
+
+                                <li b-xd8vmh0iet><a b-xd8vmh0iet href="/ContactUs">Helpline</a></li>
+                                <!--<li><a href="/ContactUs/Complaint">Complaint</a></li> b-xd8vmh0iet-->
+                            </ul>
+                        </div>
+                    </div>
+                    <span b-xd8vmh0iet>(Successor of Pakistan Medical Commission)</span>
+
+                    <div b-xd8vmh0iet class="header_bottom_main" style="  align-items: center; justify-content: space-between; border-top: 1px solid #DCE0E5;">
+                        <div b-xd8vmh0iet class="head_bottom">
+                            <div b-xd8vmh0iet class="main_menu">
+                                <ul b-xd8vmh0iet b-uqi2nkv6u9="" class="main_menu_list">
+                                    <li b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown">
+                                        <a b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-toggle" href="#" role="button" id="menuone" data-bs-toggle="dropdown" aria-expanded="false">
+                                            About Us
+                                        </a>
+                                        <ul b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-menu" aria-labelledby="menuone">
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Commission/PresidentMessage">President Message</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Commission/MedicalAndDental">Medical & Dental Council</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Commission/NationalMedicalAndDentalAcademicBoard">National Medical & Dental Academic Board</a></li> 
+                                          
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Gallery">Gallery</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Home/FAQs">FAQ's</a></li>
+                                        </ul>
+                                    </li>
+                                    <li b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown">
+                                        <a b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-toggle" href="#" role="button" id="menutwo" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Publications
+                                        </a>
+                                        <ul b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-menu" aria-labelledby="menutwo">
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/DCDecisions">DC Decisions</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/PMCLawJournal">PMDC Law Journal</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/OfficialLetters">PMDC Recognized Journals</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/Orders">Orders</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/PressReleases">Press Releases</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/home/PublicAnnouncement">Public Announcements</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/Standards">Accreditation Standards</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/Tenders">Tender Ads</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/TenderDocuments">Tender Documents </a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/Syllabus">Syllabi</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/MinutesAndDecisions">Council Decisions</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/Publication/LawsAndRegulations">Laws & Regulations</a></li>
+                                            <li b-xd8vmh0iet><a b-xd8vmh0iet href="/home/AllTickers">View All Tickers</a></li>
+                                        </ul>
+                                    </li>
+                                    <li b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown">
+                                        <a b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-toggle" href="#" role="button" id="menuthree" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Institutions &amp; Qualifications
+                                        </a>
+                                        
+                                        <ul b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-menu" aria-labelledby="menuthree">
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/colleges">Institutions &amp; Qualifications</a></li>
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Documents/Others/Recognized Pakistani PGQs 01.10.2026.pdf">Pakistani PG Qualifications</a></li>
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Colleges/ForeignAdditionalMedical">Foreign PG Qualifications</a></li>
+                                </ul>
+                                    </li>
+                                    <li b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown">
+                                        <a b-xd8vmh0iet b-uqi2nkv6u9="" class="" href="/Publication/Standards" role="button" id="menufour" aria-expanded="false">
+                                            Accreditation Standards
+                                        </a>
+                                        
+                                    </li>
+                                    <!-- Latest News and Events -->
+
+                                    <li b-xd8vmh0iet class="dropdown">
+                                        <a b-xd8vmh0iet class="dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#LatestNewsandEventsMenu">
+                                            Latest News and Events
+                                        </a>
+                                        <ul b-xd8vmh0iet class="dropdown-menu collapse" id="LatestNewsandEventsMenu">
+
+                                                        <li b-xd8vmh0iet class="dropdown-submenu">
+                                                            <a b-xd8vmh0iet class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#Menu_1">
+                                                                General
+                                                            </a>
+
+                                                            <ul b-xd8vmh0iet class="dropdown-menu collapse" id="Menu_1">
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Home/LatestNews?Id=1">Public Announcements</a></li>
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Publication/PressReleases?Id=1">Press Releases</a></li>
+                                                            </ul>
+                                                        </li>
+                                                        <li b-xd8vmh0iet class="dropdown-submenu">
+                                                            <a b-xd8vmh0iet class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#Menu_2">
+                                                                Examination
+                                                            </a>
+
+                                                            <ul b-xd8vmh0iet class="dropdown-menu collapse" id="Menu_2">
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Home/LatestNews?Id=2">Public Announcements</a></li>
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Publication/PressReleases?Id=2">Press Releases</a></li>
+                                                            </ul>
+                                                        </li>
+                                                        <li b-xd8vmh0iet class="dropdown-submenu">
+                                                            <a b-xd8vmh0iet class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#Menu_3">
+                                                                Student Registration
+                                                            </a>
+
+                                                            <ul b-xd8vmh0iet class="dropdown-menu collapse" id="Menu_3">
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Home/LatestNews?Id=3">Public Announcements</a></li>
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Publication/PressReleases?Id=3">Press Releases</a></li>
+                                                            </ul>
+                                                        </li>
+                                                        <li b-xd8vmh0iet class="dropdown-submenu">
+                                                            <a b-xd8vmh0iet class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="collapse" data-bs-target="#Menu_4">
+                                                                Licensing
+                                                            </a>
+
+                                                            <ul b-xd8vmh0iet class="dropdown-menu collapse" id="Menu_4">
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Home/LatestNews?Id=4">Public Announcements</a></li>
+                                                                <li b-xd8vmh0iet><a b-xd8vmh0iet class="dropdown-item" href="/Publication/PressReleases?Id=4">Press Releases</a></li>
+                                                            </ul>
+                                                        </li>
+
+                                        </ul>
+                                                                                
+
+                                    </li>
+
+                                    
+                                    <li b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown">
+                                        <a b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-toggle" href="#" role="button" id="menufour" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Results
+                                        </a>
+                                        <ul b-xd8vmh0iet b-uqi2nkv6u9="" class="dropdown-menu" aria-labelledby="menufour">
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/result/MDCATResult">MDCAT Results</a></li>
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/result/NEBResult">NEB Results</a></li>
+                                            <li b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet b-uqi2nkv6u9="" href="/result/NLEStepOne">NRE Step 1 Results</a></li>
+
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+
+
+
+                            <div b-xd8vmh0iet class="call_to_action">
+                                <div b-xd8vmh0iet class="call_to_action_icon"><a b-xd8vmh0iet b-uqi2nkv6u9="" title="Register Complaints" href="/ContactUs"><img src="/ThemeContent/images/cms-icon.svg" alt=""></a></div>
+                                </div>
+
+                           </div>
+
+                            <!-- Sidebar Close -->
+                            <div b-xd8vmh0iet class="close_menu"><button b-xd8vmh0iet type="button" id="close_icon"><i b-xd8vmh0iet class="fa-solid fa-xmark"></i></button></div>
+                        </div>
+                        <!-- Menu Icon -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <div b-xd8vmh0iet class="off_canvars_overlay" id="off_canvars_overlay"></div>
+    <input b-xd8vmh0iet type="hidden" , id="HighLightWord" , />
+    <input b-xd8vmh0iet type="hidden" , id="HighLightWordId" , />
+    <!-- Ticker Starts Here -->
+    <!-- Ticker Ends Here -->
+    <!--  Header Ends Here  -->
+    <section class="ticker_wrapper">
+    <marquee width="100%" direction="left" id="news">
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Implementation of Mental Health Screening Counselling services
+                    <a href="/Documents/Others/Implementation of Mental Health Screening Counselling services.pdf">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Doctors Alert: Unrecognized Postgraduate Programs in Medicine &amp; Dentistry
+                    <a href="/Documents/Others/Doctor-Alert-UnRecognized-PG-Programmes.jpeg">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Doctors Alert: Unrecognized Postgraduate Programs
+                    <a href="/Documents/Others/Doctors-Alert-Unrecognized-Postgraduate-Programs.jpeg">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                TUITION FEE-NOTIFICATION
+                    <a href="/Documents/Others/tution%20fee%20notfication%2011-03-2026.pdf">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Stand Alone Hospitals Approved for the House Job
+                    <a href="/Documents/Others/Stand Alone Hospitals Approved for the House Job (Final Updated list) 07-11-2025.pdf">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Recognised Institutes with attached Hospitals
+                    <a href="/Documents/Others/Recognised Institutes with attached Hospitals (Final List )  07-11-2025 for web -.pdf">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Recognized Foreign PG Qualifications
+                    <a href="/Documents/Others/Notified Foreign qualifications.pdf">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                PG Equivalence Form
+                    <a href="/Documents/Others/img00003.pdf&#x9;">&nbsp;Click Here.</a>
+            </div>
+            <div class="ticker__item" onMouseOver="document.getElementById('news').stop();" onMouseOut="document.getElementById('news').start();">
+                Recognized Pakistani Qualifications
+                    <a href="/Documents/Others/Recognized Pakistani PGQs 01.10.2026.pdf">&nbsp;Click Here.</a>
+            </div>
+    </marquee>
+</section>
+
+<section class="inner_banner">
+    <div class="container_large">
+        <h1>Public Dental Colleges</h1>
+        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Public Dental Colleges</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<section class="default_wrapper search_class">
+    <div class="container_large">
+        <div class="row">
+            <div class="col-lg-8 col-md-12">
+                <div class="card mb-2 border-0 shadow border-white">
+                    <!-- Card body START -->
+                    <div class="card-body">
+                        <div class="main-panel">
+                            <div class="content-wrapper">
+                            </div>
+                            <div class="card">
+                                <div class="card-body">
+
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="table-responsive table-hover ">
+                                                <div id="order-listing_wrapper" class="dataTables_wrapper container-fluid dt-bootstrap4 no-footer">
+                                                    <div class="row">
+                                                        <div class="col-sm-12">
+															<table id="Colleges" class="table table-hover no-footer" role="grid" aria-describedby="order-listing_info">
+																<thead>
+																	<tr>
+																		<th>Province</th>
+																		<th>College Name</th>
+																		<th>City</th>
+																		<th>Seat Allocation</th>
+																	</tr>
+																</thead>
+																<tbody>
+																	<tr>
+																		<td>BALOCHISTAN</td>
+																		<td>Dental Section, Bolan Medical College</td>
+																		<td>Quetta</td>
+																		<td>25</td>
+																	</tr>
+																	<tr>
+																		<td>KPK</td>
+																		<td>Bacha Khan Dental College</td>
+																		<td>Mardan</td>
+																		<td>25</td>
+																	</tr>
+																	<tr>
+																		<td>KPK</td>
+																		<td>Dental College, Ayub Medical College</td>
+																		<td>Abbottabad</td>
+																		<td>25</td>
+																	</tr>
+																	<tr>
+																		<td>KPK</td>
+																		<td>Khyber College of Dentistry</td>
+																		<td>Peshawar</td>
+																		<td>80</td>
+																	</tr>
+																	<tr>
+																		<td>KPK</td>
+																		<td>KMU Institute of Dental Sciences/ KIDS</td>
+																		<td>Kohat</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>KPK</td>
+																		<td>Saidu College of Dentistry</td>
+																		<td>Swat</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>PUNJAB</td>
+																		<td>de'Montmorency College of Dentistry</td>
+																		<td>Lahore</td>
+																		<td>100</td>
+																	</tr>
+																	<tr>
+																		<td>PUNJAB</td>
+																		<td>Dental Section, Army Medical College</td>
+																		<td>Rawalpindi</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>PUNJAB</td>
+																		<td>Dental Section, Punjab Medical College</td>
+																		<td>Faisalabad</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>PUNJAB</td>
+																		<td>Institute of Dentistry, Nishtar Medical College</td>
+																		<td>Multan</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Bibi Aseefa Dental College</td>
+																		<td>Larkana</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Dental College, Dow International Medical College</td>
+																		<td>Karachi</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Dental Department, Karachi Medical & Dental College</td>
+																		<td>Karachi</td>
+																		<td>100</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Dr. Ishratul Ebad Institute of Oral Health Sciences</td>
+																		<td>Karachi</td>
+																		<td>100</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Faculty of Dentistry, Liaquat University of Medical & Health Sciences</td>
+																		<td>Jamshoro</td>
+																		<td>100</td>
+																	</tr>
+																	<tr>
+																		<td>SINDH</td>
+																		<td>Sindh Institute of Oral Health Sciences/ JSMU</td>
+																		<td>Karachi</td>
+																		<td>50</td>
+																	</tr>
+																	<tr>
+																		<td>PUNJAB</td>
+																		<td>School of Dentistry, Shaheed Zulfiqar Ali Bhutto Medical University</td>
+																		<td>ISLAMABAD</td>
+																		<td>50</td>
+																	</tr>
+																</tbody>
+															</table>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-12">
+                <div class="sidebar">
+    <div class="sidebar_col">
+        <a href="https://portal.pmdc.pk" target="_blank">
+            <div class="sidebar_col_icon">
+                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78.46213 100.51318">
+                    <defs>
+                        <style>
+                            .cls-1 {
+                                fill: #0a65a0;
+                            }</style>
+                    </defs>
+                    <path id="Path_2668" data-name="Path 2668" class="cls-1" d="M41.28392.00024c1.708.36109,3.46289.6001,5.11889,1.105,9.91211,3.053,16.2,11.86207,15.37989,21.448-.8,9.37989-8.519,17.18994-18.637,18.854-12.623,2.075-24.69995-6.157-26.293-17.92408-1.55811-11.512,7.1831-21.866,19.6831-23.321A5.75042,5.75042,0,0,0,37.219,0Z" />
+                    <path id="Path_2669" data-name="Path 2669" class="cls-1" d="M54.90306,67.46216c3.363,2.979,6.36108,6.126,8,10.24194a9.80013,9.80013,0,0,1,.42993,1.342c.8,3.34912-.365,5.5-3.679,6.80005-1.458.573-2.029,1.60889-1.52587,2.77.47607,1.1001,1.65991,1.46191,3.063.94507,5.417-2,7.7229-6.62012,6.0271-12.17212-1.2-3.939-3.69409-7.136-6.552-10.1001-.8-.82593-1.68408-1.574-2.5-2.385a1.24705,1.24705,0,0,1-.41894-.771,44.4164,44.4164,0,0,0-1.533-11.58692,3.53369,3.53369,0,0,1-.033-.37988,5.16661,5.16661,0,0,1,.533.17407c12.25,5.6001,19.55688,14.759,21.36792,27.65088.51806,3.69312.28589,7.48389.35595,11.231.043,2.25.01709,4.5.00611,6.75195-.009,1.821-.7771,2.53906-2.6919,2.53906H2.73045c-1.8501,0-2.66089-.69189-2.655-2.36889.01807-5.469-.26806-10.96289.169-16.39991,1.04492-13.042,8.116-22.42089,20.17505-28.845-.12207.45508-.15894.678-.24.885a93.60589,93.60589,0,0,0-5.21607,19.46509c-.106.657-.41089.854-.98706,1.043a8.1628,8.1628,0,0,0-5.738,8.72607,8.461,8.461,0,0,0,7.25293,7.14209,8.679,8.679,0,0,0,9.575-5.927,8.11194,8.11194,0,0,0-5.0249-9.76806c-.3-.11792-.6001-.22193-1.05591-.387.54-2.56689,1.021-5.13891,1.626-7.68408a76.441,76.441,0,0,1,5.11792-14.91894,1.52833,1.52833,0,0,1,.92407-.78394,64.11,64.11,0,0,1,7.91309-1.23511c5.155-.26611,10.3269-.3601,15.42993.76612,1.05493.23291,1.62988.60009,1.80005,1.67407.55493,3.60791,1.188,7.20605,1.8,10.80688.11792.7-.2,1.04-.853,1.34693a34.36362,34.36362,0,0,0-10.644,7.3999,13.06287,13.06287,0,0,0-3.71289,7.19409,9.29965,9.29965,0,0,0,4.814,8.91211,2.175,2.175,0,0,0,2.648-.531,1.88,1.88,0,0,0-.2-2.63989c-.3-.282-.667-.5-.989-.76806a4.892,4.892,0,0,1-1.58594-6.30689,13.94992,13.94992,0,0,1,3.98706-4.927A34.66287,34.66287,0,0,1,54.90306,67.46216Z" />
+                </svg>
+            </div>
+            <div class="sidebar_col_text">Doctors Online</div>
+        </a>
+    </div>
+    <div class="sidebar_col">
+        <a href="https://institutions.pmdc.pk/" target="_blank">
+            <div class="sidebar_col_icon">
+                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 101.92255 101.92305">
+                    <defs>
+                        <style>
+                            .cls-1 {
+                                fill: #0a65a0;
+                            }</style>
+                    </defs>
+                    <g id="Group_2556" data-name="Group 2556"><path id="Path_2663" data-name="Path 2663" class="cls-1" d="M101.92255,30.851c-.671,1.754-1.968,2.359-3.808,2.358q-47.15112-.04-94.3-.011c-1.527,0-2.852-.291-3.53406-1.837a2.96106,2.96106,0,0,1,1.48194-3.9165l.02807-.01251q5.22089-2.979,10.457-5.932L48.64155.876c.512-.29,1.022-.584,1.533-.876h1.592q.6.335,1.192.671,23.37818,13.249,46.761,26.487a4.51389,4.51389,0,0,1,2.2,2.3Z" /><path id="Path_2664" data-name="Path 2664" class="cls-1" d="M101.92243,96.93207a15.43624,15.43624,0,0,1-.844,2,5.845,5.845,0,0,1-4.984,2.97c-.2.011-.4.006-.6.006H6.43244a6.012,6.012,0,0,1-6.41894-6.4c0-1.858-.012-3.715.005-5.573a10.53251,10.53251,0,0,1,.135-1.977,5.874,5.874,0,0,1,5.58106-4.8c.364-.019.729-.025,1.094-.025q44.133,0,88.266-.016c2.177,0,4.11.467,5.465,2.256a17.03751,17.03751,0,0,1,1.361,2.6Z" /><path id="Path_2665" data-name="Path 2665" class="cls-1" d="M92.27351,77.072H9.65656V39.244h18.715v31H41.54658V39.262h18.775v31H73.53266V39.244h18.741Z" /></g>
+                </svg>
+            </div>
+            <div class="sidebar_col_text">Institution Online</div>
+        </a>
+    </div>
+    <hr class="my-5">
+    <h3>Quick Links</h3>
+    <div class="sidebar_quick_links">
+        <ul>
+            <li><a href="/Publication/LawsAndRegulations">Laws & Regulations <i class="fa-solid fa-arrow-right"></i> </a></li>
+            <!--<li><a href="/Publication/OfficialLetters">Official Letters <i class="fa-solid fa-arrow-right"></i></a></li>-->
+            <li><a href="/Publication/OfficialLetters">Experience <i class="fa-solid fa-arrow-right"></i></a></li>
+            <li><a href="/Publication/DCDecisions">DC Decisions<i class="fa-solid fa-arrow-right"></i></a></li>
+            <li><a href="/ContactUs/Complaint">Complaint against Doctor<i class="fa-solid fa-arrow-right"></i></a></li>
+            <li><a href="/Publication/Tenders">Tenders <i class="fa-solid fa-arrow-right"></i></a></li>
+            <li><a href="/Publication/PressReleases">Press Releases <i class="fa-solid fa-arrow-right"></i></a></li>
+            <li><a href="/Publication/Syllabus">Syllabi <i class="fa-solid fa-arrow-right"></i></a></li>
+        </ul>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <div b-xd8vmh0iet class="modal fade" id="FeedBackM" tabindex="-1" aria-labelledby="FeedBackModal" aria-hidden="true">
+        <div b-xd8vmh0iet class="modal-dialog modal-dialog-centered">
+            <div b-xd8vmh0iet class="modal-content">
+                <div b-xd8vmh0iet class="modal-header">
+                    <h5 b-xd8vmh0iet class="modal-title" id="exampleModalLabel">Feedback</h5>
+                    <button b-xd8vmh0iet type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div b-xd8vmh0iet class="modal-body">
+                    <form>
+                        <input b-xd8vmh0iet id="FeedBackRating" value="" type="hidden" />
+                        <div b-xd8vmh0iet class="mb-3">
+                            <input b-xd8vmh0iet type="text" class="form-control" id="recipient-name" placeholder="Name" maxlength="10">
+                            <span b-xd8vmh0iet class="text-danger" id="recipient-error"></span>
+                        </div>
+                        <div b-xd8vmh0iet class="mb-3">
+                            <textarea b-xd8vmh0iet class="form-control" id="message-text" placeholder="Please enter your comment here" maxlength="350" rows="4"></textarea>
+                            <span b-xd8vmh0iet class="text-danger" id="message-error"></span>
+
+                        </div>
+                        <div b-xd8vmh0iet class="mb-3">
+                            <div b-xd8vmh0iet class="rating gold">
+                                <div b-xd8vmh0iet s="5"></div>
+                                <div b-xd8vmh0iet s="4"></div>
+                                <div b-xd8vmh0iet s="3"></div>
+                                <div b-xd8vmh0iet s="2"></div>
+                                <div b-xd8vmh0iet s="1"></div>
+                            </div>
+                            <div b-xd8vmh0iet style="text-align: center;">
+                                <span b-xd8vmh0iet class="text-danger" id="rating-error"></span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div b-xd8vmh0iet class="modal-footer">
+                    <button b-xd8vmh0iet type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button b-xd8vmh0iet type="button" class="btn btn-primary" id="btn-feedback">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--   Footer Start Here  -->
+
+    <footer b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-distributed">
+
+        <div b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-left ">
+            <div b-xd8vmh0iet b-uqi2nkv6u9="" class="total_doc" style=" display: flex; align-items: center;">
+                <div b-xd8vmh0iet b-uqi2nkv6u9="" class="total_doc_icon" style="margin-right:15px; margin-bottom:5px;"><img src="/ThemeContent/images/PMDC Logo-white.png" alt="" style="width:80px; height:80px; "></div>
+                <div b-xd8vmh0iet b-uqi2nkv6u9="" class="total_doc_content">
+
+                    <p b-xd8vmh0iet b-uqi2nkv6u9="">Pakistan Medical &amp; Dental Council</p>
+                </div>
+            </div>
+
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-links">
+
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/">Home</a>
+
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/LawsAndRegulations">Laws &amp; Regulations</a>
+
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/OfficialLetters">
+                    Experience
+                </a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/DCDecisions">DC Decisions</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/Tenders">Tenders</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/PressReleases">Press Releases</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Publication/Syllabus">Syllabi</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Career">Career Opportunities</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/Gallery">Gallery</a>
+                <a b-xd8vmh0iet b-uqi2nkv6u9="" href="/ContactUs">Contact</a>
+            </p>
+           
+        </div>
+
+        <div b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-center">
+            
+            <div b-xd8vmh0iet b-uqi2nkv6u9="">
+                <span b-xd8vmh0iet b-uqi2nkv6u9=""><i b-xd8vmh0iet b-uqi2nkv6u9="" class="fa-solid fa-location-dot"></i></span>
+                <p b-xd8vmh0iet b-uqi2nkv6u9="">Head Office: Mauve Area,<br b-xd8vmh0iet> G-10/4, Islamabad, Pakistan</p>
+            </div>
+
+            <div b-xd8vmh0iet b-uqi2nkv6u9="">
+                <i b-xd8vmh0iet b-uqi2nkv6u9="" class="fa fa-phone"></i>
+                <p b-xd8vmh0iet b-uqi2nkv6u9="">+92-51-9190000</p>
+            </div>
+
+            <div b-xd8vmh0iet b-uqi2nkv6u9="">
+                <i b-xd8vmh0iet b-uqi2nkv6u9="" class="fa-brands fa-twitter" style="font-size: 20px;"></i>
+                <p b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet href="https://x.com/pmdcofficial" target="_blank" style="color: white;">Twitter Official Account</a></p>
+            </div>
+
+
+            <div b-xd8vmh0iet b-uqi2nkv6u9="">
+                <i b-xd8vmh0iet b-uqi2nkv6u9="" class="fa-brands fa-facebook-f" style="font-size: 20px;"></i>
+                <p b-xd8vmh0iet b-uqi2nkv6u9=""><a b-xd8vmh0iet href="https://www.facebook.com/PakMedicalCommission" style="color: white;">Facebook Official Page</a></p>
+            </div>
+            <!--    <div b-uqi2nkv6u9="" class="footer-icons">
+                <a b-uqi2nkv6u9="" href="#" target="_blank"><i b-uqi2nkv6u9="" class="fa-brands fa-twitter"></i></a>
+               <a b-uqi2nkv6u9="" href="#" target="_blank"><i b-uqi2nkv6u9="" class="fa-brands fa-facebook-f"></i></a>
+            </div>
+
+           <div b-uqi2nkv6u9="">
+                <i b-uqi2nkv6u9="" class="fa-solid fa-fax"></i>
+                <p b-uqi2nkv6u9="">+92 51 9106159</p>
+              </div> -->
+
+
+        </div>
+
+        <div b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-right col-lg-4 col-md-12">
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-company-about">
+                <span b-xd8vmh0iet b-uqi2nkv6u9="">Regional Offices</span>
+            </p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white">Karachi Office</p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white; font-weight: normal;">+92-21-99261620</p>
+
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white">Lahore Office</p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white; font-weight: normal;">+92-42-99230105</p>
+
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white">Peshawar Office</p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white; font-weight: normal;">+92-91-5881144</p>
+
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white">Quetta Office</p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white; font-weight: normal;">+92-81-9213050</p>
+
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white">Hyderabad Office</p>
+            <p b-xd8vmh0iet b-uqi2nkv6u9="" style="color: white; font-weight: normal;">+92-22-9213123</p>
+
+            
+
+
+
+        </div>
+    </footer>
+    <footer b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-bottom">
+        <p b-xd8vmh0iet b-uqi2nkv6u9="" class="footer-company-name"><span b-xd8vmh0iet b-uqi2nkv6u9="">Copyright ©2023, </span>Pakistan Medical and Dental Council. All rights reserved.</p>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+    <!--   Footer Ends Here  -->
+    <!-- JS   -->
+    <script src="/js/jquery-3.6.0.min.js"></script>
+    <script src="/ThemeContent/js/bootstrap.bundle.min.js"></script>
+    <script src="/ThemeContent/js/owl.carousel.min.js"></script>
+    <script src="/ThemeContent/js/jquery.bxslider.min.js"></script>
+    <script src="/ThemeContent/js/theme-scripts.js"></script>
+    <script src="/js/jquery.dataTables.min.js"></script>
+    <script src="/js/dataTables.bootstrap5.min.js"></script>
+    <script src="/js/toastr.min.js"></script>
+    <script src="/js/site.js"></script>
+    <script src="/js/jquery.maskedinput.min.js"></script>
+    <script src="/js/jquery.mask.js"></script>
+    <script>
+
+
+        $(document).ready(function () {
+
+            if ($("#HighLightWord").val()) {
+                $(".ticker_wrapper,.home_banner,main,.search_class").find(".highlight").removeClass("highlight");
+
+                var searchword = $("#HighLightWord").val();
+
+                var custfilter = new RegExp(searchword, "ig");
+                var repstr = "<span class='highlight'>" + searchword + "</span>";
+
+                if (searchword != "") {
+                    $('.ticker_wrapper,.home_banner,main,.search_class').each(function () {
+                        $(this).html($(this).html().replace(custfilter, repstr));
+                    })
+                }
+            }
+            if ($("#HighLightWordId").val()) {
+                var tabId = "#" + $("#HighLightWordId").val();
+                console.log(tabId)
+                $('.card-body').animate({
+                    scrollTop: $(tabId).offset().top
+                }, 'slow');
+                if ($(tabId).hasClass('fn-PolicyDD')) {
+                    $(tabId).find('button').click();
+                }
+            }
+
+            $.ajax({
+                type: 'Get',
+                url: "/home/GetSeoTags",
+                cache: false,
+                beforeSend: function () { },
+                complete: function () { },
+                success: function (result) {
+                    if (result.status == true) {
+                        if (result.data != null) {
+                            $("head").append(`<meta name="Description" content="${result.data.description}"><meta name="keywords" content="${result.data.keywords}">`);
+                        }
+                    }
+                    else {
+                        console.log(result.Message);
+                    }
+                },
+                error: function () {
+                    console.log("Something went wrong please try again later.");
+                }
+            });
+        });
+
+        //function toggleSearch() {
+        //    var x = document.getElementById("searchBox");
+        //    var i = document.getElementById("searchIcon");
+        //    if (x.style.display === "none") {
+        //        x.style.display = "block";
+        //        i.style.display = "none";
+        //    } else {
+        //        x.style.display = "none";
+        //        i.style.display = "block";
+        //    }
+        //}
+
+        //var input = document.getElementById("searchBox");
+        //input.addEventListener("keypress", function (event) {
+        //    if (event.key === "Enter") {
+        //        event.preventDefault();
+        //        toggleSearch();
+        //        window.location.href = '/Search/index?keyword=' + $("#searchBox").val();
+        //    }
+        //});
+        //
+        $(".btn-search").on('click', function (e) {
+            if ($("#searchBox").val().trim().length > 0) {
+                event.preventDefault();
+                window.location.href = '/Search/index?keyword=' + $("#searchBox").val();
+            }
+
+        });
+        $("#searchBox").on("keypress", function (event) {
+            if (event.key === "Enter") {
+                if ($("#searchBox").val().trim().length > 0) {
+                    event.preventDefault();
+                    window.location.href = '/Search/index?keyword=' + $("#searchBox").val();
+                }
+            }
+        });
+
+
+        $("#btn-feedback").on('click', function (e) {
+            if ($("#recipient-name").val() == '' || $("#recipient-name").val().trim().length < 0) {
+                $("#recipient-error").text("Name is requird.");
+                return false;
+
+            }
+            if ($("#message-text").val() == '' || $("#message-text").val().trim().length < 0) {
+                $("#message-error").text("Message is requird.");
+                return false;
+            }
+            if ($("#FeedBackRating").val() == '' || $("#FeedBackRating").val().trim().length < 0) {
+                $("#rating-error").text("Ratting is requird.");
+                return false;
+            }
+            $.ajax({
+                type: 'POST',
+                url: "home/FeedbackPost?Name=" + $("#recipient-name").val() + "&Message=" + $("#message-text").val() + "&Rating=" + $("#FeedBackRating").val(),
+                cache: false,
+                beforeSend: function () { $('#btn-feedback').html(`<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>  submitting`); },
+                complete: function () { },
+                success: function (result) {
+                    console.log(result)
+                    if (result.status == true) {
+                        toastr.success(result.message);
+                        $('#FeedBackM').modal('hide');
+                        $('#btn-feedback').html('Send feedback');
+                        $(".star").each(function () {
+                            if ($(this).addClass("selected"))
+                                $(this).removeClass("selected");
+                        });
+                    }
+                },
+                error: function () {
+                    $('#btn-feedback').html('Send feedback');
+                    toastr.error("Something went wrong please try again later.");
+                }
+            });
+        });
+
+        $('#FeedBackM').on('hidden.bs.modal', function (event) {
+            $("#recipient-error").text("");
+            $("#message-error").text("");
+            $("#rating-error").text("");
+            $("#recipient-name").val('')
+            $("#message-text").val('')
+            $('.star').removeClass('selected');
+        });
+        $("#recipient-name").on('keyup', function () {
+            $("#recipient-error").text("");
+        })
+        $("#message-text").on('keyup', function () {
+            $("#message-error").text("");
+        })
+        $(".star").on('click', function () {
+            $("#rating-error").text("");
+        })
+
+        $("#btn-fbmdoal").on('click', function (e) {
+            $('#FeedBackM').modal('toggle');
+        });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WZDZ7BFCM9"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-WZDZ7BFCM9');</script>
+    
+    <script>
+        $('#Colleges').DataTable({
+            language: {
+                search: "_INPUT_",
+                searchPlaceholder: "Search..."
+            }
+        });
+    </script>
+    
+</body>
+</html>

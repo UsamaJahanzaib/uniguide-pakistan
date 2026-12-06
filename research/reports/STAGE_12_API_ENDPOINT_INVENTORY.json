@@ -1,0 +1,391 @@
+{
+  "total_endpoints": 30,
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/institutions",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Create Institution",
+      "requires_auth": true,
+      "response_codes": [
+        "201",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/jobs",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Get Jobs",
+      "requires_auth": true,
+      "response_codes": [
+        "200"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/revisions/{entity_type}/{entity_id}",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Create Revision",
+      "requires_auth": true,
+      "response_codes": [
+        "201",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/revisions/{revision_id}/approve",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Approve Revision",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/revisions/{revision_id}/publish",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Publish Revision",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/revisions/{revision_id}/reject",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Reject Revision",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/workflow/{entity_type}/{entity_id}/approve",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Approve Record",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/workflow/{entity_type}/{entity_id}/archive",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Archive Record",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/workflow/{entity_type}/{entity_id}/publish",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Publish Record",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/workflow/{entity_type}/{entity_id}/reject",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Reject Record",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/workflow/{entity_type}/{entity_id}/submit",
+      "tags": [
+        "admin-publication"
+      ],
+      "summary": "Submit Record",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "tags": [
+        "auth"
+      ],
+      "summary": "Login",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/logout",
+      "tags": [
+        "auth"
+      ],
+      "summary": "Logout",
+      "requires_auth": true,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/me",
+      "tags": [
+        "auth"
+      ],
+      "summary": "Me",
+      "requires_auth": true,
+      "response_codes": [
+        "200"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/refresh",
+      "tags": [
+        "auth"
+      ],
+      "summary": "Refresh",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/health",
+      "tags": [
+        "health"
+      ],
+      "summary": "Health Check",
+      "requires_auth": false,
+      "response_codes": [
+        "200"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/accreditations",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "List Accreditations",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/admissions",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "List Admissions",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/campuses/{campus_id}",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Get Campus Detail",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/public/compare",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Compare Entities",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/fees",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "List Fees",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/offerings",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "List Offerings",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/programs",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Search Programs",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/programs/{program_id}",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Get Program Detail",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/programs/{program_id}/eligibility",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Get Program Eligibility",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/scholarships",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "List Scholarships",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/universities",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Search Universities",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/universities/{slug}",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Get University Detail",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/public/universities/{slug}/campuses",
+      "tags": [
+        "public-read"
+      ],
+      "summary": "Get University Campuses",
+      "requires_auth": false,
+      "response_codes": [
+        "200",
+        "422"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/ready",
+      "tags": [
+        "health"
+      ],
+      "summary": "Readiness Check",
+      "requires_auth": false,
+      "response_codes": [
+        "200"
+      ]
+    }
+  ]
+}

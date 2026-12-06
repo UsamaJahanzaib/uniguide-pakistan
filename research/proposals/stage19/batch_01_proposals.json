@@ -1,0 +1,230 @@
+{
+  "batch_number": 1,
+  "batch_size": 10,
+  "retrieval_date": "2026-12-06",
+  "extraction_method": "Headless browser DOM extraction + HTTP/HTML verification",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "directory_index": 1,
+      "canonical_name": "Abasyn University",
+      "official_website_url": "https://www.abasyn.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {
+          "name": "Peshawar Campus",
+          "address": "Ring Road, Peshawar",
+          "source_url": "https://www.abasyn.edu.pk/contact-us",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "program_counts": {"undergraduate": 37, "graduate": 22, "doctoral": 6, "total": 65},
+      "proposed_programs_sample": [
+        "BSCS", "BSSE", "BS Computer Engineering", "BSAI", "BSDS", "BS Cyber Security",
+        "BE Electrical Engineering", "B.Sc Civil Engineering", "BBA", "Pharm-D (5-Yr)",
+        "DPT (5-Yr)", "BS Nursing (4-Yr)", "MSCS", "MSSE", "MBA", "M.Phil Economics",
+        "PhD Education", "PhD Pharmacy", "PhD Microbiology", "PhD Management Sciences",
+        "PhD Computer Science", "PhD Electrical Engineering"
+      ],
+      "eligibility_summary": "Min 50% marks for BS; min 60% for Engineering/Pharm-D/DPT; 16-yr + 2.0/4.0 CGPA or 50% + GRE/GAT for Grad.",
+      "admissions_summary": "Fall (Open Jul, Deadline Aug, Classes Oct) & Spring (Open Jan, Deadline Feb, Classes Mar).",
+      "fees_summary": "Fall 2026 Peshawar Campus: BSCS/BSSE/BSAI 1st Sem Rs. 121,000 (Whole Rs. 968,000); Pharm-D 1st Sem Rs. 190,000; MS/MBA 1st Sem Rs. 97,000; PhD 1st Sem Rs. 120,000.",
+      "scholarships_summary": "70% tuition waiver (>=65% HSSC), 50% (>60% to <65%) on eligible BS programs; 30% Govt employee child waiver.",
+      "source_urls": [
+        "https://www.abasyn.edu.pk/programs",
+        "https://www.abasyn.edu.pk/graduateprograms",
+        "https://www.abasyn.edu.pk/postgraduateprograms",
+        "https://www.abasyn.edu.pk/eligibility-criteria",
+        "https://www.abasyn.edu.pk/fee-structure",
+        "https://www.abasyn.edu.pk/scholarship"
+      ]
+    },
+    {
+      "directory_index": 2,
+      "canonical_name": "Abbottabad University of Science and Technology (AUST)",
+      "official_website_url": "https://aust.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH",
+      "source_urls": [
+        "https://mis.aust.edu.pk/admission/",
+        "https://aust.edu.pk/department-activities/",
+        "https://aust.edu.pk/wp-content/uploads/2026/10/CamScanner-14-10-2026-15.20.pdf"
+      ],
+      "notes": "Admission portal and Oct 2026 scanned PDF fee notice found (PDF download timed out); requires manual OCR."
+    },
+    {
+      "directory_index": 3,
+      "canonical_name": "Abdul Wali Khan University",
+      "official_website_url": "https://awkum.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {
+          "name": "Garden Campus, Mardan",
+          "address": "Abdul Wali Khan University Mardan, KP 23200",
+          "source_url": "https://awkum.edu.pk/contact/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "program_counts": {"undergraduate": 35, "graduate": 20, "total": 55},
+      "eligibility_summary": "Min 45% (2nd Div) Intermediate for general UG; min 60% Pre-Medical for Pharm-D; LAT mandatory for LLB (5-Yr); min 45% BA/BSc for Grad.",
+      "admissions_summary": "Spring 2027 admissions announced Dec 5, 2026; portal admissions.awkum.edu.pk failed SSL cert.",
+      "fees_summary": "MS/MPhil/PhD, ADP Online, MSc/MA/MCS, Private fee accordions on /admissions/fee-structure/ (Google Drive PDF).",
+      "scholarships_summary": "AWKUM Own Source Scholarship, SWEF, HEC Scholarships.",
+      "unavailable_subpages": [
+        "https://awkum.edu.pk/admissions/ms-mphil-phd-program/ (HTTP 404)",
+        "https://admissions.awkum.edu.pk/ (ERR_CERT_AUTHORITY_INVALID)"
+      ],
+      "source_urls": [
+        "https://awkum.edu.pk/admissions/undergraduate-program-details/",
+        "https://awkum.edu.pk/admissions/graduate-program/",
+        "https://awkum.edu.pk/admissions/fee-structure/",
+        "https://awkum.edu.pk/admissions/scholarships/"
+      ]
+    },
+    {
+      "directory_index": 4,
+      "canonical_name": "Adam Institute of Social & Management Science (AISMS), Karachi",
+      "official_website_url": "https://aisms.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "CONFLICTING_OFFICIAL_EVIDENCE",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {
+          "name": "S.I.T.E. Campus, Karachi",
+          "address": "Plot LC-2A/63, Off Fakhruddin Valika Road, S.I.T.E., Karachi",
+          "source_url": "https://aisms.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "program_counts": {"undergraduate": 2, "total": 2},
+      "proposed_programs_sample": ["BBA", "BS Islamic Studies"],
+      "eligibility_summary": "Academic eligibility + aptitude test + interview; IBCC equivalence where applicable; MOFA NOC for international.",
+      "admissions_summary": "Fall 2026 Class Timetable published (BBA & BS Islamic Studies Boys/Girls sections).",
+      "fees_summary": "Page <title> says 2024-25 while heading says 2026-27: Tuition Rs. 60,000/sem (6 courses), Admission Rs. 5,000, Security Rs. 5,000, Exam Rs. 5,000/sem.",
+      "scholarships_summary": "Merit scholarships, customized financial assistance, Qarz-e-Hasna.",
+      "source_urls": [
+        "https://aisms.edu.pk/AdmissionPolicy",
+        "https://aisms.edu.pk/FeeStructure",
+        "https://aisms.edu.pk/AcademicCalendar"
+      ]
+    },
+    {
+      "directory_index": 7,
+      "canonical_name": "Al-Ghazali University",
+      "official_website_url": "http://www.alghazaliuniversity.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Loads cPanel default server misconfiguration page ('SORRY!'); no university content accessible."
+    },
+    {
+      "directory_index": 8,
+      "canonical_name": "Al-Hamd Islamic University",
+      "official_website_url": "https://aiu.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {"name": "Quetta (Main Campus)", "source_url": "https://qta.aiu.edu.pk/", "evidence_status": "VERIFIED_OFFICIAL"},
+        {"name": "Islamabad Sub-Campus (HEC NOC)", "source_url": "https://www.aiu.edu.pk/site/", "evidence_status": "VERIFIED_OFFICIAL"},
+        {"name": "NISA Girls Campus, Quetta", "source_url": "https://aiu.edu.pk/", "evidence_status": "VERIFIED_OFFICIAL"}
+      ],
+      "program_counts": {"islamabad_ug": 18, "islamabad_grad": 11, "islamabad_phd": 7, "quetta_ug": 29, "quetta_bs5th": 3, "quetta_adp": 11, "quetta_grad": 9, "quetta_phd": 5, "total": 93},
+      "eligibility_summary": "Open merit + AIU entry test (UG); min 2nd Div Intermediate or 3 A-Levels + IBCC equivalence.",
+      "admissions_summary": "Spring 2027 admissions open on Islamabad portal (Dec-Feb Spring, Jun-Aug Fall); Quetta references Fall 2026.",
+      "fees_summary": "NOT_PUBLISHED_BY_INSTITUTION on inspected public pages.",
+      "scholarships_summary": "NOT_PUBLISHED_BY_INSTITUTION on inspected public pages.",
+      "source_urls": [
+        "https://www.aiu.edu.pk/site/undergraduate/",
+        "https://www.aiu.edu.pk/site/graduate-ms-programs/",
+        "https://www.aiu.edu.pk/site/graduate-phd-programs/",
+        "https://qta.aiu.edu.pk/academics/undergraduate-programs/"
+      ]
+    },
+    {
+      "directory_index": 9,
+      "canonical_name": "Ali Bin Usman Institute, Multan",
+      "official_website_url": "https://www.abui.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH",
+      "campuses_found": [
+        {"name": "Multan Campus", "address": "Main Road, Peer Khursheed Colony, Multan", "source_url": "https://www.abui.edu.pk/", "evidence_status": "VERIFIED_OFFICIAL"}
+      ],
+      "program_counts": {"undergraduate_and_prof": 3, "total": 3},
+      "proposed_programs_sample": ["BBA (Bachelor of Business Administration)", "BS Computer Science", "LLB (Bachelor of Laws)"],
+      "notes": "Chartered DAI under Ali Bin Usman Institute, Multan Act 2025 (IV of 2026), HEC recognized. Eligibility/admissions/fees/scholarships NOT_PUBLISHED_BY_INSTITUTION on homepage.",
+      "source_urls": ["https://www.abui.edu.pk/"]
+    },
+    {
+      "directory_index": 10,
+      "canonical_name": "Ali Institute of Education",
+      "official_website_url": "https://aie.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH",
+      "program_counts": {"diploma": 3, "total": 3},
+      "proposed_programs_sample": [
+        "Post Graduate Diploma in Education Leadership and Management (PGDELM)",
+        "Post Graduate Diploma in Education (PGDE)",
+        "Postgraduate Diploma In Early Childhood Education (PGD-ECE)"
+      ],
+      "notes": "3 HEC-recognized 1-Year PGD programs preserved separately from UG; 3 unrelated cards with placeholder text excluded.",
+      "source_urls": ["https://aie.edu.pk/1-year-post-graduate-diploma-programs/"]
+    },
+    {
+      "directory_index": 11,
+      "canonical_name": "Al-Karam International Institute, Bhera",
+      "official_name_on_site": "Al-Karam International University",
+      "official_website_url": "https://akii.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "CONFLICTING_OFFICIAL_EVIDENCE",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {"name": "Bhera Campus", "source_url": "https://akii.edu.pk/", "evidence_status": "VERIFIED_OFFICIAL"},
+        {"name": "Islamabad Campus (claimed in header)", "source_url": "https://akii.edu.pk/", "evidence_status": "NEEDS_MANUAL_VERIFICATION"}
+      ],
+      "program_counts": {"undergraduate": 6, "professional": 2, "total": 8},
+      "proposed_programs_sample": [
+        "BS (English)", "BS (Arabic)", "BS (Islamic Studies)", "LLB (4 Years)",
+        "LLB Sharia & Law (5 Years)", "BS (Computer Science)", "BS (Information Technology)", "BS (Software Engineering)"
+      ],
+      "eligibility_summary": "A-Levels/foreign diplomas require IBCC & HEC equivalence.",
+      "fees_summary": "2026 Fee Structure: 1st Sem Total Rs. 72,000 (Tuition Rs. 55,000, Admission Rs. 2,000, Security Rs. 5,000, Reg Rs. 5,000, Exams Rs. 5,000).",
+      "notes": "Site brands itself 'Al-Karam International University' (Federal Chartered University, HEC & PBC). Do not alter DB identity without human verification.",
+      "source_urls": [
+        "https://akii.edu.pk/admission-regulations/",
+        "https://akii.edu.pk/fee-structure/",
+        "https://akii.edu.pk/department-of-law/"
+      ]
+    },
+    {
+      "directory_index": 12,
+      "canonical_name": "Al-Kawthar University, Karachi",
+      "official_website_url": "https://alkawthar.edu.pk/",
+      "http_status": 200,
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE",
+      "campuses_found": [
+        {"name": "Main Campus, Karachi", "address": "ST-9, Block 7, Gulshan-e-Iqbal, Karachi", "source_url": "https://alkawthar.edu.pk/contact/", "evidence_status": "VERIFIED_OFFICIAL"},
+        {"name": "Rashidabad Campus (HEC NOC 18-08-2026)", "source_url": "https://alkawthar.edu.pk/", "evidence_status": "VERIFIED_OFFICIAL"}
+      ],
+      "program_counts": {"undergraduate_and_prof": 19, "diploma_and_other": 4, "total": 23},
+      "eligibility_summary": "50% HSSC/DAE for Computing/BBA/A&F/Allied Health/Nursing; 45% for Psych/Media/Islamic Studies; Pre-Med allowed in IT/AI/CySec/SE/DS with 2 Math deficiency courses.",
+      "admissions_summary": "Fall 2026 applications open via eportal.alkawthar.edu.pk; merit weightage UPT 60% + HSSC 25% + SSC 15%.",
+      "fees_summary": "Admission Rs. 15,000 + Security Rs. 15,000 + Reg Rs. 10,000/sem; Computing/BBA/Allied Health Tuition Rs. 120,000 (1st Sem Total Rs. 160,000); LLB/Nursing Rs. 150,000 (Total Rs. 190,000).",
+      "scholarships_summary": "Admission-Test Merit Scholarships (60+=10%, 70+=20%, 80+=30%, 90+=50%), Need-Based Financial Assistance, Qarz-e-Hasna.",
+      "source_urls": [
+        "https://alkawthar.edu.pk/academic-programs/",
+        "https://alkawthar.edu.pk/eligibility-criteria/",
+        "https://alkawthar.edu.pk/tuition-fees/",
+        "https://alkawthar.edu.pk/undergraduate-admissions/"
+      ]
+    }
+  ]
+}

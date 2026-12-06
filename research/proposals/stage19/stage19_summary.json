@@ -1,0 +1,576 @@
+{
+  "batches_completed": 27,
+  "institutions_attempted": 265,
+  "completion_counts": {
+    "RESEARCHED_WITH_EVIDENCE": 101,
+    "PARTIAL_RESEARCH": 105,
+    "SOURCE_UNAVAILABLE": 38,
+    "NEEDS_MANUAL_VERIFICATION": 21
+  },
+  "evidence_counts": {
+    "VERIFIED_OFFICIAL": 177,
+    "NEEDS_MANUAL_VERIFICATION": 48,
+    "CONFLICTING_OFFICIAL_EVIDENCE": 2,
+    "SOURCE_UNAVAILABLE": 38
+  },
+  "total_programs_extracted": 4361,
+  "insts_with_programs": 179,
+  "insts_with_eligibility_evidence": 202,
+  "insts_with_fee_evidence": 106,
+  "insts_with_scholarship_evidence": 159,
+  "insts_with_campus_mentions": 177,
+  "insts_with_admission_or_session": 199,
+  "source_unavailable_count": 38,
+  "source_unavailable": [
+    {
+      "dir_idx": 7,
+      "name": "Al-Ghazali University",
+      "url": null,
+      "http_status": 200,
+      "notes": "Loads cPanel default server misconfiguration page ('SORRY!'); no university content accessible."
+    },
+    {
+      "dir_idx": 13,
+      "name": "Al-Khair University",
+      "url": "http://alkhair.edu.pk/new/",
+      "http_status": 404,
+      "notes": "Homepage failed (404)"
+    },
+    {
+      "dir_idx": 15,
+      "name": "Aror University of Art, Architecture, Design and Heritage, Sukkur",
+      "url": "https://aroruniversitysindh.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 17,
+      "name": "Bacha Khan University",
+      "url": "http://www.bkuc.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 26,
+      "name": "Benazir Bhutto Shaheed University of Technology & Skill Development, Khairpur Mirs",
+      "url": "https://www.under%20process.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 28,
+      "name": "Capital University of Science & Technology",
+      "url": "http://www.cust.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 51,
+      "name": "Ghazi University, Dera Ghazi Khan",
+      "url": "http://www.gudgk.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 54,
+      "name": "Global Institute, Lahore",
+      "url": "http://global.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 57,
+      "name": "Government College University, Faisalabad",
+      "url": "http://www.gcuf.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 59,
+      "name": "Government College University, Lahore",
+      "url": "http://www.gcu.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 63,
+      "name": "Greenwich University",
+      "url": "http://www.greenwichuniversity.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 74,
+      "name": "ILMA University",
+      "url": "http://www.ibt.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 77,
+      "name": "Indus Valley School of Art & Architecture",
+      "url": "http://www.indusvalley.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 78,
+      "name": "Information Technology University of the Punjab",
+      "url": "http://www.itu.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectTimeout)"
+    },
+    {
+      "dir_idx": 90,
+      "name": "Islamia College Peshawar",
+      "url": "http://www.icp.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 112,
+      "name": "Lahore School of Economics",
+      "url": "http://www.lahoreschoolofeconomics.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 119,
+      "name": "Metropolitan University Karachi",
+      "url": "http://www.metropolitanuniversity.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 123,
+      "name": "Mir Chakar Khan Rind University, Sibi Balochistan",
+      "url": "https://www.mckru.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "dir_idx": 126,
+      "name": "Muhammad Ali Jinnah University",
+      "url": "http://www.jinnah.edu",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 139,
+      "name": "National Textile University",
+      "url": "http://www.ntu.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 141,
+      "name": "National University of Medical Sciences",
+      "url": "http://numspak.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 150,
+      "name": "Nishtar Medical University, Multan",
+      "url": "http://www.nmch.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 152,
+      "name": "Nur International University",
+      "url": "http://www.niu.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "dir_idx": 153,
+      "name": "PAF Air War College Institute, Karachi",
+      "url": "https://awci.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectTimeout)"
+    },
+    {
+      "dir_idx": 156,
+      "name": "Pakistan Institute of Development Economics",
+      "url": "http://www.pide.org.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 159,
+      "name": "Pakistan Military Academy",
+      "url": "http://www.pma.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 174,
+      "name": "Rawalpindi Women University, Rawalpindi",
+      "url": "https://rwu.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 183,
+      "name": "Shaheed Benazir Bhutto Dewan University",
+      "url": "http://Under%20construction",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 186,
+      "name": "Shaheed Benazir Bhutto University, Shaheed Benazirabad",
+      "url": "http://http://www.sbbusba.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 189,
+      "name": "Shaheed Zulfikar Ali Bhutto Institute of Science & Technology",
+      "url": "https://szabist.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "dir_idx": 227,
+      "name": "University of Baltistan, Skardu",
+      "url": "http://www.uobs.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:RemoteProtocolError)"
+    },
+    {
+      "dir_idx": 239,
+      "name": "University of Engineering and Applied Sciences, Swat",
+      "url": "https://ueas.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 251,
+      "name": "University of Lahore",
+      "url": "http://www.uol.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 256,
+      "name": "University of Malakand",
+      "url": "http://www.uom.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 262,
+      "name": "University of Peshawar",
+      "url": "http://www.upesh.edu.pk/",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 266,
+      "name": "University of Sargodha",
+      "url": "http://www.uos.edu.pk/",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "dir_idx": 280,
+      "name": "University of Wah",
+      "url": "http://www.uw.edu.pk",
+      "http_status": null,
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "dir_idx": 285,
+      "name": "Zia-ud-Din University",
+      "url": "http://www.zu.edu.pk",
+      "http_status": 403,
+      "notes": "Homepage failed (403)"
+    }
+  ],
+  "conflicting": [
+    {
+      "dir_idx": 4,
+      "name": "Adam Institute of Social & Management Science (AISMS), Karachi",
+      "notes": ""
+    },
+    {
+      "dir_idx": 11,
+      "name": "Al-Karam International Institute, Bhera",
+      "notes": "Site brands itself 'Al-Karam International University' (Federal Chartered University, HEC & PBC). Do not alter DB identity without human verification."
+    }
+  ],
+  "batch_rows": [
+    {
+      "batch": 1,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 252,
+      "researched_with_evidence": 6,
+      "partial": 3,
+      "source_unavailable": 1,
+      "needs_manual": 0
+    },
+    {
+      "batch": 2,
+      "size": 10,
+      "http_ok": 7,
+      "programs": 194,
+      "researched_with_evidence": 4,
+      "partial": 2,
+      "source_unavailable": 3,
+      "needs_manual": 1
+    },
+    {
+      "batch": 3,
+      "size": 10,
+      "http_ok": 8,
+      "programs": 158,
+      "researched_with_evidence": 6,
+      "partial": 2,
+      "source_unavailable": 2,
+      "needs_manual": 0
+    },
+    {
+      "batch": 4,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 99,
+      "researched_with_evidence": 5,
+      "partial": 4,
+      "source_unavailable": 0,
+      "needs_manual": 1
+    },
+    {
+      "batch": 5,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 116,
+      "researched_with_evidence": 3,
+      "partial": 5,
+      "source_unavailable": 1,
+      "needs_manual": 1
+    },
+    {
+      "batch": 6,
+      "size": 10,
+      "http_ok": 6,
+      "programs": 162,
+      "researched_with_evidence": 3,
+      "partial": 3,
+      "source_unavailable": 4,
+      "needs_manual": 0
+    },
+    {
+      "batch": 7,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 284,
+      "researched_with_evidence": 5,
+      "partial": 3,
+      "source_unavailable": 0,
+      "needs_manual": 2
+    },
+    {
+      "batch": 8,
+      "size": 10,
+      "http_ok": 7,
+      "programs": 221,
+      "researched_with_evidence": 5,
+      "partial": 2,
+      "source_unavailable": 3,
+      "needs_manual": 0
+    },
+    {
+      "batch": 9,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 210,
+      "researched_with_evidence": 6,
+      "partial": 1,
+      "source_unavailable": 1,
+      "needs_manual": 2
+    },
+    {
+      "batch": 10,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 77,
+      "researched_with_evidence": 3,
+      "partial": 6,
+      "source_unavailable": 0,
+      "needs_manual": 1
+    },
+    {
+      "batch": 11,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 155,
+      "researched_with_evidence": 5,
+      "partial": 2,
+      "source_unavailable": 1,
+      "needs_manual": 2
+    },
+    {
+      "batch": 12,
+      "size": 10,
+      "http_ok": 7,
+      "programs": 332,
+      "researched_with_evidence": 3,
+      "partial": 4,
+      "source_unavailable": 3,
+      "needs_manual": 0
+    },
+    {
+      "batch": 13,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 209,
+      "researched_with_evidence": 4,
+      "partial": 6,
+      "source_unavailable": 0,
+      "needs_manual": 0
+    },
+    {
+      "batch": 14,
+      "size": 10,
+      "http_ok": 8,
+      "programs": 99,
+      "researched_with_evidence": 4,
+      "partial": 3,
+      "source_unavailable": 2,
+      "needs_manual": 1
+    },
+    {
+      "batch": 15,
+      "size": 10,
+      "http_ok": 5,
+      "programs": 58,
+      "researched_with_evidence": 4,
+      "partial": 1,
+      "source_unavailable": 5,
+      "needs_manual": 0
+    },
+    {
+      "batch": 16,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 210,
+      "researched_with_evidence": 5,
+      "partial": 4,
+      "source_unavailable": 0,
+      "needs_manual": 1
+    },
+    {
+      "batch": 17,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 189,
+      "researched_with_evidence": 4,
+      "partial": 5,
+      "source_unavailable": 1,
+      "needs_manual": 0
+    },
+    {
+      "batch": 18,
+      "size": 10,
+      "http_ok": 7,
+      "programs": 33,
+      "researched_with_evidence": 2,
+      "partial": 4,
+      "source_unavailable": 3,
+      "needs_manual": 1
+    },
+    {
+      "batch": 19,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 247,
+      "researched_with_evidence": 3,
+      "partial": 6,
+      "source_unavailable": 0,
+      "needs_manual": 1
+    },
+    {
+      "batch": 20,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 351,
+      "researched_with_evidence": 7,
+      "partial": 2,
+      "source_unavailable": 0,
+      "needs_manual": 1
+    },
+    {
+      "batch": 21,
+      "size": 10,
+      "http_ok": 10,
+      "programs": 166,
+      "researched_with_evidence": 4,
+      "partial": 4,
+      "source_unavailable": 0,
+      "needs_manual": 2
+    },
+    {
+      "batch": 22,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 36,
+      "researched_with_evidence": 2,
+      "partial": 5,
+      "source_unavailable": 1,
+      "needs_manual": 2
+    },
+    {
+      "batch": 23,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 43,
+      "researched_with_evidence": 0,
+      "partial": 9,
+      "source_unavailable": 1,
+      "needs_manual": 0
+    },
+    {
+      "batch": 24,
+      "size": 10,
+      "http_ok": 8,
+      "programs": 51,
+      "researched_with_evidence": 2,
+      "partial": 5,
+      "source_unavailable": 2,
+      "needs_manual": 1
+    },
+    {
+      "batch": 25,
+      "size": 10,
+      "http_ok": 8,
+      "programs": 185,
+      "researched_with_evidence": 1,
+      "partial": 7,
+      "source_unavailable": 2,
+      "needs_manual": 0
+    },
+    {
+      "batch": 26,
+      "size": 10,
+      "http_ok": 9,
+      "programs": 211,
+      "researched_with_evidence": 3,
+      "partial": 5,
+      "source_unavailable": 1,
+      "needs_manual": 1
+    },
+    {
+      "batch": 27,
+      "size": 5,
+      "http_ok": 4,
+      "programs": 13,
+      "researched_with_evidence": 2,
+      "partial": 2,
+      "source_unavailable": 1,
+      "needs_manual": 0
+    }
+  ]
+}

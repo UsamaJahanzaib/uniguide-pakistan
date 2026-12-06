@@ -1,0 +1,883 @@
+﻿list_type,serial_no,institute_raw,province,city,sector,programs_raw,status_raw,source_url,retrieved_at
+Recognized,1,CMW School,AJK,Bagh,Govt.,CMW.,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,2,School of Midwifery,AJK,Kotli,Govt.,CMW.,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,3,PHS SON (Chatraparin),AJK,Mirpur,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,4,State School of Nursing,AJK,Mirpur,Govt.,"Generic BSN, BSN (Post RN), RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,5,RTI Muzafarabad,AJK,Muzafarabad,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,6,SOM (Abbas Inst of Medical Sciences),AJK,Muzafarabad,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,7,"College of Nursing, AJK University",AJK,Muzaffarabad,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,8,CMW School,AJK,Poonch,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,9,Ghazala Akram College of Nursing,AJK,Mirpur,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,10,Mohi-Ud-Din Institute of Nursing & Allied Health Sciences,AJK,Mirpur,Private,"Generic BSN, BSN (Post RN), CMW, LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,11,"Capital Institute of Paramedical Sciences, Muzaffarabad, AJK",AJK,Muzaffarabad,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,12,College of Nursing Quetta Institute of Medical Sciences (QIMS) CMH Quetta,Balochistan,Quetta,Armed,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,13,CMW School Killa Abdullah,Balochistan,Chaman,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,14,CMW School,Balochistan,Dalbandin (Chaghi),Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,15,CMW School,Balochistan,Gawadar,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,16,CMW School,Balochistan,Harnai,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,17,"College of Nursing Jam Ghulam Qadir Hospital, Hub",Balochistan,Hub,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,18,College of Nursing DHDC,Balochistan,Kech at Turbat,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,19,College of Nursing / Midwifery,Balochistan,Kharan,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,20,Public Health School,Balochistan,Khuzdar,Govt.,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,21,School of Midwifery,Balochistan,Khuzdar,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,22,School of Nursing DHDC,Balochistan,Khuzdar,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,23,CMW School,Balochistan,Killa Saifullah,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,24,Public Health School,Balochistan,Loralai,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,25,School of Nursing,Balochistan,Loralai,Govt.,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,26,CMW School DMJ,Balochistan,Nasirabad,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,27,CMW School,Balochistan,Nushki,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,28,CMW School,Balochistan,Panjgoor,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,29,Public Health Nursing,Balochistan,Panjgoor,Govt.,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,30,CMW School,Balochistan,Pashin,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,31,College of Nursing Pashin,Balochistan,Pashin,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,32,CMW School (HRD Building),Balochistan,Quetta,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,33,Lady Dufferin SONM,Balochistan,Quetta,Govt.,"RN Closed,Dip Midwifery, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,34,Provincial School of Nursing Bolan Medical Complex (BMC),Balochistan,Quetta,Govt.,"Generic BSN, BSN (Post RN), RN Closed, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,35,Public Health School,Balochistan,Quetta,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,36,Regional Training Inst (RTI) Saragari Nawa Kill Tareen Sher,Balochistan,Quetta,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,37,"Sandeman (P) Civil Hospital, College of Nursing Balochistan (SPH)",Balochistan,Quetta,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,38,Sheikh Zaid Hospital,Balochistan,Quetta,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,39,DHQ Hospital,Balochistan,Sibi,Govt.,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,40,Public Health School,Balochistan,Sibi,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,41,Public Health School,Balochistan,Turbat,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,42,CMW School,Balochistan,Zhob,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,43,Collage of Nursing Quetta,Balochistan,Quetta,Private,"BSN (Post RN), CCU, Anesth. Psych.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,44,"College of Nursing, Christian Hospital, Quetta",Balochistan,Quetta,Private,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,45,"Institute of Nursing, Quetta",Balochistan,Quetta,Private,BSN (Post RN),Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,46,Mehreen Institute of Nursing & Allied Health Sciences,Balochistan,Quetta,Private,"Generic BSN, BSN (Post RN BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,47,Muntaha College of Nursing & Allied Health Science,Balochistan,Quetta,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,48,Quetta School of Nursing and AHS,Balochistan,Quetta,Private,"GBSN, LHV, Anesth., Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,49,"Royal Bolan College of Nursing & Health Sciences, Quetta",Balochistan,Quetta,Private,"Generic BSN, Post RN BSM, LHV, CNA, Cardic, Anesthes",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,50,"SINA Institute of Nursing & Allied Health Sciences, Quetta",Balochistan,Quetta,Private,"Generic BSN,BSN (Post RN), Anesth.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,51,Southwestern College of Nursing & Allied Health Science,Balochistan,Quetta,Private,"Generic BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,52,Vision College of Nursing & Allied Health Sciences,Balochistan,Quetta,Private,"Generic BSN, Post RN BSN, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,53,Fazaia College of Nursing & Allied Health Sciences,Federal,Islamabad,Armd,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,54,"F.G Polyclinic Hospital SON, G-7/3-4, Islamaabd",Federal,Islamabad,Govt.,"Generic BSN, BSN (Post RN), RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,55,Foundation University Islamabad Campus (FUIC).,Federal,Islamabad,Govt.,"Generic BSN, BSN (Post RN), RN Closed, Dip Midwifery, Opr. Th.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,56,Health Services Academy,Federal,Islamabad,Govt.,"Generic BSM, Generic BSN.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,57,"Kyber Medical University (KMU – IHS), Islamabad Campus",Federal,Islamabad,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,58,PIMS College of Nursing,Federal,Islamabad,Govt.,"MSN, Generic BSN, BSN (Post RN), ICU, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,59,PIMS School of Nursing,Federal,Islamabad,Govt.,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,60,Regional Training Inst (RTI),Federal,Islamabad,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,61,Advanced Institute of Nursing and Health Sciences,Federal,Islamabad,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,62,Akhtar Saeed College of Nursing,Federal,Islamabad,Private,CNA.,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,63,"Khurshaid Institute of Modern Sciences, (formerly Alhamd CON and AHS)",Federal,Islamabad,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,64,Aman Medical Inst CON,Federal,Islamabad,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,65,Bashir Institute of Nursing,Federal,Islamabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,66,"College of Nursing, National Institute of Modern Studies (NOVA), Islamabad",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,67,Dakson IOMS CON,Federal,Islamabad,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,68,"DEPARTMENT OF NURSING, IQRA UNIVERSITY, CHAK SHAHZAD CAMPUS, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,69,Fellow College of Nursing,Federal,Islamabad,Private,"Generic BSN, Post RN BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,70,"HBS COLLEGE OF NURSING, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,71,Health Aid College of Nursing,Federal,Islamabad,Private,"Generic BSN, RN Closed, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,72,"IBADAT INTERNATIONAL UNIVERSITY, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,73,Islamabad Institute of Allied Health Sciences.,Federal,Islamabad,Private,CNA.,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,74,Islamabad Nursing College (Medical and Dental Collage Islamabad),Federal,Islamabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,75,"Iqra University, H-9 Campus",Federal,Islamabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,76,Isra CON Islamabad Campus,Federal,Islamabad,Private,"BSN (Post RN), CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,77,Khyber Pakhtunkhwa Institute of Medical Sciences,Federal,Islamabad,Private,"Generic BSN, LHV, CNA,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,78,"Kohsar Institute of Health & Professional Studies (KIHPS), Islamabad",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), LHV, CMW, Nurse Midwife, ICU.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,79,"KULSUM INSTITUTE OF HEALTH SCIENCES, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), FWW.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,80,"NATIONAL EXCELLENCE INSTITUTE OF NURSING, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,81,"NCS Institute of Science, Quaid-e-Azam Campus",Federal,Islamabad,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,82,"MIDWEST Institute of Sciences Islamabad (formerly NCS Institute of Sciences, Capital Campus, Islamabad)",Federal,Islamabad,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,83,Pak Institute of Health Sciences,Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,84,"Prime ION & AHS, Islamabad",Federal,Islamabad,Private,"Generic BSN, Post RN (BSN), LHV, CMW, CNA, ICU, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,85,"PROFESSIONAL COLLEGE OF NURSING & ALLIED HEALTH SCIENCES, ISLAMABAD",Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,86,PHR Institute of Health Sciences,Federal,Islamabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,87,Radiant Institute of Health Sciences,Federal,Islamabad,Private,"Generic BSN, Post RN BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,88,Rawal Institute of Nursing,Federal,Islamabad,Private,"Generic BSN, BSN (Post RN), ICU, PEADS",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,89,"Sarhad University of Science & Information Technology, Islamabad Campus",Federal,Islamabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,90,Shifa College of Nursing,Federal,Islamabad,Private,"PhD, MSN, Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,91,School of Nursing HRDC (CMW School HRDC),GB,Sakardu,Govt.,"Generic BSN, BSN (Post RN), LHV, CMW(closed)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,92,Jinnah ION & AHS,GB,Ghizer,Private,"LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,93,Sehat Foundation School of Nursing,GB,Gilgit,Private,"Generic BSN, Post BSN, RN Closed, CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,94,Ayub Teaching Hospital,Khyber Pakhtunkhwa,Abbottabad,Govt.,"Generic BSN,,,,,RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,95,DHQ Hospital,Khyber Pakhtunkhwa,Abbottabad,Govt.,RN/RM Closed,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,96,Public Health School,Khyber Pakhtunkhwa,Abbottabad,Govt.,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,97,Regional Training Inst (RTI),Khyber Pakhtunkhwa,Abbottabad,Govt.,"FWW,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,98,"School of Nursing, DHQ Hospital",Khyber Pakhtunkhwa,Bannu,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,99,CMW School,Khyber Pakhtunkhwa,Battagram,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,100,CON Bajawar Khar,Khyber Pakhtunkhwa,Bawajawar Khar,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,101,CMW School,Khyber Pakhtunkhwa,Charsadda,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,102,"School of Nursing, DHQ Hospital",Khyber Pakhtunkhwa,D.I. Khan,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,103,Kohat University of Science & Technology,Khyber Pakhtunkhwa,Kohat,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,104,Liaqat Memorial Hospital (DHQ),Khyber Pakhtunkhwa,Kohat,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,105,Regional Training Inst (RTI),Khyber Pakhtunkhwa,Malakand,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,106,"College of Nursing, Mardan Medical Complex (Bacha Khan Medical College BKMC)",Khyber Pakhtunkhwa,Mardan,Govt.,"Generic BSN, BSN (Post RN), RN Closed, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,107,"School of Nursing, Mardan Medical Complex",Khyber Pakhtunkhwa,Mardan,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,108,CMW Nowshehra,Khyber Pakhtunkhwa,Nowshehra,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,109,"CON, Khyber Medical University KMU",Khyber Pakhtunkhwa,Peshawar,Govt.,"PhD, MSN, Generic BSN, BSN (Post RN), RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,110,Hayatabad Medical Complex,Khyber Pakhtunkhwa,Peshawar,Govt.,"RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,111,Post Graduate Collage of Nursing Peshawar,Khyber Pakhtunkhwa,Peshawar,Govt.,"MSN, Generic BSN, Post RN (BSN), PBS Peads & ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,112,"Public Health School, Hayatabad",Khyber Pakhtunkhwa,Peshawar,Govt.,"Generic BSN, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,113,"Public Health School, Nishtarabad",Khyber Pakhtunkhwa,Peshawar,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,114,Regional Training Inst (RTI) Hayatabad,Khyber Pakhtunkhwa,Peshawar,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,115,School of Nursing Khybar Teaching Hospital,Khyber Pakhtunkhwa,Peshawar,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,116,"School Of Nursing, Post Graduate Medical Institute, Lady Reading Hospital",Khyber Pakhtunkhwa,Peshawar,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,117,"CMW School, DHQ Hospital, Alpuri",Khyber Pakhtunkhwa,Shangla,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,118,"Khyber Medical University (KMU-IHS), Swabi Campus",Khyber Pakhtunkhwa,Swabi,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,119,"ION, Khyber Medical University, Swat",Khyber Pakhtunkhwa,Swat,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,120,"School of Nursing, Saidu Group Hospital",Khyber Pakhtunkhwa,Swat-Saidu Sharif,Govt.,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,121,Abbottabad College of Nursing,Khyber Pakhtunkhwa,Abbottabad,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,122,Hazara Institute of Health Management Sciences,Khyber Pakhtunkhwa,Abbottabad,Private,"Generic BSN,BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,123,Jinah College of Nursing,Khyber Pakhtunkhwa,Abbottabad,Private,"Generic BSN, BSN (Post RN), CNA, NM, Peads, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,124,NIMS College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Abbottabad,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,125,PINE Hill Inst of Nursing,Khyber Pakhtunkhwa,Abbottabad,Private,"Generic BSN, BSN (Post RN), LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,126,"Women Institute of Rehabilitation, Jinah School of Nursing",Khyber Pakhtunkhwa,Abbottabad,Private,RN Closed,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,127,Al-Burhan College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Bannu,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,128,Al-Mumtaz College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Bannu,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,129,Pennel Memorial Christian Hospital,Khyber Pakhtunkhwa,Bannu,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,130,Batkhela CON & Health Scinece,Khyber Pakhtunkhwa,Batkhela,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,131,Imperial College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Batkhela,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,132,Buner College of Nursing and Health Sciences,Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,133,Buner Institute of Health Sciences,Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,134,Faizan CON,Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,135,"Farooq Memorial Institute Of Nursing, Buner",Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,136,"Hamdard College of Health Sciences, Professional for Health Care",Khyber Pakhtunkhwa,Buner,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,137,Noor Nursing College Dagar,Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,138,"Premier CON and AHS, Buner",Khyber Pakhtunkhwa,Buner,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,139,Syedad College of Nursing & AHS,Khyber Pakhtunkhwa,Buner,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,140,Charsada Institute of Medical Sciences.,Khyber Pakhtunkhwa,Charsadda,Private,"LHV, Midwifery, CMW.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,141,Elizebeth Rani College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Charsadda,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,142,Farabi College of Nursing and Health Sciences,Khyber Pakhtunkhwa,Charsadda,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,143,Inayat CON & Health Sciences,Khyber Pakhtunkhwa,Charsadda,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,144,"Khalil Institute of Nursing & Allied Health Sciences, Shabqadar",Khyber Pakhtunkhwa,Charsadda,Private,"LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,145,Khyber Institute of Medical Sciences,Khyber Pakhtunkhwa,Charsadda,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,146,MIT College of Nursing,Khyber Pakhtunkhwa,Charsadda,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,147,"Murad Memorial Health & Nursing College, Shabqadar",Khyber Pakhtunkhwa,Charsadda,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,148,Shahid College of Nursing,Khyber Pakhtunkhwa,Charsadda,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,149,"Gomal Institute of Nursing & Allied Health Sciences, D I Khan",Khyber Pakhtunkhwa,D.I Khan,Private,"Generic BSN, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,150,Kianat PHS,Khyber Pakhtunkhwa,D.I Khan,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,151,"Apex Institute of Medical Sciences, DI Khan",Khyber Pakhtunkhwa,D.I. Khan,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,152,"Institute of Medical Allied and Nursing Sciences, DI Khan. (Formerly Jawad Institute of Nursing & Allied Health Sciences)",Khyber Pakhtunkhwa,D.I. Khan,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,153,Med-Tec College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Dir Upper,Private,"Generic BSN, BSN (Post RN), LHV, CMW, Peads.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,154,Babal Madina Medical Institute,Khyber Pakhtunkhwa,Hangu,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,155,Frointer IOMS,Khyber Pakhtunkhwa,Haripur,Private,"CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,156,Hazara IOMS (HIMS),Khyber Pakhtunkhwa,Haripur,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,157,"Khubaib Institute of Nursing, Khubaib Foundation",Khyber Pakhtunkhwa,Haripur,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,158,Buraq Institute of Health Sciences,Khyber Pakhtunkhwa,Karak,Private,"Generic BSN, BSN (Post RN), CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,159,Boston Institute of Allied Health Sciences,Khyber Pakhtunkhwa,Karak,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,160,Lawaghar College of Nursing,Khyber Pakhtunkhwa,Karak,Private,"LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,161,"Sukaina College of Nursing, Midwifery & Allied Health Sciences",Khyber Pakhtunkhwa,Khanpur,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,162,"SUKAINA COLLEGE OF NURSING, MIDWIFERY AND ALLIED HEALTH SCIENCES",Khyber Pakhtunkhwa,Khanpur,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,163,Cresent College of Nursing & AHS,Khyber Pakhtunkhwa,Kohat,Private,"Generic BSN,BSN (Post RN), LHV, CNA, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,164,"Emirates Institute of Nursing, Kohat",Khyber Pakhtunkhwa,Kohat,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,165,Indus Nursing College,Khyber Pakhtunkhwa,Kohat,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,166,"National Institute of Medical Science, Kohat",Khyber Pakhtunkhwa,Kohat,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,167,Bilal Institute of Nursing & Health Sciences,Khyber Pakhtunkhwa,Lower Dir -Balambat,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,168,Daneen College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Lower Dir – Timergara,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,169,Azam College of Nursing,Khyber Pakhtunkhwa,Lower Dir -Chakdara,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,170,Medix Institute of Nursing & Health Sciences Chak Dara,Khyber Pakhtunkhwa,Lower Dir -Chakdara,Private,"Generic BSN, LHV, CMW, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,171,Xcito SON,Khyber Pakhtunkhwa,Lower Dir -Chakdara,Private,"Generic BSN, BSN (Post RN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,172,Al-Farabi College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,173,Dir College of Nursing and Allied Health Sciecnes,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN), LHV, CMW, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,174,Hayat College of Nursing Management Sciences and Institute of Nursing,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN),",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,175,Lady Lamp College of Nursing and Health Sciences,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,176,Mercy College of Nursing,Khyber Pakhtunkhwa,Lower Dir – Timergara,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,177,Mussarat Shaukat College of Nursing Timergara,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, Post RN (BSN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,178,Timergara College of Nursing and Health Sciences,Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,179,"Zeb Medical, Dental & Nursing College",Khyber Pakhtunkhwa,Lower Dir -Timergara,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,180,"Amal College of Nursing, Malakand",Khyber Pakhtunkhwa,Malakand,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,181,"Florence College Of Nursing, Malakand",Khyber Pakhtunkhwa,Malakand,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,182,Gul Rang Institute of Nursing CON Malakand,Khyber Pakhtunkhwa,Malakand,Private,"Generic BSN, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,183,"FIMS CON and Health Sciences, Dargai Malakand",Khyber Pakhtunkhwa,Malakand- Dargai,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,184,Malik Ahmad KHAN Institute of Health Sciences,Khyber Pakhtunkhwa,Malakand,Private,"Generic BSN, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,185,"Akbar Institute of Modern Sciences, & College of Nursing",Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, BSN (Post RN), CMW, LHV,CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,186,"Akbar Institute of Medical Sciences, & Nursing College, Mansehra",Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, BSN (Post RN), BSM(4 YEARS), CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,187,"Amanullah Khan ION & AHS, Mansehra",Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,188,"Frontier Institute of Modern Sciences, FIMS, Mansehra",Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, BSN (Post RN), CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,189,King Abdullah Teaching Hospital,Khyber Pakhtunkhwa,Mansehra,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,190,Mehmood College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,191,"Skyline ION & AHS, Mansehra",Khyber Pakhtunkhwa,Mansehra,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,192,Al Fajar College of Nursing,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,193,"East-West Institute of Medical Sciences, College of Medical Health & Nursing",Khyber Pakhtunkhwa,Mardan,Private,"LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,194,Elizebeth Rani College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, Post RN (BSN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,195,Himalya College of Nursing,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,196,"Institute of Health Sciences School of Nursing, Ring Road, Khan Ghari",Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,197,Khushal College of Nursing Mardan,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN), LHV,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,198,Mardan Institute of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,199,Metanoia College of Nursing & Allied Sciences.,Khyber Pakhtunkhwa,Mardan,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,200,Professional Institute of Health Sciences CON,Khyber Pakhtunkhwa,Mardan,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,201,Sarhad Institute of Nursing and Health Sciences Mardan,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,202,"KINGSWAY College Of Nursing, Shergarh Mardan",Khyber Pakhtunkhwa,Mardan-Shergarh,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,203,"Shergarh College of Nursing & Allied Health Sciences, Mardan",Khyber Pakhtunkhwa,Mardan-Shergarh,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,204,"The Oriental Institute of Nursing & Allied Health Sciences, Mardan",Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,205,Zia Nursing College Mardan,Khyber Pakhtunkhwa,Mardan,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,206,"Amanullah Khan Medical & Nursing Institute, Nowshehra",Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, BSN (2 Years), CMW, LHV,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,207,Dream CON & AHMS,Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, Post RN (BSN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,208,Islamia ION & AHS,Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,209,Maaham Institute of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, LHV, Midwifery.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,210,Northern University,Khyber Pakhtunkhwa,Nowshehra,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,211,Nowshera College of Nursing,Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, BSN (Post RN), LHV, CAN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,212,Prime Care Institute of Allied Health Sciences,Khyber Pakhtunkhwa,Nowshehra,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,213,"Abasyn Institute of Nursing Sciences, Abasyn University",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,214,Afridi College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,215,Ahmad Medical Institute,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,216,"Al-Madina Institute of Medical Sciences, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"CMW,,LHV,CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,217,Al-Shahama College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,218,Amal College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,219,Anfal Institute of Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,220,Ayub International CON AHS,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,221,CECOS University of IT & Emerging Sciences,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,222,City University of Science & Information Technology,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,223,Community Medical Institute,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,224,Farkhanda Institute of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,225,Fatima Jinnah PHNS,Khyber Pakhtunkhwa,Peshawar,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,226,"Ghazali Institute of Nursing, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN), LHV,CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,227,Global Health College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,228,Global Instituite of Medical Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,229,Hallmark College of Nursing and Allied Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,230,Healing ICON College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,231,Healthcare College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN),LHV,CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,232,HIMS CON (Hayatabad Inst. of Medical Science),Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,233,ICMS College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,234,Ideal College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,235,Institute of Health Sciences (HIS) CON,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,236,International College of Nursing & Health Sciences.,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (2 Years)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,237,Iqra National University,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN (BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,238,Islamia CON & Allied Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,239,Khyber ION & Health Scinece,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,240,Khyber Pukhtoon Khwa Institute of Medical Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,241,Life care College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,242,Mercy College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,243,"Naseem Nursing Institute & Public Health School, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN (BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,244,"National College of Nursing, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,245,NCS Education System,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,246,"NICE Institute of Nursing & Allied Health Sciences, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN), LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,247,North West College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,248,Pak International College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,249,"PEF Post Graduate College of Peshawar, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,250,Peshawar College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,251,"Peshawar Institute of Medical Studies, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"CMW, LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,252,Peshawar Institute of Nursing & Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,253,Pioneer Institute of Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN BSN, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,254,Premier Institute of Nursing Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, CNA, Post RN (BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,255,"Premier Institute of Health Sciences, Dalazak Road",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,256,Quaid-e-Azam College of Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,257,"Razi College of Nursing, Peshawar",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,258,Reflex College of Nursing and Health Sciences Peshawar,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN),LHV,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,259,Rehman College of Nursing,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,260,Rehman Medical Institute(RMI),Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN),Midwifery,CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,261,Rufaida CON (Peshawar Medical College/Kuwait Hospital),Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,262,Rumi Medical Institute,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN (BSN), LHV,CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,263,Sarhard University CON,Khyber Pakhtunkhwa,Peshawar,Private,"MSN, Generic BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,264,School of Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,265,Tariq Jee Allied Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,266,The Scholar College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,267,Universe College of Nursing Peshawar,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,268,Vision College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, Post RN BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,269,Wahab College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Peshawar,Private,"CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,270,"Zubair college of Nursing and Ahs, Swat",Khyber Pakhtunkhwa,Peshawar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,271,"Shangla College of Nursing & Health Sciences, Shangla",Khyber Pakhtunkhwa,Shangla,Private,"Generic BSN,,,,,,,,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,272,Harvard Institute of Medical Sciencs,Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN, Post RN BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,273,Hamdan Instiute of Nursing & AHS,Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN, Post RN BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,274,"Nighar CON, Swabi",Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN, Post RN(BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,275,"Quaid Institute of Nursing & Allied Health Sciences, Swabi",Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN,BSN (Post RN),,,,,,CMW,,LHV,,,ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,276,Seena Institute of Nursing,Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN, Post RN BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,277,Swabi College of Nursing and Health Sciences,Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN, BSN (Post RN), LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,278,"The Quaid-e-Azam Institute of Nursing & Allied Health Sciences, Swabi",Khyber Pakhtunkhwa,Swabi,Private,"Generic BSN,BSN (Post RN),,,,,,CMW,,LHV,,,ICU, Cardic, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,279,Abdullah CON,Khyber Pakhtunkhwa,Swat,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,280,Bab e Khyber CON & Health Sciences,Khyber Pakhtunkhwa,Swat,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,281,Barikot College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Swat,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,282,Central College of Nursing & Health Sciences,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,283,"Fatima College of Professional Sciences, Kanju",Khyber Pakhtunkhwa,Swat,Private,CAN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,284,Fatima CON & HS,Khyber Pakhtunkhwa,Swat,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,285,Hasnain CON & AHS,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, Post RN (BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,286,Hassan CON & HS,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, BSN (Post RN), CMW, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,287,"Iqra University, Swat Campus",Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, CNA, Post RN (BSN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,288,Janbar CON and AHS,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,289,Paradise College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,290,Pearl Institute of Medical Sciences,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, Post RN (BSN), CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,291,Rabbani College of Nursing and AHS,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,292,Swat College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,293,"Swat College of Nursing, Institute of Rehabilitation & Medical Sciencs",Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,294,SPS institute of Nursing and Allied Health Sciences,Khyber Pakhtunkhwa,Swat- Saidu Sharif,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,295,Tasleem CON & HS,Khyber Pakhtunkhwa,Swat,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,296,Ismail Nursing Institute,Khyber Pakhtunkhwa,Swat- Matta,Private,"Generic BSN, BSN (Post RN), LHV, Peads, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,297,Malakand Medical & Dental College,Khyber Pakhtunkhwa,Swat- Matta,Private,"Generic BSN, Post RN BSN, LHV, CMW, CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,298,MASHAL Institute of Health Sciences.,Khyber Pakhtunkhwa,Swat,Private,"Generic BSN, CAN.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,299,Nightingale Institute of Nursing and Health Sciences,Khyber Pakhtunkhwa,Swat- Matta,Private,"Generic BSN, BSN (Post RN),CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,300,Vally Heart Institute of Medical Sciences,Khyber Pakhtunkhwa,Swat- Matta,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,301,National College of Nursing Swat,Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,BSN (Post RN),CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,302,Pak Swiss Nursing College,Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,BSN (Post RN),,,,,,,,LHV,,,CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,303,Swat Collage of Nursing,Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,BSN (Post RN), ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,304,"Udhyana College of Nursing, Swat",Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,305,United CON & Allied Health Sciences Swat,Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,,,,,,,,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,306,Zalan College of Nursing & Allied Health Sciences,Khyber Pakhtunkhwa,Swat- Mingora,Private,"Generic BSN,BSN (Post RN),LHV,CMW,Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,307,Dilshad College of Nursing Swat,Khyber Pakhtunkhwa,Swat- Manglor,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,308,Jibran College of Health Sciences and Institute of Nursing,Khyber Pakhtunkhwa,Swat- Odigram,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,309,Eagle Institute of Nursing and Health Sciences Swat,Khyber Pakhtunkhwa,Swat- Saidu Sharif,Private,"Generic BSN,BSN (Post RN),,,LHV,CMW,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,310,Kings ION & AHS,Khyber Pakhtunkhwa,Swat- Saidu Sharif,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,311,Royal College of Nursing,Khyber Pakhtunkhwa,Swat- Saidu Sharif,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,312,Swat Public Health School,Khyber Pakhtunkhwa,Swat- Saidu Sharif,Private,"LHV,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,313,"Hassan College of Nursing, Hassan Medical Complex,",Khyber Pakhtunkhwa,Swat-Kabal,Private,"Generic BSN,BSN (Post RN),LHV,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,314,"Pearl IOM, Kabal",Khyber Pakhtunkhwa,Swat-Kabal,Private,"LHV, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,315,Upper Swat (Eagle) College of Nursing,Khyber Pakhtunkhwa,Swat-Khawazakhela,Private,"Generic BSN,BSN (Post RN),LHV,CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,316,"SON, Christian Hospital",Khyber Pakhtunkhwa,Tank,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,317,Rehbar College of Nursing,Punjab,Lahore,Armd,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,318,Nursing College HITEC-IMS,Punjab,Taxila,Armd,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,319,"CON, CMH",Punjab,Bahawalpur,Armed,"Generic BSN,BSN (Post RN),,,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,320,CON CMH Kharian Cantt,Punjab,Kharian,Armed,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,321,CON CMH Lahore,Punjab,Lahore,Armed,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,322,CON CMH Multan Cantt,Punjab,Multan,Armed,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,323,"College of Nursing, Armed Forces Post Graduate Medical Institute (AFPGMI), Rawalpindi",Punjab,Rawalpindi,Armed,"Generic BSN, BSN (Post RN), MSN, RN Closed, Dip Midwifery, Cardic, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,324,"Institute of Nursing, Wah Medical College",Punjab,Wah Cantt,Armed,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,325,"School of Nursing, DHQ Hospital",Punjab,Khanewal,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,326,SON DHQ Hospital,Punjab,Attock,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,327,"School of Nursing, DHQ Hospital",Punjab,Bahawalnagar,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,328,BV Hospital College of Nursing,Punjab,Bahawalpur,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,LHV, ICU/CCU, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,329,"COLLEGE OF NURSING, ISLAMIA UNIVERSITY BAHAWALPUR",Punjab,Bahawalpur,Govt.,"Generic BSN, BSN (Post RN), MSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,330,"School of Nursing, DHQ Hospital",Punjab,Bhakkar,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,331,"School of Nursing, DHQ Hospital",Punjab,Chakwal,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,332,College of Nursing (DHQ Hospital),Punjab,D.G Khan,Govt.,"Generic BSN,,,,,,,CMW,PM,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,333,College of Nursing Allied Hospital,Punjab,Faisalabad,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,334,Regional Training Inst (RTI),Punjab,Faisalabad,Govt.,"FWW,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,335,"School of Nursing, DHQ Hospital",Punjab,Faisalabad,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,336,"School of Nursing, DHQ Hospital",Punjab,Gojra,Govt.,"Generic BSN,,,,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,337,"School of Nursing, DHQ Hospital,",Punjab,Gujranwala,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,338,General Nursing & Midwifery School (Aziz Bhati Shaheed Hosp.),Punjab,Gujrat,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,339,"School of Nursing, DHQ Hospital",Punjab,Hafizabad,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,340,"School of Nursing, DHQ Hospital",Punjab,Jhang,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,341,"School of Nursing, DHQ Hospital",Punjab,Jhelum,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,342,"School of Nursing, DHQ Hospital",Punjab,Kasur,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,343,"School of Nursing, DHQ Hospital",Punjab,Khushab,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,344,"Allama Iqbal CON (AMIC, Jinnah Hospital)",Punjab,Lahore,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,345,College of Nursing Children Hospital,Punjab,Lahore,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,346,College of Nursing Lahore General Hospital,Punjab,Lahore,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,347,"College of Nursing, Govt. Teaching Hospital Shahdara (For Males)",Punjab,Lahore,Govt.,"Generic BSN,,,,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,348,"College of Nursing, King Edward Medical University (KEMU), Lahore",Punjab,Lahore,Govt.,"Generic BSN,,,MSN,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,349,PKLI Institute of Nursing,Punjab,Lahore,Govt.,"Generic BSN, Post RN BSN, PBS ICU, PBS Nephrology",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,350,Post Graduate College of Nursing (PGCON),Punjab,Lahore,Govt.,"BSN (Post RN),,,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,351,Regional Training Inst (RTI),Punjab,Lahore,Govt.,"FWW,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,352,"School of Midwifery, Lady Aitchison Hospital",Punjab,Lahore,Govt.,"Generic BSN,,,,,,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,353,"School of Midwifery, Lady Willington Hospital",Punjab,Lahore,Govt.,"Post RN BSM,,,,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,354,School of Nursing Services Hospital,Punjab,Lahore,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,355,Shaikha Fatima Inst. Of Nursing (Shaikh Zayed Hospital),Punjab,Lahore,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,356,Sir Ganga Ram Hospital (Fatima Jinnah Medical University) (Public Health Nursing School),Punjab,Lahore,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,357,University of Health Sciences (UHS),Punjab,Lahore,Govt.,",,,MSN,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,358,"School of Nursing, DHQ Hospital",Punjab,Layyah,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,359,"School of Nursing, DHQ Hospital",Punjab,Lodhran,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,360,"School of Nursing, DHQ Hospital",Punjab,Mandi Bahauddin,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,361,"School of Nursing, DHQ Hospital",Punjab,Mianwali,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,362,"College of Nursing, Nishtar Medical University, Multan",Punjab,Multan,Govt.,"MSN, Generic BSN, RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,363,Regional Training Inst (RTI),Punjab,Multan,Govt.,"FWW,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,364,DHQ Hospital CON,Punjab,Muzaffargarh,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,365,"School of Nursing, DHQ Hospital",Punjab,Narowal,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,366,"School of Nursing, DHQ Hospital",Punjab,Okara,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,367,"School of Nursing, DHQ Hospital",Punjab,Pakpattan,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,368,College of Nursing Shaikh Zayed Hospital,Punjab,Rahim Yar Khan,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,369,"School of Nursing, DHQ Hospital",Punjab,Rajanpur,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,370,College of Nursing Holy Family Hospital,Punjab,Rawalpindi,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,371,"School of Nursing, DHQ Hospital",Punjab,Rawalpindi,Govt.,",,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,372,CON Benazir Bhutto Hospital,Punjab,Rawalpindi,Govt.,"Generic BSN, Diploma Midwifery, CMW, RN Closed.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,373,"School of Nursing, DHQ Hospital",Punjab,Sahiwal,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,374,"School of Nursing, DHQ Hospital",Punjab,Sargodha,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,375,"School of Nursing, DHQ Hospital",Punjab,Sheikhupura,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,376,CON Allam Iqbal Memorial Teaching Hospital,Punjab,Sialkot,Govt.,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,377,"School of Nursing, DHQ Hospital",Punjab,Toba Tek Singh,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,378,"School of Nursing, DHQ Hospital",Punjab,Vehri,Govt.,"Generic BSN,,,,,RN Closed,Dip Midwifery,CMW,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,379,Excel College of Nursing,Punjab,Bahawalnagar,Private,"LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,380,Punjab College of Nursing & Allied Health Sciences,Punjab,Bahawalnagar,Private,"BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,381,"Bahawalpur Institute of Medical Sciences, College of Nursing, Bahawalpur",Punjab,Bahawalpur,Private,"Generic BSN, BSN (Post RN), PBS CCU, LHV, Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,382,"College of Nursing, Bahawalpur Medical & Dental College (BMD) Complex",Punjab,Bahawalpur,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,383,Mehran Institute of Health Sciences,Punjab,Bahawalpur,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,384,Paragon College of Nursing and Allied Health Sciences,Punjab,Bahawalpur,Private,"Generic BSN,BSN (Post RN), LHV, CMW, CNA, PBS Critical Care, PBS A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,385,Super College of Nursing,Punjab,Bahawalpur,Private,"BSN (Post RN), Generic BSN A&E,ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,386,Tahseen Ahmad Cheema Institute,Punjab,Bahawalpur,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,387,Al Hamad CON & HS,Punjab,Bhakkar,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,388,"AL HAMD COLLEGE OF NURSING & HEALTH SCIENCES, BHAKAR",Punjab,Bhakkar,Private,"Generic BSN, BSN (Post RN),CMW, LHV, CNA, post basic O.T",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,389,Al-Hamd College of Nursing,Punjab,Bhakkar,Private,"Generic BSN,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,390,Ayan CON & HS,Punjab,Bhakkar,Private,"Generic BSN, Post RN BSN, CNA, LHV, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,391,"Ayan Safdar Institute of Professional studies, Bhakkar",Punjab,Bhakkar,Private,"CMW,,LHV,ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,392,"College of Nursing, Alliance Institute",Punjab,Burewala,Private,"Generic BSN, Post RN BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,393,Burewala College of Nursing and Allied Sciences,Punjab,Burewala,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,394,Pioneer Institute of Nursing & Medical Sciences.,Punjab,Burewala,Private,"CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,395,Noor College of Nursing,Punjab,Chakwal,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,396,"Pak College of Nursing, Chiniot",Punjab,Chiniot,Private,"Generic BSN, CMW, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,397,Jinnah Institute of Nursing & Allied Health Sciences,Punjab,Dera Ghazi Khan,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,398,Rehan Institute of Allied Health Sciences,Punjab,Dera Ghazi Khan,Private,"Generic BSN, Post RN BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,399,"The South Punjab Institute of Science & Technology, D.G Khan",Punjab,Dera Ghazi Khan,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,400,"Gomal Institute of Nursing, Derya Khan",Punjab,Derya Khan,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,401,Gulf College of Nursing,Punjab,Dera Ghazi Khan,Private,"Generic BSN,BSN (Post RN), LHV, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,402,Al-Qalam Nursing College of Healh Sciences,Punjab,Faisalabad,Private,"LHV, CMW, CNA, PBS ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,403,Atia College of Nursing & Allied Health Science,Punjab,Faisalabad,Private,"Generic BSN,BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,404,Aziz Fatima College of Nursing,Punjab,Faisalabad,Private,"Generic BSN,BSN (Post RN),",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,405,"CANAL COLLEGE OF HEALTH SCIENCES, FAISALABAD",Punjab,Faisalabad,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,406,City College of Nursing,Punjab,Faisalabad,Private,"Generic BSN,BSN (Post RN), LHV, CAN, CMW, PBS Anest.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,407,College of Nursing Madina Teaching Hospital,Punjab,Faisalabad,Private,"Generic BSN,BSN (Post RN), CMW, PM, PBS CCU, PBS ICU, PBS OT, PBS Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,408,"College of Nursing, Allied Hospital FMU",Punjab,Faisalabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,409,"College of Nursing, Hilal-E-Ahmar Hospital",Punjab,Faisalabad,Private,"CNA,LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,410,Crown Institute of Medical Sciences,Punjab,Faisalabad,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,411,Faisalabad College of Nursing,Punjab,Faisalabad,Private,"Generic BSN, BSN (Post RN), LHV, PBS A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,412,Faisalabad Institute of Management Sciences,Punjab,Faisalabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,413,Independent College of Nursing,Punjab,Faisalabad,Private,"Generic BSN, BSN (Post RN), RN Closed, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,414,Jinnah College of Nursing,Punjab,Faisalabad,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA, PBS A&E and Mental Health Nursing",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,415,"Lyallpur Institute of Advance Studies, College of Nursing",Punjab,Faisalabad,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,416,Mian Muhammad Trust Hosp. SON,Punjab,Faisalabad,Private,PM,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,417,National Global College of Nursing,Punjab,Faisalabad,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,418,Oriental College of Nursing & Health Sciences,Punjab,Faisalabad,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,419,PHNS Mother and Child welfare association,Punjab,Faisalabad,Private,",,,,,,,,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,420,Prime College of Nursing,Punjab,Faisalabad,Private,"Generic BSN, Post RN, LHV, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,421,"Riphah College of Nursing, Riphah University",Punjab,Faisalabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,422,St. Raphael’s Hospital SON,Punjab,Faisalabad,Private,PM,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,423,The Nation College of Nursing,Punjab,Faisalabad,Private,"Generic BSN,CNA,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,424,Ummay SON,Punjab,Faisalabad,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,425,"GIHD, Global Institute of Human Development",Punjab,Gujar Khan,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,426,Al Harman IOHS,Punjab,Gujranwala,Private,"CNA,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,427,Al-Ain College of Nursing,Punjab,Gujranwala,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,428,Allama Iqbal Memorial Hosp. SON,Punjab,Gujranwala,Private,",,,,,,,,PM,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,429,"International Institute of Technology, Culture & Health Sciences",Punjab,Gujranwala,Private,"Generic BSN, Post RN BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,430,National School of Nursing & AHS,Punjab,Gujranwala,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,431,Rafique Anwar Hospital SON,Punjab,Gujranwala,Private,",,,,,,,,PM, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,432,Chanab College of Nursing,Punjab,Gujrat,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,433,"COLLEGE OF NURSING, UNIVERSITY OF CHENAB, GUJRAT",Punjab,Gujrat,Private,"Generic BSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,434,Gujrat College of Nursing,Punjab,Gujrat,Private,"Generic BSN,BSN (Post RN),,,,,,CMW,,LHV,CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,435,"COLLEGE OF NURSING, Askari Institute of Higher Education, Kharian City",Punjab,Gujrat- Kharian,Private,"Generic BSN, BSN (Post RN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,436,Muslim Institute of Education & Health Sciences.,Punjab,Hafizabad,Private,"LHV, CMW, CNA, Diploma in Peadiatric Nursing, Diploma in Accident & Emergency.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,437,"HORIZON INSTITUTE OF HEALTH SCIENCES, HASSAN ABDAL",Punjab,Hassan Abdal,Private,"Generic BSN, BSN (Post RN),CMW, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,438,"Grand Institute of Medical Scences, Jang",Punjab,Jhang,Private,"LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,439,States Institute of Nursing & Allied Health Sciences,Punjab,Jhang,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,440,Jhelum College of Nursing,Punjab,Jhelum,Private,"Generic BSN,BSN (Post RN),,,,,,CMW,PM,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,441,"Milestone Institute of Nursing, Kallar Kahar",Punjab,Kallar Kahar,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,442,Haq Bahoo School of Nursing & Health Sciences,Punjab,Kasur,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,443,Zainab IONS,Punjab,Kasur,Private,"LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,444,Rehman College of Nursing and Allied Health Sciences,Punjab,Khanewal,Private,"Generic BSN, BSN (Post RN), RN Closed, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,445,Leads College,Punjab,Khushab,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,446,Al Hamad Institute of Nursing,Punjab,Kot Addu,Private,"Generic BSN, CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,447,King Faisal College of Nursing& AHS,Punjab,Kot Addu,Private,"CMW,LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,448,Al Rahim CON,Punjab,Kot Addu,Private,"Generic BSN,BSN (Post RN),LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,449,"Kamyab Institute of Medical Sciences College of Nursing, Kot addu",Punjab,Kot Addu,Private,"Generic BSN,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,450,Indus Learning System (PVT),Punjab,Kot Addu,Private,"CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,451,AA Group of College & Health Sciences,Punjab,Lahore,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,452,Abdullah College of Nursing,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,453,"Ahmad college of Nursing and Allied Health Sciences, Lahore",Punjab,Lahore,Private,"LHV, CMW, CAN, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,454,Akhtar Saeed Medical Collage,Punjab,Lahore,Private,"Generic BSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,455,"Ali Fatima Teaching Hospital, Abu Umara Medical Dental College",Punjab,Lahore,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,456,Aligarh college of Nursing Lahore,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN), RN Closed, CMW, LHV, Peads, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,457,Alliant College of Profesional sudies,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,458,Anfal Institute of Health Sciences,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,459,AWK institute of Health Sciences,Punjab,Lahore,Private,"Generic BSN, LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,460,Ayesha College of Nursing,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,461,The Pak Institute of Health Sciences,Punjab,Lahore,Private,"LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,462,Bahria International Hospital CON Lahore,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN), PBS ICU, PBS OT",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,463,Central Park Nursing College,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), CNA, PBS A&E, PBS ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,464,CON Ghurki Trust & Teaching Hospital,Punjab,Lahore,Private,"RN Closed,Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,465,"Contenntal Institute of Nursing, Lahore",Punjab,Lahore,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,466,Danish Institute of Nursing & Allied Health Sciences,Punjab,Lahore,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,467,Doctor Hospital CON,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), CNA, PBS ICU, PBS CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,468,"Faculty of Nursing and Midwifery, Lahore University of Biological and Applied Sciences",Punjab,Lahore,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,469,Gulab Devi Hospital (Al-Aleem Institute of Nursing),Punjab,Lahore,Private,"Generic BSN, RN Closed, NM, OT, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,470,Gulfreen Nursing College (Avicena Medical College),Punjab,Lahore,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,471,House of Nursing Sciences Gulberg III,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,472,Inspire College of Nursing & Allied Health Sciences,Punjab,Lahore,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,473,"Institute of Nursing, The Hussain College",Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA,PBS ICU, PBS Peads, PBS A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,474,International College of Nursing & Health Sciences,Punjab,Lahore,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,475,Islam CON,Punjab,Lahore,Private,"CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,476,Ittefaq Hospital (Trust) CON,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,,PM, CCU, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,477,Lahore College of Nursing Lahore,Punjab,Lahore,Private,"BSN, Post RN(BSN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,478,Lahore Institute of Professional Excellence,Punjab,Lahore,Private,"Generic BSN, LHV, CMW, P.B Accident & Emmergency",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,479,Khal Dunia College of Nursing,Punjab,Lahore,Private,"Generic BSN, Post RN BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,480,"College of Nursing, University of Science and Technology (formerly Lahore Institute of Science and Technology)",Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CMW, ICU, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,481,"Lahore School of Nursing, UoL",Punjab,Lahore,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,482,Mannat Institute of Nursing & Health Sciences,Punjab,Lahore,Private,"Generic BSN, Post RN BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,483,Maqbool Beghum Memorial Nursing Collage and Allied Health Sciences Institute,Punjab,Lahore,Private,"BSN (Post RN), CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,484,National Hospital and Medical Center DHA,Punjab,Lahore,Private,"Generic BSN, Post BSN, Neuro,CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,485,New Advance College of Nursing,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),,,,RN Closed,Dip Midwifery,,PM,LHV,Peads, CCU, Truma & E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,486,New International Collage of Nursing,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),,,,,,CMW,,LHV,CNA, A&E, ICU, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,487,"New International College of Nursing & Health Sciences, Ring Road Campus",Punjab,Lahore,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,488,NUR International University,Punjab,Lahore,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,489,PSE CON,Punjab,Lahore,Private,"CAN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,490,Punjab Institute of Preventive Ophthalmology (PIPO),Punjab,Lahore,Private,Ophthalmology,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,491,Rashid Latif CON,Punjab,Lahore,Private,"Generic BSN,,,,,RN Closed,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,492,"RB Institute of Nursing, Lahore",Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,493,Royal Institute of Professional Studies.,Punjab,Lahore,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,494,"S.K Royal College of Nursing, Lahore",Punjab,Lahore,Private,"Generic BSN, BSN (Post RN),LHV, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,495,Saeed Afridi College of Nursing,Punjab,Lahore,Private,"Generic BSN, Post RN (BSN), CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,496,Saida Waheed FMH CON,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN) Midwifery ,RN Closed,,CMW,,LHV,CNA,ICU, Trauma, Peads, OT, Anesth., Psychiatric",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,497,Shahbaz College of Nursing,Punjab,Lahore,Private,"CNA, LHV, CMW, FWW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,498,Shalamar CON,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),,Truma & E, Nepro, ICU, Peads,,,,,,,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,499,Shalimar Institute of Health Sciences Lahore,Punjab,Lahore,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,500,Sharif College of Nursing,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,501,Shaukat Khanum Memorial Cancer CON Hospital,Punjab,Lahore,Private,BSN (Post RN),Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,502,Sulbia School of Nursing & Health Sciences,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,503,Superior University College of Nursing,Punjab,Lahore,Private,"Generic BSN,BSN (Post RN),Post RN BSM,A&E, ICU,Peads, MSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,504,The College of Modern Nursing & Allied Health Sciences,Punjab,Lahore,Private,"Generic BSN, Post RN BSN, LHV, CAN, ICU, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,505,TLC CON & AHS,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA, PBS ICU, PBS CCU,PBS A&E, PBS Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,506,United Christian Hosp. SON,Punjab,Lahore,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,507,University of Lahore,Punjab,Lahore,Private,"MSN, Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,508,Yashfeen College of Nursing,Punjab,Lahore,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,509,Abbas Institute of Medical Sciences,Punjab,Layyah,Private,"Generic BSN, Post RN (BSN), CMW, LHV, PBS CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,510,Aleena Institute of Medical Sciences,Punjab,Layyah,Private,"LHV, CMW, PBS ICU, PBS Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,511,Layyah IOM and Emerging Sciences (LIMES),Punjab,Layyah,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,512,"SCHOOL OF NURSING, DR YAHYA INSTITUTE OF MEDICAL SCIENCES, LAYYAH",Punjab,Layyah,Private,"CMW, LHV, CNA, post basic CCU, post basic ACCIDENT & EMERGENCY",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,513,City College of Nursing,Punjab,Lodhran,Private,"LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,514,"College of Nursing, Ali General Hospital",Punjab,Lodhran,Private,"CNA,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,515,Shahida Islam College of Nursing,Punjab,Lodhran,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,516,Hamza College of Nursing Allied Health Sciences,Punjab,Mandi Bahauddin,Private,"Generic BSN,BSN (Post RN),CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,517,Zain PHS School & AHS,Punjab,Mandi Bahauddin,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,518,"Habib Institute of Health Sciences, College of Nursing",Punjab,"Mian Channu, Khanewal",Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,519,Anmol College of Nursing and Allied Health Sciences,Punjab,Mianwali,Private,"Generic BSN,BSN (Post RN),,,,RN Closed,,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,520,City Institute of Nursing & Allied Health Sciences.,Punjab,Mianwali,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,521,Obaid Noor INM CON,Punjab,Mianwali,Private,"Generic BSN, BSN (Post RN), CMW, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,522,"Allied College of Health Science, CON, (Jalal Campus)",Punjab,Multan,Private,"Generic BSN, CMW, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,523,Al-Hamd Institute of Medical and Social Sciences.,Punjab,Multan,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,524,"Al-Shifa College of Nursing, Multan",Punjab,Multan,Private,"CMW,,LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,525,Bismillah College of Nursing Multan,Punjab,Multan,Private,"Generic BSN,BSN (Post RN),,CMW,,LHV,CCU, NEPHRO",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,526,Bright Institute of Nursing & Allied Health Sciences,Punjab,Multan,Private,"Generic BSN, LHV, CMW, PBS CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,527,"College of Nursing, Multan",Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,528,Farrukh Mukhtar CON,Punjab,Multan,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,529,"College of Nursing, The Next Institute of Science & Technology (Formerly IRASP College of Nursing",Punjab,Multan,Private,"Generic BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,530,Hearts International College of Nursing & AHS,Punjab,Multan,Private,"LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,531,Islamic International Institute of Sciences,Punjab,Multan,Private,"Generic BSN, Post RN (BSN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,532,Jaffar Institute of Nursing & Allied Health Sciences,Punjab,Multan,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,533,Khawaja Hassan Basri CON & AHS,Punjab,Multan,Private,"Generic BSN, Post RN (BSN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,534,Khera Institute of Medical Sciences & Technology (KIMSAT),Punjab,Multan,Private,"Generic BSN, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,535,Laeeque Rafiq Institute of Health Sciences,Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,536,Legend College of Nursing,Punjab,Multan,Private,"Generic BSN, LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,537,Laiq Rafique INH,Punjab,Multan,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,538,Medicare College of Nursing,Punjab,Multan,Private,"Generic BSN, BSN (Post RN), ICU, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,539,Midlan College of Health Sciences,Punjab,Multan,Private,"Generic BSN, Post RN (BSN), LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,540,Multan CON (Multan Medical & Dental College),Punjab,Multan,Private,"MSN, Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,541,New Life Institute of Nursing,Punjab,Multan,Private,"Generic BSN, BSN (Post RN), CNA, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,542,"Royal Institute of Medical Sciences, RIMS College of Nursing",Punjab,Multan,Private,"Generic BSN,BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,543,Saddique ION & AHS,Punjab,Multan,Private,"Generic BSN, CMW,,LHV, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,544,Scope College of Nursing & Health Sciences,Punjab,Multan,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,545,Sir Syed Institute of Health Sciences,Punjab,Multan,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,546,"SOUTH PUNJAB INSTITUTE OF NURSING,",Punjab,Multan,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,547,"SHAH RUKN ALAM INSTITUTE OF NURSING, MULTAN",Punjab,Multan,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,548,Shujabad College of Nursing,Punjab,Multan,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,549,"SON, Bakhtawar Amin Memorial Trust Teaching Hospital",Punjab,Multan,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,550,Chenab Institute of Nursing & Health Sciences,Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,551,"College of Nursing, Multan University of Science and Technology, Multan",Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,552,"THE NEXT COLLEGE OF NURSING & ALLIED HEALTH SCIENCES, MULTAN",Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,553,"The Physio College of Nursing, Multan",Punjab,Multan,Private,"Generic BSN, BSN (Post RN), PM, LHV,CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,554,The Royal College of Nursing,Punjab,Multan,Private,"CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,555,"Times CON, Multan",Punjab,Multan,Private,"MSN, Generic BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,556,University College of Multan,Punjab,Multan,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,557,Women’s Christian Hospital SON,Punjab,Multan,Private,"PM, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,558,Al Khaliq Institute of Allied Health Sciences,Punjab,Muzaffargarh,Private,"GBSN, Post RNBSN, LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,559,City Institute of Health Sciences,Punjab,Muzaffargarh,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,560,"SIDDIQUE INSTITUTE OF NURSING & ALLIED HEALTH SCIENCES, MUZAFFARGARH",Punjab,Muzaffargarh,Private,"GBSN, Post RNBSN, LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,561,South College of Nursing & Allied Health Sciences,Punjab,Muzaffargarh,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,562,The Cambridge Institute of Health Sciences,Punjab,Muzaffargarh,Private,"LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,563,The Vision College of Nursing,Punjab,Muzaffargarh,Private,"Generic BSN,BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,564,"Al Shifa Institute of Health Sciences, Narowal",Punjab,Narowal,Private,"Generic BSN, BSN (Post RN),LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,565,Arcturus College of Nursing,Punjab,Narowal,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,566,Sahara College of Nursing,Punjab,Narowal,Private,"Generic BSN, BSN (Post RN), LHV, CNA, PBS A&E, PBS Peads,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,567,Usman College of Nursing,Punjab,Narowal,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,568,Al-Arbi College of Nursing & Health Sciences,Punjab,Okara,Private,"CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,569,St. John College of Nursing,Punjab,Okara,Private,"Generic BSN, Post RN BSN, CNA, LHV,PBS ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,570,Quaid-e-Azam College of Nursing & Allied Health Sciences,Punjab,Okara,Private,"Generic BSN, LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,571,Ahmad College of Nursing and Allied Health Sciences,Punjab,Pakpattan,Private,"Generic BSN,BSN (Post RN),,,,RN Closed,,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,572,Al-Syed College of Nursing & Allied Health Sciences,Punjab,Pattoki,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,573,Quaid-e-Azam College of Nursing & Allied Health Sciences,Punjab,Pattoki,Private,"Generic BSN, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,574,"Saeeda Akhtar Institute of Medical Science, College of Nursing",Punjab,Rajanpur,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,575,Superior House for Nursing and Medical Sciences,Punjab,Rajanpur (Jampur),Private,"CMW,,LHV,CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,576,Azeema Sheikh College of Nursing,Punjab,Rawalpindi,Private,"CMW,,LHV,CNA,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,577,Country International College of Nursing,Punjab,Rawalpindi,Private,"Generic BSN, Post RN BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,578,Grace Neil College of Nursing,Punjab,Rawalpindi,Private,"Generic BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,579,"MEDIKS Institute of Health Sciences, School of Nursing",Punjab,Rawalpindi,Private,"Generic BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,580,Pakistan Institute of Ophthalmology Al-Shifa Hospital,Punjab,Rawalpindi,Private,"CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,581,"Riphah College of Nursing, Rawalpindi",Punjab,Rawalpindi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,582,"Social Welfare Socity, (Chati Hatyan)",Punjab,Rawalpindi,Private,"Dip Midwifery,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,583,Ittehad College of Nursing,Punjab,Rahim Yar Khan,Private,"LHV, Midwifery, CNA, CMW.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,584,Swedish College of Nursing,Punjab,Rahim Yar Khan,Private,"Generic BSN, BSN (Post RN), LHV, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,585,Al Ghazi CMW School Bhong,Punjab,Sadiqabad,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,586,Ali Health Sciences,Punjab,Sahiwal,Private,"BSN, Post RN(BSN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,587,Balqees College of Nursing & Health Sciences,Punjab,Sahiwal,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,588,"COMMAND COLLEGE OF NURSING, SAHIWAL",Punjab,Sahiwal,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,589,Ehsan College of Nursing & Allied Health Sciences,Punjab,Sahiwal,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,590,Marifa College of Nursing,Punjab,Sahiwal,Private,"Generic BSN, BSN (Post RN),CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,591,Pakistan College of Nursing,Punjab,Sahiwal,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,592,Riphah College of Nursing,Punjab,Sahiwal,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,593,Sahiwal College of Nursing,Punjab,Sahiwal,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,594,"SON Nancy Fulwood Hospital Society, Christian Hospital",Punjab,Sahiwal,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,595,"Sughra Khanum SON, Sahiwal",Punjab,Sahiwal,Private,"CMW, LHV, PBS CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,596,"Quaid e Azam CON & AHS, Sahiwal",Punjab,Sahiwal,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,597,Al Karam CON,Punjab,Sargodha,Private,"Generic BSN,LHV.CNA.CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,598,"CON, NIAZI MEDICAL & DENTAL COLLEGE SARGODHA",Punjab,Sargodha,Private,"Generic BSN, BSN (Post RN),CMW, LHV, Post basic ACCIDENT & EMMERGENCY, PEADIATRIC NURSING, ICU/CCU NURSING.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,599,Ibn-e-Seena College of Nursing & Health Sciences,Punjab,Sargodha,Private,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,600,"Rai Foundation, College of Nursing",Punjab,Sargodha,Private,"Generic BSN, Post RN BSN, LHV, CMW, PBS A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,601,"School of Nursing, The University of Lahore, Sargodha Campus",Punjab,Sargodha,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,602,Star College of Health Sciences,Punjab,Sargodha,Private,"CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,603,Institute of Life Sciences & College of Nursing,Punjab,Shakargarh,Private,"Generic BSN, BSN (Post RN), LHV, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,604,Medi International CON &AHS,Punjab,Sheikhpura,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,605,Oxford International College of HS,Punjab,Sheikhpura,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,606,Jinnah Institute of Medical Sciences,Punjab,Sheikhpura,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,607,Sheikhpura CON & AHS,Punjab,Sheikhpura,Private,"Generic BSN,BSN (Post RN),LHV, CAN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,608,Al Khadmit Hospital SOM,Punjab,Sialkot,Private,PM,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,609,Chenab Institute of Medical Sciences,Punjab,Sialkot,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,610,Imran Idrees College of Nursing,Punjab,Sialkot,Private,"Generic BSN, BSN (Post RN), LHV, CNA, PBS Peads, PBS CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,611,Nouman Idrees Institute of Medical Sciences,Punjab,Sialkot,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,612,"Phyllis N&M School, Christian Hospital",Punjab,Sialkot,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,613,Hussain College of Health Sciences,Punjab,Toba Tek Singh,Private,"Generic BSN, BSN (Post RN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,614,"King Tas College of Nursing,",Punjab,Toba Tek Singh(Gojra),Private,"BSN, Post RN(BSN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,615,Millat College of Nursing,Punjab,Toba Tek Singh,Private,"BSN, Post RN(BSN), LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,616,Al-Rehman College of Nursing,Punjab,Vehari,Private,"Generic BSN,BSN (Post RN),,,,RN Closed,,CMW,,LHV,,,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,617,Mustafa Kamal ION&MS,Punjab,Vehari,Private,"Generic BSN,BSN (Post RN),CMW,LHV, ICU, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,618,New Vision College of Nursing & Health Sciences,Punjab,Vehari,Private,"LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,619,"Shams CON, Vehari",Punjab,Vehari,Private,"Generic BSN, Post RN(BSN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,620,Zohaan College of Nursing & AHS,Punjab,Vehari (Mailsi),Private,"CMW, LHV, CNA..",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,621,"College of Nursing, Maryam Institute of Health Sciences",Punjab,Wah Cantt,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,622,Kamyab College of Nursing,Punjab,Wah Cantt,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,623,Swedish Institute of Medical Sciences,Punjab,Wah Cantt,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,624,Aero SON (Airforce),Sindh,Karachi,Armed,RN Closed,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,625,"Pakistan Navy Nursing College (PNNC), PNS Shifa",Sindh,Karachi,Armed,"Generic BSN, RN Closed, Dip Midwifery, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,626,Sindh Ranger CON,Sindh,Karachi,Armed,"Generic BSN, BSN (Post RN), PBS in A&E, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,627,Regional Training Inst (RTI),Sindh,Karachi,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,628,CMW School,Sindh,Badin,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,629,"School of Nursing, Civil Hospital, Badin",Sindh,Badin,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,630,"Begum Bilquees Sultana Institute of Nursing (PUMHS), Nawabshah",Sindh,Benazirabad/Nawabshah,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,631,CMW School (Nawabshah),Sindh,Benazirabad/Nawabshah,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,632,"College of Nursing, (Female), Civil Hospital Shaheed Benazeerabad (Nawabshah)",Sindh,Benazirabad/Nawabshah,Govt.,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,633,"CON, People Medical College & Hospital, Benazirabad",Sindh,Benazirabad/Nawabshah,Govt.,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,634,"Gambat CON, Pir Abdul Qadir Jaleni Institute of Medical Sciences, Gambet",Sindh,Gambat,Govt.,"MSN, Generic BSN, BSN (Post RN) , CCU/ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,635,CMW School Taulaka Hospital,Sindh,Hala Mateari,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,636,CDF Hospital CMW School,Sindh,Hyderabad,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,637,Public Health Nusrsing School,Sindh,Hyderabad,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,638,Regional Training Inst (RTI),Sindh,Hyderabad,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,639,"School of Nursing, Liaquat University Hospital, Hyderabad",Sindh,Hyderabad,Govt.,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,640,Sir CJ Institute of Psychiatry College of Nursing (Male),Sindh,Hyderabad,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,641,"School of Nursing (Male), Jacobabad",Sindh,Jacobabad,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,642,Jamshoro College of Nursing JCON,Sindh,Jamshoro,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,643,People SON-Liaquat University of Medical & Health Sciences (LUMHS),Sindh,Jamshoro,Govt.,"MSN, Generic BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,644,"Peoples Nursing School, LUMHS",Sindh,Jamshoro,Govt.,"MSN, Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,645,CMW School Kashmore,Sindh,Kandhkot,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,646,Ayaz Samoon Nursing Trg. Inst. Layari,Sindh,Karachi,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,647,"Civil Hospital, SON",Sindh,Karachi,Govt.,"RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,648,"CMW School , Kohi Goth, Binqasim",Sindh,Karachi,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,649,CMW SON HANDS BinQasim,Sindh,Karachi,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,650,"College of Nursing (Female), Dr. Ruth R.M Pfau Civil Hospital",Sindh,Karachi,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,651,DOW University of Health Sciences,Sindh,Karachi,Govt.,"MSN, Generic BSN, BSN (Post RN) , BSM",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,652,Jinnah College of Nursing (SM Sohail Trust Bahudarabad),Sindh,Karachi,Govt.,"Generic BSN, BSN (Post RN) , MSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,653,Jinnah Sindh Medical University,Sindh,Karachi,Govt.,"MSN, Generic BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,654,Khadija Tul Kubra CMW School,Sindh,Karachi,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,655,"Male School of Nursing, Lyari, karachi",Sindh,Karachi,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,656,"Male School of Nursing, Sindh Govt. Hospital Korangi No. 05",Sindh,Karachi,Govt.,"Generic BSN, RN Closed, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,657,"Male School of Nursing, Sindh Govt. Hospital Liaquatabad",Sindh,Karachi,Govt.,"Generic BSN, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,658,National Institute of Child Health,Sindh,Karachi,Govt.,"Generic BSN, Peads, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,659,Public Health School PHS,Sindh,Karachi,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,660,Sartaj Bano Mat. Home,Sindh,Karachi,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,661,"School of Nursing, Abbasi Shaheed Hospital",Sindh,Karachi,Govt.,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,662,"School of Nursing, Jinnah Postgraduate Medical Centre JPMC",Sindh,Karachi,Govt.,"Generic BSN, BSN (Post RN), MSN, Midwifery, Emergency& Disaster Management, Critical Care Nursing, Renal Nursing, Advance Midwifery, Psychiatric Nursing, Community Health Nursing",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,663,Sindh Govt. Qatar Hospital College of Nursing,Sindh,Karachi,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,664,Sobraj Mat Home KMC,Sindh,Karachi,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,665,"St. Joshua College Of Nursing, Karachi",Sindh,Karachi,Govt.,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,666,"School of Nursing & Midwifery , (Civil Hospital) Khairpur",Sindh,Khairpur,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,667,"Benazir College of Nursing, SMBBU",Sindh,Larkana,Govt.,"MSN, BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,668,Benazir ION SMBBMU,Sindh,Larkana,Govt.,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,669,"College of Nursing, (Chandka) Larkana",Sindh,Larkana,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,670,"College of Nursing, (Male) Larkana",Sindh,Larkana,Govt.,RN Closed,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,671,Public Health School,Sindh,Larkana,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,672,Regional Training Inst (RTI),Sindh,Larkana,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,673,CMW School,Sindh,Mirpur Khas,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,674,"College of Nursing, Civil Hospital",Sindh,Mirpur Khas,Govt.,"Generic BSN, RN Closed, Dip Midwifery, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,675,Public Health School,Sindh,Mirpur Khas,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,676,Public Health School,Sindh,Mithi,Govt.,LHV,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,677,"Civil Hopital, SON",Sindh,Nosheroferoz,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,678,"Civil Hopital, SON",Sindh,Sanghar,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,679,CMW School,Sindh,Sehwan,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,680,CMW School,Sindh,Shahdadkot,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,681,"Shahdadpur, School of Medical sciences",Sindh,Shahdadpur,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,682,"Begum Bilqees Institute of Nursing, PUMHS",Sindh,Shaheed Benazirabad,Govt.,"MSN, Generic BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,683,School of Nursing RBUT Hospital,Sindh,Shikarpur,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,684,Women Hospital SON,Sindh,Shikarpur,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,685,Regional Training Inst (RTI),Sindh,Sukkur,Govt.,FWW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,686,Publi Health School,Sindh,Sukkur,Govt.,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,687,"School of Nursing, GMMMC Hospital",Sindh,Sukkur,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,688,CMW School,Sindh,Tando Allah Yar,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,689,CMW School,Sindh,Tando M. Khan,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,690,CMW School,Sindh,Tarparkar,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,691,"CMW School, Mithi",Sindh,Tarparkar,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,692,"Civil Hopital, SON",Sindh,Thatta,Govt.,"Generic BSN, RN Closed, Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,693,CMW School,Sindh,Thatta,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,694,CMW School,Sindh,Umerkot,Govt.,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,695,Abdullah CON,Sindh,Dadu,Private,"Generic BSN, LHV, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,696,Lareb Mustafa Institute of Nursing,Sindh,Gambat,Private,"Generic BSN, BSN (Post RN), CNA, Peads, ICU, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,697,Zaib un Nisa Institute of Nursing & Allied Health Sciences,Sindh,Ghotki,Private,"Generic BSN, CMW, LHV< Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,698,Adam CON,Sindh,Hyderabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,699,Aga Khan M C Care Center,Sindh,Hyderabad,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,700,Al Biruni CON,Sindh,Hyderabad,Private,"Generic BSN, Post RN(BSN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,701,Asian ION & AHS,Sindh,Hyderabad,Private,"Generic BSN, BSN(Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,702,"Beachwood ION, Qasimabad",Sindh,Hyderabad,Private,"Generic BSN, BSN(Post RN), Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,703,"Beacon Institute of Health Sciences, Hyderabad",Sindh,Hyderabad,Private,"Generic BSN, BSN(Post RN), ICU, Peads, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,704,Bio Institute of Medical and Health Sc.,Sindh,Hyderabad,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,705,"CON, Isra University",Sindh,Hyderabad,Private,"Generic BSN, BSN(Post RN), PM",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,706,Dua Institute of Nursing Qasimabad Hyderabad,Sindh,Hyderabad,Private,"Generic BSN, BSN(Post RN), CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,707,Florentia ION & MS,Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,708,Global Institute of Medical & Health Sciences,Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,709,"Hyderabad Institute of Medical and Allied Sciences, College of Nursing (HIMAS)",Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN), CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,710,Jijal Maau College of Nursing Qasimabad Hyderabad,Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN), CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,711,Moomal CON & AHS,Sindh,Hyderabad,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,712,National Institute of Allied Health Sciences (NISHA),Sindh,Hyderabad,Private,"Generic BSN, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,713,Rising Star Institute of Nursing,Sindh,Hyderabad,Private,"Generic BSN,BSN (Post RN), Peads, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,714,"Sindh Academy of Nursing & Allied Health Sciences, Hyderabad",Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN), CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,715,St Elizbeth SON,Sindh,Hyderabad,Private,PM,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,716,St. Johns College of Nursing & Allied Health Sciences.,Sindh,Hyderabad,Private,"Generic BSN, LHV.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,717,Wali Bhai Rajputana Hospital,Sindh,Hyderabad,Private,"RN Closed, Dip Midwifery (closed/non functional)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,718,Wisdom ION and AHS,Sindh,Hyderabad,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,719,Imam ION & AHS,Sindh,Jacobabad,Private,"Generic BSN, Peads, CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,720,Mian Somro SOM,Sindh,Jacobabad,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,721,Abdali Institute of Nursing,Sindh,Karachi,Private,"Generic BSN,CMW, LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,722,Abu Zafar IOHS,Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,723,"Advanced Institute of Nursing, Karachi",Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), A&E, ICU, CCU, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,724,"Aga Khan Mat. Home, Garden Kyc.",Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,725,"Aga Khan Mat. Home, Karimabad",Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,726,"Aga Khan Mat. Home, Kharadhar",Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,727,"Agha Khan University, School of Nursing",Sindh,Karachi,Private,"Ph.D, MSN, Generic BSN,BSN (Post RN),Post RN BSM,RN Closed,CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,728,Al-Falah College of Nursing and Allied Health Sciences.,Sindh,Karachi,Private,"Generic BSN, CMW.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,729,Al Jadoon College of Nursing & Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,730,"Al Tibri CON, Isra University",Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,731,Al.Nimrah College Of Nursing & Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,732,All Saints Institute of Nursing and AS,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,733,Allied Institute of Nursing & Health Science,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), ICU, Peads, DisMgt",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,734,Altamash College of Nursing,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,735,Amazing Grace Institute of Nursing,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,736,Atia School of Midwifery,Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,737,Atia SON Kohi Goth,Sindh,Karachi,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,738,Badin ION and AHS,Sindh,Karachi,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,739,Bakhtawar Mannar Inst. of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,740,Blessing College of Nursing,Sindh,Karachi,Private,"Generic BSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,741,Bright Future College of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, Cardiac",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,742,British College of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), LHV, CNA, CMW, Cardiac, Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,743,"City Institute of Health Sciences, Karachi",Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,744,Chiniot Institute of Nursing and AS,Sindh,Karachi,Private,"Generic BSN, LHV, CNA….",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,745,"College of Nursing, Metropolitian University",Sindh,Karachi,Private,"Generic BSN, Post RN BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,746,"CON, Baqai University",Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,747,Fatimiyah School of Nursing,Sindh,Karachi,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,748,Fountain College of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,749,Gizira Mat Home,Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,750,Hands Institute of Development Studies College of Nursing,Sindh,Karachi,Private,"Generic BSN, Post RN BSN, CMW, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,751,Heart ION & HS,Sindh,Karachi,Private,"Generic BSN, CMW, LHV, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,752,"Holy family Hospital, SON",Sindh,Karachi,Private,"RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,753,Horizon School of Nursing,Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), CMW, LHV, Cardic,Peads, CNA, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,754,Ikhlas ION,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,755,Ilmiya Institute of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,756,Imtiaz Kamal CON Sohrab Goth,Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,757,Indus College of Nursing and Midwifery (old as Islamic Mission Hospital),Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, Dip Midwifery, CMW, PB in Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,758,"Iqra University Nursing College, Karachi",Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,759,Jesus & Merry Institute of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), LHV, CMW, PBS in ICU/CCU, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,760,Karachi Adventist School of Nursing,Sindh,Karachi,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,761,"Karachi College of Nursing, Karachi",Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,762,Karachi Institute of Nursing & Allied Health Sciences,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,763,Karachi King’s School of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, ICU, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,764,Kharadar General Hospital CON Karachi,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,765,Khyber School of Nursing Karachi.,Sindh,Karachi,Private,"Generic BSN, DIP. ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,766,King of King Institute of Nursing & Allied Health Sciences,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,767,Kiran College of Nursing & Allied Health Sciences.,Sindh,Karachi,Private,"Generic BSN, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,768,Lady Dufferin SOM,Sindh,Karachi,Private,"Dip Midwifery, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,769,Liaquat National Hospital SON,Sindh,Karachi,Private,"Generic BSN, RN Closed, Dip Midwifery, Cardic, A&E",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,770,Liaquat SON (Darul Sehat),Sindh,Karachi,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,771,Life Saving School of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), RN Closed, CNA, Peads, CCU, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,772,Mashal College of Nursing & Allied Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW, PBS in ICU & CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,773,Medicare SON (Jinnah Medical College Pvt),Sindh,Karachi,Private,"RN Closed, Dip Midwifery, PM",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,774,Memon College of Nursing,Sindh,Karachi,Private,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,775,Meridian Academy of Health Sciences.,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,776,MI Khan ION &HS,Sindh,Karachi,Private,"GBSN, LHV, CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,777,Modern College of Nursing & Allied Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,778,Murshid Hospital School of Nursing and Midwifery,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,779,National Institute of Blood Diseases and Bone Marrow Transplantation (NIBD),Sindh,Karachi,Private,Bone Marr.,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,780,National Medical Center (NMC) Karachi,Sindh,Karachi,Private,"RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,781,Naz Institute of Health Sciences,Sindh,Karachi,Private,"GBSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,782,"New Life College of Nursing, Karachi",Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), Peads, Cardic, RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,783,Oxford College of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), A&E, Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,784,Pakistan ION & Health Sciences,Sindh,Karachi,Private,"Generic BSN, ICU, Cardic, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,785,Patel Institute of Nursing & Allied Health Sciences,Sindh,Karachi,Private,"RN Closed, Dip Midwifery, Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,786,"Patriotic Health Sciences, Institute of Nursing",Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), Peads, ICU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,787,Peace CON &b AHS,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,788,Qadri College of Health Sciences,Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), CNA, ICU, CCU, Peads, Phsy.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,789,Quaid e Azam College of Nursing & Allied Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), PBS in ICU/CCU",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,790,Rehman Institute of Nursing & Health Sciences,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), ICU, LHV, Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,791,"Rufaida CON, Hamdard University",Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,792,Saifee Burhani SON,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,793,SHED ION and AHS,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,794,Shining Sun Institute of Nursing & Allied Health Sciences,Sindh,Karachi,Private,"Generic BSN, CMW.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,795,"Sindh Institute of Medical and AS, College of Nursing",Sindh,Karachi,Private,"Generic BSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,796,Sindh Institute of Urology and Transplantation (SIUT) SON,Sindh,Karachi,Private,"Generic BSN, RN Closed, PB in Nephro-Urology Nursing",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,797,St Joseph SON,Sindh,Karachi,Private,"RN Closed, Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,798,St. James School of Nursing,Sindh,Karachi,Private,"Generic BSN, RN Closed, Dip Midwifery",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,799,Suvastu School of Nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW, LHV, CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,800,Tabba Heart Hospital CoN,Sindh,Karachi,Private,BSN (Post RN),Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,801,Taqwa Institute of Medical & Health Sciences,Sindh,Karachi,Private,"Generic BSN, PBS Cardiac",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,802,The Angel Nursing Institute,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), PBS in A&E, ICU & CCU, CMW, CAN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,803,The Divine Institute of nursing,Sindh,Karachi,Private,"Generic BSN, BSN (Post RN), CMW,CNA,Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,804,The Haven CON,Sindh,Karachi,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,805,Unique SON,Sindh,Karachi,Private,"BSN (Post RN), RN Closed",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,806,United College of Nursing,Sindh,Karachi,Private,"Generic BSN,BSN (Post RN), CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,807,Universal Health ION,Sindh,Karachi,Private,"Generic BSN, Cardic, Emergency & Disaster Mgt.,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,808,Zainab Panjwani SOM,Sindh,Karachi,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,809,Ziauddin University Hospital,Sindh,Karachi,Private,"MSN, Generic BSN, BSN (Post RN), RN Closed, Dip Midwifery, PM",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,810,Rana Liaquat College of Nursing,Sindh,Khairpur,Private,"Generic BSN,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,811,"Sachal Sarmast Institute of Nursing, Khairpur",Sindh,Khairpur,Private,"BSN (Post RN), RN Closed, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,812,Sindh Institute of Health & Technology (SIHAT),Sindh,Khairpur,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,813,Sindhu Institute of Nursing,Sindh,Khairpur,Private,"Generic BSN, BSN (Post RN), RN Closed, CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,814,St Treesa SOM,Sindh,Khairpur,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,815,Khairpur Institute of Nursing and Allied Health Sciences,Sindh,Khairpur Miris,Private,"Generic BSN, BSN (Post RN), CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,816,Queen CON,Sindh,Khairpur Miris,Private,"LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,817,Leaders Institute of Medical & Allied Health Sciences,Sindh,Khairpur Mirs,Private,"Generic BSN, Post RN BSN, CNA, LHV, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,818,Rasheeda CMW IONS,Sindh,Khairpur Mirs,Private,"CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,819,Larkana Institute of Nursing & Allied Health Sciences,Sindh,Larkana,Private,"Generic BSN, Post RN BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,820,Chanka Institute of Nursing & Allied Health Sciences,Sindh,Larkana,Private,"Generic BSN, Post RN BSN",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,821,"Bhurgari Institute of Nursing, Matli",Sindh,Matli,Private,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,822,Bhitai College of Nursing & Allied Health Sciences,Sindh,Mirpur Khas,Private,CNA,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,823,Mehar Institute of Nursing and AHS,Sindh,Mirpur Khas,Private,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,824,Mirpurkhas Institute of Nursing and AHS,Sindh,Mirpur Khas,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,825,"Muhammad College of Nursing, Mirpur Khas",Sindh,Mirpur Khas,Private,"CMW, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,826,National Institute of Nursing Sciences,Sindh,Mirpur Khas,Private,"LHV, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,827,Naushehro Feroz Institute of Nursing,Sindh,Naushehro Feroz,Private,"Generic BSN, BSN (Post RN), CMW, CNA, Cardiac",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,828,Bhittai Institute of Nursing,Sindh,Nawab Shah,Private,"Generic BSN, BSN (Post RN),Cardiac",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,829,"Ilahi Bux ION, Nawabshah",Sindh,Nawab Shah,Private,"Generic BSN, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,830,Mehmood Institute of Nursing & Allied Health Sciences,Sindh,Sanghar,Private,"BSN (Post RN), CNA, Peads",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,831,"Nightingale Institute of Nursing, Tando Adam",Sindh,Sanghar,Private,"Generic BSN,LHV,CMW,CNA,, Peads, Cardic",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,832,SMK SOM,Sindh,Shikarpur,Private,"Generic BSN, BSN (Post RN), RN Closed, CNA",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,833,Blessing CON,Sindh,Sukkur,Private,Generic BSN,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,834,"College of Nursing, Ziauddin University (Sukkur Campus)",Sindh,Sukkur,Private,"Generic BSN, Generic BSM, CNA,",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,835,"Hidayat Institute of Nursing, Sukkur",Sindh,Sukkur,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,836,"Sirajuddin Institute of Professional Studies, Sirajuddin Educational Complex",Sindh,Sukkur,Private,"Generic BSN, Generic BSM, LHV, CNA, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,837,Sukkur Institute of Nursing & Allied Health Sciences,Sindh,Sukkur,Private,"Generic BSN, BSN (Post RN), CMW, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,838,Visionary Institute of Nursing & Allied Health Sciences,Sindh,Sukkur,Private,"Generic BSN, CNA, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,839,"Indus College of Nursing, Tando M Khan",Sindh,Tando M Khan,Private,"Generic BSN, BSN (Post RN)",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,840,"College of Nursing, International Medical & Technical College, LUMHS",Sindh,Thatta,Private,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,841,Qasim CON Tatta,Sindh,Thatta,Private,"Generic BSN, CMW",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,842,"Kunri Christian Hospital SON, Kunri",Sindh,Umerkot,Private,CMW,Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,843,Tharparkar Institute of Medical & Health Science.,Sindh,Umerkot,Private,"Generic BSN, LHV",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Recognized,844,Thar Institute of Nursing & Allied Health Sciences,Sindh,Umerkot,Private,"Generic BSN, CNA.",Recognized,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,1,"Capital college of Nursing and Medical Health, Islamabad",Federal,Islamabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,2,"Edward College of Nursing, (B-17, Rawat, Shah Allah Ditta), Islamabad.",Federal,Islamabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,3,"National Institute of Modern Languages and Sciences, Islamabad Affiliated with fake council National skill development council Rawalpindi",Federal,Islamabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,4,"The Institute of Health Sciences, Islamabad Affiliated with fake council The professional Skill Council, Islamabad",Federal,Islamabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,5,"Unique of technical and Professional, Islamabad Affiliated with fake council 1. Skill Development Association, Rawalpindi 2. Board of professional education, Islamabad",Federal,Islamabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,6,"Mardan College of Nursing, Mardan (Private) (College Chowak/Malakand Road/Sugar Mill bypass<>)",KP,Mardan,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,7,"The Orbit College of Nursing and allied Health Sciences, Sawabi.",KP,Sawabi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,8,"Midcare College of Nursing & AHS, Attock",Punjab,Attock,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,9,Halal Nursing and Midwifery School Faisalabad (Private),Punjab,Faisalabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,10,Mother & Child College of Nursing Faisalabad,Punjab,Faisalabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,11,Professional Studies institute of Nursing Faisalabad (Private),Punjab,Faisalabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,12,"Professional College of Nursing, Gujanwala",Punjab,Gujanwala,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,13,"Punjab Nursing Academy, Jang.",Punjab,Jang,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,14,"Bostan International College of Nursing, Lahore (Private)",Punjab,Lahore,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,15,"Muhammadon College of Nursing, Lahore (Private)",Punjab,Lahore,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,16,"Quid Azam Institute of Medical Sciences, Lahore",Punjab,Lahore,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,17,"Multan Inst. Of Professional Studies, Multan.",Punjab,Multan,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,18,Ali College of Nursing Okara,Punjab,Okara,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,19,"Pakistan College of Nursing, Patoki",Punjab,Patoki,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,20,"Brilliant Institute of Sciences and Technology, Rawalpindi.",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,21,"City Institute of Medical Sciences., Rawalpindi",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,22,EDU Zone education of knowledge Rawalpindi Affiliated with fake council 1. National skill development council Rawalpindi 2. Board of science and technical education Islamabad.,Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,23,"Falah Institute of Nursing and Allied Health Sciences, Rawalpindi",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,24,"Institute of professional and technical studies, Rawalpindi",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,25,"Marha institute of Medical Sciences, Rawalpindi,",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,26,"Perl Institute, Rawalpindi Affiliated with fake council National skill development council Rawalpindi",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,27,"Sadozai Institute of Nursing and allied Health Sciences, Rawalpindi Affiliated with fake council The professional Skill Council, Islamabad",Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,28,Saviour Institute of medical sciences Rawalpindi.,Punjab,Rawalpindi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,29,"Best College of Nursing and Midwifery, Sahiwal",Punjab,Sahiwal,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,30,"Pak International College of Nursing, Sahiwal (Private)",Punjab,Sahiwal,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,31,King Abdullah College of Nursing,Punjab,Sargodha,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,32,"Iqra College of Nursing, Sialkot.",Punjab,Sialkot,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,33,"Mother & Child Home College of Nursing, Sialkot",Punjab,Sialkot,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,34,"Hyderabad College of Nursing, Hyderabad",Sindh,Hyderabad,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,35,"Aman Institute of Health Sciences and Nursing, Karachi (Private)",Sindh,Karachi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,36,"Media-Aid School of Nursing, Karachi (Private)",Sindh,Karachi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,37,"Pari Institute of Nursing & Health Sciences, Karachi (Private)",Sindh,Karachi,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00
+Fake Institute Alert,38,"Kianat Institute of Nursing, Khairpur Miris(Private)",Sindh,Khairpur Miris,,,Fake,https://pnmc.gov.pk/recognized-institutes/,2026-11-27T16:33:46+05:00

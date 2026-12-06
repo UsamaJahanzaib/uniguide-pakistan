@@ -1,0 +1,348 @@
+﻿sr_no,institute_raw,program_raw,rating_or_status_raw,year_of_visit_raw,source_url,retrieved_at
+1,University of Agriculture Faisalabad,Horticulture,W2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+2,University of Agriculture Faisalabad,Agricultural Biotechnology,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+3,University of Agriculture Faisalabad,Plant Breeding and Genetics,W2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+4,University of Agriculture Faisalabad,Food Science and Technology,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+5,University of Agriculture Faisalabad,Entomology,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+6,University of Agriculture Faisalabad,Agronomy,W2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+7,University of Agriculture Faisalabad,Plant Pathology,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+8,University of Agriculture Faisalabad,Livestock Management,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+9,University of Agriculture Faisalabad,Forestry (B.Sc. Hons),X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+10,University of Agriculture Faisalabad,Agricultural Education and Extension,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+11,University of Agriculture Faisalabad,Soil and Environmental Sciences,W2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+12,University of Agriculture Faisalabad,Agricultural Economics,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+13,University of Agriculture Faisalabad,Agribusiness,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+14,University of Agriculture Faisalabad,Seed Science and Technology,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+15,University of Agriculture Faisalabad,Human Nutrition and Dietetics,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+16,University of Agriculture Faisalabad,Environmental Science,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+17,University of Agriculture Faisalabad,Dairy Science,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+18,University of Agriculture Faisalabad,BS-Forestry,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+19,The University of Agriculture Peshawar,Agricultural Biotechnology,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+20,The University of Agriculture Peshawar,Plant Breeding and Genetics,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+21,The University of Agriculture Peshawar,Agronomy,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+22,The University of Agriculture Peshawar,Plant Pathology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+23,The University of Agriculture Peshawar,Soil Science,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+24,The University of Agriculture Peshawar,Entomology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+25,The University of Agriculture Peshawar,Agricultural Economics,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+26,The University of Agriculture Peshawar,Agricultural Extension,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+27,The University of Agriculture Peshawar,Weed Science,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+28,The University of Agriculture Peshawar,Agricultural Chemistry,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+29,The University of Agriculture Peshawar,Horticulture,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+30,The University of Agriculture Peshawar,Food Science and Technology,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+31,The University of Agriculture Peshawar,Plant Protection,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+32,The University of Agriculture Peshawar,Human Nutrition and Dietetics,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+33,"PMAS-Arid Agriculture University, Rawalpindi",Entomology,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+34,"PMAS-Arid Agriculture University, Rawalpindi",Soil Science,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+35,"PMAS-Arid Agriculture University, Rawalpindi",Horticulture,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+36,"PMAS-Arid Agriculture University, Rawalpindi",Agronomy,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+37,"PMAS-Arid Agriculture University, Rawalpindi",Plant Breeding and Genetics,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+38,"PMAS-Arid Agriculture University, Rawalpindi",Forestry and Range Management,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+39,"PMAS-Arid Agriculture University, Rawalpindi",Plant Pathology,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+40,"PMAS-Arid Agriculture University, Rawalpindi",Food Technology,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+41,"PMAS-Arid Agriculture University, Rawalpindi",Agricultural Economics,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+42,"PMAS-Arid Agriculture University, Rawalpindi",Agricultural Extension,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+43,"PMAS-Arid Agriculture University, Rawalpindi",Environmental Sciences,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+44,"PMAS-Arid Agriculture University, Rawalpindi",Human Nutrition and Dietetics,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+45,"PMAS-Arid Agriculture University, Rawalpindi",Poultry Science,Y2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+46,"PMAS-Arid Agriculture University, Rawalpindi",Animal Science,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+47,"PMAS-Arid Agriculture University, Rawalpindi",Seed Science and Technology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+48,"PMAS-Arid Agriculture University, Rawalpindi",Food Science and Technology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+49,"Sindh Agriculture University, Tandojam",Plant Breeding and Genetics,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+50,"Sindh Agriculture University, Tandojam",Food Science and Technology,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+51,"Sindh Agriculture University, Tandojam",Agronomy,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+52,"Sindh Agriculture University, Tandojam",Soil Science,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+53,"Sindh Agriculture University, Tandojam",Entomology,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+54,"Sindh Agriculture University, Tandojam",Plant Protection,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+55,"Sindh Agriculture University, Tandojam",Agricultural Extension,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+56,"Sindh Agriculture University, Tandojam",Horticulture,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+57,"Sindh Agriculture University, Tandojam",Agricultural Economics,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+58,"Sindh Agriculture University, Tandojam",Biotechnology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+59,"Sindh Agriculture University, Tandojam",Crop Physiology,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+60,"Sindh Agriculture University, Tandojam",Plant Pathology,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+61,"Sindh Agriculture University, Tandojam",Agribusiness Management,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+62,"Sindh Agriculture University, Tandojam",Environmental Science,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+63,"Sindh Agriculture University, Tandojam",Dairy Technology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+64,"Sindh Agriculture University, Tandojam",Fisheries and Aquaculture,Y2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+65,"Sindh Agriculture University, Tandojam",Poultry Science,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+66,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Plant Breeding and Genetics,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+67,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Horticulture,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+68,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Agronomy,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+69,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Entomology,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+70,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Soil Science,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+71,"Lasbela University of Agriculture, Water and Marine Sciences, Uthal",Plant Pathology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+72,"Muhammad Nawaz Shareef University of Agriculture, Multan",Agronomy,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+73,"Muhammad Nawaz Shareef University of Agriculture, Multan",Entomology,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+74,"Muhammad Nawaz Shareef University of Agriculture, Multan",Plant Breeding and Genetics,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+75,"Muhammad Nawaz Shareef University of Agriculture, Multan",Soil Science,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+76,"Muhammad Nawaz Shareef University of Agriculture, Multan",Food Science and Technology,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+77,"Muhammad Nawaz Shareef University of Agriculture, Multan",Horticulture,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+78,"Muhammad Nawaz Shareef University of Agriculture, Multan",Seed Science and Technology,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+79,"Muhammad Nawaz Shareef University of Agriculture, Multan",Agricultural Economics,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+80,"Muhammad Nawaz Shareef University of Agriculture, Multan",Agribusiness,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+81,"Muhammad Nawaz Shareef University of Agriculture, Multan",Biotechnology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+82,"Muhammad Nawaz Shareef University of Agriculture, Multan",Plant Pathology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+83,"Muhammad Nawaz Shareef University of Agriculture, Multan",Poultry Science,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+84,"Muhammad Nawaz Shareef University of Agriculture, Multan",Environmental Science,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+85,"The University of Agriculture, D.I. Khan",Agronomy,Y2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+86,"The University of Agriculture, D.I. Khan",Entomology,Y2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+87,"The University of Agriculture, D.I. Khan",Forestry,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+88,"The University of Agriculture, D.I. Khan",Soil Science,Y3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+89,"The University of Agriculture, Swat",Entomology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+90,"The University of Agriculture, Swat",Food Science and Technology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+91,"The University of Agriculture, Swat",Horticulture,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+92,"The University of Agriculture, Swat",PBG,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+93,"The University of Agriculture, Swat",Soil & Environmental Science,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+94,"Gomal University, D.I. Khan",Soil Science,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+95,"Gomal University, D.I. Khan",Plant Breeding and Genetics,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+96,"Gomal University, D.I. Khan",Horticulture,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+97,"Gomal University, D.I. Khan",Agronomy,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+98,"Gomal University, D.I. Khan",Entomology,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+99,"Gomal University, D.I. Khan",Agricultural Economics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+100,"Gomal University, D.I. Khan",Food Science and Technology,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+101,"Gomal University, D.I. Khan",Animal Sciences,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+102,"Gomal University, D.I. Khan",Poultry Sciences,Z1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+103,"Gomal University, D.I. Khan",Wildlife Management,Z2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+104,"The University of Poonch, Rawalakot",Plant Breeding and Genetics,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+105,"The University of Poonch, Rawalakot",Soil Science,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+106,"The University of Poonch, Rawalakot",Horticulture,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+107,"The University of Poonch, Rawalakot",Entomology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+108,"The University of Poonch, Rawalakot",Agronomy,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+109,"The University of Poonch, Rawalakot",Food Science and Technology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+110,"The University of Poonch, Rawalakot",Plant Pathology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+111,"The University of Poonch, Rawalakot",Human Nutrition and Dietetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+112,"The University of Poonch, Rawalakot",Environmental Sciences,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+113,"Ghazi University, D.G. Khan",Plant Breeding and Genetics,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+114,"Ghazi University, D.G. Khan",Soil Science,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+115,"Ghazi University, D.G. Khan",Entomology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+116,"Ghazi University, D.G. Khan",Agronomy,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+117,"Ghazi University, D.G. Khan",Horticulture,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+118,"Ghazi University, D.G. Khan",Agricultural Extension,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+119,"Ghazi University, D.G. Khan",Environmental Science,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+120,"Ghazi University, D.G. Khan",Food Science and Technology,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+121,"Ghazi University, D.G. Khan",Plant Pathology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+122,"Ghazi University, D.G. Khan",Seed Science and Technology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+123,"Bahauddin Zakariya University, Multan",Horticulture,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+124,"Bahauddin Zakariya University, Multan",Entomology,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+125,"Bahauddin Zakariya University, Multan",Agronomy,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+126,"Bahauddin Zakariya University, Multan",Plant Breeding and Genetics,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+127,"Bahauddin Zakariya University, Multan",Soil Science,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+128,"Bahauddin Zakariya University, Multan",Food Science,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+129,"Bahauddin Zakariya University, Multan",Forestry,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+130,"Bahauddin Zakariya University, Multan",Plant Pathology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+131,"Bahauddin Zakariya University, Multan",Human Nutrition and Dietetics,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+132,"Bahauddin Zakariya University, Multan",Poultry Science,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+133,"Bahauddin Zakariya University, Multan",Agriculture Business and Marketing,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+134,"Bahauddin Zakariya University, Multan",Dairy Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+135,"Bahauddin Zakariya University, Multan",Food Safety & Quality Management,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+136,"Bahauddin Zakariya University, Multan",Environmental Sciences,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+137,The Islamia University of Bahawalpur,Soil Science,W3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+138,The Islamia University of Bahawalpur,Agronomy,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+139,The Islamia University of Bahawalpur,"Forestry, Range and Wildlife Management",W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+140,The Islamia University of Bahawalpur,Entomology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+141,The Islamia University of Bahawalpur,Plant Breeding and Genetics,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+142,The Islamia University of Bahawalpur,Food Science and Technology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+143,The Islamia University of Bahawalpur,Horticulture,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+144,The Islamia University of Bahawalpur,Plant Pathology,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+145,The Islamia University of Bahawalpur,Animal Sciences,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+146,The Islamia University of Bahawalpur,Environmental Science,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+147,University of Sargodha,Soil and Environmental Sciences,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+148,University of Sargodha,Entomology,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+149,University of Sargodha,Food Science and Technology,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+150,University of Sargodha,Agricultural Extension,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+151,University of Sargodha,Agronomy,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+152,University of Sargodha,Forestry and Range Management,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+153,University of Sargodha,Plant Pathology,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+154,University of Sargodha,Horticulture,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+155,University of Sargodha,Animal Sciences,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+156,University of Sargodha,Plant Breeding and Genetics,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+157,University of Sargodha,Agricultural Economics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+158,University of Sargodha,Human Nutrition and Dietetics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+159,The University of Larkano,Agronomy,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+160,The University of Larkano,Plant Breeding and Genetics,Y3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+161,The University of Larkano,Soil Science,Y2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+162,The University of Larkano,Entomology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+163,The University of Larkano,Plant Pathology,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+164,University of Swabi,Plant Breeding and Genetics,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+165,University of Swabi,Food Science and Technology,Y3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+166,University of Swabi,Agronomy,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+167,University of Swabi,Horticulture,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+168,University of Swabi,Entomology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+169,University of Swabi,Soil Science,Y2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+170,The University of Haripur,Forestry and Wildlife Management,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+171,The University of Haripur,Plant Breeding and Genetics,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+172,The University of Haripur,Entomology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+173,The University of Haripur,Horticulture,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+174,The University of Haripur,Agronomy,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+175,The University of Haripur,Food Science and Technology,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+176,The University of Haripur,Soil Science,X1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+177,University of Karachi,Plant Protection,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+178,University of Karachi,Agribusiness Management,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+179,University of Karachi,Food Science and Technology,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+180,University of Karachi,Plant Pathology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+181,University of Karachi,Poultry Science,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+182,"Pakistan Forest Institute, Peshawar",Forestry,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+183,University of Layyah,Agronomy,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+184,University of Layyah,Entomology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+185,University of Layyah,Horticulture,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+186,University of Layyah,PBG,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+187,University of Layyah,Plant Pathology,Y2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+188,"University of the Punjab, Lahore",Food Science,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+189,"University of the Punjab, Lahore",Horticulture,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+190,"University of the Punjab, Lahore",Plant Pathology,X1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+191,"University of the Punjab, Lahore",Entomology,X2,2021-22,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+192,"University of the Punjab, Lahore",Agronomy,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+193,"University of the Punjab, Lahore",PBG,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+194,"University of the Punjab, Lahore",Soil Science,Y1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+195,"Govt. College University, Faisalabad",Food Science and Technology,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+196,"Govt. College University, Faisalabad",Human Nutrition and Dietetics,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+197,"UAP-Amir Muhammad Khan Campus, Mardan",Agronomy,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+198,"UAP-Amir Muhammad Khan Campus, Mardan",Horticulture,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+199,"UAP-Amir Muhammad Khan Campus, Mardan",Soil Science,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+200,"Bacha Khan University, Charsadda",Agronomy,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+201,"Bacha Khan University, Charsadda",Entomology,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+202,"Bacha Khan University, Charsadda",Plant Breeding and Genetics,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+203,GCUF – Layyah Campus,Food Science and Technology,Z2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+204,GCUF – Layyah Campus,Human Nutrition and Dietetics,Y3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+205,"Abdul Wali Khan University, Mardan",Agronomy,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+206,"Abdul Wali Khan University, Mardan",Horticulture,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+207,"Abdul Wali Khan University, Mardan",Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+208,"Abdul Wali Khan University, Mardan",Entomology,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+209,"Abdul Wali Khan University, Mardan",Fisheries and Aquaculture,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+210,"Abdul Wali Khan University, Mardan",Animal Sciences,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+211,"Karakoram International University, Gilgit",Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+212,"Karakoram International University, Gilgit",Horticulture,Y3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+213,"Karakoram International University, Gilgit",Forestry,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+214,"Karakoram International University, Gilgit",Human Nutrition and Dietetics,Y2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+215,"Karakoram International University, Gilgit",Environmental Sciences,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+216,"Balochistan Agriculture College, Quetta",Plant Breeding and Genetics,Y1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+217,"Balochistan Agriculture College, Quetta",Agronomy,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+218,"Balochistan Agriculture College, Quetta",Soil Science,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+219,"Balochistan Agriculture College, Quetta",Plant Pathology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+220,"Balochistan Agriculture College, Quetta",Entomology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+221,"Balochistan Agriculture College, Quetta",Horticulture,Y1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+222,"Govt. College Women University, Faisalabad",Food Science and Technology,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+223,"Jinnah University for Women, Karachi",Food Science and Technology,X1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+224,"Jinnah University for Women, Karachi",Human Nutrition and Dietetics,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+225,UAF Constituent College/Sub Campus at Burewala (Vehari),Agronomy,Y1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+226,UAF Constituent College/Sub Campus at Burewala (Vehari),Horticulture,Y1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+227,UAF Constituent College/Sub Campus at Burewala (Vehari),Plant Pathology,X3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+228,UAF Constituent College/Sub Campus at Burewala (Vehari),Soil Science,X3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+229,UAF Constituent College/Sub Campus at Burewala (Vehari),Entomology,Y2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+230,UAF Constituent College/Sub Campus at Burewala (Vehari),Food Science and Technology,Y2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+231,UAF Constituent College/Sub Campus at Burewala (Vehari),PBG,Y3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+232,GCUF – Sahiwal Campus,Food Science and Technology,Y1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+233,"Hazara University, Mansehra",Plant Breeding and Genetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+234,"Hazara University, Mansehra",Agronomy,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+235,"Hazara University, Mansehra",Horticulture,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+236,The University of Lahore,Food Science and Technology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+237,The University of Lahore,Environmental Sciences,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+238,The University of Lahore,Human Nutrition and Dietetics,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+239,"Minhaj University, Lahore",Food Science and Technology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+240,"Minhaj University, Lahore",Human Nutrition and Dietetics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+241,"Shaheed Benazir Bhutto University Sheringal, Dir",Forestry,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+242,"Shaheed Benazir Bhutto University Sheringal, Dir",Food Science and Technology,Y1,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+243,"UVAS, Lahore",Food Science and Technology,X2,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+244,"UVAS, Lahore",Environmental Sciences,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+245,"UVAS, Lahore",Human Nutrition and Dietetics,X2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+246,"UMT, Lahore",Food Technology and Technology,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+247,"UMT, Lahore",Human Nutrition and Dietetics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+248,University of Swat,Forestry,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+249,UAF Constituent College/Sub Campus at Depalpur (Okara),Agronomy,Y1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+250,UAF Constituent College/Sub Campus at Depalpur (Okara),Plant Pathology,Y3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+251,UAF Constituent College/Sub Campus at Depalpur (Okara),PBG,Y1,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+252,UAF Constituent College/Sub Campus at Depalpur (Okara),Soil Science,X3,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+253,"KFUEIT, Rahim Yar Khan",Food Science and Technology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+254,"KFUEIT, Rahim Yar Khan",Agronomy,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+255,"KFUEIT, Rahim Yar Khan",Entomology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+256,"KFUEIT, Rahim Yar Khan",Environmental Science,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+257,"KFUEIT, Rahim Yar Khan",Human Nutrition and Dietetics,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+258,"The University of Sindh, Jamshoro",Nutrition and Food Technology,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+259,"The University of Sindh, Jamshoro",Environmental Sciences,X3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+260,"University of Central Punjab, Lahore",Food Science and Technology,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+261,"Hamdard University, Karachi",Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+262,"Hamdard University, Karachi",Human Nutrition and Dietetics,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+263,"Hamdard University, Karachi",Biotechnology,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+264,"SAU, Tandojam Sub - Campus, Umerkot",Agronomy,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+265,"SAU, Tandojam Sub - Campus, Umerkot",Plant Protection,Y3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+266,"SAU, Tandojam Sub - Campus, Umerkot",Soil Science,Y2,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+267,"CUVAS, Bahawalpur",Animal Sciences,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+268,"CUVAS, Bahawalpur",Food Science and Technology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+269,"CUVAS, Bahawalpur",Poultry Science,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+270,"UVAS-Ravi Campus, Pattoki",Fisheries and Aquaculture,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+271,"UVAS-Ravi Campus, Pattoki",Poultry Science,W3,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+272,"UVAS-Ravi Campus, Pattoki",Dairy Technology,X1,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+273,Women University Mardan,Human Nutrition and Dietetics,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+274,"COMSATS University Islamabad, Abbottabad Campus",Environmental Sciences,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+275,"Iqra University, Chak Shahzad Campus, Islamabad",Human Nutrition and Dietetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+276,"Nishtar Medical University, Multan",Human Nutrition and Dietetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+277,Women University Multan,Environmental Sciences,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+278,University of Gujrat,Environmental Sciences,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+279,"Sindh Madressatul Islam University, Karachi",Environmental Science,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+280,AJ&K University of Bhimber,Animal Science,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+281,"PAQSJIMS, Gambat",Human Nutrition and Dietetics,Y1,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+282,"Ziauddin University, Karachi",Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+283,"Ziauddin University, Karachi",Human Nutrition and Dietetics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+284,"Iqra University North Campus, Karachi",Human Nutrition and Dietetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+285,"Gulab Devi Educational Complex, Lahore",Human Nutrition and Dietetics,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+286,Hamdard University Islamabad Campus,Human Nutrition and Dietetics,X2,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+287,"Sir Syed University of Engineering & Technology, Karachi",Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+288,Riphah International University Faisalabad Campus,Food Science and Technology,X3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+289,"Fatima Jinnah Women University, Rawalpindi",Environmental Sciences,W3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+290,"Doctor's Institute of Health Sciences, Sargodha",Human Nutrition and Dietetics,Y3,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+291,University of Home Economics Lahore,Food Science and Technology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+292,University of Home Economics Lahore,Human Nutrition and Dietetics,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+293,"NUST, Islamabad",Food Science and Technology,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+294,"NUST, Islamabad",Human Nutrition and Dietetics,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+295,"Mir Chakar Khan Rind University, Sibi",Plant Pathology,X3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+296,"COMSATS University Islamabad, Sahiwal Campus",Food Science and Nutrition/Human Nutrition and Dietetics,X2,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+297,"Mehran University of Engineering & Technology, Jamshoro",Environmental Science,W3,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+298,"Shaheed Benazir Bhutto Women University, Peshawar",Human Nutrition and Dietetics,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+299,University of Chakwal,Human Nutrition and Dietetics,Zero visit,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+300,"National University of Medical Sciences, Rawalpindi",Human Nutrition and Dietetics,Zero visit,2023-24,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+301,The University of Agriculture Peshawar,Agricultural Mechanization,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+302,The University of Agriculture Peshawar,Rural Development,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+303,The University of Agriculture Peshawar,Rural Sociology,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+304,The University of Agriculture Peshawar,Water Resource Management,Zero visit,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+305,"Gomal University, D.I. Khan",Forestry,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+306,UAF Constituent College/Sub Campus at Depalpur (Okara),Agricultural Extension,Zero visit,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+307,UAF Constituent College/Sub Campus at Depalpur (Okara),Entomology,Zero visit,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+308,UAF Constituent College/Sub Campus at Depalpur (Okara),Horticulture,Zero visit,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+309,University of Swabi,Plant Pathology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+310,UAF Constituent College/Sub Campus at Toba Tek Singh,Animal Science,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+311,UAF Constituent College/Sub Campus at Toba Tek Singh,Human Nutrition & Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+312,UAF Constituent College/Sub Campus at Toba Tek Singh,Poultry Science,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+313,"Balochistan Agriculture College, Quetta",Agriculture Extension,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+314,"Balochistan Agriculture College, Quetta",Food Technology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+315,University of Karachi,Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+316,"Govt. College University, Lahore",Agronomy,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+317,"Govt. Graduate College of Home Economics (W), Faisalabad",Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+318,"Govt. Graduate College for Women, Peoples Colony, Faisalabad",Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+319,"Sargodha Institute of Health Sciences, Sargodha",Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+320,"Superior College of Commerce, Mandi Bahauddin",Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+321,"Imran Idrees Institute of Rehabilitation Sciences, Sialkot",Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+322,Gujranwala Institute of Medical & Emerging Sciences,Human Nutrition and Dietetics,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+323,Abbottabad University of Science and Technology,Food Science and Technology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+324,Kohsar University Murree,Food Science and Technology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+325,Kohsar University Murree,Forestry and Range Management,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+326,"NUST, Islamabad",Agricultural Biotechnology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+327,"Aror University of Art, Architecture, Design and Heritage, Sukkur",Environmental Sciences,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+328,MUST Pallandri Campus,Forestry,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+329,University of Layyah,Food Science and Technology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+330,"Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand",Fisheries and Aquaculture,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+331,"Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand",Food Science and Technology,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+332,"Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand",Forestry,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+333,"Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand",Poultry Science,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+334,"Shaheed Benazir Bhutto University of Veterinary and Animal Sciences, Sakrand",Wildlife Management,Zero visit,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+335,"Hazara University, Mansehra",Environmental Sciences,Seminar,2022-23,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+336,Kohsar University Murree,Environmental Science,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+337,"University of Baltistan, Skardu",Environmental Sciences,Seminar,2024-25,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+338,"Superior University, Lahore",Agriculture,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+339,"Superior University, Lahore",Food Science and Technology,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+340,"Mir Chakar Khan Rind University, Sibi",Horticulture,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+341,GSCWU Bahawalpur,Food Science and Technology,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+342,Bahria University Karachi Campus,Environmental Sciences,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+343,"UET, Lahore (New Campus)",Food Science and Technology,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+344,"Dawood University of Engineering and Technology, Karachi",Environmental Science,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+345,"COMSATS University Islamabad, Vehari Campus",Agriculture,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+346,"COMSATS University Islamabad, Vehari Campus",Environmental Science,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00
+347,Emerson University Multan,Environmental Science,Seminar,2025-26,https://api.naeac.org.pk/api/programs,2026-11-27T17:06:00+05:00

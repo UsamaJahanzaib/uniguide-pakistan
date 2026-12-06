@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniGuide Pakistan — Minimal &amp; Clean UI Design System &amp; Prototype</title>
+  <style>
+    :root {
+      --bg-canvas: #ffffff;
+      --bg-subtle: #f8faf9;
+      --bg-hover: #f1f5f3;
+      --green-900: #14532d;
+      --green-800: #166534;
+      --green-700: #15803d;
+      --green-50: #f0fdf4;
+      --green-200: #bbf7d0;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border-subtle: #e5e7eb;
+      --border-strong: #d1d5db;
+      --amber-bg: #fffbeb;
+      --amber-text: #92400e;
+      --amber-border: #fde68a;
+      --red-bg: #fef2f2;
+      --red-text: #991b1b;
+      --red-border: #fecaca;
+      --gray-bg: #f3f4f6;
+      --gray-text: #374151;
+      --radius-sm: 6px;
+      --radius-md: 8px;
+      --radius-pill: 9999px;
+      --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: #f3f4f6;
+      color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Prototype Studio Bar */
+    .studio-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #111827;
+      color: #f9fafb;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid #374151;
+    }
+    .studio-title { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #d1fae5; }
+    .studio-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .studio-tab {
+      background: transparent;
+      color: #d1d5db;
+      border: 1px solid #374151;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .studio-tab:hover { background: #1f2937; color: #fff; }
+    .studio-tab.active { background: var(--green-800); border-color: var(--green-700); color: #fff; }
+
+    .viewport-frame {
+      margin: 20px auto;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      max-width: 1280px;
+      transition: max-width 0.2s ease;
+    }
+    .viewport-frame.tablet { max-width: 768px; }
+    .viewport-frame.mobile { max-width: 390px; }
+
+    /* App Shell */
+    .app-header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: var(--bg-canvas);
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-primary); }
+    .brand-mark {
+      width: 32px; height: 32px; border-radius: 8px;
+      background: var(--green-900); color: #fff;
+      display: grid; place-items: center; font-weight: 700; font-size: 15px;
+    }
+    .brand-text { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+    .brand-sub { display: block; font-size: 11px; color: var(--text-muted); font-weight: 500; }
+
+    .app-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+    .nav-link {
+      background: none; border: none; padding: 7px 12px; border-radius: var(--radius-sm);
+      font-size: 14px; font-weight: 500; color: var(--text-secondary); cursor: pointer;
+    }
+    .nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-link.active { background: var(--green-50); color: var(--green-900); font-weight: 600; }
+    .nav-count {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--green-900); color: #fff; font-size: 11px; font-weight: 600;
+      border-radius: var(--radius-pill); padding: 1px 6px; margin-left: 4px;
+    }
+    .viewport-frame.mobile .app-nav { display: none; }
+
+    .preview-strip {
+      background: var(--amber-bg);
+      border-bottom: 1px solid var(--amber-border);
+      color: var(--amber-text);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 7px 16px;
+    }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 36px 24px 56px; }
+    .viewport-frame.mobile .container { padding: 24px 16px 40px; }
+
+    /* Typography */
+    h1.hero-title { font-size: 36px; line-height: 1.15; letter-spacing: -0.025em; font-weight: 700; color: var(--text-primary); }
+    h1.page-title { font-size: 28px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; color: var(--text-primary); }
+    h2.sec-title { font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--text-primary); }
+    h3.card-title { font-size: 16px; line-height: 1.4; font-weight: 600; color: var(--text-primary); }
+    .lead { font-size: 16px; color: var(--text-secondary); line-height: 1.6; max-width: 660px; }
+    .meta { font-size: 13px; color: var(--text-muted); }
+
+    /* Shared UI Primitives */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border-radius: var(--radius-sm); font-size: 14px; font-weight: 500;
+      padding: 9px 16px; cursor: pointer; border: 1px solid transparent; transition: all 0.15s;
+    }
+    .btn-primary { background: var(--green-900); color: #fff; }
+    .btn-primary:hover { background: var(--green-800); }
+    .btn-outline { background: #fff; border-color: var(--border-strong); color: var(--text-primary); }
+    .btn-outline:hover { background: var(--bg-subtle); border-color: #9ca3af; }
+    .btn-ghost { background: transparent; color: var(--green-900); padding: 6px 10px; }
+    .btn-ghost:hover { background: var(--green-50); }
+    .btn-sm { padding: 6px 12px; font-size: 13px; }
+
+    .input, .select {
+      width: 100%; height: 40px; padding: 0 12px;
+      border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+      background: #fff; color: var(--text-primary); font-size: 14px; font-family: inherit;
+    }
+    .input:focus, .select:focus { outline: 2px solid var(--green-900); outline-offset: -1px; }
+
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 2px 9px; border-radius: var(--radius-pill);
+      font-size: 12px; font-weight: 500; border: 1px solid transparent; white-space: nowrap;
+    }
+    .pill-green { background: var(--green-50); color: var(--green-800); border-color: var(--green-200); }
+    .pill-amber { background: var(--amber-bg); color: var(--amber-text); border-color: var(--amber-border); }
+    .pill-red { background: var(--red-bg); color: var(--red-text); border-color: var(--red-border); }
+    .pill-gray { background: var(--gray-bg); color: var(--gray-text); border-color: var(--border-subtle); }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+    .card-hover:hover { border-color: #cbd5e1; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .viewport-frame.tablet .grid-3, .viewport-frame.tablet .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .viewport-frame.mobile .grid-2, .viewport-frame.mobile .grid-3, .viewport-frame.mobile .grid-4 { grid-template-columns: 1fr; }
+
+    .filter-bar {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 10px; align-items: center;
+      padding: 14px; background: var(--bg-subtle); border: 1px solid var(--border-subtle); border-radius: var(--radius-md);
+    }
+    .viewport-frame.tablet .filter-bar, .viewport-frame.mobile .filter-bar { grid-template-columns: 1fr; }
+
+    .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border-subtle); overflow-x: auto; }
+    .tab-btn {
+      background: none; border: none; border-bottom: 2px solid transparent;
+      padding: 10px 14px; font-size: 14px; font-weight: 500; color: var(--text-secondary);
+      cursor: pointer; white-space: nowrap;
+    }
+    .tab-btn:hover { color: var(--text-primary); }
+    .tab-btn.active { color: var(--green-900); border-bottom-color: var(--green-900); font-weight: 600; }
+
+    .seg-control {
+      display: inline-flex; background: var(--bg-subtle); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm); padding: 3px; gap: 2px;
+    }
+    .seg-btn {
+      border: none; background: transparent; padding: 6px 12px; border-radius: 4px;
+      font-size: 13px; font-weight: 500; color: var(--text-secondary); cursor: pointer;
+    }
+    .seg-btn.active { background: #fff; color: var(--text-primary); box-shadow: var(--shadow-xs); }
+
+    /* Comparison Dashboard */
+    .cmp-wrap { border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow-x: auto; background: #fff; }
+    .cmp-table { width: 100%; border-collapse: collapse; min-width: 720px; }
+    .cmp-table th, .cmp-table td {
+      padding: 12px 16px; text-align: left; vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle); border-right: 1px solid var(--border-subtle);
+      font-size: 14px;
+    }
+    .cmp-table th:last-child, .cmp-table td:last-child { border-right: none; }
+    .cmp-sticky-head th { background: var(--bg-subtle); font-weight: 600; }
+    .cmp-group-row td {
+      background: var(--bg-subtle); font-weight: 600; font-size: 13px; color: var(--text-primary);
+      cursor: pointer; user-select: none;
+    }
+    .cmp-group-row:hover td { background: var(--bg-hover); }
+    .cmp-label-col { width: 210px; color: var(--text-secondary); font-weight: 500; background: #fcfdfd; }
+    .cmp-diff td.cmp-label-col { border-left: 3px solid var(--green-900); }
+    .cmp-same.dimmed { opacity: 0.45; }
+
+    .screen { display: none; }
+    .screen.active { display: block; }
+
+    .app-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-subtle);
+      padding: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .footer-inner {
+      max-width: 1160px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Studio Controller -->
+  <div class="studio-bar">
+    <div class="studio-title">UniGuide Pakistan — Minimal UI Design Prototype</div>
+    <div class="studio-tabs" id="screenSwitcher">
+      <button class="studio-tab active" data-screen="design-system">Design System</button>
+      <button class="studio-tab" data-screen="home">1. Home</button>
+      <button class="studio-tab" data-screen="universities">2. Universities</button>
+      <button class="studio-tab" data-screen="profile">3. Profile</button>
+      <button class="studio-tab" data-screen="programs">4. Programs</button>
+      <button class="studio-tab" data-screen="admissions">5. Admissions</button>
+      <button class="studio-tab" data-screen="fees">6. Fees &amp; Aid</button>
+      <button class="studio-tab" data-screen="compare">7. Compare</button>
+    </div>
+    <div class="studio-tabs" id="viewportSwitcher">
+      <button class="studio-tab active" data-vp="desktop">Desktop</button>
+      <button class="studio-tab" data-vp="tablet">Tablet</button>
+      <button class="studio-tab" data-vp="mobile">Mobile</button>
+    </div>
+  </div>
+
+  <!-- Viewport Frame -->
+  <div class="viewport-frame" id="viewportFrame">
+    <!-- Persistent Header -->
+    <header class="app-header">
+      <a class="brand" href="#" onclick="showScreen('home');return false;">
+        <div class="brand-mark">U</div>
+        <div>
+          <span class="brand-text">UniGuide Pakistan</span>
+          <span class="brand-sub">Higher Education Directory</span>
+        </div>
+      </a>
+      <nav class="app-nav">
+        <button class="nav-link" data-nav="universities" onclick="showScreen('universities')">Universities</button>
+        <button class="nav-link" data-nav="programs" onclick="showScreen('programs')">Programs</button>
+        <button class="nav-link" data-nav="admissions" onclick="showScreen('admissions')">Admissions</button>
+        <button class="nav-link" data-nav="fees" onclick="showScreen('fees')">Fees &amp; Scholarships</button>
+        <button class="nav-link" data-nav="compare" onclick="showScreen('compare')">Compare <span class="nav-count">3</span></button>
+      </nav>
+    </header>
+
+    <div class="preview-strip">
+      DEVELOPMENT PREVIEW — Data includes draft, unverified, historical and incomplete records. This is not official published university information.
+    </div>
+
+    <!-- SCREEN 0: DESIGN SYSTEM -->
+    <section class="screen active" id="screen-design-system">
+      <div class="container">
+        <h1 class="page-title">Minimal &amp; Clean Design System</h1>
+        <p class="lead" style="margin-top:8px;">White/light surfaces, forest green primary accent, crisp 1px borders, tabular numbers, and restrained semantic pills.</p>
+
+        <h2 class="sec-title" style="margin-top:32px; margin-bottom:12px;">Color Tokens</h2>
+        <div class="grid-4">
+          <div class="card"><div style="height:40px;border-radius:6px;background:#14532d;margin-bottom:10px;"></div><strong>Forest 900</strong><div class="meta">#14532D · Primary CTA</div></div>
+          <div class="card"><div style="height:40px;border-radius:6px;background:#f0fdf4;border:1px solid #bbf7d0;margin-bottom:10px;"></div><strong>Forest 50</strong><div class="meta">#F0FDF4 · Selected / Diff</div></div>
+          <div class="card"><div style="height:40px;border-radius:6px;background:#ffffff;border:1px solid #e5e7eb;margin-bottom:10px;"></div><strong>Canvas White</strong><div class="meta">#FFFFFF · Primary Surface</div></div>
+          <div class="card"><div style="height:40px;border-radius:6px;background:#f8faf9;border:1px solid #e5e7eb;margin-bottom:10px;"></div><strong>Subtle Gray</strong><div class="meta">#F8FAF9 · Filters / Headers</div></div>
+        </div>
+
+        <h2 class="sec-title" style="margin-top:32px; margin-bottom:12px;">Buttons, Inputs &amp; Governance Pills</h2>
+        <div class="card" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <button class="btn btn-primary">Search Universities</button>
+          <button class="btn btn-outline">+ Add to Compare</button>
+          <button class="btn btn-ghost">Reset Filters</button>
+          <span class="pill pill-green">Official Listed</span>
+          <span class="pill pill-green">Currently Open</span>
+          <span class="pill pill-amber">Historical / Undated</span>
+          <span class="pill pill-amber">Needs Review</span>
+          <span class="pill pill-red">Closed / Restricted</span>
+          <span class="pill pill-gray">Unknown Availability</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 1: HOMEPAGE -->
+    <section class="screen" id="screen-home">
+      <div class="container">
+        <div style="padding: 24px 0 36px; border-bottom: 1px solid var(--border-subtle);">
+          <h1 class="hero-title" style="max-width:680px;">Research Pakistani universities with clear, verifiable facts.</h1>
+          <p class="lead" style="margin-top:12px;">Explore chartered universities, degree programs, admission deadlines, fee schedules, and scholarships without rankings or guesswork.</p>
+          <div style="margin-top:24px; display:flex; gap:10px; max-width:620px; flex-wrap:wrap;">
+            <input class="input" style="flex:1; min-width:220px;" placeholder="Search universities by name or city (e.g., QAU, Lahore, Islamabad)..." />
+            <button class="btn btn-primary" onclick="showScreen('universities')">Search</button>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+            <span class="meta">Quick filters:</span>
+            <button class="btn btn-outline btn-sm" onclick="showScreen('universities')">Islamabad (ICT)</button>
+            <button class="btn btn-outline btn-sm" onclick="showScreen('universities')">Punjab</button>
+            <button class="btn btn-outline btn-sm" onclick="showScreen('universities')">Public Sector</button>
+            <button class="btn btn-outline btn-sm" onclick="showScreen('universities')">Private Sector</button>
+          </div>
+        </div>
+
+        <h2 class="sec-title" style="margin-top:32px; margin-bottom:16px;">Explore by Category</h2>
+        <div class="grid-3">
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('universities')">
+            <h3 class="card-title">Universities &amp; Campuses</h3>
+            <p class="meta" style="margin-top:6px;">Browse 285 preview institutions by province, city, sector, and charter type.</p>
+          </div>
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('programs')">
+            <h3 class="card-title">Academic Programs</h3>
+            <p class="meta" style="margin-top:6px;">Inspect degree levels, campus offerings, eligibility rules, and accreditations.</p>
+          </div>
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('admissions')">
+            <h3 class="card-title">Admissions &amp; Deadlines</h3>
+            <p class="meta" style="margin-top:6px;">Track currently open cycles separately from upcoming, closed, or stale claims.</p>
+          </div>
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('fees')">
+            <h3 class="card-title">Tuition &amp; Fee Schedules</h3>
+            <p class="meta" style="margin-top:6px;">View dated PKR/USD fee schedules and individual fee components.</p>
+          </div>
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('fees')">
+            <h3 class="card-title">Scholarships</h3>
+            <p class="meta" style="margin-top:6px;">Filter merit, need-based, and regional aid with honest availability status.</p>
+          </div>
+          <div class="card card-hover" style="cursor:pointer;" onclick="showScreen('compare')">
+            <h3 class="card-title">Compare Universities</h3>
+            <p class="meta" style="margin-top:6px;">Side-by-side comparison for up to 4 institutions with difference highlighting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: UNIVERSITIES DISCOVERY -->
+    <section class="screen" id="screen-universities">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+          <div>
+            <h1 class="page-title">Universities Directory</h1>
+            <p class="meta tabular" style="margin-top:4px;">Showing 1–12 of 285 institutions in preview dataset</p>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="showScreen('compare')">View Comparison (3)</button>
+        </div>
+
+        <div class="filter-bar" style="margin-bottom:24px;">
+          <input class="input" placeholder="Search institution name..." />
+          <select class="select">
+            <option>All Provinces / Territories</option>
+            <option>Islamabad Capital Territory (ICT)</option>
+            <option>Punjab</option>
+            <option>Sindh</option>
+            <option>Khyber Pakhtunkhwa</option>
+            <option>Balochistan</option>
+            <option>Gilgit-Baltistan</option>
+            <option>Azad Jammu &amp; Kashmir (AJK)</option>
+          </select>
+          <select class="select"><option>All Sectors</option><option>Public</option><option>Private</option></select>
+          <select class="select"><option>Sort: Name (A–Z)</option><option>City (A–Z)</option></select>
+          <button class="btn btn-ghost btn-sm">Reset</button>
+        </div>
+
+        <div class="grid-2">
+          <div class="card card-hover">
+            <div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;">
+              <h3 class="card-title"><a href="#" onclick="showScreen('profile');return false;" style="color:inherit;text-decoration:none;">Quaid-i-Azam University</a></h3>
+              <span class="pill pill-green">Official Listed</span>
+            </div>
+            <p class="meta" style="margin-top:6px;">Islamabad, ICT · Public University</p>
+            <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:center;">
+              <button class="btn btn-ghost btn-sm" onclick="showScreen('profile')">View profile →</button>
+              <button class="btn btn-outline btn-sm">✓ In Compare</button>
+            </div>
+          </div>
+
+          <div class="card card-hover">
+            <div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;">
+              <h3 class="card-title"><a href="#" onclick="showScreen('profile');return false;" style="color:inherit;text-decoration:none;">COMSATS University, Islamabad</a></h3>
+              <span class="pill pill-green">Official Listed</span>
+            </div>
+            <p class="meta" style="margin-top:6px;">Islamabad, ICT · Public University · 7 campuses</p>
+            <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:center;">
+              <button class="btn btn-ghost btn-sm" onclick="showScreen('profile')">View profile →</button>
+              <button class="btn btn-outline btn-sm">✓ In Compare</button>
+            </div>
+          </div>
+
+          <div class="card card-hover">
+            <div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;">
+              <h3 class="card-title">FAST-NUCES</h3>
+              <span class="pill pill-green">Official Listed</span>
+            </div>
+            <p class="meta" style="margin-top:6px;">Islamabad, ICT · Private University · 5 campuses</p>
+            <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:center;">
+              <button class="btn btn-ghost btn-sm" onclick="showScreen('profile')">View profile →</button>
+              <button class="btn btn-outline btn-sm">+ Compare</button>
+            </div>
+          </div>
+
+          <div class="card card-hover">
+            <div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;">
+              <h3 class="card-title">Sample Unverified Institute</h3>
+              <span class="pill pill-amber">Needs Review</span>
+            </div>
+            <p class="meta" style="margin-top:6px;">Lahore, Punjab · Private · Placeholder main campus</p>
+            <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:center;">
+              <button class="btn btn-ghost btn-sm" onclick="showScreen('profile')">View profile →</button>
+              <button class="btn btn-outline btn-sm">+ Compare</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: UNIVERSITY PROFILE -->
+    <section class="screen" id="screen-profile">
+      <div class="container">
+        <div class="meta" style="margin-bottom:10px;"><a href="#" onclick="showScreen('universities');return false;" style="color:var(--green-900);text-decoration:none;">← Back to Universities</a></div>
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:16px; margin-bottom:20px;">
+          <div>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <h1 class="page-title">COMSATS University, Islamabad</h1>
+              <span class="pill pill-green">Official Listed</span>
+            </div>
+            <p class="meta" style="margin-top:6px;">Islamabad, ICT · Public University · Chartered by Federal Government</p>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <a class="btn btn-outline btn-sm" href="https://www.comsats.edu.pk/" target="_blank" rel="noreferrer">Official Website ↗</a>
+            <button class="btn btn-primary btn-sm" onclick="showScreen('compare')">✓ Added to Compare</button>
+          </div>
+        </div>
+
+        <div class="tabs" id="profileTabs" style="margin-bottom:20px;">
+          <button class="tab-btn active" onclick="switchProfileTab(this,'campuses')">Campuses (7)</button>
+          <button class="tab-btn" onclick="switchProfileTab(this,'programs')">Programs (111)</button>
+          <button class="tab-btn" onclick="switchProfileTab(this,'accreditations')">Accreditations (190)</button>
+          <button class="tab-btn" onclick="switchProfileTab(this,'admissions')">Admissions (6)</button>
+          <button class="tab-btn" onclick="switchProfileTab(this,'fees')">Fees (28)</button>
+          <button class="tab-btn" onclick="switchProfileTab(this,'scholarships')">Scholarships (10)</button>
+        </div>
+
+        <div id="ptab-campuses" class="ptab">
+          <div class="grid-2">
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;gap:8px;"><strong>Islamabad Main Campus</strong><span class="pill pill-green">Documented Main</span></div>
+              <p class="meta" style="margin-top:6px;">Islamabad, ICT · Active · Parent HEC-listed</p>
+            </div>
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;gap:8px;"><strong>Lahore Campus</strong><span class="pill pill-green">HEC Recognized</span></div>
+              <p class="meta" style="margin-top:6px;">Lahore, Punjab · Active sub-campus</p>
+            </div>
+          </div>
+        </div>
+        <div id="ptab-programs" class="ptab" style="display:none;">
+          <div class="card">
+            <strong>Undergraduate (74) · Postgraduate (25) · Doctoral (12)</strong>
+            <p class="meta" style="margin-top:6px;">Click any program to inspect campus offerings, minimum eligibility criteria, and accreditation validity.</p>
+            <div style="margin-top:12px;"><button class="btn btn-outline btn-sm" onclick="showScreen('programs')">Open BS Computer Science →</button></div>
+          </div>
+        </div>
+        <div id="ptab-accreditations" class="ptab" style="display:none;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;gap:8px;"><strong>NCEAC — BS Computer Science</strong><span class="pill pill-amber">Undated Caution</span></div>
+            <p class="meta" style="margin-top:6px;">Validity end date not published by regulator; verify renewal before assuming permanent accreditation.</p>
+          </div>
+        </div>
+        <div id="ptab-admissions" class="ptab" style="display:none;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;gap:8px;"><strong>Spring 2027 Undergraduate Intake</strong><span class="pill pill-green">Currently Open</span></div>
+            <p class="meta tabular" style="margin-top:6px;">Deadline: 2026-12-22 · Source: admissions.comsats.edu.pk</p>
+          </div>
+        </div>
+        <div id="ptab-fees" class="ptab" style="display:none;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;gap:8px;"><strong>2026–27 BS Engineering / CS Schedule (PKR)</strong><span class="pill pill-green">Current Session</span></div>
+            <p class="meta" style="margin-top:6px;">Per-semester billing basis · Individual verified components displayed without synthetic totals.</p>
+          </div>
+        </div>
+        <div id="ptab-scholarships" class="ptab" style="display:none;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;gap:8px;"><strong>COMSATS Merit Scholarship</strong><span class="pill pill-gray">Unknown Availability</span></div>
+            <p class="meta" style="margin-top:6px;">Verify current cycle deadlines on official university portal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: PROGRAMS & DETAILS -->
+    <section class="screen" id="screen-programs">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+          <div>
+            <h1 class="page-title">BS Computer Science</h1>
+            <p class="meta" style="margin-top:4px;">COMSATS University, Islamabad · Undergraduate · On-Campus · 4.0 Years · 130+ Credits</p>
+          </div>
+          <span class="pill pill-green">Official Listed</span>
+        </div>
+
+        <div class="grid-2">
+          <div style="display:flex; flex-direction:column; gap:16px;">
+            <div class="card">
+              <h2 class="sec-title" style="margin-bottom:12px;">Campus Offerings (7)</h2>
+              <div style="display:flex; flex-direction:column; gap:10px;">
+                <div style="display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px solid var(--border-subtle);">
+                  <span>Islamabad Main Campus</span><span class="pill pill-green">Verified Main</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px solid var(--border-subtle);">
+                  <span>Lahore Campus</span><span class="pill pill-green">Verified Sub-Campus</span>
+                </div>
+                <div style="display:flex; justify-content:space-between;">
+                  <span>Virtual / Unresolved Sample</span><span class="pill pill-amber">Campus Unresolved</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2 class="sec-title" style="margin-bottom:10px;">Minimum Eligibility Criteria</h2>
+              <p class="meta" style="margin-bottom:10px;">Minimum eligibility allows application; final admission depends on merit lists.</p>
+              <div style="font-size:14px;">
+                <div><strong>Qualification:</strong> FSc / HSSC Pre-Engineering, ICS, or A-Levels</div>
+                <div class="tabular" style="margin-top:4px;"><strong>Minimum Marks:</strong> 50%</div>
+                <div style="margin-top:4px;"><strong>Entry Test:</strong> NTS NAT / University Test</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="sec-title" style="margin-bottom:12px;">Professional Accreditation</h2>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong>NCEAC</strong>
+              <span class="pill pill-amber">Undated Caution</span>
+            </div>
+            <p class="meta">Validity end date not published by regulator; do not assume permanent accreditation.</p>
+            <div class="meta" style="margin-top:16px; padding-top:12px; border-top:1px solid var(--border-subtle);">
+              Provenance: Official university &amp; regulator source · Retrieved 2026-11-27
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: ADMISSIONS -->
+    <section class="screen" id="screen-admissions">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+          <div>
+            <h1 class="page-title">Admissions &amp; Deadlines</h1>
+            <p class="meta tabular" style="margin-top:4px;">13 currently open cycles · 48 historical/upcoming cycles</p>
+          </div>
+          <div class="seg-control">
+            <button class="seg-btn active">Currently Open</button>
+            <button class="seg-btn">Historical &amp; Upcoming</button>
+            <button class="seg-btn">All Cycles</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; gap:8px;">
+              <h3 class="card-title">Spring 2027 Undergraduate Admissions</h3>
+              <span class="pill pill-green">Currently Open</span>
+            </div>
+            <p class="meta" style="margin-top:4px;">COMSATS University, Islamabad</p>
+            <p class="meta tabular" style="margin-top:10px;">Deadline: 2026-12-22 · Test: 2026-12-28</p>
+          </div>
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; gap:8px;">
+              <h3 class="card-title">Fall 2026 Intake (Expired Window)</h3>
+              <span class="pill pill-amber">Stale Open Claim</span>
+            </div>
+            <p class="meta" style="margin-top:4px;">Source listed open, but deadline has passed — isolated from Currently Open.</p>
+            <p class="meta tabular" style="margin-top:10px;">Reported Deadline: 2026-08-15</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: FEES & SCHOLARSHIPS -->
+    <section class="screen" id="screen-fees">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+          <div>
+            <h1 class="page-title">Tuition Fees &amp; Scholarships</h1>
+            <p class="meta tabular" style="margin-top:4px;">793 fee schedules · 226 scholarships (no synthetic totals calculated)</p>
+          </div>
+          <div class="seg-control">
+            <button class="seg-btn active">Fee Schedules (793)</button>
+            <button class="seg-btn">Scholarships (226)</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; gap:8px;">
+              <h3 class="card-title">BS Computer Science · 2026–27 (PKR)</h3>
+              <span class="pill pill-green">Current Session</span>
+            </div>
+            <p class="meta" style="margin-top:4px;">FAST-NUCES · Per-semester billing</p>
+            <table style="width:100%; margin-top:12px; font-size:13px; border-collapse:collapse;">
+              <tr style="border-bottom:1px solid var(--border-subtle);"><td style="padding:6px 0;">Tuition Fee (per credit/sem)</td><td class="tabular" style="text-align:right;font-weight:600;">PKR 11,000 / cr</td></tr>
+              <tr><td style="padding:6px 0;">Admission Fee (one-time)</td><td class="tabular" style="text-align:right;font-weight:600;">PKR 30,000</td></tr>
+            </table>
+          </div>
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; gap:8px;">
+              <h3 class="card-title">Undated Fee Schedule Example</h3>
+              <span class="pill pill-amber">Undated / Uncertain</span>
+            </div>
+            <p class="meta" style="margin-top:4px;">Session year not published in source document; never presented as verified current fee.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 7: COMPARISON DASHBOARD -->
+    <section class="screen" id="screen-compare">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+          <div>
+            <h1 class="page-title">University Comparison</h1>
+            <p class="meta" style="margin-top:4px;">Compare up to 4 universities side by side. Differences are highlighted; no artificial rankings or totals are computed.</p>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+            <label style="display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:500; cursor:pointer;">
+              <input type="checkbox" id="diffOnlyToggle" onchange="toggleDiffOnly(this.checked)" />
+              Highlight differences only
+            </label>
+            <select class="select" style="width:200px; height:36px;">
+              <option>+ Add 4th university (3/4)</option>
+              <option>University of Agriculture, Faisalabad</option>
+              <option>University of Central Punjab</option>
+            </select>
+            <button class="btn btn-outline btn-sm">Clear All</button>
+          </div>
+        </div>
+
+        <div class="cmp-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr class="cmp-sticky-head">
+                <th class="cmp-label-col">Attribute</th>
+                <th>
+                  <div>Quaid-i-Azam University</div>
+                  <div class="meta" style="font-weight:400;">Islamabad, ICT · Public</div>
+                </th>
+                <th>
+                  <div>COMSATS University, Islamabad</div>
+                  <div class="meta" style="font-weight:400;">Islamabad, ICT · Public</div>
+                </th>
+                <th>
+                  <div>FAST-NUCES</div>
+                  <div class="meta" style="font-weight:400;">Islamabad, ICT · Private</div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="cmp-group-row" onclick="toggleCmpGroup('ov')">
+                <td colspan="4">▾ Overview &amp; Recognition</td>
+              </tr>
+              <tr class="cmp-diff grp-ov">
+                <td class="cmp-label-col">Sector</td>
+                <td>Public</td>
+                <td>Public</td>
+                <td><strong>Private</strong></td>
+              </tr>
+              <tr class="cmp-same grp-ov">
+                <td class="cmp-label-col">Verification Status</td>
+                <td><span class="pill pill-green">Official Listed</span></td>
+                <td><span class="pill pill-green">Official Listed</span></td>
+                <td><span class="pill pill-green">Official Listed</span></td>
+              </tr>
+
+              <tr class="cmp-group-row" onclick="toggleCmpGroup('camp')">
+                <td colspan="4">▾ Campuses &amp; Footprint</td>
+              </tr>
+              <tr class="cmp-diff grp-camp">
+                <td class="cmp-label-col">Documented / Recognized Campuses</td>
+                <td class="tabular">1 (Main Campus)</td>
+                <td class="tabular">7 (1 Main + 6 Sub-Campuses)</td>
+                <td class="tabular">5 (1 Main + 4 Recognized, 1 Restricted excluded)</td>
+              </tr>
+
+              <tr class="cmp-group-row" onclick="toggleCmpGroup('prog')">
+                <td colspan="4">▾ Academic Programs (by Level)</td>
+              </tr>
+              <tr class="cmp-diff grp-prog">
+                <td class="cmp-label-col">Total Programs</td>
+                <td class="tabular">107</td>
+                <td class="tabular">111</td>
+                <td class="tabular">37</td>
+              </tr>
+
+              <tr class="cmp-group-row" onclick="toggleCmpGroup('adm')">
+                <td colspan="4">▸ Admissions &amp; Fees Snapshot (Click to expand/collapse)</td>
+              </tr>
+              <tr class="cmp-diff grp-adm" style="display:none;">
+                <td class="cmp-label-col">Currently Open Admissions</td>
+                <td class="tabular">0 open (1 upcoming, 1 closed)</td>
+                <td class="tabular"><strong>6 open</strong></td>
+                <td class="tabular">0 open (2 closed)</td>
+              </tr>
+              <tr class="cmp-diff grp-adm" style="display:none;">
+                <td class="cmp-label-col">Current Fee Schedules</td>
+                <td class="tabular">8 schedules</td>
+                <td class="tabular">28 schedules</td>
+                <td class="tabular">3 schedules</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <span>UniGuide Pakistan · Minimal Design System Prototype (Design Review Only)</span>
+        <span>Methodology · Career Guide · Privacy · Contact</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function showScreen(id) {
+      document.querySelectorAll('.screen').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById('screen-' + id);
+      if (target) target.classList.add('active');
+      document.querySelectorAll('#screenSwitcher .studio-tab').forEach(b => {
+        b.classList.toggle('active', b.dataset.screen === id);
+      });
+      document.querySelectorAll('.app-nav .nav-link').forEach(b => {
+        b.classList.toggle('active', b.dataset.nav === id);
+      });
+    }
+    document.querySelectorAll('#screenSwitcher .studio-tab').forEach(btn => {
+      btn.addEventListener('click', () => showScreen(btn.dataset.screen));
+    });
+    document.querySelectorAll('#viewportSwitcher .studio-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#viewportSwitcher .studio-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const frame = document.getElementById('viewportFrame');
+        frame.classList.remove('tablet', 'mobile');
+        if (btn.dataset.vp !== 'desktop') frame.classList.add(btn.dataset.vp);
+      });
+    });
+    function switchProfileTab(btn, key) {
+      document.querySelectorAll('#profileTabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.ptab').forEach(p => p.style.display = 'none');
+      const el = document.getElementById('ptab-' + key);
+      if (el) el.style.display = 'block';
+    }
+    function toggleCmpGroup(key) {
+      document.querySelectorAll('.grp-' + key).forEach(row => {
+        row.style.display = row.style.display === 'none' ? '' : 'none';
+      });
+    }
+    function toggleDiffOnly(checked) {
+      document.querySelectorAll('.cmp-same').forEach(row => {
+        row.classList.toggle('dimmed', checked);
+      });
+    }
+  </script>
+</body>
+</html>

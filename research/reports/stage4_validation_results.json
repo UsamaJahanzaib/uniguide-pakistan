@@ -1,0 +1,359 @@
+{
+  "audit_timestamp": "2026-12-01T17:01:06.884664+00:00",
+  "raw_files_count": 40,
+  "normalized_files_count": 12,
+  "conflict_audit_files_count": 3,
+  "stage1_remediation": {
+    "study_center_ssc_reclassified": 0,
+    "campus_name_collisions_resolved": 0,
+    "change_log_rows": 57
+  },
+  "relationship_metrics": {
+    "programs_count": 3152,
+    "offerings_count": 3152,
+    "programs_with_stage1_campus_id": 0,
+    "programs_main_campus_blank_campus_id": 3152,
+    "eligibility_rules_total": 182,
+    "eligibility_linked_to_offering_id": 48,
+    "eligibility_institution_or_level_wide": 134,
+    "admission_cycles_total": 61,
+    "admission_linked_to_offering_id": 6,
+    "fee_schedules_total": 793,
+    "fee_linked_to_offering_id": 669,
+    "duplicate_program_campus_id_keys": 316
+  },
+  "checks": [
+    {
+      "check": "pk_unique:research/normalized/accreditation_bodies.csv",
+      "status": "PASS",
+      "detail": "16/16 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/admission_cycles.csv",
+      "status": "PASS",
+      "detail": "61/61 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/campuses.csv",
+      "status": "PASS",
+      "detail": "215/215 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/eligibility_rules.csv",
+      "status": "PASS",
+      "detail": "182/182 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/fee_schedules.csv",
+      "status": "PASS",
+      "detail": "793/793 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/institutions.csv",
+      "status": "PASS",
+      "detail": "285/285 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/program_accreditations.csv",
+      "status": "PASS",
+      "detail": "10788/10788 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/program_offerings.csv",
+      "status": "PASS",
+      "detail": "3152/3152 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/programs.csv",
+      "status": "PASS",
+      "detail": "3152/3152 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/qualifications_hec_level7_8.csv",
+      "status": "PASS",
+      "detail": "4734/4734 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/scholarships.csv",
+      "status": "PASS",
+      "detail": "226/226 unique"
+    },
+    {
+      "check": "pk_unique:research/normalized/stage2_entity_crosswalk.csv",
+      "status": "PASS",
+      "detail": "4518/4518 unique"
+    },
+    {
+      "check": "stage1_unique_institution_slugs",
+      "status": "PASS",
+      "detail": "285/285 unique slugs"
+    },
+    {
+      "check": "stage1_campus_parent_fk",
+      "status": "PASS",
+      "detail": "0 invalid parent_institution_id"
+    },
+    {
+      "check": "stage1_campus_normalized_key_unique",
+      "status": "PASS",
+      "detail": "215/215 unique (parent_id, normalized_name)"
+    },
+    {
+      "check": "stage1_sc_ssc_not_recognized",
+      "status": "PASS",
+      "detail": "0 study_center/SSC marked recognized"
+    },
+    {
+      "check": "stage2_fk_integrity",
+      "status": "PASS",
+      "detail": "bad_qual_inst=0, bad_acc_body=0, bad_acc_inst=0"
+    },
+    {
+      "check": "stage3_fk_integrity",
+      "status": "PASS",
+      "detail": "bad_p_inst=0, bad_p_camp=0, bad_o_prog=0, bad_e_off=0, bad_a_off=0, bad_f_off=0, bad_s_inst=0"
+    },
+    {
+      "check": "stage3_fee_numerics_and_currency",
+      "status": "PASS",
+      "detail": "neg_or_invalid_fees=0, bad_currency=0"
+    },
+    {
+      "check": "stage3_eligibility_percentages",
+      "status": "PASS",
+      "detail": "invalid_percentages=0"
+    },
+    {
+      "check": "stage3_admission_dates_iso",
+      "status": "PASS",
+      "detail": "invalid_dates=0"
+    },
+    {
+      "check": "all_urls_well_formed",
+      "status": "FAIL",
+      "detail": "malformed_urls=4"
+    },
+    {
+      "check": "enum_consistency_stage1_stage3",
+      "status": "PASS",
+      "detail": "invalid_enum_values=0"
+    },
+    {
+      "check": "stage2_publication_safety_statuses",
+      "status": "PASS",
+      "detail": "pnmc_fake_marked_official=0, naeac_not_accredited=54"
+    }
+  ],
+  "inventory": [
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/accreditation_bodies.csv",
+      "record_count": 16,
+      "column_count": 13,
+      "primary_key": "record_id",
+      "unique_pk_count": 16,
+      "verification_status_dist": {},
+      "retrieval_dates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/admission_cycles.csv",
+      "record_count": 61,
+      "column_count": 16,
+      "primary_key": "cycle_id",
+      "unique_pk_count": 61,
+      "verification_status_dist": {
+        "official_listed": 61
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/campuses.csv",
+      "record_count": 215,
+      "column_count": 20,
+      "primary_key": "record_id",
+      "unique_pk_count": 215,
+      "verification_status_dist": {
+        "official_listed": 159,
+        "needs_review": 48,
+        "expired": 8
+      },
+      "retrieval_dates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/eligibility_rules.csv",
+      "record_count": 182,
+      "column_count": 17,
+      "primary_key": "rule_id",
+      "unique_pk_count": 182,
+      "verification_status_dist": {
+        "official_listed": 182
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/fee_schedules.csv",
+      "record_count": 793,
+      "column_count": 20,
+      "primary_key": "schedule_id",
+      "unique_pk_count": 793,
+      "verification_status_dist": {
+        "official_listed": 793
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/institutions.csv",
+      "record_count": 285,
+      "column_count": 26,
+      "primary_key": "record_id",
+      "unique_pk_count": 285,
+      "verification_status_dist": {
+        "official_listed": 267,
+        "needs_review": 18
+      },
+      "retrieval_dates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/program_accreditations.csv",
+      "record_count": 10788,
+      "column_count": 25,
+      "primary_key": "record_id",
+      "unique_pk_count": 10788,
+      "verification_status_dist": {
+        "official_listed": 10141,
+        "needs_review": 605,
+        "expired": 42
+      },
+      "retrieval_dates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/program_offerings.csv",
+      "record_count": 3152,
+      "column_count": 16,
+      "primary_key": "offering_id",
+      "unique_pk_count": 3152,
+      "verification_status_dist": {
+        "official_listed": 3152
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/programs.csv",
+      "record_count": 3152,
+      "column_count": 22,
+      "primary_key": "program_id",
+      "unique_pk_count": 3152,
+      "verification_status_dist": {
+        "official_listed": 3152
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/qualifications_hec_level7_8.csv",
+      "record_count": 4734,
+      "column_count": 18,
+      "primary_key": "record_id",
+      "unique_pk_count": 4734,
+      "verification_status_dist": {
+        "official_listed": 4720,
+        "needs_review": 14
+      },
+      "retrieval_dates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/scholarships.csv",
+      "record_count": 226,
+      "column_count": 17,
+      "primary_key": "scholarship_id",
+      "unique_pk_count": 226,
+      "verification_status_dist": {
+        "official_listed": 226
+      },
+      "retrieval_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-12-01"
+      ]
+    },
+    {
+      "layer": "normalized",
+      "filename": "research/normalized/stage2_entity_crosswalk.csv",
+      "record_count": 4518,
+      "column_count": 10,
+      "primary_key": "composite(authority_acronym+raw_institution_name+raw_location_or_campus+extra_parent_hint+matched_institution_id+matched_campus_id)",
+      "unique_pk_count": 4518,
+      "verification_status_dist": {},
+      "retrieval_dates": []
+    },
+    {
+      "layer": "conflicts_and_audit",
+      "filename": "research/conflicts/HEC_DUPLICATES_AND_CONFLICTS.csv",
+      "record_count": 120,
+      "column_count": 10,
+      "primary_key": "conflict_id",
+      "unique_pk_count": 120
+    },
+    {
+      "layer": "conflicts_and_audit",
+      "filename": "research/conflicts/STAGE_2_CONFLICTS.csv",
+      "record_count": 22,
+      "column_count": 11,
+      "primary_key": "conflict_id",
+      "unique_pk_count": 22
+    },
+    {
+      "layer": "conflicts_and_audit",
+      "filename": "research/conflicts/STAGE_4_CHANGE_LOG.csv",
+      "record_count": 57,
+      "column_count": 9,
+      "primary_key": "change_id",
+      "unique_pk_count": 57
+    }
+  ]
+}

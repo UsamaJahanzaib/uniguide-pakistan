@@ -1,0 +1,2181 @@
+{
+  "batch_number": 17,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "a4ea2d2f-d7ea-5351-b689-099b59b99e1a",
+      "directory_index": 171,
+      "canonical_name": "Qurtaba University of Science & Information Technology",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.qurtuba.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.qurtuba.edu.pk/",
+      "homepage_title": "Qurtuba University | Home",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://qurtuba.edu.pk/A_academic_council/academic_council_details",
+          "http_status": 200,
+          "title": "Qurtuba University | Home"
+        },
+        {
+          "category": "admissions",
+          "url": "https://qurtuba.edu.pk/A_admission/U_admission",
+          "http_status": 200,
+          "title": "Qurtuba University | Home"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships",
+          "http_status": 200,
+          "title": "Qurtuba University | Home"
+        },
+        {
+          "category": "fees",
+          "url": "https://qurtuba.edu.pk/A_fee_structure/U_fee_structure",
+          "http_status": 200,
+          "title": "Qurtuba University | Home"
+        },
+        {
+          "category": "campuses",
+          "url": "https://dikhan.qurtuba.edu.pk/",
+          "http_status": 200,
+          "title": "Qurtuba University MIS"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Physics",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Mathematics (Peshawar)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Computer Science (Peshawar)",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Botany (Peshawar)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Zoology (Peshawar)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Botany (Peshawar)",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Chemistry (D.I.Khan )",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Chemistry (D.I.Khan )",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (3.5 years)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Management Science",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Education",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Political Science",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. International Relation (Peshawar)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pakistan Studies (Peshawar)",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Political Science",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D International Relation (Peshawar)",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Pakistan Studies (Peshawar)",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (D.I.Khan)",
+          "level": "professional",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D English (Peshawar)",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.qurtuba.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Office",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "M.Phil. International Relation (Peshawar)",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "Ph.D International Relation (Peshawar)",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "Rules Regulations",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "Examination Contact:",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://qurtuba.edu.pk/A_admission/U_admission"
+        },
+        {
+          "text": "\u00bb Migration certificate (Original) in the case of students who have passed the last qualifying examination from any Board/University of Pakistan.",
+          "source_url": "https://qurtuba.edu.pk/A_admission/U_admission"
+        },
+        {
+          "text": "\u00bb National Identity Card (Photocopies) of the candidate or father of the candidate duly attested by a BPS-17 or above Officer.",
+          "source_url": "https://qurtuba.edu.pk/A_admission/U_admission"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.qurtuba.edu.pk/"
+        },
+        {
+          "text": "Qurtuba University offers different scholarships in all its programs such as:",
+          "source_url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships"
+        },
+        {
+          "text": "1. Founder Award Scholarship",
+          "source_url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships"
+        },
+        {
+          "text": "2. Merit Scholarship",
+          "source_url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships"
+        },
+        {
+          "text": "3. Rose Foundation Scholarships (for Chitral Students Only)",
+          "source_url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships"
+        },
+        {
+          "text": "4. Worker Welfare Board (WWB) Scholarships",
+          "source_url": "https://qurtuba.edu.pk/A_scholarships/U_scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "D.I.Khan Campus",
+        "Peshawar Campus",
+        "The university has two campuses i.e one in D.I.Khan (Main campus) and the other....",
+        "World Polio Day 2026 | Qurtuba University, Dera Ismail Khan Campus",
+        "PESHAWAR CAMPUS",
+        "D.I.KHAN CAMPUS"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "40e73e3d-f8ee-5533-8956-946cde3bd1f9",
+      "directory_index": 172,
+      "canonical_name": "Rashid Latif Khan University, Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://rlku.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://rlku.edu.pk",
+      "homepage_title": "Rashid Latif Khan University, Top universities in Lahore",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.rlku.edu.pk/",
+          "http_status": 200,
+          "title": "RLKU"
+        },
+        {
+          "category": "programs",
+          "url": "https://rlku.edu.pk/faculty-of-allied-health-sciences/department-of-sport-and-exercise-medicine.php",
+          "http_status": 200,
+          "title": "RLKU | DEPARTMENT OF SPORTS AND EXERCISE MEDICINE"
+        },
+        {
+          "category": "fees",
+          "url": "https://rlku.edu.pk/admissions-office/fee-structure.php",
+          "http_status": 200,
+          "title": "RLKU | Admissions Office"
+        },
+        {
+          "category": "campuses",
+          "url": "https://rlku.edu.pk/about-rlku/our-campus.php",
+          "http_status": 200,
+          "title": "RLKU-Campus"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS-Speech & Language Pathology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Operation Theatre Technology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media & Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in English",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Religious Studies",
+          "level": "postgraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. in Religious Studies",
+          "level": "doctoral",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Urdu",
+          "level": "postgraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. in Urdu",
+          "level": "doctoral",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS White Collar Crime",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biochemistry",
+          "level": "postgraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS. Sabahat Khan",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT Semester 8 completed",
+          "level": "professional",
+          "source_url": "https://rlku.edu.pk/faculty-of-allied-health-sciences/department-of-sport-and-exercise-medicine.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Ghanwa Rai",
+          "level": "undergraduate",
+          "source_url": "https://rlku.edu.pk/faculty-of-allied-health-sciences/department-of-sport-and-exercise-medicine.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Rashid Latif Khan University, Top universities in Lahore",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Rashid Latif Khan University",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Prof. Rashid Latif Khan",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Rashid Latif Dramatic Society",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Rashid Latif Music Society",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Rashid Latif Patient Welfare Club",
+          "source_url": "https://rlku.edu.pk"
+        },
+        {
+          "text": "Rashid Latif Art & Design Society",
+          "source_url": "https://rlku.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus Life",
+        "Our Campus",
+        "RLKU-Campus",
+        "campus culture",
+        "The Campus"
+      ],
+      "sessions_detected": [
+        "2025-2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "6f3d8034-73f9-5caa-a98c-4b0b6ffad347",
+      "directory_index": 173,
+      "canonical_name": "Rawalpindi Medical University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://rmur.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://rmur.edu.pk",
+      "homepage_title": "HomePage - Rawalpindi Medical University: RAWALPINDI MEDICAL UNIVERSITY Medical University",
+      "discovered_subpages": [
+        {
+          "category": "fees",
+          "url": "https://rmur.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - RAWALPINDI MEDICAL UNIVERSITY"
+        },
+        {
+          "category": "programs",
+          "url": "https://rmur.edu.pk/mbbs-curriculums/",
+          "http_status": 200,
+          "title": "MBBS Curriculums - RAWALPINDI MEDICAL UNIVERSITY"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://rmur.edu.pk/scholarships/#list-all-scholarships",
+          "http_status": 200,
+          "title": "Scholarships - RAWALPINDI MEDICAL UNIVERSITY"
+        },
+        {
+          "category": "admissions",
+          "url": "https://rmur.edu.pk/global-e-learning/",
+          "http_status": 200,
+          "title": "Global E-Learning - RAWALPINDI MEDICAL UNIVERSITY"
+        },
+        {
+          "category": "campuses",
+          "url": "https://cms.rmur.edu.pk/",
+          "http_status": 200,
+          "title": "CMS | RAWALPINDI MEDICAL UNIVERSITY"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS / MD Curriculums",
+          "level": "postgraduate",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Study Guides",
+          "level": "professional",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MD",
+          "level": "postgraduate",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing Program",
+          "level": "undergraduate",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MD Programs",
+          "level": "postgraduate",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://rmur.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Curriculums - RAWALPINDI MEDICAL UNIVERSITY",
+          "level": "postgraduate",
+          "source_url": "https://rmur.edu.pk/mbbs-curriculums/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Memberships",
+          "source_url": "https://rmur.edu.pk"
+        },
+        {
+          "text": "International Journal of RMU (IRJRMU)",
+          "source_url": "https://rmur.edu.pk"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "26,442",
+          "source_url": "https://rmur.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://rmur.edu.pk"
+        },
+        {
+          "text": "Scholarships - RAWALPINDI MEDICAL UNIVERSITY",
+          "source_url": "https://rmur.edu.pk/scholarships/#list-all-scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Management System (CMS)"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "583d01d6-d3d7-5aa1-be49-66d2c4e1e88c",
+      "directory_index": 174,
+      "canonical_name": "Rawalpindi Women University, Rawalpindi",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "https://rwu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://rwu.edu.pk",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "bcc8e2ef-c0c3-5523-a642-0c902d1559a5",
+      "directory_index": 176,
+      "canonical_name": "Saifee Burhani University, Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "https://www.sbu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://sbu.edu.pk/",
+      "homepage_title": "Best Institute Of Science And Technology In Karachi | The Saifee Burhani University",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://sbu.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admission Portal | The Saifee Burhani University"
+        },
+        {
+          "category": "programs",
+          "url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/",
+          "http_status": 200,
+          "title": "Department of Allied Health Sciences | The Saifee Burhani University"
+        },
+        {
+          "category": "fees",
+          "url": "https://sbu.edu.pk/saifee-hospital/",
+          "http_status": 200,
+          "title": "Saifee Hospital | The Saifee Burhani University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://sbu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Technology",
+          "level": "undergraduate",
+          "source_url": "https://sbu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Occupational Therapy",
+          "level": "undergraduate",
+          "source_url": "https://sbu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be primary providers of physical therapy care.",
+          "level": "undergraduate",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "He congratulated the Bohra community for their innovative concept, highlighting the significant socio-economic benefits it could bring.",
+          "source_url": "https://sbu.edu.pk/"
+        },
+        {
+          "text": "Correlate theory with practice and think creatively about, react to, adapt, or shape new practice environments.",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "Anatomy \u2013 I",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "ANATOMY \u2013 II",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "Anatomy \u2013 III",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "Neuroanatomy",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "minimum 60% marks",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "in Intermediate (FSc/A-Levels) with Pre-medical subjects Or equivalent from a recognised Institute/Board.",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "135,000",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "149,500",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "50,000",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        },
+        {
+          "text": "70,500",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships and Financial Aid",
+          "source_url": "https://sbu.edu.pk/academics/department-of-allied-health-sciences/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Experience state-of-the-art campus facilities",
+        "World-class programs, state-of-the-art campus facilities, in the heart of Karachi,",
+        "Planning your visit to the Campus?"
+      ],
+      "sessions_detected": [
+        "FALL 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "81379296-e8bf-5e33-b5b0-bceffbd96aa8",
+      "directory_index": 177,
+      "canonical_name": "Salim Habib University (Former Barret Hodgson University), Karachi",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.shu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://shu.edu.pk/",
+      "homepage_title": "Salim Habib University | HEC Recognized Private University in Karachi",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://shu.edu.pk/qec/degree-attestation-guide-from-hec/",
+          "http_status": 200,
+          "title": "Degree Attestation Guide"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.shu.edu.pk//QEC/SHU%20Compliance%20Implementation%20Plan%20Against%20%20IPE%20Review%20Report%20by%20HEC%20QAA%202021.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "http://aagahi.shu.edu.pk:8083/psp/ps/?cmd=login&languageCd=ENG&",
+          "http_status": null,
+          "title": "ERR:ConnectTimeout"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://shu.edu.pk/alumni/#scholarship",
+          "http_status": null,
+          "title": "ERR:ReadTimeout"
+        },
+        {
+          "category": "campuses",
+          "url": "https://aagahi.shu.edu.pk/psp/ps/EMPLOYEE/HRMS/h/?tab=DEFAULT&cmd=login&errorCode=106&languageCd=ENG",
+          "http_status": 200,
+          "title": "Aagahi-Salim Habib University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Freelancing & Digital Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Agritech",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in AI, Digital Arts & Creative Design",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Content Creation for Digtial Media",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Sports & Fitness",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in TV & Film Production",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Networks and Security",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Content Creation for Digital Media",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with AI & Data Science",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fine Arts",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fintech",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Robotics and Intelligent Systems",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Biomedical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS(Cyber Security)",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS AI Digital Arts & Creative Design",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biosciences",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Social Development Studies",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports & Fitness",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS TV & Film Production",
+          "level": "undergraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/ME/M.Phil Programs",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Biosciences",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Islamic Civilisation",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Hospital & Healthcare Management",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS in Digital Arts & Creative Design",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Public Health",
+          "level": "postgraduate",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in AI, Digital Arts & Creative Design",
+          "level": "diploma",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in Sports & Fitness",
+          "level": "diploma",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate Diploma in TV & Film Production",
+          "level": "diploma",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Biomedical Engineering",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Biosciences",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Computer Science",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. in Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Management Science",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Islamic Civilisation",
+          "level": "doctoral",
+          "source_url": "https://shu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "be considered, as a future",
+          "level": "undergraduate",
+          "source_url": "https://admissions.shu.edu.pk//QEC/SHU%20Compliance%20Implementation%20Plan%20Against%20%20IPE%20Review%20Report%20by%20HEC%20QAA%202021.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "be encouraged for all the",
+          "level": "undergraduate",
+          "source_url": "https://admissions.shu.edu.pk//QEC/SHU%20Compliance%20Implementation%20Plan%20Against%20%20IPE%20Review%20Report%20by%20HEC%20QAA%202021.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Journal of Business and Social Dynamics (IJBSD)",
+          "source_url": "https://shu.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://shu.edu.pk/"
+        },
+        {
+          "text": "Examinations Events",
+          "source_url": "https://shu.edu.pk/"
+        },
+        {
+          "text": "Transcripts (complete/incomplete) can be attested if verified by Controller of Examination.",
+          "source_url": "https://shu.edu.pk/qec/degree-attestation-guide-from-hec/"
+        },
+        {
+          "text": "Valid CNIC/Passport copy (for foreign nationals).",
+          "source_url": "https://shu.edu.pk/qec/degree-attestation-guide-from-hec/"
+        },
+        {
+          "text": "Original documents (Matric onward) with one photocopy set.",
+          "source_url": "https://shu.edu.pk/qec/degree-attestation-guide-from-hec/"
+        },
+        {
+          "text": "IBCC Equivalence Certificate for 10- & 12-year foreign qualifications.",
+          "source_url": "https://shu.edu.pk/qec/degree-attestation-guide-from-hec/"
+        },
+        {
+          "text": "library related resources.",
+          "source_url": "https://admissions.shu.edu.pk//QEC/SHU%20Compliance%20Implementation%20Plan%20Against%20%20IPE%20Review%20Report%20by%20HEC%20QAA%202021.pdf"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship & Exchange Opportunities",
+          "source_url": "https://shu.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://shu.edu.pk/"
+        },
+        {
+          "text": "PAK-EEF Scholarship",
+          "source_url": "https://shu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "SHU Aagahi Campus Application",
+        "Campus Tour",
+        "Plan a campus tour",
+        "campus",
+        "courses at campus for the capacity",
+        "and stay at campus."
+      ],
+      "sessions_detected": [
+        "2025",
+        "Spring 2026",
+        "2026",
+        "Spring 2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "2babbd2d-3269-55d0-b1e6-ed5814aae22f",
+      "directory_index": 178,
+      "canonical_name": "Sardar Bahadur Khan Women University",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Quetta",
+      "configured_url": "http://www.sbkwu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.sbkwu.edu.pk",
+      "homepage_title": "SBK Women\u2019s University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.sbkwu.edu.pk/graduate-studies-office/",
+          "http_status": 200,
+          "title": "Graduate Studies Office \u2013 SBK Women\u2019s University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.sbkwu.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.sbkwu.edu.pk/admissions-fall2026/",
+          "http_status": 200,
+          "title": "Admissions-Fall2006 \u2013 SBK Women\u2019s University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Pharm-D Admission Fee Submission Deadline Extended to 5th October 2026",
+          "level": "professional",
+          "source_url": "http://www.sbkwu.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-ADMISSIONS - FALL 2026",
+          "level": "undergraduate",
+          "source_url": "https://www.sbkwu.edu.pk/admissions-fall2026/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Department",
+          "source_url": "http://www.sbkwu.edu.pk"
+        },
+        {
+          "text": "\ud83d\udce2 Invitation: 2nd International Conference on Emerging Trends in Science and Technology (ICETST-2026)",
+          "source_url": "http://www.sbkwu.edu.pk"
+        },
+        {
+          "text": "Valid NTS (GAT) and HEC (HAT) are acceptable",
+          "source_url": "http://www.sbkwu.edu.pk/graduate-studies-office/"
+        },
+        {
+          "text": "GAT/HAT is pre-requisite for admission, GAT schedules at",
+          "source_url": "http://www.sbkwu.edu.pk/graduate-studies-office/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Admission processing fee Rs. 3000/- (Non-refundable) is payable through Bank Challan, at HBL-SBKWU branch, Brewery Road Quetta.",
+          "source_url": "http://www.sbkwu.edu.pk/graduate-studies-office/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.sbkwu.edu.pk"
+        }
+      ],
+      "campus_mentions": [
+        "Sub Campuses",
+        "Khuzdar Campus",
+        "Nushki Sub Campus",
+        "Pishin Sub Campus",
+        "Campuses"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025",
+        "FALL 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "5c58a59c-9ec0-5686-b432-3776cae4fc46",
+      "directory_index": 179,
+      "canonical_name": "Sarhad University of Science & Information Technology",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.suit.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.suit.edu.pk/",
+      "homepage_title": "Sarhad University | Best Higher Education in Peshawar",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.suit.edu.pk/department/civil-engineering",
+          "http_status": 200,
+          "title": "Departments at Sarhad University | Faculties & CoursesDepartments at Sarhad University | Faculties &"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.suit.edu.pk/admissions",
+          "http_status": 200,
+          "title": "SUIT - Admissions 2026 | Apply Now"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.suit.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Sarhad University Fee Structure | Affordable Education"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.suit.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "SUIT - Scholarships at Sarhad University | Financial Aid OpportunitiesScholarships at Sarhad Univers"
+        },
+        {
+          "category": "campuses",
+          "url": "https://isb.suit.edu.pk/",
+          "http_status": 200,
+          "title": "Sarhad University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS / M.Phil & Ph.D Degree Programs",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Shaheen Ghani",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/department/civil-engineering",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/department/civil-engineering",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Civil Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/department/civil-engineering",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency & Intensive Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology (Radiology)",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renal Dialysis Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile & Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fine Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Interior Dseign",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Visual Communication Design",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Library & Information Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Science & Phyical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (Bachelor of Laws)",
+          "level": "professional",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mechanical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Civil Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Engg Technology",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Nursing",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Pharmacology",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Pharmaceutics",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Pharmacy Practice",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacology",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacy Practice",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Microbiology / PhD Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Education",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Library & Information Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Sports Scinences & Physical Education",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Urdu",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English",
+          "level": "postgraduate",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Sports Scinences & Physical Education",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Library & Information Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.suit.edu.pk/fee-structure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "SUIT Rules & Regulations",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "To provide academic facilities of International standards to the youth and to produce graduates and researchers at the National and International levels.",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "National Conference on Mines, Minerals, and Marble Waste",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "Convenor of HEC National Curriculum Review Committee",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "Intermediate",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "SSC Portal",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "GAT Registration",
+          "source_url": "https://www.suit.edu.pk/admissions"
+        },
+        {
+          "text": "*The University reserves the right to increase/decrease the above mentioned fee structure in accordance with the prevalent inflation rate.",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "15,000",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "40,000",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "Home to over 95,000+ alumni, SUIT takes pride in producing skilled graduates who are contributing to communities and industries across the globe.",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "Join our vibrant community of over 95,000 Sarhad University graduates! Stay connected, share your success stories, and unlock exclusive alumni opportunities.",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "166,555",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "231,555",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.suit.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://www.suit.edu.pk/admissions"
+        },
+        {
+          "text": "Scholarships:",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "Scholarship equal to 50% of Admission fee and 20% of Tuition fee in all programs for SUIT Graduates",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "Scholarship equal to 50% of Tuition Fee for Children of Shuhada of Armed Forces.",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        },
+        {
+          "text": "Scholarship equal to 100% of Tuition Fee for Children of Shuhada of Police of Govt. of Khyber Pakhtunkhwa. (In selected programs, on Merit Basis)",
+          "source_url": "https://www.suit.edu.pk/fee-structure"
+        }
+      ],
+      "campus_mentions": [
+        "Islamabad Campus",
+        "Main Campus Student Portal",
+        "Main Campus",
+        "Visit Islamabad Campus",
+        "Campus Life",
+        "Sarhad University of Science & IT, Main Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Spring 2026",
+        "FALL 2026",
+        "Fall 2025",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "d134a50d-c951-5161-b507-8f3e43d04fa4",
+      "directory_index": 180,
+      "canonical_name": "Shah Abdul Latif University",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Khairpur",
+      "configured_url": "http://www.salu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.salu.edu.pk",
+      "homepage_title": "Shah Abdul Latif University, Khairpur Shah Abdul Latif University (SALU) Khairpur",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "http://www.salu.edu.pk/downloads/admSchedule.pdf",
+          "http_status": 404,
+          "title": "pdf_unreadable"
+        },
+        {
+          "category": "programs",
+          "url": "http://www.salu.edu.pk/sites/departments/?fID=RkMtMDQwNS0wMDAx",
+          "http_status": 200,
+          "title": "Shah Abdul Latif University, Khairpur"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz",
+          "http_status": 200,
+          "title": "Shah Abdul Latif University, Khairpur"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Shah Abdul Latif University, Khairpur",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Natural Sciences",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "International Office SALU",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Welcome to Shah Abdul Latif University, Khairpur!",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Shah Abdul Latif University (SALU) Khairpur",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Shah Abdul Latif University (SALU):",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "\ud83d\udce2 SALU, Khairpur: Latest Notifications Regarding LLB Degrees",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Notification of Cancellation of Degrees (16 October 2026)",
+          "source_url": "http://www.salu.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.salu.edu.pk"
+        },
+        {
+          "text": "Scholarships & Financial Support",
+          "source_url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz"
+        },
+        {
+          "text": "Zila Council Scholarship: - The Zila Councils in province of Sindh offer a number of scholarships to the deserving University students on the basis of merit.",
+          "source_url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz"
+        },
+        {
+          "text": "Mora Scholarship:- The Mora scholarships are awarded by the Chairman Zakkat Committee of every District to the deserving students.",
+          "source_url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz"
+        },
+        {
+          "text": "Scholarship (LU Biscuits):- The Scholarships from LU Biscuits are awarded by Nawabzada Hassan Ali Khan to the deserving students.",
+          "source_url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz"
+        },
+        {
+          "text": "JICA: - The JICA Scholarships are awarded by the Higher Education Commission, Islamabad to the deserving students.(Japan need-based scholarship)",
+          "source_url": "http://www.salu.edu.pk/sites/?site=V1MwNDIwMDE=&artical=V0EwNDIwMDAz"
+        }
+      ],
+      "campus_mentions": [
+        "For 3rd Merit List 2027 for Main Campus, Ghotki Campus click the link below.",
+        "Abdul Fatah Memorial Trust Scholarship (for main Campus Khairpur & Other Campuses)",
+        "Professional Education Foundation (PEF), Karachi (for main Campus Khairpur & Other Campuses)"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026",
+        "2027",
+        "2024"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "0d55a17d-f709-5363-8c3d-bc879ce2d101",
+      "directory_index": 181,
+      "canonical_name": "Shaheed Allah Buksh Soomro University of Arts, Design and Heritages, Jamshoro",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Jamshoro",
+      "configured_url": "https://www.sabsu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://sabsu.edu.pk/",
+      "homepage_title": "Home - SABS University of Art, Design and Heritages Jamshoro",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://sabsu.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life - SABS University of Art, Design and Heritages Jamshoro"
+        },
+        {
+          "category": "admissions",
+          "url": "https://sabsu.edu.pk/admission-requirements/",
+          "http_status": 200,
+          "title": "Admission Requirements - SABS University of Art, Design and Heritages Jamshoro"
+        },
+        {
+          "category": "programs",
+          "url": "https://sabsu.edu.pk/admission-requirements/eligibility/",
+          "http_status": 200,
+          "title": "Eligibility - SABS University of Art, Design and Heritages Jamshoro"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://sabsu.edu.pk/admission-requirements/pre-admission-test/",
+          "http_status": 200,
+          "title": "Pre Admission Test - SABS University of Art, Design and Heritages Jamshoro"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://sabsu.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships - SABS University of Art, Design and Heritages Jamshoro"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Semester & Examination Regulations",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Semester & Examination Regulations For Semester System For Batches 2026 Onwards",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Semester & Examination Regulations For Semester System For Batches 2023-2024",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Semester & Examination Regulations For Semester System For Batches 2020-2022",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "International Journal of AI in Poetry, Art and Design.",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Turning Imagination Into Expression",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Ceremonies, exhibitions, workshops and academic gatherings at SABS University.",
+          "source_url": "https://sabsu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs 11,000 / Rs 3,000",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "21,000",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "54,000",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "32,500",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "12,000",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "26,500",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://sabsu.edu.pk/admission-requirements/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "NEST Scholarship Cheque Distribution Ceremony \u2013 Batch 2023",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://sabsu.edu.pk/"
+        },
+        {
+          "text": "Scholarships - SABS University of Art, Design and Heritages Jamshoro",
+          "source_url": "https://sabsu.edu.pk/scholarships/"
+        },
+        {
+          "text": "Scholarship Opportunities at SABS University",
+          "source_url": "https://sabsu.edu.pk/scholarships/"
+        },
+        {
+          "text": "Explore Our Scholarship Types",
+          "source_url": "https://sabsu.edu.pk/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Map",
+        "Modern Campus Facilities",
+        "Campus Life - SABS University of Art, Design and Heritages Jamshoro",
+        "How can I participate in campus activities?",
+        "You can contact the admissions office through the official university website, email, or by visiting the campus during working hours for guidance and support."
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

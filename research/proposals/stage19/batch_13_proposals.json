@@ -1,0 +1,2412 @@
+{
+  "batch_number": 13,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "4902df1a-07a1-537f-9c4d-3c3649305cd2",
+      "directory_index": 127,
+      "canonical_name": "Muhammad Nawaz Shareef University of Agriculture",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.mnsuam.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://mnsuam.edu.pk/",
+      "homepage_title": "Muhammad Nawaz Shareef University of Agriculture, Multan",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://mnsuam.edu.pk/academics/",
+          "http_status": 200,
+          "title": "Academics \u00b7 Muhammad Nawaz Shareef University of Agriculture, Multan"
+        },
+        {
+          "category": "campuses",
+          "url": "https://mnsuam.edu.pk/images/2026/News/CAMPUS_NEWS_December-_SI_29_2026.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "admissions",
+          "url": "https://mnsuam.edu.pk/admissions/",
+          "http_status": 200,
+          "title": "Admissions \u00b7 Muhammad Nawaz Shareef University of Agriculture, Multan"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://mnsuam.edu.pk/students/scholarships/",
+          "http_status": 200,
+          "title": "Student Financial Aid Office \u00b7 Muhammad Nawaz Shareef University of Agriculture, Multan"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "International Center for Development and Decent Work",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "17 national and 1 international, alongside farm machinery and AI tools.",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "Global and national rankings that reflect our teaching, research and commitment to a sustainable campus.",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "Innovation portfolio: 18 patents \u2014 17 national \u00b7 1 international. Plus farm mechanization: micro plot seeder, potato digger, low-till wheat drill & more",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "CENTRAL LABORATORIES SYSTEM: Genomics, NGS & DNA analysis labs \u2014 Plus the National Crop Genomics & Speed Breeding Center",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "WATER & CLIMATE: 60\u201370% water saving with drip vs flood irrigation \u2014 Centre for Water Policy, Resilience & Innovation (CWPRI)",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "PARTNERSHIPS: Joint programs with China \u2014 SINO-PAK Joint Research Labs \u00b7 Luban Workshop \u00b7 international & national partners",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "Latest news",
+          "source_url": "https://mnsuam.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://mnsuam.edu.pk/"
+        },
+        {
+          "text": "Scholarship offers",
+          "source_url": "https://mnsuam.edu.pk/students/scholarships/"
+        },
+        {
+          "text": "Scholarship Programs Offered by Muhammad Nawaz Shareef University of Agriculture, Multan",
+          "source_url": "https://mnsuam.edu.pk/students/scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Teaching, research and outreach for modern agriculture on our Multan campus.",
+        "Our campus",
+        "Learning spaces on our Multan campus",
+        "Global and national rankings that reflect our teaching, research and commitment to a sustainable campus.",
+        "ENTERPRISE & CAREERS: Business incubation & career fairs \u2014 BIAEC \u00b7 SECP registered companies \u00b7 On-campus hiring",
+        "CAMPUS & FARMS: 500-acre farm at Jalalpur Pirwala \u2014 Plus the Research Farm, Multan"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "4711d4a6-8b85-55fe-adc8-88fec27c74e2",
+      "directory_index": 128,
+      "canonical_name": "Muhammad Nawaz Sharif University of Engineering & Technology",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.mnsuet.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://mnsuet.edu.pk/",
+      "homepage_title": "Muhammad Nawaz Sharif University of Engineering & Technology, Multan",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.google.com/maps/place/2GGR%2B97P+MNS+UET+Multan,+New+Campus./data=!4m2!3m1!1s0x393b3f002eecf747:0xbaad36cddea15f0d!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI2LjEzLjYYACDXggMqrwEsOTQyNjc3MjcsOTQyOTIxOTUsOTQyOTk1MzIsMTAwNzk2NDk4LDEwMDc5Nzc2MSwxMDA3OTY1MzUsMTMwNDQxNyw5NDI4NDQ4NCw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI3NTE2OCw5NDI3OTYxOSw5NDI2MjczMywxMDA3OTkyNDYsMTAwNzkyNTY4QgJQSw%3D%3D&skid=9b3cd3b7-fd31-42d1-84ed-5fd2a1be63de",
+          "http_status": 200,
+          "title": "Google Maps"
+        },
+        {
+          "category": "programs",
+          "url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "http_status": 200,
+          "title": "Programs at a Glance \u2013 Muhammad Nawaz Sharif University of Engineering & Technology, Multan"
+        },
+        {
+          "category": "admissions",
+          "url": "https://kashanbasit.github.io/mnsuet//PROSPECTUS%202026-27_16.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "https://mnsuet.edu.pk/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure \u2013 Muhammad Nawaz Sharif University of Engineering & Technology, MultanRevised Fee Stru"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering & Tech",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Chemical Engineering",
+          "level": "doctoral",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Business Administration",
+          "level": "doctoral",
+          "source_url": "https://mnsuet.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / PhD",
+          "level": "doctoral",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Chemical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Food Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS computing degrees for software, AI, security, data, and systems careers.",
+          "level": "postgraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Internet of Things",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS science degrees with laboratory training and research pathways.",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing & AI",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Financial Technologies",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Programs (ADP)",
+          "level": "postgraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Digital Marketing & AI",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Financial Technologies",
+          "level": "undergraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD CGPA",
+          "level": "doctoral",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Office of Examinations",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "\ud83d\udce2 Latest Updates",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "ECAT-2026 and MNS-UET entry test are both accepted for admission.",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Simulation Lab, MNS-UET Multan",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Get the latest insights and news from the",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Intermediate (Pre-Engineering, Pre-Medical, ICS, DAE or equivalent) with minimum 60% marks.",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/"
+        },
+        {
+          "text": "Valid ECAT-2026 or MNS-UET Entry Test required.",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/"
+        },
+        {
+          "text": "Intermediate (Pre-Engineering, Pre-Medical, ICS, DAE or equivalent) with minimum 50% marks.",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "25,000",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "40,400",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "35,300",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "14,000",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "29,400",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "21,000",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "31,300",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://mnsuet.edu.pk/fee-structure/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Ehsaas, PEEF, Honhaar Merit, and University scholarships are available.",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Honhaar Scholarship Program 2026 1st Semester Graduate Weightage List",
+          "source_url": "https://mnsuet.edu.pk/"
+        },
+        {
+          "text": "Scholarships, hostels, transport, and outcome-based education \u2014 apply online for Fall 2026.",
+          "source_url": "https://mnsuet.edu.pk/programs-at-a-glance/"
+        }
+      ],
+      "campus_mentions": [
+        "New Campus (LARR) MNSUET Multan, Pakistan",
+        "About Campus",
+        "MNS-UET Multan Partners with KICS to Launch Campus Solution 360 for Digital Transformation",
+        "Dr. Tauseef Aized, Vice Chancellor, visiting Main Campus to finalize the shifting plan @mnsuet",
+        "New Campus Development in Larr",
+        "new campus in Larr"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "ee224f64-c0bc-5955-a8df-252c814eb3a4",
+      "directory_index": 129,
+      "canonical_name": "Mukabbir University of Science & Technology, Gujrat",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Gujrat",
+      "configured_url": "https://mukabbiruniversity.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://mukabbiruniversity.edu.pk/",
+      "homepage_title": "Mukabbir University of Science & Technology",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://mukabbiruniversity.edu.pk/about-mukabbir/campus-life/",
+          "http_status": 200,
+          "title": "Campus Life - mukabbiruniversity.edu.pk"
+        },
+        {
+          "category": "programs",
+          "url": "https://drive.google.com/file/d/1-WMvNHIWLnPPErTGUF2p4x9HsSi53UMt/view?usp=sharing",
+          "http_status": 200,
+          "title": "Scholarships HANDBOOK Under Grad Final.pdf - Google Drive"
+        },
+        {
+          "category": "fees",
+          "url": "https://mukabbiruniversity.edu.pk/academics/fee-structure/",
+          "http_status": 200,
+          "title": "Fee Structure - mukabbiruniversity.edu.pk"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.mukabbiruniversity.edu.pk/",
+          "http_status": 200,
+          "title": "Mukabbir University of Science & Technology Gujrat"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Artificial Intelligence",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Linguistics",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English Literature",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English Linguistics",
+          "level": "doctoral",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/Mphil Programs",
+          "level": "postgraduate",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://mukabbiruniversity.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Linkages",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "A memorable gathering, inspiring speeches, and a stage filled with purpose.",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "In the Name of Allah, the Most Compassionate, the Most Merciful",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "Latest Updates",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "Mukabbir University of Science & Technology organized an international student exposure tour to",
+          "source_url": "https://mukabbiruniversity.edu.pk/about-mukabbir/campus-life/"
+        },
+        {
+          "text": "included visits to major destinations such as",
+          "source_url": "https://mukabbiruniversity.edu.pk/about-mukabbir/campus-life/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://mukabbiruniversity.edu.pk/"
+        },
+        {
+          "text": "Scholarships HANDBOOK Under Grad Final.pdf - Google Drive",
+          "source_url": "https://drive.google.com/file/d/1-WMvNHIWLnPPErTGUF2p4x9HsSi53UMt/view?usp=sharing"
+        },
+        {
+          "text": "Fee Structure (Scholarship/Financial Aid Available)",
+          "source_url": "https://admission.mukabbiruniversity.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "CAMPUS LIFE",
+        "Campus Extracurricular Activities",
+        "Campus Life - mukabbiruniversity.edu.pk",
+        "across its purpose-built campus, including",
+        "Purpose Built Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2024",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "aa2b9f52-be81-5fcd-8a1c-ac55748fb1df",
+      "directory_index": 130,
+      "canonical_name": "Multan University of Science & Technology, Multan",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "http://www.multanust.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://multanust.edu.pk/",
+      "homepage_title": "Home | Multan University of Science & Technology",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://multanust.edu.pk/academics/faculty-of-computing-and-it",
+          "http_status": 200,
+          "title": "Faculty of Computing & IT | Multan University of Science & Technology"
+        },
+        {
+          "category": "campuses",
+          "url": "https://multanust.edu.pk/campus/discover",
+          "http_status": 200,
+          "title": "Discover Campus | Multan University of Science & Technology"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.multanust.edu.pk/web/signin",
+          "http_status": 200,
+          "title": ""
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Cyber Security)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Data Science)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Software Engineering)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Information Technology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Medical Lab Technology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Medical Imaging Technology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Human Nutrition & Dietetics)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Optometry)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Anesthesia Technology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Cardiac Perfusion)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Aesthetic & Cosmetology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Operation Theater Technology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Nursing)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Nursing)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Pharmacology)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil (Pharmaceutics)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Business Administration)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP (Hospitality & Tourism)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Management Sciences)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Digital Media)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Psychology)",
+          "level": "undergraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Psychology)",
+          "level": "postgraduate",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (Bachelor of Laws)",
+          "level": "professional",
+          "source_url": "https://multanust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "A five-year clinical doctorate in movement science and rehabilitation, combining anatomy, biomechanics, and hands-on patient care.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "A five-year veterinary degree covering animal anatomy, pathology, and surgery, with extensive clinical and field practicum training.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "A five-year law degree in Pakistani and international law, with moot court practice preparing graduates for legal careers.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "Advanced research in drug formulation and delivery systems for careers in pharmaceutical manufacturing and academia.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "Advanced, research-oriented study in AI, networks, or software systems, culminating in an independent research thesis.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "Chinese Council Delegation Visits MUST to Explore Academic Collaboration",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "MUST welcomed a Chinese Council Delegation for discussions with university leadership and faculty on academic exchange and future collaboration.",
+          "source_url": "https://multanust.edu.pk/"
+        },
+        {
+          "text": "Main Gate & Security",
+          "source_url": "https://multanust.edu.pk/campus/discover"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships and Aid",
+          "source_url": "https://admission.multanust.edu.pk/web/signin"
+        }
+      ],
+      "campus_mentions": [
+        "Campus",
+        "Discover Campus",
+        "Campus Life",
+        "Explore a campus full of energy, passion, creativity, and unforgettable moments.",
+        "Campus Area in Kanal",
+        "Beyond academics, we foster a vibrant campus culture enriched with student societies, innovation labs, sports, and events that encourage holistic development."
+      ],
+      "sessions_detected": [
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "900e4dde-a2bd-5d5b-9a32-b10161ec1416",
+      "directory_index": 131,
+      "canonical_name": "MY University",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://myu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://myu.edu.pk/",
+      "homepage_title": "My University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://myu.edu.pk/news/view/25",
+          "http_status": 200,
+          "title": "Seminar on Interfaith Studies: Contemporary Research Trends \u2013 An Academic Review"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Civil Engineering",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD International Relations",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Finance",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Science",
+          "level": "postgraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies and Shariah",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies and Shariah Bridge program",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English (Literature)",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radiography and Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Gynecological Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Optometry",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics & Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biological Sciences",
+          "level": "postgraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Cyber Security",
+          "level": "postgraduate",
+          "source_url": "https://myu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest News",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "Upcoming One-Day National Seminar Evolving Research Paradigms in Islamic Economics and Finance",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "International Academic Seminar",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "Seminar & Blood Donation Camp at MY University",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "International Seminar on Islamic Thought and Civilization",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "MPhil International Relations",
+          "source_url": "https://myu.edu.pk/"
+        },
+        {
+          "text": "PhD International Relations",
+          "source_url": "https://myu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://myu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "MY Campus",
+        "Campus Life",
+        "MY University campus \u2014 aerial view",
+        "Explore a campus full of energy, passion, creativity, and unforgettable moments.",
+        "Spring Campus Open Day \u2014 Prospective Students & Families",
+        "Visit MY University campuses, meet faculty, and explore undergraduate and graduate programs."
+      ],
+      "sessions_detected": [
+        "Fall 2025",
+        "2026",
+        "2024-2025",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "10118d54-f90e-5ab1-926d-377b8daa9b38",
+      "directory_index": 132,
+      "canonical_name": "Namal University, Mainwali",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Mianwali",
+      "configured_url": "https://www.namal.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://namal.edu.pk/",
+      "homepage_title": "Namal University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://namal.edu.pk/academic-calendar",
+          "http_status": 200,
+          "title": "Academic Calendar | Namal University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://namal.edu.pk/admission-criteria",
+          "http_status": 200,
+          "title": "Admission Criteria | Namal University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://namal.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships | Namal University"
+        },
+        {
+          "category": "fees",
+          "url": "https://namal.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure | Namal University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://namal.edu.pk/admission-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://namal.edu.pk/admission-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://namal.edu.pk/admission-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Aggregate Merit Criteria",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Donate",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Latest From Namal",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Blood Testing & Donation Drive",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Namal Nature Expedition 2026",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Guidelines for International Students",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "F.Sc. Pre-Engineering",
+          "source_url": "https://namal.edu.pk/admission-criteria"
+        },
+        {
+          "text": "Intermediate/equivalent",
+          "source_url": "https://namal.edu.pk/admission-criteria"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "10,000/-",
+          "source_url": "https://namal.edu.pk/fee-structure"
+        },
+        {
+          "text": "16,500/-",
+          "source_url": "https://namal.edu.pk/fee-structure"
+        },
+        {
+          "text": "561,750/-",
+          "source_url": "https://namal.edu.pk/fee-structure"
+        },
+        {
+          "text": "33,000/- (For Male and Female)",
+          "source_url": "https://namal.edu.pk/fee-structure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Students on Scholarship",
+          "source_url": "https://namal.edu.pk/"
+        },
+        {
+          "text": "Scholarships | Namal University",
+          "source_url": "https://namal.edu.pk/scholarships"
+        },
+        {
+          "text": "Scholarships/ Financial Support",
+          "source_url": "https://namal.edu.pk/scholarships"
+        },
+        {
+          "text": "Elite 90 Scholarship (High Achievers)",
+          "source_url": "https://namal.edu.pk/scholarships"
+        },
+        {
+          "text": "Need Cum Merit Based Scholarship *",
+          "source_url": "https://namal.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "d58bd9e0-9870-589e-a519-396cc345dd84",
+      "directory_index": 133,
+      "canonical_name": "National College of Arts",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.nca.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.nca.edu.pk/",
+      "homepage_title": "National College of Arts (NCA)",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.nca.edu.pk/college?name=nca-gilgit-campus",
+          "http_status": 200,
+          "title": "Gilgit Campus - National College of Arts (NCA)"
+        },
+        {
+          "category": "programs",
+          "url": "https://nca.edu.pk/xZcFbvcDtrKliAmnLpoRSW/upld/1731582803.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.nca.edu.pk/college?name=awards-scholarship",
+          "http_status": 200,
+          "title": "Awards & Scholarships - National College of Arts (NCA)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.nca.edu.pk/college?name=admission-policy-procedures",
+          "http_status": 200,
+          "title": "Admission Policy & Procedures - National College of Arts (NCA)"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes",
+          "http_status": 200,
+          "title": "Fee Structure Undergraduate Programmes - National College of Arts (NCA)"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "National College of Arts (NCA)",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "NATIONAL COLLEGE OF ARTS, LAHORE",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "NATIONAL COLLEGE OF ARTS",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "The National College of Arts is pleased to invite NCA graduates to register on the NCA Graduate Data Portal.",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "discover their strengths and career inclinations",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": ". The platform serves as a gateway to opportunities across the",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "- thereby fostering a well-informed, self-aware and future-ready youth capable of contributing to national development.",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "Employees Service Regulations, 1995 Amended in 2019",
+          "source_url": "https://www.nca.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "34,650",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "15,950",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "69,550",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "76,250",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "22,500",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "15,300",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "10,900",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        },
+        {
+          "text": "12,400",
+          "source_url": "https://www.nca.edu.pk/fee_structure?name=fee-structure-undergraduate-programmes"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Awards & Scholarships",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "PEEF Scholarships",
+          "source_url": "https://www.nca.edu.pk/"
+        },
+        {
+          "text": "Awards & Scholarships - National College of Arts (NCA)",
+          "source_url": "https://www.nca.edu.pk/college?name=awards-scholarship"
+        },
+        {
+          "text": "SCHOLARSHIPS",
+          "source_url": "https://www.nca.edu.pk/college?name=awards-scholarship"
+        },
+        {
+          "text": "SCHOLARSHIP POLICY",
+          "source_url": "https://www.nca.edu.pk/college?name=awards-scholarship"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://www.nca.edu.pk/college?name=awards-scholarship"
+        }
+      ],
+      "campus_mentions": [
+        "Gilgit Campus",
+        "Rawalpindi Campus",
+        "Lahore Campus Contact",
+        "GILGIT CAMPUS",
+        "Rawalpindi Campus Contact",
+        "Gilgit Campus - National College of Arts (NCA)"
+      ],
+      "sessions_detected": [
+        "2026",
+        "SESSION 2026",
+        "Session 2026",
+        "2025",
+        "2024",
+        "2027"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "13a5abd6-c38f-55e7-a0f5-8687753341f3",
+      "directory_index": 134,
+      "canonical_name": "National College of Business Administration & Economics",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.ncbae.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ncbae.edu.pk/",
+      "homepage_title": "NCBAE",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission-ncbae.effii.app/application/index.php",
+          "http_status": 200,
+          "title": "NCBAE | OAS"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.facebook.com/@ncbaeofficialcampus/",
+          "http_status": 400,
+          "title": "Error"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.ncbae.edu.pk/academic-calendar",
+          "http_status": 200,
+          "title": "Academic Calendar"
+        },
+        {
+          "category": "fees",
+          "url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.ncbae.edu.pk/academic-courses/ms-mphil-cyber-security",
+          "http_status": 200,
+          "title": "NCBAE"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS/MPhil. Cyber Security",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD Computer Scienece",
+          "level": "diploma",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS FinTech",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in FinTech",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in English (2 Years after ADP)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in sociology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Human Resource Management",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Service Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Project Management",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Retail Management",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Sales & Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Micro Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in FinTech",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Computational Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Information System & Technology Management(ISTM)",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil. Data Science",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil. Artificial Intelligence (AI)",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Statistics",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Business Administration",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil. Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed. (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Mass Communication & Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Fine Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in TESOL (Teaching English to Speakers of Other Languages)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in English",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Environmental Science (2 Years) After ADP",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Bio-Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Statistics (Specialization in Data Science)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Mathematics (2 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (CS) / BS (IT) / BS (SE) After ADP",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) in Information Systems & Technology Management (ISTM)",
+          "level": "postgraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons) in Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons) in Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons) in Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Mass Communication & Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Education",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Fine Arts",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in TESOL",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in English",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP in Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in",
+          "level": "doctoral",
+          "source_url": "https://www.ncbae.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Post Graduate Diploma (PGD) (Minimum 14 Years of Eduction)",
+          "level": "diploma",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (H)",
+          "level": "undergraduate",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree Program (ADP)",
+          "level": "undergraduate",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil (Computer Science, Artificial Intelligence, Data",
+          "level": "postgraduate",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (H) Education",
+          "level": "undergraduate",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "BS (Hons) in International Relations",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "National College of Business Administration & Economics",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "CNF Strengthens Anti-Drug Coordination with NCBA&E",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "Mid-Term Examination",
+          "source_url": "https://www.ncbae.edu.pk/academic-calendar"
+        },
+        {
+          "text": "Final Term Examination",
+          "source_url": "https://www.ncbae.edu.pk/academic-calendar"
+        },
+        {
+          "text": "Mid Term Examination",
+          "source_url": "https://www.ncbae.edu.pk/academic-calendar"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "135 45 Rs. 15,000/- Rs. 787,500/- (Rs.17,500) 8,000*8= 64,000 - 2500*8= 20,000 4,500 1,500*8= 12,000 PKR 903,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "30 10 Rs. 15,000/- Rs. 175,000/- (Rs.17,500) PKR 190,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "8 BS (H) Accounting & Finance 135 45 Rs. 15,000/- Rs. 652,500/- (Rs.14,500) 8,000*8= 64,000 - 2500*8= 20,000 4,500 1,500*8= 12,000 PKR 768,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "66 22 Rs. 15,000/- Rs. 297,000/- (Rs.13,500) 8,000*4= 32,000 - 2500*4= 10,000 4,500 1,500*4= 6,000 PKR 364,500",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "66 22 Rs. 15,000/- Rs. 253,000/- (Rs.11,500) 8,000*4= 32,000 - 2500*4= 10,000 4,500 1,500*4= 6,000 PKR 320,500",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "66 22 Rs. 15,000/- Rs. 473,000/- (Rs.21,500) 8,000*5= 40,000 - 2500*5= 12,500 - 1,500*5= 7,500 PKR 548,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "18 M.Phil (Business Administration, Accounting & Finance) (2 Years - By Course Work) 30 10 Rs. 25,000/- Rs. 370,000 (Rs. 37,000 per Sub.) PKR 395,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        },
+        {
+          "text": "19 M.Phil (Business Administration, Accounting & Finance) (2 Years - By Research Work) 36 8 Rs. 25,000/- Rs. 376,000 (Rs. 47,000 per Sub.) PKR 561,000",
+          "source_url": "https://cdn.prod.website-files.com/66c3a45aed786e5f3c5b22e6/691ed27a127b4f334226b35c_Head%20Office%20Fee%20Structure%20-%20Spring%20-%202026%20-%20Final.pdf"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Fee / Scholarship",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "fee / Scholarship",
+          "source_url": "https://www.ncbae.edu.pk/"
+        },
+        {
+          "text": "Scholarship:",
+          "source_url": "https://www.ncbae.edu.pk/academic-courses/ms-mphil-cyber-security"
+        }
+      ],
+      "campus_mentions": [
+        "Research Across Campuses",
+        "Campuses",
+        "Main Campus Lahore",
+        "Campus Location"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2026-2027",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "cc476482-31b8-5be7-b59f-82112e445b9f",
+      "directory_index": 135,
+      "canonical_name": "National Defense University",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.ndu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ndu.edu.pk/",
+      "homepage_title": "National Defence Universitylanding page top menufooter",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.ndu.edu.pk/admissions.php",
+          "http_status": 200,
+          "title": "National Defence UniversityTop Menufooter"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.ndu.edu.pk/temp/fcs/FCS-Academic-Calendar-Fall-2026-and-Spring-2027-Semesters.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.ndu.edu.pk/admissions.php#lists",
+          "http_status": 200,
+          "title": "National Defence UniversityTop Menufooter"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.ndu.edu.pk/admissions.php#information",
+          "http_status": 200,
+          "title": "National Defence UniversityTop Menufooter"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Doctoral Seminar",
+          "level": "doctoral",
+          "source_url": "https://www.ndu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (4 years)",
+          "level": "undergraduate",
+          "source_url": "https://www.ndu.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil/MBA (1.5 years min)",
+          "level": "postgraduate",
+          "source_url": "https://www.ndu.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (3 years min.)",
+          "level": "doctoral",
+          "source_url": "https://www.ndu.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Morning)",
+          "level": "undergraduate",
+          "source_url": "https://www.ndu.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Evening)",
+          "level": "doctoral",
+          "source_url": "https://www.ndu.edu.pk/admissions.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "National Defence University",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "National War Gaming Centre (NWGC)",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "Merit Determination",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "National Seminar: Unlocking Pakistan\u2019s Mineral Potential",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "International Workshop for Leadership & Stability",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "Journal of International Law",
+          "source_url": "https://www.ndu.edu.pk/"
+        },
+        {
+          "text": "Community Service Initiative - Examination Support",
+          "source_url": "https://www.ndu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "ROYAL TAG SCHOLARSHIP FY 2026-27",
+          "source_url": "https://www.ndu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "Fall 2026",
+        "2024",
+        "Spring 2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f1e7f12e-f160-5956-8fd5-e9aacbc95401",
+      "directory_index": 136,
+      "canonical_name": "National Excellence Institute (NEI), Rawalpindi",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "https://www.nei.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.nei.edu.pk",
+      "homepage_title": "National Excellence Institute | Admissions 2026-27",
+      "discovered_subpages": [
+        {
+          "category": "fees",
+          "url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "http_status": 200,
+          "title": "Fee Structure 2026-27 | National Excellence Institute"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.nei.edu.pk/pages/departments.html",
+          "http_status": 200,
+          "title": "Departments | National Excellence Institute"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS COMPUTER SCIENCE",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Nursing Generic",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc. Post RN",
+          "level": "undergraduate",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "National Excellence Institute | Admissions 2026-27",
+          "source_url": "https://www.nei.edu.pk"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://www.nei.edu.pk"
+        },
+        {
+          "text": "Admissions, fee details, scholarship policy, examination policy, and governance notices are available as readable website pages.",
+          "source_url": "https://www.nei.edu.pk"
+        },
+        {
+          "text": "Fee Structure 2026-27 | National Excellence Institute",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "National Excellence Institute",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "As per Actual including Registration,PNMC Enrollment,Examination,Degree Fee etc.",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "Examination Policy",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "Departments | National Excellence Institute",
+          "source_url": "https://www.nei.edu.pk/pages/departments.html"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "50,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "25,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "85,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "36,500",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "121,500",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        },
+        {
+          "text": "20,000",
+          "source_url": "https://www.nei.edu.pk/pages/content/fee-structure-2026-27.html"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Admissions, fee details, scholarship policy, examination policy, and governance notices are available as readable website pages.",
+          "source_url": "https://www.nei.edu.pk"
+        },
+        {
+          "text": "Review admission policy, eligibility, fee structure, scholarship policy, and program roadmaps before submitting your inquiry.",
+          "source_url": "https://www.nei.edu.pk"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Gallery Tour"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

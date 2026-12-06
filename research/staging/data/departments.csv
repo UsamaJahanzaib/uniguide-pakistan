@@ -1,0 +1,727 @@
+department_id,institution_id,department_name,normalized_name,faculty_or_school
+24fc2be6-5376-5a0e-9eb8-b2acbac36251,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Computing &amp; Artificial Intelligence,faculty of computing &amp; artificial intelligence,Faculty of Computing &amp; Artificial Intelligence
+fbdcca1d-9999-5419-a6ed-4058d0765d6b,56a7b6b1-57f5-561f-93ae-96c98e486562,National Cyber Security Academy (NCSA),national cyber security academy (ncsa),National Cyber Security Academy (NCSA)
+d615fbfa-2d54-5724-b1a5-2a40f11600d0,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Engineering,faculty of engineering,Faculty of Engineering
+a1ff56ed-43f2-537b-85a2-72e0085bf909,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Administrative Sciences (AUSOM),faculty of administrative sciences (ausom),Faculty of Administrative Sciences (AUSOM)
+ee14ff64-c205-5d98-be71-7e32f1d07e45,56a7b6b1-57f5-561f-93ae-96c98e486562,Institute of Avionics &amp; Aeronautics,institute of avionics &amp; aeronautics,Institute of Avionics &amp; Aeronautics
+d94f989f-8deb-5d3c-8ee1-1035a961826d,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Social Sciences,faculty of social sciences,Faculty of Social Sciences
+0f06c271-dc34-5d2f-9dfa-b33f648da72d,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Basic &amp; Applied Sciences,faculty of basic &amp; applied sciences,Faculty of Basic &amp; Applied Sciences
+b0fb740b-b732-5758-891f-0500a41d6033,56a7b6b1-57f5-561f-93ae-96c98e486562,Faculty of Aerospace &amp; Strategic Studies,faculty of aerospace &amp; strategic studies,Faculty of Aerospace &amp; Strategic Studies
+2770fec4-605c-5c5c-8b32-49d7cc6e1a4b,56a7b6b1-57f5-561f-93ae-96c98e486562,School of Law,school of law,School of Law
+47261b93-fa9a-5304-becc-3e59f9558bdb,15273e3e-da10-5f5b-baf2-3300af417041,Department of Veterinary Sciences,department of veterinary sciences,Faculty of Veterinary & Animal Sciences
+dae0f9fe-5bd4-57a0-8426-7eb4707b609c,15273e3e-da10-5f5b-baf2-3300af417041,Department of Allied Health and Medical Sciences,department of allied health and medical sciences,Faculty of Allied Health Sciences
+0f3df620-0214-5932-bd68-0beb56d74504,15273e3e-da10-5f5b-baf2-3300af417041,Department of Management Sciences,department of management sciences,Faculty of Management Sciences
+fbb0358e-8778-5492-8ae5-388381939b9a,15273e3e-da10-5f5b-baf2-3300af417041,Department of Computer Science and Information Technology,department of computer science and information technology,Faculty of Natural and Applied Sciences
+07101643-0534-594d-80f7-e230efd33a96,15273e3e-da10-5f5b-baf2-3300af417041,Department of Botany,department of botany,Faculty of Natural and Applied Sciences
+b4e501a2-0ffd-59a6-843e-6349b9b2fd66,15273e3e-da10-5f5b-baf2-3300af417041,Department of Economics,department of economics,Faculty of Social Science and Humanities
+54d78ae9-0c19-54d5-96b7-a17060ae6849,15273e3e-da10-5f5b-baf2-3300af417041,Department of Education,department of education,Faculty of Social Science and Humanities
+79aa829f-8ef9-5780-8f8a-77e47245f850,15273e3e-da10-5f5b-baf2-3300af417041,Department of English,department of english,Faculty of Social Science and Humanities
+96bd3acd-75cd-5a2a-9523-a592ce86dae1,15273e3e-da10-5f5b-baf2-3300af417041,Department of Animal Sciences,department of animal sciences,Faculty of Veterinary & Animal Sciences
+0f2f8679-2d26-5d0b-b834-93388d36cae1,209bfe73-b7cc-5252-88a7-80f15aef6e38,Medical College,medical college,Medical College
+55a37887-2a47-5288-9461-6a4a3cd77786,209bfe73-b7cc-5252-88a7-80f15aef6e38,School of Nursing and Midwifery (SONAM),school of nursing and midwifery (sonam),School of Nursing and Midwifery
+f1e052ad-419b-5137-9e5b-b7ad2cfb1a49,209bfe73-b7cc-5252-88a7-80f15aef6e38,Institute for Educational Development (IED),institute for educational development (ied),Institute for Educational Development
+d8d7a7b4-3c31-5af1-9e31-a13535c40d4e,209bfe73-b7cc-5252-88a7-80f15aef6e38,Faculty of Arts and Sciences (FAS),faculty of arts and sciences (fas),Faculty of Arts and Sciences
+8589580f-9933-5edd-942c-98eb9d0bafa5,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Biochemistry,biochemistry,
+4c54ac34-5231-55d2-9297-5bad00716c38,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Botany,botany,
+4356d475-6c77-5a41-97b2-39dc13fa43bc,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Chemistry,chemistry,
+470cb6df-4768-5eb8-b16b-3ae6ccd67332,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Geography,geography,
+bae91274-dcae-51f8-af0b-ca78abdd61bd,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Geology,geology,
+5380e9bd-4b4b-5677-b0f8-c74abecf152b,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Mathematics,mathematics,
+d427e6b0-0a1b-579e-8441-a653ee906b7e,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Physics,physics,
+6d7f937f-6a41-5984-a6d7-724da184cd5e,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Statistics,statistics,
+59134747-892d-502b-9a01-f268b1e37d4a,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Zoology,zoology,
+60578576-0cf2-5b69-a808-f7e7e3b496b5,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Renewable Energy,renewable energy,
+01512d56-46cb-5779-a849-06c7d6df2235,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Geophysics,geophysics,
+f5c05c4c-340b-5f5a-9089-0e13f29a45c1,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Environmental Sciences,environmental sciences,
+09b2e679-67fb-5e08-b8ce-ebefce81f71d,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Microbiology,microbiology,
+bedfb5ca-805b-5cce-8106-52132e3219b3,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Computer Science & IT,computer science & it,
+781aaddb-bf9f-5ba2-911a-46082f72b696,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Commerce,commerce,
+e4930a1a-918c-5e5e-b3c7-a0bb1d5ee886,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Economics,economics,
+fe1cf4a5-99d9-59f0-9676-d837d2692c0b,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Library & Information Science,library & information science,
+5d6b0ca3-c857-5f5c-b15a-f400a93c2bab,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,History,history,
+2d691c37-0468-5c77-a496-3597f2645662,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Islamic Studies,islamic studies,
+4887780f-ac4c-50fc-8a8d-917edb13ffad,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Media Studies,media studies,
+c642958a-2a53-55e2-9251-a2aa33375600,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Philosophy,philosophy,
+abaabfc5-3618-597a-ad9f-ef5e01c4a1e2,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Psychology,psychology,
+547cae25-576f-54ac-8fcd-77868803c0aa,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Fine Arts,fine arts,
+2fe69e1f-effe-5c6e-8ddd-ad9ceb0cf360,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Archaeology,archaeology,
+2751f302-08c8-5985-8876-549ae68a393d,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,International Relations,international relations,
+e9baa959-013e-5a42-b151-cd7d4de80e7a,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Political Science,political science,
+f2baa71d-ad78-578a-9685-cd14d61786bd,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Social Work,social work,
+5e0b65b0-f315-59e7-9d8e-73a08a1d2991,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Sociology,sociology,
+4e0fb71a-3ace-5557-84f3-b0513d53a2d0,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Pakistan Studies,pakistan studies,
+4b778560-81a9-5195-8379-8527364d3848,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Disaster Management & Development Studies,disaster management & development studies,
+1b438b3c-b42f-5c7c-b71f-ba5214f8264e,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Anthropology,anthropology,
+0e26af9b-758f-53f8-aa78-8b5cd6eb940f,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Gender & Development Studies,gender & development studies,
+2b6550e2-1a6f-5606-b5dc-d934fa318dc2,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Balochi,balochi,
+1012fed2-8529-5787-ba9c-1f5d31d8e658,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Brahui,brahui,
+e501c69b-36d0-5824-aec7-2b07aa464611,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,English Literature,english literature,
+01ba8389-7079-5a6c-8a5d-c6255cb35245,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Linguistics & Philology,linguistics & philology,
+7f670cd6-ddad-5ad9-9cf3-51621f23f714,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Pashto,pashto,
+b65ab5ef-5c02-51ce-9894-87a13d6af636,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Urdu Literature,urdu literature,
+d0fde993-e06b-59fe-8718-8adbd27bf963,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Institute of Management Sciences (IMS),institute of management sciences (ims),
+26822b2d-9630-5bfe-b168-0849e9ca7946,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Institute of Education & Research (IER),institute of education & research (ier),
+394af907-6b85-5e27-b0f3-b87fd0ce766b,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Pharmacy,pharmacy,
+ba10f538-b2f0-5530-8899-86887c78cb43,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Physical Therapy,physical therapy,
+ac5da379-98ae-5f84-ab4e-8c246f69c1c3,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,University Law College,university law college,
+1d8cd8f4-ccde-564a-aa08-c95e2a0956db,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Biotechnology,biotechnology,
+31d7d4ac-c801-5808-9581-d86536f5af1c,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Nutrition & Dietetics,nutrition & dietetics,
+2ad5bc1d-4f5a-504d-8256-0a06eb2436eb,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,GIS & Remote Sensing,gis & remote sensing,
+737424bc-66f2-5450-9806-35abd1cd7860,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,CASVAB,casvab,
+699e0639-795e-5f8f-9b48-7f2aea8eaaaa,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Computer Sciences & IT,computer sciences & it,
+50ea54ce-221c-50a4-97b2-1aafc044a594,2c1ba65d-8149-53e4-b08b-2ec5e86ae049,Centre of Excellence in Mineralogy,centre of excellence in mineralogy,
+2f5305f6-665d-5735-b05e-e34b25965bb8,76bece51-c043-553e-b3ee-8f94108c82fe,Management,management,Management
+521d4270-18ce-5e90-a051-4f5b02137d4d,76bece51-c043-553e-b3ee-8f94108c82fe,Computing,computing,Computing
+32a74502-4921-5dcd-ba9e-4c98b0052730,76bece51-c043-553e-b3ee-8f94108c82fe,Engineering,engineering,Engineering
+3d41fd94-d127-5e4a-8ce2-f9822f6065df,76bece51-c043-553e-b3ee-8f94108c82fe,Sciences & Humanities,sciences & humanities,Sciences & Humanities
+0844b035-79bb-5455-b9b5-ff319c978fbf,3b8415fc-4b0c-569a-841a-8ae80a466a98,Applied Chemistry And Chemical Technology,applied chemistry and chemical technology,
+f279209d-fb27-5ef9-bc2e-43a9b2c041b8,3b8415fc-4b0c-569a-841a-8ae80a466a98,Agriculture And Agribusiness Management,agriculture and agribusiness management,
+7ff858d7-4105-5859-9c76-5a971f2a09c1,3b8415fc-4b0c-569a-841a-8ae80a466a98,Visual Studies,visual studies,
+75cbdfdc-5dca-5a99-9fce-a07f6248d709,3b8415fc-4b0c-569a-841a-8ae80a466a98,Applied Physics,applied physics,
+65ebd290-2c51-54b5-91d1-d2401449f08c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Arabic,arabic,
+46625dfb-b7e6-56d8-9973-0266e031087b,3b8415fc-4b0c-569a-841a-8ae80a466a98,Audiology And Speech-Language Pathology,audiology and speech-language pathology,
+92f40cd8-912d-57b8-8db2-5cd66305f816,3b8415fc-4b0c-569a-841a-8ae80a466a98,Acturial Sciences And Risk Mang. (Dept. Of Sta),acturial sciences and risk mang. (dept. of sta),
+fd63c5cc-d8f9-54cb-b514-eaf82e8fb783,3b8415fc-4b0c-569a-841a-8ae80a466a98,Karachi University Business School,karachi university business school,
+502ca57a-4f21-5b5e-93eb-8141ec54729a,3b8415fc-4b0c-569a-841a-8ae80a466a98,Biochemistry,biochemistry,
+615f32c2-e9c7-5f93-94e3-cbab88d5d7d1,3b8415fc-4b0c-569a-841a-8ae80a466a98,Bengali,bengali,
+f77b8f0f-8e57-533b-b1cb-810a208d626c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Botany,botany,
+fc0ad31a-f021-53f6-84d9-afff2ba7bfa6,3b8415fc-4b0c-569a-841a-8ae80a466a98,Computer Science (Bsai),computer science (bsai),
+22748210-f40d-5d5c-8f09-a1d90f192c52,3b8415fc-4b0c-569a-841a-8ae80a466a98,Computer Science (Bscs),computer science (bscs),
+498f5e1f-852c-5736-8705-74a36adb5743,3b8415fc-4b0c-569a-841a-8ae80a466a98,Economic And Finance (Dept. Of Eco.),economic and finance (dept. of eco.),
+d3917524-f6df-5658-b5e4-112590df53dc,3b8415fc-4b0c-569a-841a-8ae80a466a98,Sports Business Management (Dpa),sports business management (dpa),
+2bc40693-5797-56b1-a4de-21275030a4d9,3b8415fc-4b0c-569a-841a-8ae80a466a98,Public Administration,public administration,
+e7209c84-5120-5ec5-8a85-400f51a71214,3b8415fc-4b0c-569a-841a-8ae80a466a98,Computer Science (Bsse),computer science (bsse),
+5a37b8e4-1240-51c9-b843-26400ba86626,3b8415fc-4b0c-569a-841a-8ae80a466a98,Biotechnology,biotechnology,
+0446dea7-1080-516d-b6be-3e70633e89b9,3b8415fc-4b0c-569a-841a-8ae80a466a98,Chemical Engineering,chemical engineering,
+5162ecd8-5c90-5ce5-9670-4447c87d0013,3b8415fc-4b0c-569a-841a-8ae80a466a98,Chemistry,chemistry,
+ff478d59-d3d6-58f3-81ea-6a6f5fcfb2c5,3b8415fc-4b0c-569a-841a-8ae80a466a98,Confucius Institute,confucius institute,
+59358ce9-855b-5a2a-b47b-1b212950c9c0,3b8415fc-4b0c-569a-841a-8ae80a466a98,Computational Mathematics (Dept. Of Mat),computational mathematics (dept. of mat),
+9150b76c-d918-5d24-ad06-cafffed98fca,3b8415fc-4b0c-569a-841a-8ae80a466a98,Commerce,commerce,
+551cc7dc-3e62-50ba-bf5e-4cb3fe7eabb6,3b8415fc-4b0c-569a-841a-8ae80a466a98,Criminology,criminology,
+725b233a-ec3a-52ac-9498-835da0522b9d,3b8415fc-4b0c-569a-841a-8ae80a466a98,Digital Media Marketing (Dept. Of Mcd),digital media marketing (dept. of mcd),
+6118dbe6-fd7d-5049-8792-d20e47f7c639,3b8415fc-4b0c-569a-841a-8ae80a466a98,Doctor Of Physical Therapy (Dept. Of Hpe),doctor of physical therapy (dept. of hpe),
+ac5473fb-7890-511a-a0ed-7e141fc97829,3b8415fc-4b0c-569a-841a-8ae80a466a98,Economics,economics,
+0a628520-a6e7-5ad2-8512-009bb2375dac,3b8415fc-4b0c-569a-841a-8ae80a466a98,Education,education,
+d51cd748-cedc-5be0-80d7-6db48329543b,3b8415fc-4b0c-569a-841a-8ae80a466a98,English,english,
+f4160322-0f61-5ae3-b9c6-42e93d72397f,3b8415fc-4b0c-569a-841a-8ae80a466a98,Environmental Studies,environmental studies,
+1e47ebec-d62f-50ac-997f-27fa56f2e60a,3b8415fc-4b0c-569a-841a-8ae80a466a98,Financial Mathematics (Dept. Of Mat),financial mathematics (dept. of mat),
+c08e52d7-3f5e-5649-abca-b10ab9cdd385,3b8415fc-4b0c-569a-841a-8ae80a466a98,Food Science And Technology,food science and technology,
+30839fff-d900-5855-9e65-965a4907373c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Genetics,genetics,
+82444266-64eb-5531-b11a-16da48cb13b4,3b8415fc-4b0c-569a-841a-8ae80a466a98,Geology,geology,
+d9309875-dc9d-5b1b-9ca3-b3768d3a35ca,3b8415fc-4b0c-569a-841a-8ae80a466a98,Geography,geography,
+a1075875-1e53-5b5e-b0a1-bccf3299a1ff,3b8415fc-4b0c-569a-841a-8ae80a466a98,History,history,
+55bcb4e9-6430-5f2d-8f1e-e54b244fba9a,3b8415fc-4b0c-569a-841a-8ae80a466a98,Human Nutrition And Dietetics (Dept. Of Fst),human nutrition and dietetics (dept. of fst),
+cf23887c-53e4-53be-bff3-8ba3395da591,3b8415fc-4b0c-569a-841a-8ae80a466a98,"Health, Physical Education And Sports Sciences","health, physical education and sports sciences",
+bbe5fc44-2966-54e5-ac4c-b52962040c89,3b8415fc-4b0c-569a-841a-8ae80a466a98,Islamic History,islamic history,
+14373037-f001-5574-b8e7-f2ed65d738b4,3b8415fc-4b0c-569a-841a-8ae80a466a98,International Relations,international relations,
+3ee2d064-ce7f-5d27-bbdd-fa99b4fa7be7,3b8415fc-4b0c-569a-841a-8ae80a466a98,Islamic Learning,islamic learning,
+b430ffad-66ee-573b-96c0-32375fa473a9,3b8415fc-4b0c-569a-841a-8ae80a466a98,Institute Of Space Science And Technology,institute of space science and technology,
+3ca3513a-b8c9-557d-8121-97e4c53a5965,3b8415fc-4b0c-569a-841a-8ae80a466a98,School Of Law,school of law,
+7f7ac503-45ef-55d7-a723-92649b90bd08,3b8415fc-4b0c-569a-841a-8ae80a466a98,Library And Information Science,library and information science,
+c8ffab4b-e8ee-5e6c-bbb8-83555de752f8,3b8415fc-4b0c-569a-841a-8ae80a466a98,Mathematics,mathematics,
+8669d176-a2da-5140-93e9-ea769115ab67,3b8415fc-4b0c-569a-841a-8ae80a466a98,Microbiology,microbiology,
+d4b8f712-f38b-5c85-9953-fba2d37d4e31,3b8415fc-4b0c-569a-841a-8ae80a466a98,Mass Communication,mass communication,
+f9638f56-d63b-56fb-8758-fa5a0e87be3c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Institute Of Marine Science,institute of marine science,
+ae5b2164-33c3-5d7f-96a8-e0f04f01fb9f,3b8415fc-4b0c-569a-841a-8ae80a466a98,Persian,persian,
+db64449f-4112-5b16-8fcf-5fa9a3b38449,3b8415fc-4b0c-569a-841a-8ae80a466a98,Petroleum Technology,petroleum technology,
+298fe056-8d5d-5959-8074-d54d1ff038bd,3b8415fc-4b0c-569a-841a-8ae80a466a98,Pharmacy Evening,pharmacy evening,
+b4d54e1c-7453-582e-a912-9da4bc328c0e,3b8415fc-4b0c-569a-841a-8ae80a466a98,Philosophy,philosophy,
+3cc2edb6-5315-5bb7-bb46-84262260ad6c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Pharmacy Morning,pharmacy morning,
+9392c0e2-9737-5c09-acc3-bbe10d53b789,3b8415fc-4b0c-569a-841a-8ae80a466a98,Physics,physics,
+9d8d8c60-ec9f-5ef9-a8fa-36598996a69c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Physiology,physiology,
+09f89e2c-856f-5f07-ae5c-03129d104f82,3b8415fc-4b0c-569a-841a-8ae80a466a98,Pakistan Studies,pakistan studies,
+65230501-ffdb-5934-96cd-93899d031ca0,3b8415fc-4b0c-569a-841a-8ae80a466a98,Public Health (Dept. Of Physiology),public health (dept. of physiology),
+351f73a8-2671-5bbe-b68f-9cdc3e78bc52,3b8415fc-4b0c-569a-841a-8ae80a466a98,Poultry Science (Dept. Of Physiology),poultry science (dept. of physiology),
+560fd2a6-ab41-5b85-9298-29da662a6df6,3b8415fc-4b0c-569a-841a-8ae80a466a98,Political Science,political science,
+538dfa69-7a29-50fd-ba0b-6941b40e2172,3b8415fc-4b0c-569a-841a-8ae80a466a98,Psychology,psychology,
+42ae3b89-35e8-5d29-94f9-a79a70359a41,3b8415fc-4b0c-569a-841a-8ae80a466a98,Quran And Sunnah,quran and sunnah,
+4db6ba5f-8930-5ef3-978e-ca2a6b017c26,3b8415fc-4b0c-569a-841a-8ae80a466a98,Sociology,sociology,
+d20299bb-1c9a-531c-bcf3-6a21169ba219,3b8415fc-4b0c-569a-841a-8ae80a466a98,Sindhi,sindhi,
+a5e96a9b-5fc7-5337-8147-f984f2a9cde9,3b8415fc-4b0c-569a-841a-8ae80a466a98,Special Education,special education,
+4f85536f-4529-5b42-ab87-e0be7bacebb5,3b8415fc-4b0c-569a-841a-8ae80a466a98,Statistics,statistics,
+07860428-febb-51c0-a8b8-a63ab757424a,3b8415fc-4b0c-569a-841a-8ae80a466a98,Social Work,social work,
+19c2c19b-e90b-572d-b8d7-9cf2ef4fcde1,3b8415fc-4b0c-569a-841a-8ae80a466a98,Teacher Education,teacher education,
+5694dc2e-cea8-5da0-8a9e-8a6455af8826,3b8415fc-4b0c-569a-841a-8ae80a466a98,Urdu,urdu,
+71c9bde1-1ca4-5fb8-ad78-57745fe10dae,3b8415fc-4b0c-569a-841a-8ae80a466a98,Usool-Ud-Din,usool-ud-din,
+8370d8b9-6e41-5f59-8c75-e2a15a9f7fbb,3b8415fc-4b0c-569a-841a-8ae80a466a98,Women S Studies,women s studies,
+10300142-d1c0-532e-9299-48e3af078e16,3b8415fc-4b0c-569a-841a-8ae80a466a98,Zoology,zoology,
+a9b4df96-ffbf-5d42-bd68-6e9bbb3e359c,3b8415fc-4b0c-569a-841a-8ae80a466a98,Computer Science,computer science,
+d68ba6fc-7048-5d0d-9a9f-cbbaf019e580,3b8415fc-4b0c-569a-841a-8ae80a466a98,Economics And Finance (Dept. Of Eco),economics and finance (dept. of eco),
+e236bfb3-fdf9-5f09-8eac-ed4a728553dc,3b8415fc-4b0c-569a-841a-8ae80a466a98,Womens Studies,womens studies,
+6c194abb-a7cc-5bda-9771-3f24837f5b51,3b8415fc-4b0c-569a-841a-8ae80a466a98,Economics And Finance,economics and finance,
+9e5e78c4-150e-5879-87e1-266f462095d1,3b8415fc-4b0c-569a-841a-8ae80a466a98,Medical Laboratory Technology,medical laboratory technology,
+08acd324-d235-5f3e-b255-8401268e3e88,3b8415fc-4b0c-569a-841a-8ae80a466a98,Supply Chain Management,supply chain management,
+3aa31f05-8587-53c7-92c4-eb2776b4f1cd,3b8415fc-4b0c-569a-841a-8ae80a466a98,"Assessment, Counseling & Psychotherapy (Dept. Of Psy.)","assessment, counseling & psychotherapy (dept. of psy.)",
+88d01130-4e29-5705-bf8d-1c273655815b,3b8415fc-4b0c-569a-841a-8ae80a466a98,Teacher Education (B.Ed. Hons. 1.5 Yr.) Weekend,teacher education (b.ed. hons. 1.5 yr.) weekend,
+bd0312f0-93e1-55cb-8067-63d7a1c4372f,3b8415fc-4b0c-569a-841a-8ae80a466a98,KIBGE (Karachi Institute of Biotechnology & Genetic Engineering),kibge (karachi institute of biotechnology & genetic engineering),Research Institutes & Centers
+b4efcbcd-8db1-5a18-ad47-e680f5288255,3b8415fc-4b0c-569a-841a-8ae80a466a98,HEJ Research Institute of Chemistry,hej research institute of chemistry,Research Institutes & Centers
+ccf6f10c-b283-5664-a02f-77b0a5fb879e,3b8415fc-4b0c-569a-841a-8ae80a466a98,PCMD (Dr. Panjwani Center for Molecular Medicine & Drug Research),pcmd (dr. panjwani center for molecular medicine & drug research),Research Institutes & Centers
+41c5b6ac-4bc5-5e3e-a6d3-3c7b16ee3c92,3b8415fc-4b0c-569a-841a-8ae80a466a98,CEMB (Centre of Excellence in Marine Biology),cemb (centre of excellence in marine biology),Research Institutes & Centers
+f0551807-baee-54e2-95fd-ca8a31fd1bf7,3b8415fc-4b0c-569a-841a-8ae80a466a98,ICP (Institute of Clinical Psychology),icp (institute of clinical psychology),Research Institutes & Centers
+49d819bd-dddc-553e-8ed8-be2d7cc23d66,3b8415fc-4b0c-569a-841a-8ae80a466a98,AERC (Applied Economics Research Centre),aerc (applied economics research centre),Research Institutes & Centers
+2c26bb60-6c70-55f2-b2e3-b04c49001040,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,KEMU,kemu,KEMU (Basic & Clinical Sciences)
+c08665af-7dc6-5b57-8559-3e9961326d23,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,School of Physiotherapy,school of physiotherapy,Faculty of Allied Health Sciences
+55b1faa3-7c8e-5a4b-97d9-3e4a55d1e288,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Ophthalmology / COAVS,ophthalmology / coavs,Faculty of Public Health & Preventive Medicine
+4ecd1140-5155-5e8e-921a-a8ed5bbf3b86,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Orthopaedic Surgery,orthopaedic surgery,Faculty of Allied Health Sciences
+d1fab88a-b022-5ef3-9c56-515ac81d31d7,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Psychiatry,psychiatry,Faculty of Allied Health Sciences
+a041d8ef-ea58-5fcf-b633-d9470529efd6,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Cardiac Surgery,cardiac surgery,Faculty of Allied Health Sciences
+f505f1db-2295-5488-9afb-61d2d9b623d5,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Medical Lab Technology / Pathology,medical lab technology / pathology,Faculty of Allied Health Sciences
+cde0dd5c-a56b-55e5-9157-5b6a8ed15db6,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Surgery,surgery,Faculty of Allied Health Sciences
+4730c69e-a8df-50b5-8d0e-b51fb1b76327,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Anaesthesia,anaesthesia,Faculty of Allied Health Sciences
+2bef9e6d-657f-5ade-8670-a0b0792266b4,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Nephrology,nephrology,Faculty of Allied Health Sciences
+dfaa1969-1e21-59c0-92c3-531dad76fdfb,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Oral & Maxillofacial Surgery,oral & maxillofacial surgery,Faculty of Allied Health Sciences
+8249c2dc-287c-5e73-a35e-6c0d845513fd,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,ENT,ent,Faculty of Allied Health Sciences
+38be460b-c674-55a7-af3e-55232ed98c99,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Oncology & Radiotherapy,oncology & radiotherapy,Faculty of Allied Health Sciences
+c5aa02b1-a735-567c-981a-a7129b96a184,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Radiology,radiology,Faculty of Allied Health Sciences
+0d8d947b-5245-54b0-b93b-c5a9905a68ad,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Neurology,neurology,Faculty of Allied Health Sciences
+51139f06-fad5-5e20-8fe9-b3a56d2df398,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,College of Nursing,college of nursing,Faculty of Nursing
+1f6a9d26-4dce-588d-bb5f-b3c3dde400ff,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Department of Medical Education,department of medical education,KEMU
+51f4d40d-a59a-5ec8-a3bf-18f0fe30a51d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Community Medicine,community medicine,Faculty of Public Health & Preventive Medicine
+11cce8a0-bed9-5456-808c-a30fcf3f91de,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Anatomy,anatomy,Faculty of Basic Sciences
+7c0ede0c-c83d-5486-9b0f-6bbd0472a5c7,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Physiology,physiology,Faculty of Basic Sciences
+c5ea079e-d9a7-528a-b0a9-28dadb74598c,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Biochemistry,biochemistry,Faculty of Basic Sciences
+555ecd32-7b25-5c4a-9d56-1177159d568d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Pharmacology,pharmacology,Faculty of Basic Sciences
+054e5133-172e-55c4-8408-3f6525a99b97,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Forensic Medicine,forensic medicine,Faculty of Basic Sciences
+f1f2cdd7-ae02-5781-b58e-e98040fb59a8,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Pathology,pathology,Faculty of Basic Sciences
+1203e277-85c5-5e8f-a8e9-482ddce63cbe,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Physiotherapy,physiotherapy,Faculty of Allied Health Sciences
+bd5f1478-9e91-5e0b-bf19-ffad79ba432d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Biomedical Sciences,biomedical sciences,Faculty of Basic Sciences
+c204770f-bcc3-535a-b825-a9689e4af425,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Basic Medical Sciences,basic medical sciences,Faculty of Basic Sciences
+daeac7fa-8fc8-539c-be93-b5b854219b24,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Clinical Sciences,clinical sciences,Clinical Sciences
+083ac048-e447-5b80-9841-3dc2bda93e77,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Medicine,medicine,Medicine & Allied Specialties
+700852e6-2c16-5b62-98de-854f8f47c4a7,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Cardiology,cardiology,Medicine & Allied Specialties
+879dfc52-245b-5e69-8e65-d116458a4efb,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Dermatology,dermatology,Medicine & Allied Specialties
+a6393392-2398-5bee-a5e2-090614b7d27b,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Oncology,oncology,Medicine & Allied Specialties
+084442e5-c168-556a-bdd2-5dd14fce5374,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Paediatric Medicine,paediatric medicine,Medicine & Allied Specialties
+9dde21f2-4a2e-5064-ae93-54f0ec63ba06,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Hematology,hematology,Medicine & Allied Specialties
+62d8aa81-c054-585a-97f0-c2c3aac6b49c,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Chest Medicine,chest medicine,Medicine & Allied Specialties
+38d97c1a-2e2c-5ae4-8680-9fdf6227d01a,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Emergency Medicine,emergency medicine,Medicine & Allied Specialties
+a8327a3b-2222-5a38-bf05-c5691fe90cd5,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Community Medicine & Public Health,community medicine & public health,Public Health & Preventive Medicine
+3b293957-70e1-57d9-88a1-4c7013a7bbac,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Ophthalmology,ophthalmology,Surgery & Allied Specialties
+0a6b9834-b23c-52e0-9772-01cdf808311e,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,E.N.T,e.n.t,Surgery & Allied Specialties
+31995c43-6d87-51fb-99a5-506ae4b9ffc5,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Obstetrics & Gynaecology,obstetrics & gynaecology,Surgery & Allied Specialties
+f0d86332-8d6e-574b-9418-9a95f977012d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Neurosurgery,neurosurgery,Surgery & Allied Specialties
+9511dc0a-1e55-5d07-b21f-350e83882560,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Paediatric Surgery,paediatric surgery,Surgery & Allied Specialties
+ddb54800-4e52-5bac-955c-948bab27607b,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Plastic Surgery,plastic surgery,Surgery & Allied Specialties
+2da0fed6-d29e-534b-a8f3-732f28e1f08f,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Thoracic Surgery,thoracic surgery,Surgery & Allied Specialties
+0a147497-0101-5ef0-9900-2bc7e18d0668,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Urology,urology,Surgery & Allied Specialties
+e1f3480d-a727-5ed4-9a1a-1f43728f07ab,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diagnostic Radiology,diagnostic radiology,Medicine & Surgery
+7828be36-4caa-56d7-85de-699ed7a05e40,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,General Surgery,general surgery,Medicine & Surgery
+156da983-0bac-5c63-99aa-60db21ecc441,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Histopathology,histopathology,Medicine & Surgery
+a00cf697-bbcd-53d4-9cc0-3ee174b9865d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Medical Oncology,medical oncology,Medicine & Surgery
+b7987600-1113-530d-8c88-7ce099e7aaa1,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Oral & Maxillofacial Surgery (FCPS Dentistry),oral & maxillofacial surgery (fcps dentistry),Medicine & Surgery
+61baa7f0-a4f3-5955-aea1-a92f7276eceb,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Orthopedic Surgery,orthopedic surgery,Medicine & Surgery
+f54996c0-f084-5667-b156-e876197af833,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Pediatric Surgery,pediatric surgery,Medicine & Surgery
+326f8d89-1e8c-596a-adc8-a4066e74594d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Pediatrics,pediatrics,Medicine & Surgery
+8694c3ba-b51b-586c-8b49-a638aad100e0,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Pulmonology,pulmonology,Medicine & Surgery
+be5d31fa-0386-5885-b2fd-3425b944e3c7,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Maternal Fetal (FCPS),maternal fetal (fcps),Medicine & Surgery
+53e02ef3-a5e9-5864-befd-8192f12f3f4d,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Gynecological Oncology (FCPS),gynecological oncology (fcps),Medicine & Surgery
+dfa50689-96ad-59f6-ade1-9445ba480215,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Vitreo Retinal Ophthalmology (FCPS/MS),vitreo retinal ophthalmology (fcps/ms),Medicine & Surgery
+093d0c57-31da-5c33-889e-b71c5a1bb863,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Paediatric Ophthalmology (FCPS),paediatric ophthalmology (fcps),Medicine & Surgery
+f1ba2c5e-0997-5857-ae25-6fdc559bdb99,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Surgical Oncology (FCPS/MS),surgical oncology (fcps/ms),Medicine & Surgery
+2d73b577-359b-509a-abb6-f857deb08f74,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Colorectal Surgery (FCPS),colorectal surgery (fcps),Medicine & Surgery
+c110ec2c-9caf-5fd1-a747-dafb64e93f62,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Breast Surgery (FCPS/MS),breast surgery (fcps/ms),Medicine & Surgery
+4e81843b-cbfc-5ad9-9e8d-2033afa15161,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Endocrinology (MD),endocrinology (md),Medicine & Surgery
+2f5e3007-a549-5b29-9429-200ec5721268,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Neonatology (FCPS),neonatology (fcps),Medicine & Surgery
+a6761acf-45f1-512a-bbe4-b5cf82ea014f,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Paediatric Infectious Disease (FCPS),paediatric infectious disease (fcps),Medicine & Surgery
+9b0307f6-366a-5dac-9f7e-b9c7ecbb0502,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Rheumatology (FCPS),rheumatology (fcps),Medicine & Surgery
+0c28e48a-29c1-546a-a609-bc957c20b082,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Orbit and Oculoplastics Ophthalmology (FCPS),orbit and oculoplastics ophthalmology (fcps),Medicine & Surgery
+a1138c93-0128-542b-9cce-138f114a069b,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Vitreoretina (Ophthalmology),fellowship in vitreoretina (ophthalmology),Medicine & Surgery
+59f93334-ee7c-57cf-ad42-4d4883a2312c,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Pediatric Ophthalmology (Ophthalmology),fellowship in pediatric ophthalmology (ophthalmology),Medicine & Surgery
+d28f8e33-a140-5525-a8a3-18371b40cb96,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Child and Adolescent Psychiatry (Child Psychiatry),fellowship in child and adolescent psychiatry (child psychiatry),Medicine & Surgery
+bb44523e-5c58-54d7-89ff-1a2c5925a2c4,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Paediatric Nephrology (Paediatrics),fellowship in paediatric nephrology (paediatrics),Medicine & Surgery
+f28878ba-c94b-54a4-ac6d-d2757d92948f,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Paediatric Neonatology (Paediatrics),fellowship in paediatric neonatology (paediatrics),Medicine & Surgery
+2cc0fc75-c927-5b75-b3b1-f8789903cbdb,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Fellowship in Orbit and Oculoplastics (Ophthalmology),fellowship in orbit and oculoplastics (ophthalmology),Medicine & Surgery
+f8427d0c-7f53-52d7-974d-a55b4282b348,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Cardiology,diploma in cardiology,Postgraduate Medical Education
+0fb78dde-3b18-5a49-b204-1960b2e3a296,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Clinical Pathology,diploma in clinical pathology,Postgraduate Medical Education
+d4980d12-ad71-5f05-9404-95e8a312f665,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Dermatology,diploma in dermatology,Postgraduate Medical Education
+b1c50fea-7e2f-52ef-9086-fad687d61663,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Medical Radiology / Diagnostic Radiology,diploma in medical radiology / diagnostic radiology,Postgraduate Medical Education
+cca6e934-7183-5a17-8d47-bc52d329e125,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Ophthalmic Medicine & Surgery,diploma in ophthalmic medicine & surgery,Postgraduate Medical Education
+14369d8c-5918-5a7c-b460-70b701cfb39a,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Obstetrics & Gynaecology,diploma in obstetrics & gynaecology,Postgraduate Medical Education
+8649a64f-bd17-5ee1-879d-5420df51cf51,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Child Health,diploma in child health,Postgraduate Medical Education
+47ddcd8f-8cab-59b8-82bd-fa3cce5b84af,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Psychiatry,diploma in psychiatry,Postgraduate Medical Education
+352dfa28-078e-58f6-ae19-66520fd7c848,b2ee26d0-5647-5e6a-82bc-69e03d0d483b,Diploma in Tuberculosis and Chest Diseases,diploma in tuberculosis and chest diseases,Postgraduate Medical Education
+61528e4e-e1f1-5bda-963c-c474163794b3,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Educational Development,department of educational development,
+615ccb37-9af0-5c35-92e6-67bd6c145402,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Linguistics & Literature,department of linguistics & literature,
+0174f689-c9df-55cf-a7cb-e81c781cef0e,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Management Sciences,department of management sciences,
+4ddedd76-16b0-5041-8f6f-68a10ea79a21,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Economics,department of economics,
+58876b78-cc98-5019-91a3-8e5bdaff0d1c,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Politics and International Studies,department of politics and international studies,
+9daef621-6856-5e21-bb6f-341ac957822a,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Media and Communication,department of media and communication,
+5e723a51-5acb-5863-ad90-4716fe591504,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Agriculture and Food Technology,department of agriculture and food technology,
+bb24860f-8e6e-5511-bb4b-188542348997,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Animal Sciences,department of animal sciences,
+db766bab-a77b-552c-9031-ed215fc4706b,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Plant Science,department of plant science,
+a6e464b4-6b98-58af-9bcb-7409c2649226,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Chemistry,department of chemistry,
+522bcfb0-8c2e-5b8e-9ab4-b58486e77e02,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Environmental Sciences,department of environmental sciences,
+c0c842a2-b777-5f0d-8d37-4ed48295fa2d,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Computer Science,department of computer science,
+272c9a35-650f-5ae3-996e-dff1979ab394,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Information Technology,department of information technology,
+c88a3fd4-7941-5af2-9833-170cdaad09e2,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Software Engineering,department of software engineering,
+edffe6d1-b210-5683-8e94-fc7eb2c4bec9,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Mining Engineering,department of mining engineering,
+a2abc995-424b-55be-8364-8fa718097e2c,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Mathematics,department of mathematics,
+94293506-e214-5d69-998e-a6b8a391b229,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Physics,department of physics,
+7c547033-02ab-5879-8b69-4fa1e81f61e7,96c1b478-49e9-5d1c-ab02-abaf1b99b166,"Department of Forestry, Range and Wildlife Management","department of forestry, range and wildlife management",
+1dc3b4b0-f4c5-5241-83e4-041832959d61,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Geology and Mountain Hazards,department of geology and mountain hazards,
+855305b7-0c24-53e6-aeb7-110c7aa692bb,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Civil Engineering and Technology,department of civil engineering and technology,
+8f63d238-97ea-5b23-acf7-8365e7a7a046,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Integrated Technologies,department of integrated technologies,
+c7fba6a7-8765-50f5-b76f-a761e15ed4c1,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Allied Health Sciences,department of allied health sciences,
+b80b4696-ce33-5572-9dfe-4c2a3e4308f0,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Psychology and Human Development,department of psychology and human development,
+582b0c7a-da81-5668-a059-a69fc53f59b4,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Sociology & Anthropology,department of sociology & anthropology,
+3f6fa818-a13f-5dbd-a094-45f28443c70e,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Urdu and Regional languages,department of urdu and regional languages,
+3966696e-052f-5892-a2fd-ab9754fa7575,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of  Electrical Engineering,department of  electrical engineering,
+a36b986d-db0f-5723-bb9f-2c88eeb57d13,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Sports Sciences and Physical Education,department of sports sciences and physical education,
+1d169627-e741-5950-86e3-b6c4da211dd3,96c1b478-49e9-5d1c-ab02-abaf1b99b166,Department of Artificial Intelligence and Data Science,department of artificial intelligence and data science,
+d9340923-c3ca-5e70-924d-3af459ceac32,e9120e91-dff5-5d9d-8a6d-2db0fc110441,BS Computer Science,bs computer science,NCEAC
+a998aafb-5541-58e9-9e8c-db9364afbe03,e9120e91-dff5-5d9d-8a6d-2db0fc110441,BS Cyber Security,bs cyber security,NCEAC
+8619135b-2c50-5c4e-9e0e-94e90e26fd68,e9120e91-dff5-5d9d-8a6d-2db0fc110441,BS Artificial Intelligence,bs artificial intelligence,NCEAC
+39b790ce-c083-5628-8cda-cd1d4622ef33,e9120e91-dff5-5d9d-8a6d-2db0fc110441,Bachelor of Science in Artificial Intelligence,bachelor of science in artificial intelligence,NCEAC
+5ee050fb-efba-50b9-bbfe-a5f0bced687a,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Civil (Till Intake of Batch 2016). See Level-II Batches,b.e. civil (till intake of batch 2016). see level-ii batches,PEC
+6d840c36-6015-5305-b018-102a2d2d0204,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electrical (Till Intake of Batch F-2016).,b.e. electrical (till intake of batch f-2016).,PEC
+c530a722-d557-573d-9f10-c1d38058b11d,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechanical (Till Intake of Batch 2016). See Level-II Batches,b.e. mechanical (till intake of batch 2016). see level-ii batches,PEC
+fc7a0482-6783-5592-b078-9ad789c4045f,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electronics (Till Intake of Batch 2016). See Level-II Batches,b.e. electronics (till intake of batch 2016). see level-ii batches,PEC
+2fa45675-1d94-5cbe-a9f1-6b228dfdf797,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Industrial Engineering & Management (Till Intake of Batch 2016). See Level-II Batches,b.e. industrial engineering & management (till intake of batch 2016). see level-ii batches,PEC
+6365a505-c0b9-5c65-9dc3-e369e2f0a2f3,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Petroleum & Natural Gas (Till Intake of Batch 2016). See Level-II Batches,b.e. petroleum & natural gas (till intake of batch 2016). see level-ii batches,PEC
+787c604a-3e19-53d5-973a-ea0c1c80aecf,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Computer System (Till Intake of Batch 2016-F). See Level-II Batches,b.e. computer system (till intake of batch 2016-f). see level-ii batches,PEC
+c863a97a-7f13-52de-b9a4-75b37f208de1,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Chemical (Till Intake of Batch 2016). See Level-II Batches,b.e. chemical (till intake of batch 2016). see level-ii batches,PEC
+d057a782-cf5f-50c7-82ba-f27afec65f05,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Metallurgy & Materials (Till Intake of Batch F-2016).,b.e. metallurgy & materials (till intake of batch f-2016).,PEC
+b998a613-fe41-5fcd-98c5-82a2624330de,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mining – Till Intake of Batch 2017. See Level-II Batches,b.e. mining – till intake of batch 2017. see level-ii batches,PEC
+930529e7-6563-5b81-8cfc-5991b0a319d3,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Textile (From Intake of Batch 1993 to 2015). See Level-II Batches,b.e. textile (from intake of batch 1993 to 2015). see level-ii batches,PEC
+76674a07-46ce-5670-8d54-437243fc8571,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Telecommunication (From Intake of Batch 2001 to 2015). See Level-II Batches,b.e. telecommunication (from intake of batch 2001 to 2015). see level-ii batches,PEC
+7e6b6b17-e7e2-58c1-9b57-07ef9060bfbe,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Software (From Intake of Batch 2002 to 2016-F). See Level-II Batches,b.e. software (from intake of batch 2002 to 2016-f). see level-ii batches,PEC
+eff1cd21-6e0a-524d-bf1e-ce04ad1c8888,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Bio-Medical (From Intake of Batch 2003 to 2016 & 2018). See Level-II Batches,b.e. bio-medical (from intake of batch 2003 to 2016 & 2018). see level-ii batches,PEC
+e31e5c68-4395-57df-93f7-23d4f6367c88,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Environmental Engineering & Management (From Intake of Batch 2009 to F-2016). See Level-II Batches,b.e. environmental engineering & management (from intake of batch 2009 to f-2016). see level-ii batches,PEC
+557864da-a38a-56e3-bcb8-07bf1305602d,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechatronics. See Level-II Batches,b.e. mechatronics. see level-ii batches,PEC
+dd33cedb-93bf-5915-8d82-ef2dce60e9a2,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electronics (Intake of Batch 2016 to 2016-F). See Level-II Batches,b.e. electronics (intake of batch 2016 to 2016-f). see level-ii batches,PEC
+09d2dacf-45f3-5641-97a4-59814ee9815a,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Petroleum & Natural Gas (From Intake of Batch 2010 to 2017). See Level-II Batches,b.e. petroleum & natural gas (from intake of batch 2010 to 2017). see level-ii batches,PEC
+fa6b542f-1b58-54be-96de-1ff1e07d9e12,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Civil (From Intake of Batch 2010 to 2017). See Level-II Batches,b.e. civil (from intake of batch 2010 to 2017). see level-ii batches,PEC
+242d59c3-d7a0-5c1e-aa14-96d12c27623a,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electrical (From Intake of Batch 2010 to 2016). See Level-II Batches,b.e. electrical (from intake of batch 2010 to 2016). see level-ii batches,PEC
+cc924612-31bf-548e-8048-4e3ce2a440d1,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechanical (From Intake of Batch 2010 to 2017). See Level-II Batches,b.e. mechanical (from intake of batch 2010 to 2017). see level-ii batches,PEC
+e1013b4b-285e-59c5-82c4-deb9330537cc,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Software (Intake of Batch 2016 to 2016-F). See Level-II Batches,b.e. software (intake of batch 2016 to 2016-f). see level-ii batches,PEC
+d64ff08a-656c-54a8-8e96-3c078d346fd1,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Software – From Intake of Batch 2017 to 2022.,b.e. software – from intake of batch 2017 to 2022.,PEC
+cbe575b0-60e4-57c9-87c9-6db2bc453e79,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Computer System – From Intake of Batch 2017 to 2021.,b.e. computer system – from intake of batch 2017 to 2021.,PEC
+af87a379-2961-58e2-b433-978a71fead57,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Telecommunication – From Intake of Batch 2016 to 2022.,b.e. telecommunication – from intake of batch 2016 to 2022.,PEC
+0e8bea18-4949-5b6d-b4d5-fe5136a38eea,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Civil – From Intake of Batch 2016-F to 2022,b.e. civil – from intake of batch 2016-f to 2022,PEC
+37dff758-2899-5af2-a129-9db2dc80b0e6,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Textile – From Intake of Batch 2016 to 2022.,b.e. textile – from intake of batch 2016 to 2022.,PEC
+2112329b-8e1d-5fff-ac41-3a8a39fb9940,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Chemical From Intake of Batch F-2016 to 2022.,b.e. chemical from intake of batch f-2016 to 2022.,PEC
+d0eedcff-6568-5731-a264-251f145ca8c5,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Petroleum & Natural Gas – From Intake of Batch F-2016 to 2022.,b.e. petroleum & natural gas – from intake of batch f-2016 to 2022.,PEC
+dc833ad2-1d6b-5675-ae7e-e660e7dcf67f,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechanical – From Intake of Batch F-2016 to 2024,b.e. mechanical – from intake of batch f-2016 to 2024,PEC
+56374dac-df23-50aa-b5c8-946edb03a482,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Industrial Engineering & Management – From Intake of Batch F-2016 to 2021.,b.e. industrial engineering & management – from intake of batch f-2016 to 2021.,PEC
+90ac51dc-10d8-5043-b341-b4191a49e682,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electronics – From Intake of Batch F-2016 to 2024,b.e. electronics – from intake of batch f-2016 to 2024,PEC
+a7837ecc-09d6-5978-a805-89a8e6103647,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechatronics – From Intake of Batch F-2016 to 2022,b.e. mechatronics – from intake of batch f-2016 to 2022,PEC
+b89171cc-2e25-5fbe-9adb-42ceb6874b9d,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Petroleum & Natural Gas – From Intake of Batch 2017 to 2019,b.e. petroleum & natural gas – from intake of batch 2017 to 2019,PEC
+5377f9f0-3be9-5b50-b219-198b5196c706,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Biomedical – From Intake of Batch 2017 to 2023.,b.e. biomedical – from intake of batch 2017 to 2023.,PEC
+3044c55d-fe1b-58fb-b5a6-83d76540d5a6,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Environmental – From Intake of Batch 2017 to 2021.,b.e. environmental – from intake of batch 2017 to 2021.,PEC
+57d818a7-311b-5ca8-ae05-3496e0750705,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Metallurgy & Materials – From Intake of Batch 2017 to 2021.,b.e. metallurgy & materials – from intake of batch 2017 to 2021.,PEC
+0e7640d5-25f9-5cdd-a5ee-f76df8872f88,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electrical – From Intake of Batch 2017 to 2023.,b.e. electrical – from intake of batch 2017 to 2023.,PEC
+980f0232-0615-5152-aa94-369b84769f39,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mining – From Intake of Batch 2018 to 2021.,b.e. mining – from intake of batch 2018 to 2021.,PEC
+668e6cf9-3f3c-576b-9fcf-305d48c2ba2e,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electrical – From Intake of Batch 2017 to 2022.,b.e. electrical – from intake of batch 2017 to 2022.,PEC
+8189ddc6-288f-53d5-bc63-c4a3282e0d44,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Civil- From Intake of Batch 2018 to 2022.,b.e. civil- from intake of batch 2018 to 2022.,PEC
+d8ae41b9-06a5-5ae7-a0ab-3eef7dd37f56,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Mechanical – From Intake of Batch 2018 to 2023.,b.e. mechanical – from intake of batch 2018 to 2023.,PEC
+faf28a6e-b826-5fd9-a68e-3e014f10ce87,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Electronics – From Intake of Batch 2017 to 2022.,b.e. electronics – from intake of batch 2017 to 2022.,PEC
+8364075d-0e0e-5249-b7d3-b0a42536eb98,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Software – From Intake of Batch 2017 to 2021.,b.e. software – from intake of batch 2017 to 2021.,PEC
+4cd8d583-73a1-535d-94cd-9d8c506c1d81,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.E. Petroleum & Natural Gas – From Intake of Batch 2018 to 2021.,b.e. petroleum & natural gas – from intake of batch 2018 to 2021.,PEC
+fd0eab81-b6e9-5b37-b836-303017bbabbe,e9120e91-dff5-5d9d-8a6d-2db0fc110441,B.Arch. Degree,b.arch. degree,PCATP
+6acf1420-2a44-5adc-82fe-0ab5493feb74,e9120e91-dff5-5d9d-8a6d-2db0fc110441,BS CRP. Degree,bs crp. degree,PCATP
+16f2e69b-bb7a-56b5-aa9f-cab5db2d1a39,e9120e91-dff5-5d9d-8a6d-2db0fc110441,Technician,technician,PCP
+d827235e-af82-5862-9a4b-977592429c50,e9120e91-dff5-5d9d-8a6d-2db0fc110441,"Generic BSN, BSN (Post RN), LHV","generic bsn, bsn (post rn), lhv",PNMC
+8455c5ad-e08e-5716-9955-f08503f73e51,e9120e91-dff5-5d9d-8a6d-2db0fc110441,CivilElectricalMechanical,civilelectricalmechanical,NTC
+3fe104ba-50a4-53c6-b9a3-bb7b26637b0f,e9120e91-dff5-5d9d-8a6d-2db0fc110441,Environmental Science,environmental science,NAEAC
+9e05e8ac-ffc1-5987-9e77-35f3041c3a09,e9120e91-dff5-5d9d-8a6d-2db0fc110441,FTJ (Fazil-e-Tib-Wal-Jarahat),ftj (fazil-e-tib-wal-jarahat),NCT
+4d72b34a-268f-550e-a0ce-cf32b3ea48eb,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Climate Change and Environmental Informatics,ms climate change and environmental informatics,Postgraduate Studies
+1f2401fe-4e73-5755-904a-ae9de9926246,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Cyber Security,ms cyber security,Postgraduate Studies
+e8068282-0775-5705-8b1f-79fa23aa56c6,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MPhil Applied Mathematics,mphil applied mathematics,Postgraduate Studies
+3a57aea5-033e-5884-a4de-f4fd4217ef48,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Biomedical Engineering,me biomedical engineering,Postgraduate Studies
+e4222b14-b54a-51d4-89d2-ba01f439a210,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Industrial Automation & Control,me industrial automation & control,Postgraduate Studies
+553d9e37-0fe8-5e98-b27e-7565d8efbc8a,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Public Policy,ms public policy,Postgraduate Studies
+0455136d-ebac-533c-a97c-00e9030051ab,e9120e91-dff5-5d9d-8a6d-2db0fc110441,"MS Hydraulics, Irrigation & Drainage","ms hydraulics, irrigation & drainage",Postgraduate Studies
+be0593a3-6e82-5c3e-847b-ea75595d0e83,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Project Management,ms project management,Postgraduate Studies
+e4820fdb-66cf-50c7-a618-4d0d25ed4e55,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS English (Linguistics),ms english (linguistics),Postgraduate Studies
+fe719a2f-6340-5c38-8215-be19c7db5145,e9120e91-dff5-5d9d-8a6d-2db0fc110441,"MS Water, Sanitation & Health","ms water, sanitation & health",Postgraduate Studies
+277d10a4-1659-5007-8f27-8820e4cfaece,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Integrated Water Resource Management,ms integrated water resource management,Postgraduate Studies
+999f3bdc-014e-525b-8d5a-845ab8232a04,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Environmental Engineering,ms environmental engineering,Postgraduate Studies
+357f31ff-e76f-50a2-b2fb-1b7a084a79da,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MBA,mba,Postgraduate Studies
+a88dd8c0-393e-58df-a122-d846ec561eaa,e9120e91-dff5-5d9d-8a6d-2db0fc110441,MS Data Science,ms data science,Postgraduate Studies
+14535904-83ad-5328-b5d4-84acb0a0c2a9,e9120e91-dff5-5d9d-8a6d-2db0fc110441,Master in Architecture,master in architecture,Postgraduate Studies
+0a49d01c-3f38-5589-aba8-74e70e8ba397,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Mechatronic Engineering,me mechatronic engineering,Postgraduate Studies
+8927da04-3b6d-564b-bb66-6c02c13f4e33,e9120e91-dff5-5d9d-8a6d-2db0fc110441,PhD English Linguistics,phd english linguistics,Postgraduate Studies
+89576bc3-faec-5c32-bf07-b5a5a2ac2002,e9120e91-dff5-5d9d-8a6d-2db0fc110441,PhD Environmental Engineering,phd environmental engineering,Postgraduate Studies
+4e59d5e2-e576-5cc8-89d2-88e410f66861,e9120e91-dff5-5d9d-8a6d-2db0fc110441,PhD Mechatronic Engineering,phd mechatronic engineering,Postgraduate Studies
+624400f0-f2ea-553f-ba45-e48310bfea4d,e9120e91-dff5-5d9d-8a6d-2db0fc110441,PhD Integrated Water Resource Management,phd integrated water resource management,Postgraduate Studies
+89e425cb-8d47-5c1a-989d-6d098074a47d,e9120e91-dff5-5d9d-8a6d-2db0fc110441,PhD Management Sciences,phd management sciences,Postgraduate Studies
+1b494350-4eaa-5a2b-b991-108fdfee0047,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Electrical Power Engineering,me electrical power engineering,Postgraduate Studies
+08b1b5f6-46c4-5f31-ae8c-022d51b134fb,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Civil Engineering,me civil engineering,Postgraduate Studies
+4f96cab3-9241-5e70-9f81-d812bdcd04a1,e9120e91-dff5-5d9d-8a6d-2db0fc110441,ME Petroleum Engineering,me petroleum engineering,Postgraduate Studies
+917db934-cb9c-5f56-ab8d-69bfbb0e282c,7a975345-0830-5259-abd8-9c30df63eca5,Environmental Engineering,environmental engineering,SCEE (School of Civil & Environmental Engineering)
+f7e76706-6034-56b6-8aca-83993fc92b59,7a975345-0830-5259-abd8-9c30df63eca5,Geoinformatics Engineering,geoinformatics engineering,SCEE (School of Civil & Environmental Engineering)
+724287c4-aa96-568e-9553-4387ccddc9c5,7a975345-0830-5259-abd8-9c30df63eca5,Civil Engineering,civil engineering,SCEE (School of Civil & Environmental Engineering)
+4a57d20d-5bd6-5e2e-bae4-6e3be084af6a,7a975345-0830-5259-abd8-9c30df63eca5,Geotechnical Engineering,geotechnical engineering,SCEE (School of Civil & Environmental Engineering)
+39544678-a70b-55f1-bb3a-bcf734bd399f,7a975345-0830-5259-abd8-9c30df63eca5,Structural Engineering,structural engineering,SCEE (School of Civil & Environmental Engineering)
+83670cd7-1495-50ee-bff2-ab1518191225,7a975345-0830-5259-abd8-9c30df63eca5,Transportation Engineering,transportation engineering,SCEE (School of Civil & Environmental Engineering)
+a56dc4c0-04fb-5871-a9cb-d11e6ec776dc,7a975345-0830-5259-abd8-9c30df63eca5,Urban & Regional Planning,urban & regional planning,SCEE (School of Civil & Environmental Engineering)
+39adb7d1-2235-5858-a984-a1503aab1dfa,7a975345-0830-5259-abd8-9c30df63eca5,Chemical Engineering,chemical engineering,SCME (School of Chemical & Materials Engineering)
+6dc63879-4f92-5323-824a-0898b14b6a1a,7a975345-0830-5259-abd8-9c30df63eca5,Materials & Surface Engineering,materials & surface engineering,SCME (School of Chemical & Materials Engineering)
+6b005a1e-535b-53ed-ab07-34ce88e41e1c,7a975345-0830-5259-abd8-9c30df63eca5,Metallurgy & Materials Engineering,metallurgy & materials engineering,SCME (School of Chemical & Materials Engineering)
+f00efd90-3eff-51e3-a0fb-cb56b398e6ca,7a975345-0830-5259-abd8-9c30df63eca5,Nanoscience & Engineering,nanoscience & engineering,SCME (School of Chemical & Materials Engineering)
+e016ea9e-609a-5645-ac33-8e6396a786d3,7a975345-0830-5259-abd8-9c30df63eca5,Electrical Engineering,electrical engineering,SEECS (School of Electrical Engineering & Computer Science)
+84d99125-bd70-53b2-9ded-59e5d16bcbc7,7a975345-0830-5259-abd8-9c30df63eca5,Software Engineering,software engineering,SEECS (School of Electrical Engineering & Computer Science)
+66df029a-dac6-51a6-b168-4238c41acd7d,7a975345-0830-5259-abd8-9c30df63eca5,Computational Science & Engineering,computational science & engineering,SINES (School of Interdisciplinary Engineering & Sciences)
+5bc941e8-3b49-5cd0-b24c-0a3ced2dd198,7a975345-0830-5259-abd8-9c30df63eca5,Systems Engineering,systems engineering,SINES (School of Interdisciplinary Engineering & Sciences)
+a8b4dd75-9c44-557c-a4a3-6e3eef96d9c2,7a975345-0830-5259-abd8-9c30df63eca5,Biomedical Engineering,biomedical engineering,SMME (School of Mechanical & Manufacturing Engineering)
+508f99be-aa15-58f2-90a9-67a2f9bbff3f,7a975345-0830-5259-abd8-9c30df63eca5,Design & Manufacturing Engineering,design & manufacturing engineering,SMME (School of Mechanical & Manufacturing Engineering)
+5eaf74f3-6fdf-50b2-b8f8-3663ac306394,7a975345-0830-5259-abd8-9c30df63eca5,Mechanical Engineering,mechanical engineering,SMME (School of Mechanical & Manufacturing Engineering)
+694d4be7-b6f7-5f93-9c3f-ba53590180be,7a975345-0830-5259-abd8-9c30df63eca5,Robotics & Artificial Intelligence (R&AI) Engineering,robotics & artificial intelligence (r&ai) engineering,SMME (School of Mechanical & Manufacturing Engineering)
+c57fbfde-d340-51c1-b492-7bf2b73c0e66,7a975345-0830-5259-abd8-9c30df63eca5,Electrical Engineering (Power),electrical engineering (power),USPCAS-E (US-Pakistan Center for Advanced Studies in Energy)
+1cbed4ab-fc5a-58fe-9202-9174bc5bcc55,7a975345-0830-5259-abd8-9c30df63eca5,Energy Systems Engineering,energy systems engineering,USPCAS-E (US-Pakistan Center for Advanced Studies in Energy)
+8088ffa4-f576-5d21-ae50-421881ff9bc4,7a975345-0830-5259-abd8-9c30df63eca5,Renewable Energy,renewable energy,USPCAS-E (US-Pakistan Center for Advanced Studies in Energy)
+f8be09ac-6191-52ca-94d0-0e48e272eb8f,7a975345-0830-5259-abd8-9c30df63eca5,Thermal Energy Engineering,thermal energy engineering,USPCAS-E (US-Pakistan Center for Advanced Studies in Energy)
+0ee84d69-23e4-5924-8ef3-91f2421cecdc,7a975345-0830-5259-abd8-9c30df63eca5,Construction Engineering & Management,construction engineering & management,SCEE (School of Civil & Environmental Engineering)
+216c3234-eae8-5afc-b7f3-b1eb75119b31,7a975345-0830-5259-abd8-9c30df63eca5,Water Resources& Hydropower Engineering,water resources& hydropower engineering,SCEE (School of Civil & Environmental Engineering)
+24d82efd-c386-5baa-a4fa-1ee5a664c964,7a975345-0830-5259-abd8-9c30df63eca5,Computer Engineering,computer engineering,SEECS (School of Electrical Engineering & Computer Science)
+6395e30f-ebf9-54f8-9698-feef97171f5a,7a975345-0830-5259-abd8-9c30df63eca5,Artificial Intelligence,artificial intelligence,SEECS (School of Electrical Engineering & Computer Science)
+b420b620-4b80-53d7-bce6-f7438743a0aa,7a975345-0830-5259-abd8-9c30df63eca5,Computer Science,computer science,SEECS (School of Electrical Engineering & Computer Science)
+07628b3d-3e40-5b55-bd15-640fffd2828b,7a975345-0830-5259-abd8-9c30df63eca5,Data Science,data science,SEECS (School of Electrical Engineering & Computer Science)
+a52369dd-b66f-534a-ae2c-ac32019a03e1,7a975345-0830-5259-abd8-9c30df63eca5,Information Security,information security,SEECS (School of Electrical Engineering & Computer Science)
+a34e469b-40a3-5ca9-a632-aca14e4e31dc,7a975345-0830-5259-abd8-9c30df63eca5,Information Technology,information technology,SEECS (School of Electrical Engineering & Computer Science)
+771184a7-2826-54e2-9a6d-0fc4dd27c00f,7a975345-0830-5259-abd8-9c30df63eca5,Innovative Technologies in Learning,innovative technologies in learning,SEECS (School of Electrical Engineering & Computer Science)
+4ae1e3c4-df1b-5c49-baa3-7688cf36c2f8,7a975345-0830-5259-abd8-9c30df63eca5,Bioinformatics,bioinformatics,SINES (School of Interdisciplinary Engineering & Sciences)
+7edea928-53da-5226-8a5e-7755ce9aac52,7a975345-0830-5259-abd8-9c30df63eca5,AI and Autonomous Systems,ai and autonomous systems,SEECS (School of Electrical Engineering & Computer Science)
+34f34603-b527-5a62-a4b0-91bf00795743,7a975345-0830-5259-abd8-9c30df63eca5,Accounting & Finance,accounting & finance,NBS (NUST Business School)
+0261460f-345c-59b1-a3c0-9ab0cc338124,7a975345-0830-5259-abd8-9c30df63eca5,Business Administration,business administration,NBS (NUST Business School)
+2c980d7f-d07c-5c26-82dd-10816359631f,7a975345-0830-5259-abd8-9c30df63eca5,Executive MBA,executive mba,NBS (NUST Business School)
+e1e3102e-be7a-5ba0-9e0c-020aebd2b08e,7a975345-0830-5259-abd8-9c30df63eca5,Human Resource Management,human resource management,NBS (NUST Business School)
+f5871f17-d9b1-541b-9510-ca4ed7bbf6e3,7a975345-0830-5259-abd8-9c30df63eca5,Innovation & Entrepreneurship,innovation & entrepreneurship,NBS (NUST Business School)
+ee0ec2c9-94f7-5955-8317-f0f3df5afb37,7a975345-0830-5259-abd8-9c30df63eca5,Logistics & Supply Chain Management,logistics & supply chain management,NBS (NUST Business School)
+e8e91bbe-8bf1-5424-a287-34b3723a6771,7a975345-0830-5259-abd8-9c30df63eca5,Marketing,marketing,NBS (NUST Business School)
+6760416d-9f79-53d9-a122-e01370bdad23,7a975345-0830-5259-abd8-9c30df63eca5,Tourism & Hospitality Management,tourism & hospitality management,NBS (NUST Business School)
+3fa54fe1-1bc1-57ca-b809-33ad2c9d69c0,7a975345-0830-5259-abd8-9c30df63eca5,Economics,economics,S3H (School of Social Sciences & Humanities)
+02756e95-989e-5657-af8d-24d0f11fa45c,7a975345-0830-5259-abd8-9c30df63eca5,Water Resources Engineering & Management,water resources engineering & management,SCEE (School of Civil & Environmental Engineering)
+7811b1c7-9c6f-5bdb-9eb1-a7ef9f6bccca,7a975345-0830-5259-abd8-9c30df63eca5,Applied Biosciences,applied biosciences,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+f12757a3-f366-57f8-abf9-372ea120143d,7a975345-0830-5259-abd8-9c30df63eca5,Biotechnology,biotechnology,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+ee386872-1ff6-58aa-9024-79cc382f3832,7a975345-0830-5259-abd8-9c30df63eca5,Food Sciences & Technology,food sciences & technology,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+729790c7-8066-5955-b5e3-e37d8f73e700,7a975345-0830-5259-abd8-9c30df63eca5,Healthcare Biotechnology,healthcare biotechnology,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+ade31dff-e812-59dd-8a34-b8cc2a3a719b,7a975345-0830-5259-abd8-9c30df63eca5,Industrial Biotechnology,industrial biotechnology,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+634c65cc-01e6-5437-aabe-311ce1349b65,7a975345-0830-5259-abd8-9c30df63eca5,BS Agriculture,bs agriculture,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+181ed657-847f-58b5-add2-5010ca5bd335,7a975345-0830-5259-abd8-9c30df63eca5,Molecular Medicine,molecular medicine,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+f5090b18-9eb7-5244-8068-24f9416240ea,7a975345-0830-5259-abd8-9c30df63eca5,Plant Biotechnology,plant biotechnology,ASAB (Atta-ur-Rahman School of Applied Biosciences)
+894a4050-29e5-5465-8b27-bcc3f68af591,7a975345-0830-5259-abd8-9c30df63eca5,Human Nutrition & Dietetics,human nutrition & dietetics,NSHS (NUST School of Health Sciences)
+1b584189-e128-56d4-8157-d7186cc9f8e6,7a975345-0830-5259-abd8-9c30df63eca5,MBBS,mbbs,NSHS (NUST School of Health Sciences)
+84db1ca6-7ba9-52b8-848a-46f6918a8560,7a975345-0830-5259-abd8-9c30df63eca5,Clinical Psychology,clinical psychology,S3H (School of Social Sciences & Humanities)
+e1fa2325-215a-5c8a-8d94-a8609fa172e0,7a975345-0830-5259-abd8-9c30df63eca5,Psychology,psychology,S3H (School of Social Sciences & Humanities)
+a146ca19-797f-5cdb-9f8d-c009e2a5d05c,7a975345-0830-5259-abd8-9c30df63eca5,Biomedical Sciences,biomedical sciences,SMME (School of Mechanical & Manufacturing Engineering)
+ff9c3903-f894-539e-80ed-376b42ae54ae,7a975345-0830-5259-abd8-9c30df63eca5,Chemistry,chemistry,SNS (School of Natural Sciences)
+afab6744-2965-536d-9633-58c2193ef29f,7a975345-0830-5259-abd8-9c30df63eca5,Mathematics,mathematics,SNS (School of Natural Sciences)
+61697987-5729-52db-9746-1317bbbaddb1,7a975345-0830-5259-abd8-9c30df63eca5,Physics,physics,SNS (School of Natural Sciences)
+0e92d9c9-99b8-5378-833e-11eeb5267f63,7a975345-0830-5259-abd8-9c30df63eca5,Statistics,statistics,SNS (School of Natural Sciences)
+294bfbf8-5987-51f5-b866-1e9836bbea60,7a975345-0830-5259-abd8-9c30df63eca5,Environmental Science,environmental science,SCEE (School of Civil & Environmental Engineering)
+82005579-73ec-543f-9515-c5ae8f2bf289,7a975345-0830-5259-abd8-9c30df63eca5,Remote Sensing & GIS,remote sensing & gis,SCEE (School of Civil & Environmental Engineering)
+fd488b36-811c-5f7a-b889-157ba5bce8e9,7a975345-0830-5259-abd8-9c30df63eca5,Climate Change & Sustainable Development,climate change & sustainable development,SINES (School of Interdisciplinary Engineering & Sciences)
+c50ae66c-de68-5b99-aec4-f25c4e8b3705,7a975345-0830-5259-abd8-9c30df63eca5,Architectural Design,architectural design,"SADA (School of Art, Design & Architecture)"
+41d95aab-f7e5-5703-99e2-dfb982332ae8,7a975345-0830-5259-abd8-9c30df63eca5,B. Architecture,b. architecture,"SADA (School of Art, Design & Architecture)"
+422835ac-a7c1-551f-bdda-282bc4469f42,7a975345-0830-5259-abd8-9c30df63eca5,B. Industrial Design,b. industrial design,"SADA (School of Art, Design & Architecture)"
+f385409c-b2b3-5b2a-8e24-fa2851946278,7a975345-0830-5259-abd8-9c30df63eca5,Development Studies,development studies,S3H (School of Social Sciences & Humanities)
+2cafc90e-9277-5887-8403-371d6e4031b0,7a975345-0830-5259-abd8-9c30df63eca5,Bachelor of Laws,bachelor of laws,S3H (School of Social Sciences & Humanities)
+4d696c73-6652-5522-afe4-6af0b830792b,7a975345-0830-5259-abd8-9c30df63eca5,Career Counseling & Education,career counseling & education,S3H (School of Social Sciences & Humanities)
+3432b639-4d25-528e-8548-6f6a8908d9d6,7a975345-0830-5259-abd8-9c30df63eca5,Governance & Public Policy,governance & public policy,S3H (School of Social Sciences & Humanities)
+7837f843-eb38-5217-81a6-b486fae8413e,7a975345-0830-5259-abd8-9c30df63eca5,Mass Communication,mass communication,S3H (School of Social Sciences & Humanities)
+e7887455-1d93-57f3-92cf-c90d8896ab9d,7a975345-0830-5259-abd8-9c30df63eca5,Public Administration,public administration,S3H (School of Social Sciences & Humanities)
+72e39cb8-10f2-5919-aae8-5fa0ad187a00,7a975345-0830-5259-abd8-9c30df63eca5,Peace & Conflict Studies,peace & conflict studies,CIPS (Centre for International Peace & Stability)
+b0e439cb-3de6-55a9-a4d6-62d0f4d47076,7a975345-0830-5259-abd8-9c30df63eca5,Strategic Studies,strategic studies,CIPS (Centre for International Peace & Stability)
+17e1f140-a947-50f8-84af-10c841332029,7a975345-0830-5259-abd8-9c30df63eca5,International Relations,international relations,CIPS (Centre for International Peace & Stability)
+b88b4abe-6765-5341-8bef-2519f64b8de0,e4b57497-e442-585f-944f-2860eddefd7b,Department of Agronomy,department of agronomy,Faculty of Agricultural Sciences
+79d60d6c-69ea-5540-903f-a0bc280fd4e1,e4b57497-e442-585f-944f-2860eddefd7b,Department of Animal Sciences,department of animal sciences,Faculty of Agricultural Sciences
+972f3ca7-d0bd-5190-b6ee-f150a0ab1db3,e4b57497-e442-585f-944f-2860eddefd7b,Department of Entomology,department of entomology,Faculty of Agricultural Sciences
+d3d5bf0a-7066-5287-b6bb-774e59f2ab37,e4b57497-e442-585f-944f-2860eddefd7b,Department of Food Sciences,department of food sciences,Faculty of Agricultural Sciences
+6637b2d2-70ad-510f-acc4-249919768640,e4b57497-e442-585f-944f-2860eddefd7b,Department of Horticulture,department of horticulture,Faculty of Agricultural Sciences
+e474d1b8-dbe0-5bfc-87b4-539df0a80b01,e4b57497-e442-585f-944f-2860eddefd7b,Department of Plant Breeding and Genetics,department of plant breeding and genetics,Faculty of Agricultural Sciences
+37ad625c-341c-5e0d-9151-ab9f887a0ffa,e4b57497-e442-585f-944f-2860eddefd7b,Department of Plant Pathology,department of plant pathology,Faculty of Agricultural Sciences
+9610c208-7bae-532e-b104-12a3fc0cdf12,e4b57497-e442-585f-944f-2860eddefd7b,Department of Soil Science,department of soil science,Faculty of Agricultural Sciences
+32958f71-af88-52ff-8e2d-9d774a8bb25c,e4b57497-e442-585f-944f-2860eddefd7b,Centre for South Asian Studies,centre for south asian studies,Faculty of Arts and Humanities
+74f10577-98dc-52ca-b17e-9ff20623f252,e4b57497-e442-585f-944f-2860eddefd7b,Department of Archaeology,department of archaeology,Faculty of Arts and Humanities
+884b055d-b40b-5f32-9d07-d0abe65450a4,e4b57497-e442-585f-944f-2860eddefd7b,Department of French,department of french,Faculty of Arts and Humanities
+10b4b647-9c2f-540d-b4bf-bccb7f9014cd,e4b57497-e442-585f-944f-2860eddefd7b,Department of History &amp; Pakistan Studies,department of history &amp; pakistan studies,Faculty of Arts and Humanities
+13dc95d9-b54d-5aaf-8436-2cf45971cb93,e4b57497-e442-585f-944f-2860eddefd7b,Department of Philosophy,department of philosophy,Faculty of Arts and Humanities
+86be982a-5232-56a5-b663-818991231307,e4b57497-e442-585f-944f-2860eddefd7b,Department of Sports Sciences &amp; Physical Education,department of sports sciences &amp; physical education,Faculty of Arts and Humanities
+f5325f0e-5087-5399-8ab8-875f551253ae,e4b57497-e442-585f-944f-2860eddefd7b,Institute of English Studies,institute of english studies,Faculty of Arts and Humanities
+8f05ddcf-e6f9-5e3f-b229-3df67969f7a9,e4b57497-e442-585f-944f-2860eddefd7b,Pakistan Study Centre,pakistan study centre,Faculty of Arts and Humanities
+ad6c878f-0617-5cd0-86d8-0723bcf7b7a8,e4b57497-e442-585f-944f-2860eddefd7b,Centre for Clinical Psychology,centre for clinical psychology,Faculty of Behavioral and Social Sciences
+1690ccd0-b205-530e-9bf2-2a4158ecd1f7,e4b57497-e442-585f-944f-2860eddefd7b,Department of Gender Studies,department of gender studies,Faculty of Behavioral and Social Sciences
+b21e493d-4c52-53aa-bd52-a1a3612f4373,e4b57497-e442-585f-944f-2860eddefd7b,Department of Political Science,department of political science,Faculty of Behavioral and Social Sciences
+277bd90a-3e9b-5dbd-aa74-16eb7189f844,e4b57497-e442-585f-944f-2860eddefd7b,Department of Social Work,department of social work,Faculty of Behavioral and Social Sciences
+94188422-4b83-5ac5-b5fb-76bf240a4605,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Applied Psychology,institute of applied psychology,Faculty of Behavioral and Social Sciences
+984acad5-ed93-511f-9fb5-c936a99f4887,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Social &amp; Cultural Studies,institute of social &amp; cultural studies,Faculty of Behavioral and Social Sciences
+e9ffdc48-2f6a-5751-9f1d-4664210ccbfc,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Administrative Sciences,institute of administrative sciences,"Faculty of Business, Economics and Administrative Sciences"
+a161d110-6504-520c-92e6-efc0834dcddc,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Business &amp; Information Technology,institute of business &amp; information technology,"Faculty of Business, Economics and Administrative Sciences"
+5be16f23-44f4-501d-b506-51f85991b800,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Business Administration (IBA),institute of business administration (iba),"Faculty of Business, Economics and Administrative Sciences"
+bd357ce9-8519-5c7c-a394-974013eca326,e4b57497-e442-585f-944f-2860eddefd7b,School of Economics,school of economics,"Faculty of Business, Economics and Administrative Sciences"
+219e5080-947b-5ab3-ae05-209055cb3f4d,e4b57497-e442-585f-944f-2860eddefd7b,Department of Business Economics,department of business economics,Faculty of Chemical and Materials Engineering
+1cb5d717-cdd5-5fcb-8c80-a42154d7f6e3,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Chemical Engineering &amp; Technology,institute of chemical engineering &amp; technology,Faculty of Chemical and Materials Engineering
+c4172562-f6a6-5382-aadb-7f99132fb1d5,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Metallurgy &amp; Materials Engineering,institute of metallurgy &amp; materials engineering,Faculty of Chemical and Materials Engineering
+49c922b5-877e-5e41-9768-ecacb0f1c856,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Polymer &amp; Textile Engineering,institute of polymer &amp; textile engineering,Faculty of Commerce
+c2fd5974-ef99-552d-a31a-5de377efb4f3,e4b57497-e442-585f-944f-2860eddefd7b,Hailey College of Commerce,hailey college of commerce,Faculty of Education
+373e5b59-6672-51dc-be27-6b6276adb4da,e4b57497-e442-585f-944f-2860eddefd7b,Centre for Child Rights &amp; Safety Education,centre for child rights &amp; safety education,"Faculty of Electrical, Energy & Environmental Engineering"
+10415be4-73b5-57d3-b72f-02b051a50ad7,e4b57497-e442-585f-944f-2860eddefd7b,Centre for Institutional Development &amp; Policy Analysis,centre for institutional development &amp; policy analysis,"Faculty of Electrical, Energy & Environmental Engineering"
+92bad8fc-86d9-5057-b955-2de3f0fe110d,e4b57497-e442-585f-944f-2860eddefd7b,Department of Advanced Studies in Education,department of advanced studies in education,Faculty of Geo-Sciences
+e7c2702e-3512-5827-920e-f2a08c7067da,e4b57497-e442-585f-944f-2860eddefd7b,Department of Business Education,department of business education,Faculty of Geo-Sciences
+d96da37f-3d2d-566e-b9a9-35646619ec5c,e4b57497-e442-585f-944f-2860eddefd7b,Department of Early Childhood Education,department of early childhood education,Faculty of Geo-Sciences
+85b4f672-23a1-5ad3-bf2e-a533e4e1127f,e4b57497-e442-585f-944f-2860eddefd7b,Department of Educational Research and Evaluation,department of educational research and evaluation,Faculty of Education
+51610c21-02a0-585d-9a56-cb960d7abb27,e4b57497-e442-585f-944f-2860eddefd7b,Department of Elementary Education,department of elementary education,Faculty of Education
+e179512f-5124-58b0-912c-2bf2c4e34588,e4b57497-e442-585f-944f-2860eddefd7b,Department of English Language Teaching &amp; Linguistics,department of english language teaching &amp; linguistics,Faculty of Education
+76c5654d-1186-57fc-9823-a4c1509b645b,e4b57497-e442-585f-944f-2860eddefd7b,Department of Islamic Education,department of islamic education,Faculty of Education
+f6e330e8-7e0f-56ca-b722-497db1262b14,e4b57497-e442-585f-944f-2860eddefd7b,Department of Science Education,department of science education,Faculty of Education
+b40b9644-1fdb-569a-9887-4befabdd61c3,e4b57497-e442-585f-944f-2860eddefd7b,Department of Secondary Education,department of secondary education,Faculty of Education
+c78bf372-9dc5-5222-adb7-7bdfc70b7269,e4b57497-e442-585f-944f-2860eddefd7b,Department of Technology Education,department of technology education,Faculty of Education
+54b7a602-611f-53e9-a799-301a9dee4863,e4b57497-e442-585f-944f-2860eddefd7b,e-Rozgaar Center,e-rozgaar center,Faculty of Education
+87ce9a35-6338-5516-9e3b-21162e5292cf,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Special Education,institute of special education,Faculty of Education
+5b5294ba-a80c-5ccc-9bd9-49b9009e8328,e4b57497-e442-585f-944f-2860eddefd7b,"Institute of Electrical, Electronics &amp; Computer Engineering","institute of electrical, electronics &amp; computer engineering","Faculty of Electrical, Energy & Environmental Engineering"
+904006be-1f96-57e0-bb0d-fcc7414d5401,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Energy &amp; Environmental Engineering,institute of energy &amp; environmental engineering,"Faculty of Electrical, Energy & Environmental Engineering"
+d5b5d0f9-79fc-58a5-8b96-f4197e852d12,e4b57497-e442-585f-944f-2860eddefd7b,Centre for Geographical Information System [GIS],centre for geographical information system [gis],Faculty of Geo-Sciences
+f19bd6d5-06d3-5d8b-a0ba-4a44cc899911,e4b57497-e442-585f-944f-2860eddefd7b,Centre For Integrated Mountain Research (CIMR),centre for integrated mountain research (cimr),Faculty of Geo-Sciences
+13c5655e-72bd-54c8-be85-aafc6a3c12cc,e4b57497-e442-585f-944f-2860eddefd7b,College of Earth &amp; Environmental Sciences,college of earth &amp; environmental sciences,Faculty of Geo-Sciences
+b73c4f2d-e593-5c95-9f16-d138dcc20e23,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Geography,institute of geography,Faculty of Geo-Sciences
+0545a7e3-d1a5-574e-9d0a-20c8dbf87a20,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Geology,institute of geology,Faculty of Geo-Sciences
+077b99d9-a8a4-5962-85ef-f438e2f1e831,e4b57497-e442-585f-944f-2860eddefd7b,Centre for Applied Molecular Biology (CAMB),centre for applied molecular biology (camb),Faculty of Health Sciences
+936fbdf3-72e2-5721-98c0-4c0918a2d3c8,e4b57497-e442-585f-944f-2860eddefd7b,Department of Allied Health Sciences,department of allied health sciences,Faculty of Health Sciences
+3f18c1c6-e59b-560b-860c-c3f122fb7cdb,e4b57497-e442-585f-944f-2860eddefd7b,Department of Public Health,department of public health,Faculty of Health Sciences
+a580c941-26fc-5136-983a-b790a25f8fe7,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Information Management,institute of information management,Faculty of Information and Media Studies
+1198879a-22a6-5896-b1d2-397f2ef0f620,e4b57497-e442-585f-944f-2860eddefd7b,Department of Communication &amp; Media Research,department of communication &amp; media research,Faculty of Information and Media Studies
+3fa5c436-b182-55f6-9d13-c0e5cdd6c779,e4b57497-e442-585f-944f-2860eddefd7b,Department of Development Communication,department of development communication,Faculty of Information and Media Studies
+dd1bf326-98ed-5de7-8682-a9984d742deb,e4b57497-e442-585f-944f-2860eddefd7b,Department of Digital Media,department of digital media,Faculty of Information and Media Studies
+599741d9-5397-5f42-b2f1-3cb2e65fc928,e4b57497-e442-585f-944f-2860eddefd7b,Department of Film and Broadcasting,department of film and broadcasting,Faculty of Information and Media Studies
+9c72eb5a-689c-56f5-b9d7-26826714d529,e4b57497-e442-585f-944f-2860eddefd7b,Department of Journalism,department of journalism,Faculty of Information and Media Studies
+9f737b3c-19ce-5e7e-9dfd-a45adb3232a8,e4b57497-e442-585f-944f-2860eddefd7b,Department of Public Relations &amp; Advertising,department of public relations &amp; advertising,Faculty of Information and Media Studies
+b3bc3fc5-7a1a-52d3-904a-adf4ef35f220,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Islamic Studies,institute of islamic studies,Faculty of Islamic Studies
+1501b85e-17dc-524e-9fce-a2c2b2c10122,e4b57497-e442-585f-944f-2860eddefd7b,Sheikh Zayed Islamic Centre,sheikh zayed islamic centre,Faculty of Islamic Studies
+6feed665-22a6-5d63-a666-7490577a9f58,e4b57497-e442-585f-944f-2860eddefd7b,University Law College,university law college,Faculty of Law
+d5812a85-d849-5df3-b2ff-43bf7fe83c70,e4b57497-e442-585f-944f-2860eddefd7b,Centre of Excellence in Molecular Biology,centre of excellence in molecular biology,Faculty of Life-Sciences
+4a5ff2c0-9635-56a0-9008-9a6736d491f6,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Botany,institute of botany,Faculty of Life-Sciences
+fd17f325-3c94-5715-8224-34913aa97a7f,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Microbiology and Molecular Genetics,institute of microbiology and molecular genetics,Faculty of Life-Sciences
+59c6e442-865f-50f8-be46-6e405b930d75,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Zoology,institute of zoology,Faculty of Life-Sciences
+660f11d8-cc49-51b6-b5be-d7ccb4c94d77,e4b57497-e442-585f-944f-2860eddefd7b,School of Biochemistry &amp; Biotechnology,school of biochemistry &amp; biotechnology,Faculty of Life-Sciences
+bc8189c7-f678-5d4d-9ddc-ae76587c442e,e4b57497-e442-585f-944f-2860eddefd7b,School of Biological Sciences,school of biological sciences,Faculty of Life-Sciences
+7763501f-e921-5793-81f5-451c6c7c945e,e4b57497-e442-585f-944f-2860eddefd7b,Department of Arabic,department of arabic,Faculty of Oriental Learning
+7137702f-82fa-5fdf-9952-7b25edc5a8b9,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Industrial Engineering &amp; Management,institute of industrial engineering &amp; management,Faculty of Quality & Industrial Systems Engineering
+98e8a9e0-236e-5d16-8e2c-a8666ba6b2fc,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Quality &amp; Technology Management,institute of quality &amp; technology management,Faculty of Quality & Industrial Systems Engineering
+c2775e7a-7058-5dc9-8855-a8905d4eb806,e4b57497-e442-585f-944f-2860eddefd7b,Centre for High Energy Physics,centre for high energy physics,Faculty of Science
+daa62504-8fa1-54b9-af34-f69b506065f0,e4b57497-e442-585f-944f-2860eddefd7b,Centre of Excellence in Solid State Physics,centre of excellence in solid state physics,Faculty of Science
+f5ba1e4a-84c1-56e5-8093-b3321e0d72ed,e4b57497-e442-585f-944f-2860eddefd7b,College of Statistical Sciences,college of statistical sciences,Faculty of Science
+ddb8e42b-6cb0-5aa4-b9cb-d690f4dc74df,e4b57497-e442-585f-944f-2860eddefd7b,Department of Physics,department of physics,Faculty of Science
+19101010-d0ef-541f-a5f6-7672e4649b2b,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Mathematics,institute of mathematics,Faculty of Science
+7d890af6-dac0-5bc8-8542-8a564028e8b8,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Space Science,institute of space science,Faculty of Science
+6ab54810-bd6d-5b13-bab1-eba3f82653cc,e4b57497-e442-585f-944f-2860eddefd7b,School of Chemistry,school of chemistry,Faculty of Science
+bfb2239b-0294-52a9-b155-5963b052325c,e4b57497-e442-585f-944f-2860eddefd7b,Department of Architecture,department of architecture,Faculty of Arts and Humanities
+78211f89-4a65-5fd2-96dc-969627d15159,e4b57497-e442-585f-944f-2860eddefd7b,Department of Fine Arts,department of fine arts,Faculty of Arts and Humanities
+91e875a9-b6d4-5246-be74-42b51351e49b,e4b57497-e442-585f-944f-2860eddefd7b,Department of Graphic Arts (Printmaking),department of graphic arts (printmaking),Faculty of Arts and Humanities
+8c624b34-2eea-5cc2-9349-145bd264a434,e4b57497-e442-585f-944f-2860eddefd7b,Department of Graphic Design,department of graphic design,Faculty of Arts and Humanities
+c57b72ea-0d7b-5039-9f08-e0c614f43604,e4b57497-e442-585f-944f-2860eddefd7b,Department of Performing Arts &amp; Musicology,department of performing arts &amp; musicology,Faculty of Arts and Humanities
+9b674d95-ea13-537a-912e-cc59f7177bf9,e4b57497-e442-585f-944f-2860eddefd7b,Department of Sculpture,department of sculpture,Faculty of Arts and Humanities
+bf53ee56-a280-5282-a511-cd2c04614123,e4b57497-e442-585f-944f-2860eddefd7b,Department of Textile Design,department of textile design,Faculty of Arts and Humanities
+881985d8-c760-5f15-adea-057011f055c5,e4b57497-e442-585f-944f-2860eddefd7b,Postgraduate Research Centre of Creative Arts,postgraduate research centre of creative arts,Faculty of Arts and Humanities
+1113299a-3fee-5a9e-91e1-e087e57e26f0,e4b57497-e442-585f-944f-2860eddefd7b,Hailey College of Banking &amp; Finance,hailey college of banking &amp; finance,Faculty of Commerce
+d6674eaa-00bc-5011-bc12-b94c3caf1d03,e4b57497-e442-585f-944f-2860eddefd7b,Department of Computer Science,department of computer science,Faculty of Computing & Information Technology
+6931eae0-49dc-564b-b55c-e24297bf6222,e4b57497-e442-585f-944f-2860eddefd7b,Department of Data Science,department of data science,Faculty of Computing & Information Technology
+91193b36-0791-517c-8df4-b4f3dbc0e5bb,e4b57497-e442-585f-944f-2860eddefd7b,Department of Information Technology,department of information technology,Faculty of Computing & Information Technology
+0a790628-7ed0-59d2-92a4-9498549c1b5d,e4b57497-e442-585f-944f-2860eddefd7b,Department of Software Engineering,department of software engineering,Faculty of Computing & Information Technology
+888cf089-b279-5ef1-9b94-66276248a550,e4b57497-e442-585f-944f-2860eddefd7b,Department of Kashmiriat,department of kashmiriat,Faculty of Oriental Learning
+db73a9f3-3315-54a3-97aa-fa3dba00c77e,e4b57497-e442-585f-944f-2860eddefd7b,Department of Persian,department of persian,Faculty of Oriental Learning
+bfe763b2-257b-598d-bcbd-865701f1c46d,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Punjabi and Cultural Studies,institute of punjabi and cultural studies,Faculty of Oriental Learning
+5e296898-01ce-5fb6-a1c8-a51bbc43f492,e4b57497-e442-585f-944f-2860eddefd7b,Institute of Urdu Language &amp; Literature,institute of urdu language &amp; literature,Faculty of Oriental Learning
+568cdc4a-f06a-5ffc-85a3-7c0ba34a80f8,e4b57497-e442-585f-944f-2860eddefd7b,University Oriental College,university oriental college,Faculty of Oriental Learning
+59a91b64-1dc1-5440-8210-9d12edc366e4,e4b57497-e442-585f-944f-2860eddefd7b,Punjab University College of Pharmacy,punjab university college of pharmacy,Faculty of Pharmacy
+f630ec1f-b682-55da-a36d-a1a991296bf6,e4b57497-e442-585f-944f-2860eddefd7b,Department of English Language &amp; Literature (Gujranwala Campus),department of english language &amp; literature (gujranwala campus),Faculty of Arts and Humanities
+2b60adfa-746c-5845-a85b-d0158d4f6e7e,e4b57497-e442-585f-944f-2860eddefd7b,Department of Business Administration (Gujranwala Campus),department of business administration (gujranwala campus),"Faculty of Business, Economics and Administrative Sciences"
+a7c8d44d-1902-508c-bee5-c2d62f62d975,e4b57497-e442-585f-944f-2860eddefd7b,Department of Banking &amp; Finance (Gujranwala Campus),department of banking &amp; finance (gujranwala campus),Faculty of Commerce
+23440928-37c3-536c-b836-eac1270dc549,e4b57497-e442-585f-944f-2860eddefd7b,Department of Commerce (Gujranwala Campus),department of commerce (gujranwala campus),Faculty of Commerce
+6330828a-51a3-59a1-a42d-c545be6cbd6e,e4b57497-e442-585f-944f-2860eddefd7b,Department of Information Technology (Gujranwala Campus),department of information technology (gujranwala campus),Faculty of Computing & Information Technology
+8e26a73a-d42d-5c17-accb-f97cca3849af,e4b57497-e442-585f-944f-2860eddefd7b,Department of Law (Gujranwala Campus),department of law (gujranwala campus),Faculty of Law
+a98ce10e-4dcf-5010-abc4-1a93100b602c,e4b57497-e442-585f-944f-2860eddefd7b,Department of Business Administration (Jhelum Campus),department of business administration (jhelum campus),"Faculty of Business, Economics and Administrative Sciences"
+0f0b4d45-bf7e-5ff8-af35-7d8e9d7ac27f,e4b57497-e442-585f-944f-2860eddefd7b,Department of Commerce (Jhelum Campus),department of commerce (jhelum campus),Faculty of Commerce
+3470189c-bc5f-5ca7-a9b8-5b6117c1bc45,e4b57497-e442-585f-944f-2860eddefd7b,Department of Computer Science (Jhelum Campus),department of computer science (jhelum campus),Faculty of Computing & Information Technology
+66b84552-90df-55ce-a00a-66b28a054bf1,e4b57497-e442-585f-944f-2860eddefd7b,Department of Law (Jhelum Campus),department of law (jhelum campus),Faculty of Law
+27b8462b-da68-5b56-965d-0643949b6884,e4b57497-e442-585f-944f-2860eddefd7b,Department of Information Technology (Jhelum Campus ),department of information technology (jhelum campus ),Faculty of Science
+c2f4cdd4-b568-594e-aee2-745decc1dc20,e4b57497-e442-585f-944f-2860eddefd7b,Department of Business Administration (Potohar Campus Gujar Khan),department of business administration (potohar campus gujar khan),"Faculty of Business, Economics and Administrative Sciences"
+db631725-22e1-5c2a-ae45-aecf437de73a,e4b57497-e442-585f-944f-2860eddefd7b,Department of Commerce (Potohar Campus Gujar Khan),department of commerce (potohar campus gujar khan),Faculty of Commerce
+8e91f73a-d5a8-5784-8ac2-eb190c9a5327,e4b57497-e442-585f-944f-2860eddefd7b,Department of Information Technology (Potohar Campus Gujar Khan),department of information technology (potohar campus gujar khan),Faculty of Computing & Information Technology
+5196ffb4-ac0b-59b0-a276-a12c4f5bda63,e4b57497-e442-585f-944f-2860eddefd7b,Department of Law (Potohar Campus Gujar Khan),department of law (potohar campus gujar khan),Faculty of Law
+44f9dc3c-c965-5ef0-a4a3-28b8c7edd231,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Chemistry,department of chemistry,Faculty of Natural Sciences
+1b5bc9fc-1e7f-5f43-8ebf-ae23ed7975c3,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Computer Sciences,department of computer sciences,Faculty of Natural Sciences
+6380eabd-d1e4-59a6-9c0f-2331bcb0b4f3,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Electronics,department of electronics,Faculty of Natural Sciences
+68f2704b-7323-553d-9ccd-3ec975fec9a5,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Earth Sciences,department of earth sciences,Faculty of Natural Sciences
+a56d9aa4-17e5-5869-9efe-f0ff16cbd940,6fcfc0cd-464a-5637-a069-263da43397ce,Institute of Information Technology (IIT),institute of information technology (iit),Faculty of Natural Sciences
+544c5a14-1a7f-59de-bd0e-d9f52e595d1a,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Mathematics,department of mathematics,Faculty of Natural Sciences
+fa748495-8838-5235-8a5d-9cff5120aaac,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Physics,department of physics,Faculty of Natural Sciences
+93f7256f-f31d-5e17-bad5-413e717726fe,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Statistics,department of statistics,Faculty of Natural Sciences
+bb4969db-646e-5659-963a-fc853f699f65,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Biochemistry,department of biochemistry,Faculty of Biological Sciences
+a4271043-82e9-5336-8086-65dbea9a276e,6fcfc0cd-464a-5637-a069-263da43397ce,National Centre for Bioinformatics (NCB),national centre for bioinformatics (ncb),Faculty of Biological Sciences
+21eaf09c-38b3-515c-a50f-7fbfc19c4476,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Biotechnology,department of biotechnology,Faculty of Biological Sciences
+1b903b22-f889-5a07-af0e-f20050d3f007,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Plant Sciences,department of plant sciences,Faculty of Biological Sciences
+84d9fbdb-964e-58c2-bbb9-57d4ea6a32f0,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Environmental Sciences,department of environmental sciences,Faculty of Biological Sciences
+8fb43ffe-5be8-5ab5-b87d-88eb37927d63,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Microbiology,department of microbiology,Faculty of Biological Sciences
+4ee0fe03-eabe-52e2-b067-39a677460f32,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Pharmacy,department of pharmacy,Faculty of Biological Sciences
+e5303f35-6cd3-548e-8e59-ea042bb09976,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Zoology,department of zoology,Faculty of Biological Sciences
+cf1e1e32-6445-5f96-b628-787a7b22db92,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Anthropology,department of anthropology,Faculty of Social Sciences
+65679831-3793-540e-9999-e392b5d8284f,6fcfc0cd-464a-5637-a069-263da43397ce,Faculty of Social Sciences,faculty of social sciences,Faculty of Social Sciences
+19040a0c-a956-523c-8425-7ca4b110bfaf,6fcfc0cd-464a-5637-a069-263da43397ce,Taxila Institute of Asian Civilizations (TIAC),taxila institute of asian civilizations (tiac),Faculty of Social Sciences
+9e48d8f6-fddd-5f6e-98b0-e65944615e32,6fcfc0cd-464a-5637-a069-263da43397ce,Quaid-i-Azam School of Management Sciences (QASMS),quaid-i-azam school of management sciences (qasms),Faculty of Social Sciences
+1219d9c5-3826-5677-bb6b-29fb73fa9664,6fcfc0cd-464a-5637-a069-263da43397ce,Department of Defence & Strategic Studies,department of defence & strategic studies,Faculty of Social Sciences
+596378e5-833b-50af-8439-4c5737556340,6fcfc0cd-464a-5637-a069-263da43397ce,School of Economics,school of economics,Faculty of Social Sciences
+40ed34f8-30c9-53c4-8555-d3ed76325132,6fcfc0cd-464a-5637-a069-263da43397ce,Department of English,department of english,Faculty of Social Sciences
+66ebd8fd-131f-57cf-982b-712935e68819,6fcfc0cd-464a-5637-a069-263da43397ce,Department of History,department of history,Faculty of Social Sciences
+6922191b-0304-505b-b923-4d25b25c7136,6fcfc0cd-464a-5637-a069-263da43397ce,School of Politics and International Relations (SPIR),school of politics and international relations (spir),Faculty of Social Sciences
+6199b300-2efa-5247-a5a2-ebe030b1f674,6fcfc0cd-464a-5637-a069-263da43397ce,National Institute of Pakistan Studies (NIPS),national institute of pakistan studies (nips),Faculty of Social Sciences
+aaf6c7d1-0c7b-5e02-b3cf-259b139cff1c,6fcfc0cd-464a-5637-a069-263da43397ce,National Institute of Psychology (NIP),national institute of psychology (nip),Faculty of Social Sciences
+87a6bd66-2027-5d3e-99ab-cdf3b5a369cb,6fcfc0cd-464a-5637-a069-263da43397ce,School of Sociology,school of sociology,Faculty of Social Sciences
+de5e8cf4-6e0b-534f-a669-08a1323647d3,6fcfc0cd-464a-5637-a069-263da43397ce,School of Sociology / Social Sciences,school of sociology / social sciences,Faculty of Social Sciences
+9f7de01c-29d0-5368-b8e2-bfe6f750bc6e,6fcfc0cd-464a-5637-a069-263da43397ce,Centre of Excellence in Gender Studies (CEGS),centre of excellence in gender studies (cegs),Faculty of Social Sciences
+bf64e12c-ef6d-5858-ab07-d8688a657c2d,6fcfc0cd-464a-5637-a069-263da43397ce,School of Law,school of law,Faculty of Social Sciences
+cead644d-1b38-5d64-a7c4-f5af8c65f849,6fcfc0cd-464a-5637-a069-263da43397ce,ODL & Institute of Information Technology,odl & institute of information technology,Directorate of Online & Distance Learning / IIT
+1e9d142d-8546-5c54-b318-01c5eff8e0c7,6fcfc0cd-464a-5637-a069-263da43397ce,Area Study Centre (ASC),area study centre (asc),Faculty of Social Sciences
+570f6eda-624f-53c5-ac95-1c10840ef785,6fcfc0cd-464a-5637-a069-263da43397ce,School of Politics & International Relations (SPIR),school of politics & international relations (spir),Faculty of Social Sciences
+ed09558a-d3ba-5903-aa86-582d828b1c99,6fcfc0cd-464a-5637-a069-263da43397ce,National Institute of Historical & Cultural Research (NIHCR),national institute of historical & cultural research (nihcr),Faculty of Social Sciences
+425e142e-3464-589e-a979-8da70b9b0c4b,6fcfc0cd-464a-5637-a069-263da43397ce,NIISS,niiss,Faculty of Social Sciences
+7b5da098-27a4-5bad-8845-3956f2baa16d,b5550ead-b1c3-583f-8749-3df7691c6e12,"Riphah School of Computing & Innovation (RSCI), Riphah Institute of Informatics (RII)","riphah school of computing & innovation (rsci), riphah institute of informatics (rii)",Faculty of Computing (FC)
+384ac39f-0113-5dac-ab74-d13c3adb8d9c,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Academy of Research & Education (RARE),riphah academy of research & education (rare),Riphah Academy of Research & Education (RARE)
+97997f2d-84ec-5d20-8c5e-dce96d57be5b,b5550ead-b1c3-583f-8749-3df7691c6e12,"Riphah Institute of Informatics (RII), Riphah School of Computing & Innovation (RSCI)","riphah institute of informatics (rii), riphah school of computing & innovation (rsci)",Faculty of Computing (FC)
+f80cda06-d204-58cd-8af2-c24fd368f3af,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Informatics (RII),riphah institute of informatics (rii),Faculty of Computing (FC)
+bec4e47e-77ed-5ed3-97fe-28c1a201936e,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah School of Computing & Innovation (RSCI),riphah school of computing & innovation (rsci),Faculty of Computing (FC)
+5fbf9779-6abb-5a3f-b188-1cabca4822e5,b5550ead-b1c3-583f-8749-3df7691c6e12,"Riphah School of Computing & Innovation (RSCI), Riphah Institute of Systems Engineering (RISE)","riphah school of computing & innovation (rsci), riphah institute of systems engineering (rise)",Faculty of Computing (FC)
+dc6d6116-3140-51ac-b27d-88d4813d5c9f,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Systems Engineering (RISE),riphah institute of systems engineering (rise),Faculty of Computing (FC)
+e6efa264-ed09-5f82-9ce3-36aab0c23b39,b5550ead-b1c3-583f-8749-3df7691c6e12,"Riphah Institute of Informatics (RII), Riphah Institute of Systems Engineering (RISE), Riphah School of Computing & Innovation (RSCI)","riphah institute of informatics (rii), riphah institute of systems engineering (rise), riphah school of computing & innovation (rsci)",Faculty of Computing (FC)
+364881d5-f9c2-5db8-a953-52b4fbd4e6bf,b5550ead-b1c3-583f-8749-3df7691c6e12,"Islamic International Engineering College (IIEC), Riphah College of Science and Technology (RCST)","islamic international engineering college (iiec), riphah college of science and technology (rcst)",Faculty of Engineering & Applied Science (FEAS)
+b8b0daf4-46c2-5640-b3a8-c67e6fc8328f,b5550ead-b1c3-583f-8749-3df7691c6e12,Islamic International Engineering College (IIEC),islamic international engineering college (iiec),Faculty of Engineering & Applied Science (FEAS)
+22bc662b-2e06-566b-839a-9bcde51a4cd5,b5550ead-b1c3-583f-8749-3df7691c6e12,"Riphah School of Leadership (RSL), Riphah School of Business and Management (RSBM)","riphah school of leadership (rsl), riphah school of business and management (rsbm)",Faculty of Management Sciences (FMS)
+6565cdf5-5091-50d7-9567-ce0bac63cfd1,b5550ead-b1c3-583f-8749-3df7691c6e12,"Department of Basic Sciences (DBS), Riphah Institute of Computing and Applied Sciences (RICAS)","department of basic sciences (dbs), riphah institute of computing and applied sciences (ricas)",Faculty of Engineering & Applied Science (FEAS)
+e92166d4-1a81-5dfc-b2de-99add6831128,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah College of Veterinary Sciences (RCVetS),riphah college of veterinary sciences (rcvets),Faculty of Veterinary Sciences (FVS)
+c530477f-42d2-59aa-a04f-756dd1c79c09,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah School of Leadership (RSL),riphah school of leadership (rsl),Faculty of Management Sciences (FMS)
+1eb9a127-042b-5789-b98f-9b64ad7b82da,b5550ead-b1c3-583f-8749-3df7691c6e12,"Department of Basic Sciences (DBS), Riphah College of Science and Technology (RCST)","department of basic sciences (dbs), riphah college of science and technology (rcst)",Faculty of Engineering & Applied Science (FEAS)
+3be88a85-9a15-550d-9f56-2b0152f2b505,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah School of Business and Management (RSBM),riphah school of business and management (rsbm),Faculty of Management Sciences (FMS)
+c2a0f004-7213-537c-a5bc-530941d6c46b,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah College of Rehabilitation and Allied Health Sciences (RCRAHS),riphah college of rehabilitation and allied health sciences (rcrahs),Faculty of Rehabilitation & Allied Health Sciences (FRAHS)
+a2ae929c-381e-5ee5-9ad7-54d39df8057a,b5550ead-b1c3-583f-8749-3df7691c6e12,Islamic International Medical College (IIMC),islamic international medical college (iimc),Faculty of Health & Medical Sciences (FHMS)
+ce7973a5-138b-5dcf-9446-65bd64300bff,b5550ead-b1c3-583f-8749-3df7691c6e12,Department of Islamic Studies (DIS),department of islamic studies (dis),Faculty of Social Sciences & Humanities (FSSH)
+fc1c6271-8ca8-5c49-9416-1c00a4476e3b,b5550ead-b1c3-583f-8749-3df7691c6e12,"Department of English Linguistics and Literature (DELL), Department of Social Sciences - English (DSS-ENG)","department of english linguistics and literature (dell), department of social sciences - english (dss-eng)",Faculty of Social Sciences & Humanities (FSSH)
+e4f42ca2-54c9-5aca-b2a1-b3fc24bb9acd,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Public Policy (RIPP),riphah institute of public policy (ripp),Faculty of Social Sciences & Humanities (FSSH)
+6ebb9b2b-f29f-5aa1-b93f-502c80c7b297,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Media Sciences (RIMS),riphah institute of media sciences (rims),Faculty of Social Sciences & Humanities (FSSH)
+a4774fd2-6bce-5460-9fe5-6297d8d30cf4,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Hospitality & Culinary Arts (RIHCA),riphah institute of hospitality & culinary arts (rihca),Faculty of Management Sciences (FMS)
+72bdef3a-da8c-5e0a-9d2a-349894671c4b,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Lifestyle Medicine (RILM),riphah institute of lifestyle medicine (rilm),Faculty of Health & Medical Sciences (FHMS)
+a7310b41-909b-5ab2-82ce-ed7d07e6b872,b5550ead-b1c3-583f-8749-3df7691c6e12,Islamic International Dental College (IIDC),islamic international dental college (iidc),Faculty of Health & Medical Sciences (FHMS)
+b1854133-d410-5389-88c4-4307dfc91806,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Language & Literature (RILL),riphah institute of language & literature (rill),Faculty of Social Sciences & Humanities (FSSH)
+081caea1-db86-58a6-b6b8-742564e117ee,b5550ead-b1c3-583f-8749-3df7691c6e12,Department of English Linguistics and Literature (DELL),department of english linguistics and literature (dell),Faculty of Social Sciences & Humanities (FSSH)
+3537df33-33a3-597c-9fa3-443268871143,b5550ead-b1c3-583f-8749-3df7691c6e12,"Department of Psychology (DP), Riphah Institute of Clinical and Professional Psychology (RICPP)","department of psychology (dp), riphah institute of clinical and professional psychology (ricpp)",Faculty of Social Sciences & Humanities (FSSH)
+d23482ea-c40f-5f46-8a68-344a5103d198,b5550ead-b1c3-583f-8749-3df7691c6e12,"Department of Psychology (DP), Riphah Institute of Clinical and Professional Psychology (RICPP), Department of Social Sciences - Psychology (DSS-PSY)","department of psychology (dp), riphah institute of clinical and professional psychology (ricpp), department of social sciences - psychology (dss-psy)",Faculty of Social Sciences & Humanities (FSSH)
+d213230f-372d-514c-b0eb-632b50fd3132,b5550ead-b1c3-583f-8749-3df7691c6e12,Department of Psychology (DP),department of psychology (dp),Faculty of Social Sciences & Humanities (FSSH)
+5fb5eabc-439f-5582-9f88-1e30d59b5b1c,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Clinical and Professional Psychology (RICPP),riphah institute of clinical and professional psychology (ricpp),Faculty of Social Sciences & Humanities (FSSH)
+94a880ec-ac81-5780-ac76-95193447bfc1,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Pharmaceutical Sciences (RIPS),riphah institute of pharmaceutical sciences (rips),Faculty of Pharmaceutical Sciences (FPS)
+a4c36927-a68a-5972-89ab-054edbcdf0f1,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah College of Nursing (RCN),riphah college of nursing (rcn),Faculty of Health & Medical Sciences (FHMS)
+778d63f4-acd0-5c25-a2cd-292fc62eda13,b5550ead-b1c3-583f-8749-3df7691c6e12,Northern Consortium UK (NCUK),northern consortium uk (ncuk),Northern Consortium UK (NCUK)
+bf9cc37e-7f96-5e8d-83e8-8a0f2673aba5,b5550ead-b1c3-583f-8749-3df7691c6e12,Women Wellbeing Program (WWP),women wellbeing program (wwp),Women Wellbeing Program (WWP)
+81d60898-d4d0-51a6-bbd9-bf4a513b8f04,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah Institute of Assessment (RIA),riphah institute of assessment (ria),Riphah Institute of Assessment (RIA)
+77cf184e-bc3a-5faf-bdd3-d780511b27d8,b5550ead-b1c3-583f-8749-3df7691c6e12,Department of Basic Sciences (DBS),department of basic sciences (dbs),Faculty of Engineering & Applied Science (FEAS)
+5306aa32-7f8e-5fef-977e-414476673da7,b5550ead-b1c3-583f-8749-3df7691c6e12,Department of Social Sciences - Psychology (DSS-PSY),department of social sciences - psychology (dss-psy),Faculty of Social Sciences & Humanities (FSSH)
+39b32872-ecc5-51ca-96f9-5b7bedc101dd,b5550ead-b1c3-583f-8749-3df7691c6e12,Riphah College of Science and Technology (RCST),riphah college of science and technology (rcst),Faculty of Engineering & Applied Science (FEAS)
+dcc34ea9-380e-54b6-b1fa-a235a6f0c98a,321f809d-5cf8-50f7-ac90-52182e096556,Department of Biochemistry,department of biochemistry,Faculty of Biological Sciences
+47852e5a-9004-5631-b547-e83e461ce702,321f809d-5cf8-50f7-ac90-52182e096556,Department of Botany,department of botany,Faculty of Biological Sciences
+81b8f3b7-10c3-56ae-af00-c9c39d64c03d,321f809d-5cf8-50f7-ac90-52182e096556,Department of Food and Nutrition,department of food and nutrition,Faculty of Biological Sciences
+c58807cc-b298-5258-ae6c-c5955902eaf0,321f809d-5cf8-50f7-ac90-52182e096556,Department of Molecular Biology,department of molecular biology,Faculty of Biological Sciences
+a657cca2-cddf-5706-91c6-a2b49aa99be9,321f809d-5cf8-50f7-ac90-52182e096556,Department of Bio-Informatics,department of bio-informatics,Faculty of Biological Sciences
+cdbf24b1-f750-5f17-b794-f736731e4722,321f809d-5cf8-50f7-ac90-52182e096556,Department of Bio-Technology,department of bio-technology,Faculty of Biological Sciences
+a696e376-4a1b-5477-bf64-8dc03f3be963,321f809d-5cf8-50f7-ac90-52182e096556,Unlisted on Dept Nav (Fall 2026 Notice),unlisted on dept nav (fall 2026 notice),Faculty of Biological Sciences
+c3c8e908-4585-58bb-a9c9-c7b5f861d87f,321f809d-5cf8-50f7-ac90-52182e096556,Department of Microbiology,department of microbiology,Faculty of Biological Sciences
+47bff9b8-c7af-5c6d-9509-7f56358a2854,321f809d-5cf8-50f7-ac90-52182e096556,Department of Zoology,department of zoology,Faculty of Biological Sciences
+90e2339c-402b-57cf-a626-95256ffbcbee,321f809d-5cf8-50f7-ac90-52182e096556,Department of Chemistry,department of chemistry,Faculty of Physical & Numerical Sciences
+9c8e1c0f-9383-5fe5-b00b-3314b4ab914d,321f809d-5cf8-50f7-ac90-52182e096556,Department of Computer Science,department of computer science,Faculty of Physical & Numerical Sciences
+077e7c6c-f5c2-544a-b894-4a564d23c989,321f809d-5cf8-50f7-ac90-52182e096556,Department of Geography,department of geography,Faculty of Physical & Numerical Sciences
+3a12183e-183d-5078-9fde-eb7db2c15342,321f809d-5cf8-50f7-ac90-52182e096556,Department of Mathematics,department of mathematics,Faculty of Physical & Numerical Sciences
+ec2d1566-ac5f-5ca0-be69-7cc57425f9e0,321f809d-5cf8-50f7-ac90-52182e096556,Department of Physics,department of physics,Faculty of Physical & Numerical Sciences
+95d6eb7f-504b-5ea9-8755-bec495ecb781,321f809d-5cf8-50f7-ac90-52182e096556,Department of Statistics,department of statistics,Faculty of Physical & Numerical Sciences
+c03f8fd7-8f09-5baa-9613-7030471ba2fa,321f809d-5cf8-50f7-ac90-52182e096556,Department of Economics,department of economics,Faculty of Social Sciences
+09ca7b45-9205-5536-9e2f-2b5b5e1cda60,321f809d-5cf8-50f7-ac90-52182e096556,Department of Education,department of education,Faculty of Social Sciences
+22a57cfe-b8fa-513c-89d0-8ce0459f4db3,321f809d-5cf8-50f7-ac90-52182e096556,Department of Law,department of law,Faculty of Social Sciences
+23bd8d2a-0543-5044-9f08-d3a65eae18f3,321f809d-5cf8-50f7-ac90-52182e096556,Department of Management Sciences,department of management sciences,Faculty of Social Sciences
+a49487db-2241-53f6-81cb-c53c1aa64ad2,321f809d-5cf8-50f7-ac90-52182e096556,Department of Political Science,department of political science,Faculty of Social Sciences
+a2b0b0b6-4efb-5422-8453-f6eb46783b38,321f809d-5cf8-50f7-ac90-52182e096556,Department of Psychology,department of psychology,Faculty of Social Sciences
+33a569ed-2ffc-5429-8ce1-037d01aa6ac5,321f809d-5cf8-50f7-ac90-52182e096556,Department of Art & Design,department of art & design,Faculty of Arts and Humanities
+077aad2a-f2fc-5372-97fe-46bb146be3ac,321f809d-5cf8-50f7-ac90-52182e096556,Department of English Language & Literature,department of english language & literature,Faculty of Arts and Humanities
+9cd7c2fb-9069-56a8-a92f-4e843e1b8304,321f809d-5cf8-50f7-ac90-52182e096556,Department of Health & Physical Education,department of health & physical education,Faculty of Arts and Humanities
+9ac989a9-5283-5faf-91ae-60ac2134f925,321f809d-5cf8-50f7-ac90-52182e096556,Department of History and Pakistan Studies,department of history and pakistan studies,Faculty of Arts and Humanities
+de259ef2-e40d-51bc-be62-a2a57a295062,321f809d-5cf8-50f7-ac90-52182e096556,Department of Islamiyat,department of islamiyat,Faculty of Arts and Humanities
+c41085e4-1515-54cb-bc8b-30f63b038f98,321f809d-5cf8-50f7-ac90-52182e096556,Department of Urdu,department of urdu,Faculty of Arts and Humanities
+965a6df4-754e-565b-8540-129c5472ef52,321f809d-5cf8-50f7-ac90-52182e096556,Department of Women Development Centre,department of women development centre,Faculty of Sciences / Social Sciences
+e85755fd-23fb-5d4b-87da-ab6bde865556,321f809d-5cf8-50f7-ac90-52182e096556,Economics/Maths/Psychology/Islamiyat/Physics,economics/maths/psychology/islamiyat/physics,Multiple
+200b4d1a-cc0b-5454-9ff9-cfb0cdd9c37b,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Architectural Engineering & Design,architectural engineering & design,
+ad5b6977-1c6a-5d2d-a0d1-ec5055045d70,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Architecture,architecture,
+57001458-cf21-5a0b-ac0d-f9b4578f686e,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Civil Engineering,civil engineering,
+ab028eae-2123-531f-8943-f900931f20eb,3f29d034-a1b0-5fa5-9850-cd272f6aa462,City And Regional Planning,city and regional planning,
+66da460c-92ee-52a8-b98e-f68e9b465e07,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Science,computer science,
+49e4cf0b-f59a-5dd6-9aed-188fd19af7b4,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Engineering,computer engineering,
+428dfdcd-eaf9-5c29-974f-12bc2444b73d,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Electrical Engineering,electrical engineering,
+92de6762-c3a0-5a09-adff-0b714e781850,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Geological Engineering,geological engineering,
+48a32a63-7778-59b9-a4c1-72532619b00f,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Institute of Business & Management,institute of business & management,
+ed62890d-ae14-5f9e-9877-f77651856056,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Institute of Environmental Engineering and Research,institute of environmental engineering and research,
+69535958-f7b4-5f04-a744-8d41c57fa2ed,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Industrial & Manufacturing Engineering,industrial & manufacturing engineering,
+9be6d8d9-770e-570d-83b7-254bc21ee270,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mechanical Engineering,mechanical engineering,
+d5e393c0-ca9a-5cb2-be9e-aae038a7631c,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mechatronics & Control Engineering,mechatronics & control engineering,
+a2e21a2a-1934-54aa-a152-b02c0b0eb01c,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mining Engineering,mining engineering,
+4899bf7d-30a7-5f86-9e63-3e797a7be050,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Metallurgical & Materials Engineering,metallurgical & materials engineering,
+ab7caace-3bf7-5a42-ab70-cedd203abd62,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Petroleum & Gas Engineering,petroleum & gas engineering,
+30998449-fa2d-5feb-9cb9-567da0210939,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Product and Industrial Design,product and industrial design,
+28eac061-ab73-5a73-aae5-7a52cf041c11,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Polymer & Process Engineering,polymer & process engineering,
+422ba2fa-1e20-5039-b775-616d483d959b,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Transportation Engineering and Management,transportation engineering and management,
+b4e1c1a1-b384-5dc3-90a3-371833260fb5,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Chemical, Polymer and Composite Materials Engineering (FSD Campus)","chemical, polymer and composite materials engineering (fsd campus)",
+3ccfe5b5-4498-5ba7-8b74-210b3b592d03,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Electrical, Electronics and Telecommunication Engineering (FSD Campus)","electrical, electronics and telecommunication engineering (fsd campus)",
+51a29662-ef7d-5a80-88cb-5feede8de6c5,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Chemical Polymer & Composite Material Engineering (New Campus),chemical polymer & composite material engineering (new campus),
+0ce7f6f6-7f0d-5249-a7b4-90f9dd1ba379,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Mechanical, Mechatronics and Manufacturing Engineering (New Campus)","mechanical, mechatronics and manufacturing engineering (new campus)",
+a656bd9f-89f7-51c8-8894-4c0d2f6381e4,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Chemical Engineering,chemical engineering,
+b96afdcb-081b-550a-ad63-b3b245450cc0,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Electrical Engineering NWL,electrical engineering nwl,
+35d39c83-5753-55af-bd1f-14d7189ad499,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mechanical Engineering NWL,mechanical engineering nwl,
+809701ce-97c5-56e8-b9ae-07d210f48316,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Electrical Engineering RCET,electrical engineering rcet,
+0fcb7134-9bf8-5c7e-a4f7-5f9bac4c1188,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Science - RCET,computer science - rcet,
+c4cccfc0-0471-5f60-8b39-bd341be36149,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Biomedical Engineering (NewCampus),biomedical engineering (newcampus),
+58188929-87ba-521c-894f-5c5eb0fca343,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Automotive Engineering Centre,automotive engineering centre,
+073e63c1-7a1c-56cb-a03e-06a8a1f15fdb,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Institute of Data Science,institute of data science,
+c8764075-6ebc-54a1-acc6-1fa6ab3895af,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Chemistry,chemistry,
+e6c23ffa-b821-594b-9647-89d9a999bc2f,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mathematics,mathematics,
+ea81fc25-8e84-5f61-a694-053b0faa1919,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Physics,physics,
+c192f0c0-4a2d-58ed-9e5e-7e64f5de0110,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Science (FSD Campus),computer science (fsd campus),
+3fddf4a0-ae2c-5f83-8b83-3874ec3875bf,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Institute of ML, AI and Cyber Security (KSK)","institute of ml, ai and cyber security (ksk)",
+b0bebcc0-d9b4-5f60-9b3b-2cf758b98a89,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Science (New Campus),computer science (new campus),
+fcec18f7-002f-503e-98c8-d66e49da80ab,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"institute of AI, ML and Cyber Security (Model Town)","institute of ai, ml and cyber security (model town)",
+53a42bff-3a95-518f-968f-c1ac6387510e,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Electrical, Electronics and Telecommunication Engineering (New Campus)","electrical, electronics and telecommunication engineering (new campus)",
+f05315d0-c674-5c64-8522-4030b108ed6c,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Energy Engineering (New Campus),energy engineering (new campus),
+68726865-c90d-5d11-a257-b74732addd1f,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Food Engineering and Biotechnology (New Campus),food engineering and biotechnology (new campus),
+db3ec7db-7530-5486-94d3-510f1de35027,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Management Sciences (New Campus),management sciences (new campus),
+af37fe50-2bbe-55e7-8926-6a322f440b55,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Natural Sciences & Humanities (New Campus),natural sciences & humanities (new campus),
+f4bece72-2005-51c5-88ef-d5572ccad68e,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Textile Engineering (FSD Campus),textile engineering (fsd campus),
+e62ae075-8bca-50db-98ec-0935cf40bbc7,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Basic Sciences and Humanities (FSD Campus),basic sciences and humanities (fsd campus),
+0b5b67a0-39e8-501b-81d5-ad5442b68310,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Industrial and Manufacturing Engineering. RCET,industrial and manufacturing engineering. rcet,
+0a8e67e7-e264-5f31-99f5-29aee12abbe6,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Mechanical Engineering RCET,mechanical engineering rcet,
+00d0d090-2942-5b72-8c95-9a819f3cea75,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Natural Sciences & Humanities RCET,natural sciences & humanities rcet,
+80f37da1-dcae-5ddd-a824-2a9305d31d0d,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Civil NWL,civil nwl,
+69a9ab8a-feec-5f4f-8566-31a9580ab32c,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Bio Medical Engineering NWL,bio medical engineering nwl,
+a94cbde9-136a-5ae9-9450-6b1291d78c3d,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Computer Science and Engineering NWL,computer science and engineering nwl,
+e7381a2e-c4bc-5fc9-ab95-792c675fa4fb,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Department of Basic Sciences & Humanities (NWL Campus),department of basic sciences & humanities (nwl campus),
+5083b81d-9f8b-5c38-9096-62890b257407,3f29d034-a1b0-5fa5-9850-cd272f6aa462,Islamic Studies,islamic studies,
+913f7f1e-f317-596d-adbe-d580608bb5ce,3f29d034-a1b0-5fa5-9850-cd272f6aa462,"Humanities, Social Sciences and Modern Languages","humanities, social sciences and modern languages",
+80a8084a-2b57-5d6a-b772-7cf57d1962ec,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Civil Engineering,department of civil engineering,"Faculty of Civil, Agricultural and Mining Engineering"
+6985d6e3-52bf-5c7e-ae08-996c5df9af26,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Civil Engineering (Bannu),department of civil engineering (bannu),"Faculty of Civil, Agricultural and Mining Engineering"
+36f49f39-5e48-5dcf-81d4-ba2e16050278,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Civil Engineering (Nowshera),department of civil engineering (nowshera),"Faculty of Civil, Agricultural and Mining Engineering"
+4574538d-25cd-57b1-910a-81576fa95e7b,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Agricultural Engineering,department of agricultural engineering,"Faculty of Civil, Agricultural and Mining Engineering"
+d3973f89-85af-59ce-93f3-db02c0223ac8,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Mining Engineering,department of mining engineering,"Faculty of Civil, Agricultural and Mining Engineering"
+cb126d1b-2461-5d18-b269-279a36b964fc,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Electrical Engineering,department of electrical engineering,Faculty of Electrical and Computer Engineering
+009b2e9c-8886-5303-8cb8-970a3ab12702,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Electrical Engineering (Bannu),department of electrical engineering (bannu),Faculty of Electrical and Computer Engineering
+1094f159-6fc0-57cc-9157-ca5d59680217,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Electrical Engineering (Nowshera),department of electrical engineering (nowshera),Faculty of Electrical and Computer Engineering
+2af08351-41ae-591d-ae60-b0023f224111,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Electronics Engineering (Abbottabad),department of electronics engineering (abbottabad),Faculty of Electrical and Computer Engineering
+7740819e-4d97-5f59-a017-52846cae847d,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Computer Systems Engineering,department of computer systems engineering,Faculty of Electrical and Computer Engineering
+d07d31d4-40db-5d8e-a390-31a7a9d425ed,ab9debd3-860b-553c-b455-b4b9413a10e1,Software Engineering Program (under Computer Systems Engg),software engineering program (under computer systems engg),Faculty of Electrical and Computer Engineering
+ae81c760-e777-57c6-a743-265412e8e639,ab9debd3-860b-553c-b455-b4b9413a10e1,Software Engineering Program (under Electronics Engg),software engineering program (under electronics engg),Faculty of Electrical and Computer Engineering
+05419b0b-1d9f-58fd-b5d4-564586ae4cc9,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Mechanical Engineering,department of mechanical engineering,"Faculty of Mechanical, Chemical and Industrial Engineering"
+21d574c6-343f-5c77-9f9a-268be5d595df,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Mechanical Engineering (Nowshera),department of mechanical engineering (nowshera),"Faculty of Mechanical, Chemical and Industrial Engineering"
+8bbdf13f-176b-5add-aca7-14c9e58337ae,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Mechatronics Engineering,department of mechatronics engineering,"Faculty of Mechanical, Chemical and Industrial Engineering"
+259fe3a6-ecbf-5c68-9744-46b3b5993fc9,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Chemical Engineering,department of chemical engineering,"Faculty of Mechanical, Chemical and Industrial Engineering"
+cd985247-74fc-5eff-8169-96a2719b20a0,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Industrial Engineering,department of industrial engineering,"Faculty of Mechanical, Chemical and Industrial Engineering"
+cff90afa-620d-5308-a429-ce7261cafc1f,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Industrial Engineering (Nowshera),department of industrial engineering (nowshera),"Faculty of Mechanical, Chemical and Industrial Engineering"
+521b0787-37e0-56bb-8e48-46b1ae52aaba,ab9debd3-860b-553c-b455-b4b9413a10e1,U.S.-Pakistan Center for Advanced Studies in Energy (USPCAS-E),u.s.-pakistan center for advanced studies in energy (uspcas-e),"Faculty of Mechanical, Chemical and Industrial Engineering"
+9559afc4-84ea-5c7c-9346-704d7eb8ed74,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Computer Science,department of computer science,Faculty of Electrical and Computer Engineering
+70ab8b2a-90b4-58f1-be9f-a2f267fc5553,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Computer Science (Nowshera),department of computer science (nowshera),Faculty of Electrical and Computer Engineering
+0def61b5-fbc3-50f9-af5b-6a2ec058f07c,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Computer Science (Abbottabad),department of computer science (abbottabad),Faculty of Electrical and Computer Engineering
+5128fc9e-1552-5cc6-8630-4e49b3d28678,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Computer Science (Bannu),department of computer science (bannu),Faculty of Electrical and Computer Engineering
+604228fa-d321-587f-b078-f2c465533a12,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Architecture (Abbottabad),department of architecture (abbottabad),"Faculty of Architecture, Allied Sciences and Humanities"
+b0c19fb3-d805-5c22-80b9-e511f74abb6d,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Architecture (Peshawar),department of architecture (peshawar),"Faculty of Architecture, Allied Sciences and Humanities"
+1baaa562-54e2-516a-916b-eca4a0c0d17a,ab9debd3-860b-553c-b455-b4b9413a10e1,Department of Basic Sciences and Islamiat,department of basic sciences and islamiat,"Faculty of Architecture, Allied Sciences and Humanities"
+5a25ac67-a59b-559b-9431-fa40024f0c61,ab9debd3-860b-553c-b455-b4b9413a10e1,National Institute of Urban Infrastructure Planning (NIUIP),national institute of urban infrastructure planning (niuip),"Faculty of Civil, Agricultural and Mining Engineering"
+3bd69dfb-b6ab-55b0-b877-2bf483402c93,ab9debd3-860b-553c-b455-b4b9413a10e1,US-Pakistan Center for Advanced Studies in Energy (USPCAS-E),us-pakistan center for advanced studies in energy (uspcas-e),"Faculty of Mechanical, Chemical and Industrial Engineering"

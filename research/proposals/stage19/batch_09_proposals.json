@@ -1,0 +1,2265 @@
+{
+  "batch_number": 9,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "1f0d47c7-9d78-55eb-b300-0d8ddd2d4140",
+      "directory_index": 84,
+      "canonical_name": "Institute of Space Technology",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.ist.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ist.edu.pk/",
+      "homepage_title": "Institute of Space Technology",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "f6d2f2a7-4127-5262-bea2-5dbf1f1d2266",
+      "directory_index": 85,
+      "canonical_name": "International Institute of Science, Arts and Technology, Gujranwala",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Gujranwala",
+      "configured_url": "https://www.iisat.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.iisat.edu.pk",
+      "homepage_title": "IISAT",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "48a65072-8a8a-5a10-8343-e99914c5f47d",
+      "directory_index": 86,
+      "canonical_name": "International Islamic University",
+      "sector": "public",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "http://www.iiu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.iiu.edu.pk/",
+      "homepage_title": "International Islamic University Islamabad \u2013 University website",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admission.iiu.edu.pk/",
+          "http_status": 200,
+          "title": "IIUI Admission"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.iiu.edu.pk/about-iiu/female-campus/",
+          "http_status": 200,
+          "title": "Female Campus \u2013 International Islamic University Islamabad"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.iiu.edu.pk/academic-wing/",
+          "http_status": 200,
+          "title": "Academic Wing \u2013 International Islamic University Islamabad"
+        },
+        {
+          "category": "fees",
+          "url": "https://dashboard.iiu.edu.pk/login",
+          "http_status": 200,
+          "title": "IIU Dashboard"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.iiu.edu.pk/iiu-scholarships/",
+          "http_status": 200,
+          "title": "Scholarships \u2013 International Islamic University Islamabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (All BS & LLB (Hons)) 4 & 5 years - Undergraduate",
+          "level": "professional",
+          "source_url": "https://admission.iiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA/BS(Lateral Entry) 2 years",
+          "level": "undergraduate",
+          "source_url": "https://admission.iiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/LLM/PMDC/MBA 2 years",
+          "level": "postgraduate",
+          "source_url": "https://admission.iiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD 3 years",
+          "level": "doctoral",
+          "source_url": "https://admission.iiu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Nosheen Syed",
+          "level": "undergraduate",
+          "source_url": "https://www.iiu.edu.pk/academic-wing/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Madiha Akram",
+          "level": "undergraduate",
+          "source_url": "https://www.iiu.edu.pk/academic-wing/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Samina Bilal",
+          "level": "undergraduate",
+          "source_url": "https://www.iiu.edu.pk/academic-wing/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Hareem Ehsan",
+          "level": "undergraduate",
+          "source_url": "https://www.iiu.edu.pk/academic-wing/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Islamic University Islamabad \u2013 University website",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "International Office",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "International Institute of Islamic Economics",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "Iqbal International Institute for Research & Dialogue",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "Donation Portal",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "International Islamic University, Islamabad",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "5th INTERNATIONAL CONFERENCE ON INNOVATION IN TEACHING & LEARNING (ICITL-2026)",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "Internationally Recognized",
+          "source_url": "https://www.iiu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "HEC Launches DLSEI 3.0 Cohort 3, Offers 30,000 Free Coursera Licenses",
+          "source_url": "https://www.iiu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.iiu.edu.pk/"
+        },
+        {
+          "text": "ScholarShips",
+          "source_url": "https://admission.iiu.edu.pk/"
+        },
+        {
+          "text": "Scholarships \u2013 International Islamic University Islamabad",
+          "source_url": "https://www.iiu.edu.pk/iiu-scholarships/"
+        },
+        {
+          "text": "INTERVIEWS FOR SEEF SCHOLARSHIP PROGRAMME \u2013 BATCH IV (2025\u201326)",
+          "source_url": "https://www.iiu.edu.pk/iiu-scholarships/"
+        },
+        {
+          "text": "Policy for Merit Based Scholarship",
+          "source_url": "https://www.iiu.edu.pk/iiu-scholarships/"
+        },
+        {
+          "text": "Final Notice \u2013 Submission of Hard Copies Against HEC Need Based Scholarship Applications",
+          "source_url": "https://www.iiu.edu.pk/iiu-scholarships/"
+        }
+      ],
+      "campus_mentions": [
+        "Female Campus",
+        "Male Campus",
+        "Separate Campuses for Male and Female Students",
+        "Campus Management System",
+        "Female Campus \u2013 International Islamic University Islamabad",
+        "A separate campus for the female students of International Islamic University Islamabad was established in the year 2000."
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2025",
+        "Spring 2026",
+        "Fall 2025",
+        "Fall 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "e498edc2-dd81-52af-bf29-c7dff44c6227",
+      "directory_index": 87,
+      "canonical_name": "Iqra National University",
+      "sector": "private",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.inu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.inu.edu.pk/",
+      "homepage_title": "Home | Iqra National University",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.inu.edu.pk/campuses",
+          "http_status": 200,
+          "title": "Campuses | Iqra National UniversityMap of Iqra National University campuses, from Riyadh to northern"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.inu.edu.pk/programs",
+          "http_status": 200,
+          "title": "Explore Programs | Iqra National University"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.inu.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Admissions | Iqra National University"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.inu.edu.pk/fees-and-funding",
+          "http_status": 200,
+          "title": "Fees & Funding | Iqra National University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.inu.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships & Financial Aid | Iqra National University"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "B.Sc Civil Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Civil Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Civil Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD (Climate Change & Sustainability)",
+          "level": "diploma",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Postgraduate diploma addressing climate resilience, environmental policy, and sustainable development.",
+          "level": "diploma",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Media & Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (Language & Literature)",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Software Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiac Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Medical Laboratory Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physical Therapy",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing (Generic)",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Pharm.D (Doctor of Pharmacy)",
+          "level": "professional",
+          "source_url": "https://www.inu.edu.pk/programs",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS registration / semester, from 5th",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD registration / semester, from 7th",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS & PhD Registration",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PGD (Climate Change and Sustainability)",
+          "level": "diploma",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 2 Years (Business Background)",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA - 2 Years (Non-Business Background)",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Management Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil MLS",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS & PhD Registration Fees",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS programmes",
+          "level": "postgraduate",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD programmes",
+          "level": "doctoral",
+          "source_url": "https://www.inu.edu.pk/fees-and-funding",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Home | Iqra National University",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "IQRA NATIONAL UNIVERSITY",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "Why Choose Iqra National University",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "Reasons to Choose Iqra National University",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "reasons to choose Iqra National University",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "An International Faculty Community",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "International Recognition",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "Our graduates work in multinational companies and leading organisations.",
+          "source_url": "https://www.inu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 120 Million in Scholarships Annually",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "30,000",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "15,000",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "30,000 graduates across the INU network",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "30,000 Graduates across all campuses",
+          "source_url": "https://www.inu.edu.pk/campuses"
+        },
+        {
+          "text": "10,000",
+          "source_url": "https://www.inu.edu.pk/campuses"
+        },
+        {
+          "text": "Rs. 1,000",
+          "source_url": "https://www.inu.edu.pk/admissions"
+        },
+        {
+          "text": "Pay Rs. 1,000 by bank draft in favour of Iqra National University.",
+          "source_url": "https://www.inu.edu.pk/admissions"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "PKR 120 Million in Scholarships Annually",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.inu.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://www.inu.edu.pk/admissions"
+        },
+        {
+          "text": "Scholarships & Financial Aid | Iqra National University",
+          "source_url": "https://www.inu.edu.pk/scholarships"
+        },
+        {
+          "text": "Scholarships &",
+          "source_url": "https://www.inu.edu.pk/scholarships"
+        },
+        {
+          "text": "Thirteen scholarship programmes supporting merit, need, talent and service, removing financial barriers to a quality education.",
+          "source_url": "https://www.inu.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campuses",
+        "MoUs with hospitals, industries and multinational companies for internships, trainings and on-campus hirings.",
+        "Clean Energy Campus",
+        "Commitment to sustainability with solar energy, green initiatives and an environmentally responsible campus.",
+        "Smart Campus"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "c12f9d82-59b1-59af-a860-616a22b03347",
+      "directory_index": 88,
+      "canonical_name": "Iqra University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.iqra.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://iqra.edu.pk/",
+      "homepage_title": "Iqra University",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://iqra.edu.pk/turn-your-skills-into-opportunities-with-skillup-freelance-excellence-program-batch-i-m9-highway-campus/",
+          "http_status": 200,
+          "title": "Turn Your Skills into Opportunities with SkillUp \u2013 Freelance Excellence Program Batch I | M9 Highway"
+        },
+        {
+          "category": "admissions",
+          "url": "https://iqra.edu.pk/admission-hub/",
+          "http_status": 200,
+          "title": "Admission Hub \u2013 Iqra University"
+        },
+        {
+          "category": "campuses",
+          "url": "https://iqra.edu.pk/campuses/",
+          "http_status": 200,
+          "title": "Campuses \u2013 Iqra University"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://iqra.edu.pk/public-defence-of-iqra-universitys-ph-d-scholar-ms-zoya-farooq-bhamani-will-be-held-on-saturday-november-28-2026/",
+          "http_status": 200,
+          "title": "Public Defence of Iqra University\u2019s Ph.D. Scholar Ms. Zoya Farooq Bhamani will be held on Saturday N"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Program",
+          "level": "undergraduate",
+          "source_url": "https://iqra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Economics and Finance",
+          "level": "undergraduate",
+          "source_url": "https://iqra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Economics and Data Sciences",
+          "level": "undergraduate",
+          "source_url": "https://iqra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Psychology",
+          "level": "undergraduate",
+          "source_url": "https://iqra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA is equivalent to 18 years qualification",
+          "level": "postgraduate",
+          "source_url": "https://iqra.edu.pk/admission-hub/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil in the relevant field.",
+          "level": "postgraduate",
+          "source_url": "https://iqra.edu.pk/admission-hub/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS in Computer Science with 36 credit hours (including 24 coursework).",
+          "level": "postgraduate",
+          "source_url": "https://iqra.edu.pk/admission-hub/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-English (4 years) or MA-English.",
+          "level": "undergraduate",
+          "source_url": "https://iqra.edu.pk/admission-hub/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Expand your horizons through international collaborations, exchanges, and global exposure.",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Shaheed-e-Millat Road, Phase 2 Defence View Housing Society, Karachi",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Nestled in one of Karachi\u2019s most densely populated areas, the Gulshan Campus caters to the educational needs of a large number of students.",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Stay updated with the latest news, events, and achievements from our vibrant university community.",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Iqra University Hosts Five-Day National Capacity Building Training on Open and Distance Learning (ODL)",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Iqra University Signs MoU with Spectrum International University College",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Iqra University Launches Nationwide Islamic Investment Competition to Empower Women",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Get the latest updates on admissions, events, and opportunities delivered straight to your inbox.",
+          "source_url": "https://iqra.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "50,000+",
+          "source_url": "https://iqra.edu.pk/"
+        },
+        {
+          "text": "Digital Marketing & CyberSecurity Essentials: PKR 6,000",
+          "source_url": "https://iqra.edu.pk/turn-your-skills-into-opportunities-with-skillup-freelance-excellence-program-batch-i-m9-highway-campus/"
+        },
+        {
+          "text": "Agentic AI: PKR 8,000",
+          "source_url": "https://iqra.edu.pk/turn-your-skills-into-opportunities-with-skillup-freelance-excellence-program-batch-i-m9-highway-campus/"
+        },
+        {
+          "text": "Digital Marketing & CyberSecurity Essentials: PKR 8,000",
+          "source_url": "https://iqra.edu.pk/turn-your-skills-into-opportunities-with-skillup-freelance-excellence-program-batch-i-m9-highway-campus/"
+        },
+        {
+          "text": "Agentic AI: PKR 10,000",
+          "source_url": "https://iqra.edu.pk/turn-your-skills-into-opportunities-with-skillup-freelance-excellence-program-batch-i-m9-highway-campus/"
+        },
+        {
+          "text": "Order amounting to PKR Rs50,000/- in favor of IU. The same will be returned to the student prior to their departure.",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        },
+        {
+          "text": "Scholarships & Financial Assistance",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        },
+        {
+          "text": "Merit Based Scholarship",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        },
+        {
+          "text": "Scholarship at Admission Stage based on Prior Academics & Admission Test Performance",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        },
+        {
+          "text": "Scholarship Offered",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        },
+        {
+          "text": "Above merit-based scholarship is valid ONLY for 1",
+          "source_url": "https://iqra.edu.pk/admission-hub/"
+        }
+      ],
+      "campus_mentions": [
+        "Skill-UP I | M9 Highway Campus",
+        "Campuses",
+        "Main Campus",
+        "Gulshan Campus",
+        "North Campus",
+        "M-9 Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "6e89327f-8428-5d3e-a625-bae40c1bf6f2",
+      "directory_index": 89,
+      "canonical_name": "Islamabad University of Health Sciences and Emerging Technologies (IUHT) ,Islamabad",
+      "sector": "private",
+      "province": "ICT",
+      "city": "Islamabad",
+      "configured_url": "https://iuht.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://iuht.edu.pk/",
+      "homepage_title": "IUHT Islamabad Campus",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.iuht.edu.pk/login",
+          "http_status": 200,
+          "title": "IUHT Admissions Portal"
+        },
+        {
+          "category": "programs",
+          "url": "https://iuht.edu.pk/academics",
+          "http_status": 200,
+          "title": "IUHT Islamabad Campus"
+        },
+        {
+          "category": "campuses",
+          "url": "https://iuht.edu.pk/visit-campus",
+          "http_status": 200,
+          "title": "IUHT Islamabad Campus"
+        },
+        {
+          "category": "fees",
+          "url": "https://iuht.edu.pk/news-events/coffee-with-pro-vice-chancellor",
+          "http_status": 200,
+          "title": "Coffee With Pro Vice Chancellor | IUHT Islamabad"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BBA (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://iuht.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://iuht.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (Linguistics & Literature)",
+          "level": "undergraduate",
+          "source_url": "https://iuht.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Nursing",
+          "level": "undergraduate",
+          "source_url": "https://iuht.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://iuht.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "HSSC/Intermediate, A-Level or equivalent 12-year qualification with at least 50% marks. FA, FSc, ICS, I.Com and A-Level backgrounds considered.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "HSSC/Intermediate, A-Level or equivalent 12-year qualification with at least 50% marks. Mathematics required for the standard pathway.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "HSSC/Intermediate, A-Level or equivalent qualification with at least 45% marks.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "FSc (Pre-Medical) or equivalent with at least 50% marks, having studied Biology. Age limit 14\u201335 years.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "FA, FSc, ICS, I.Com, A-Level or equivalent qualification with at least 45% marks / second division.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "Nursing simulation ward",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "Examination fee (per semester)",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "Nursing Skills & Simulation Lab",
+          "source_url": "https://iuht.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 25,000",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "PKR 1,500",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "PKR 10,000",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "Year 1: PKR 30,000 \u00b7 Year 2: PKR 33,000 \u00b7 Year 3: PKR 36,300 \u00b7 Year 4: PKR 39,930 per semester.",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "PKR 30,000",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "PKR 20,000",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "PKR 96,500",
+          "source_url": "https://iuht.edu.pk/"
+        },
+        {
+          "text": "Year 1: PKR 156,500 \u00b7 Year 2: PKR 126,000 \u00b7 Year 3: PKR 132,600 \u00b7 Year 4: PKR 139,860.",
+          "source_url": "https://iuht.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "IUHT Islamabad Campus",
+        "Visit Campus",
+        "Official Islamabad campus website",
+        "Campuses",
+        "Islamabad Campus",
+        "Campus"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "3a60e928-a2a7-5304-834c-22283321d50e",
+      "directory_index": 90,
+      "canonical_name": "Islamia College Peshawar",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.icp.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.icp.edu.pk",
+      "homepage_title": "ERR:ReadTimeout",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ReadTimeout)"
+    },
+    {
+      "institution_id": "830dbfcf-8e4b-58f6-8a80-6d98f21da858",
+      "directory_index": 91,
+      "canonical_name": "Islamia University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Bahawal Pur",
+      "configured_url": "http://www.iub.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.iub.edu.pk/",
+      "homepage_title": "IUB - The Islamia University of Bahawalpur",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.iub.edu.pk/directorate-of-academics",
+          "http_status": 200,
+          "title": "Directorate of Academics - IUB - The Islamia University of Bahawalpur"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.iub.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships - IUB - The Islamia University of Bahawalpur"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.iub.edu.pk/admissions",
+          "http_status": 200,
+          "title": "Admissions - IUB - The Islamia University of Bahawalpur"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.iub.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure - IUB - The Islamia University of Bahawalpur"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.iub.edu.pk/eligibility-criteria",
+          "http_status": 200,
+          "title": "Eligibility Criteria - IUB - The Islamia University of Bahawalpur"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "PhD Open Defense at department of Information Technology",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Phd Scholar Muhammad Jawad Babar",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Scholar Ms. Sadia Ejaz",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Faculty",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS 5th Semester",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Open Defense at department of Math",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Scholar Ms. Noreen Saba and Shahzad Ali",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Open Defense at department of Fiqah and Shariah",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PHD Scholar Hafiz Ghulam Sadiq Kashif",
+          "level": "doctoral",
+          "source_url": "https://www.iub.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forestry",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Water Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Seed Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language & Linguistics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS History",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Archeology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Iqbal Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Pakistan Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Persian",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Siraiki",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (BS CS)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Systems (BS IS)",
+          "level": "postgraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Media",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Networks & Telecommunication",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology (BS IT)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information & Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Internet of Things (IoT)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Elementary Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Secondary Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS.Ed (Research & Evaluation) 4 Years / 8 Semesters",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS.Ed 2 Years (After 14 Years Education)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS.Ed 1.5 Years (After MSc / BS Science)",
+          "level": "postgraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 4 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 2.5 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1.5 Years",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1 Year",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Special Education",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed Special Education (1.5 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Educational Planning & Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Educational Leadership & Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Language Teaching & Linguistics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electrical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Renewable & Sustainable Energy Systems",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Electronics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biomedical Engineering Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cyber Security & Digital Forensic",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Intelligent Systems & Robotics",
+          "level": "postgraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Arabic",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (Hadith Studies)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (Quranic Studies)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (World Religion & Interfaith Harmony)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Translation Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (Sharia)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (5 Years)",
+          "level": "professional",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (Hons)",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Administrative & Management Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Entrepreneurship & Innovation",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Leadership & Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Disaster Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Marketing",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Tourism & Hospitality Management",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geography",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry / BS Biotechnology / BS Bioinformatics",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anthropology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Applied Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics / BS Economics & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations / BS Defence & Diplomatic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Library & Information Science",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media Studies / BS Political Science / BS Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons) Animal Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.iub.edu.pk/eligibility-criteria",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Division",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Merit Determination",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Examination Notices",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "To create awareness The IUB organizes national and international conferences, symposia, seminars, workshops, job fairs, expos, exhibitions, webinar and walks.",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Director, National Research Center of Intercroppin called on Prof. Dr. Muhammad Kamran, Vice Chancellor of IUB",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "The first coordination meeting for the 16 Days of Activism campaign (25 November \u2013 10 December 2026) was held at IUB",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Inauguration NADRA e-Sahulat Counter | IUB",
+          "source_url": "https://www.iub.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.iub.edu.pk/"
+        },
+        {
+          "text": "Scholarships - IUB - The Islamia University of Bahawalpur",
+          "source_url": "https://www.iub.edu.pk/scholarships"
+        },
+        {
+          "text": "Ehsaas Scholarship",
+          "source_url": "https://www.iub.edu.pk/scholarships"
+        },
+        {
+          "text": "The project aims to support female education therefore 50% of scholarships are reserved for the female students in the overall Project's target.",
+          "source_url": "https://www.iub.edu.pk/scholarships"
+        },
+        {
+          "text": "To encourage physically challenged students, 2% of the scholarships are reserved for them.",
+          "source_url": "https://www.iub.edu.pk/scholarships"
+        },
+        {
+          "text": "Scholarships are offered for:",
+          "source_url": "https://www.iub.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Campus Life",
+        "Campus Facilities",
+        "Employee's residential colony is situated at BJC. Male & Female Students & Faculty hostels are available at all the campuses.",
+        "Campus Resources",
+        "State of the art campus resources are available to support academic and co-curricular activities. These include Health Center, Campus FM Radio, etc."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "Fall 2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f7ebda80-4199-5eb3-98c4-8c44e591c194",
+      "directory_index": 92,
+      "canonical_name": "Isra University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Hyderabad",
+      "configured_url": "http://www.isra.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.isra.edu.pk/",
+      "homepage_title": "Isra University | Official Website - A Hallmark of the Future",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.isra.edu.pk/campuses",
+          "http_status": 200,
+          "title": "Isra University | Official Website - A Hallmark of the Future"
+        },
+        {
+          "category": "admissions",
+          "url": "https://apply.isra.edu.pk",
+          "http_status": 200,
+          "title": "Isra University - Admissions Portal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://apply.isra.edu.pk/scholarship",
+          "http_status": 200,
+          "title": "Scholarship Application Form \u2013 Isra University"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.isra.edu.pk/academics",
+          "http_status": 200,
+          "title": "Isra University | Official Website - A Hallmark of the Future"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D. Programs",
+          "level": "doctoral",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Sc Dentistry",
+          "level": "postgraduate",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BE Electrical",
+          "level": "undergraduate",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS",
+          "level": "undergraduate",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Eng",
+          "level": "undergraduate",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting",
+          "level": "undergraduate",
+          "source_url": "https://www.isra.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS, choices 1 and 2",
+          "level": "professional",
+          "source_url": "https://apply.isra.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS students admitted in 2026 received a scholarship",
+          "level": "professional",
+          "source_url": "https://apply.isra.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS students admitted in 2026 received a scholarship",
+          "level": "professional",
+          "source_url": "https://apply.isra.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS and BDS",
+          "level": "professional",
+          "source_url": "https://apply.isra.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Students",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "National Outreach Programme",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Learn the core science behind how the human body works. Study everything from body anatomy and chemistry to how modern medicines work.",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Meet faculty members, tour medical simulators, and explore financial aid resources.",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Scholarship conditions apply. This is a registration of interest, not an admission application. Admission itself follows PM&DC regulations.",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "International Links",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "Academic partnerships with international universities worldwide.",
+          "source_url": "https://apply.isra.edu.pk"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Application fee: PKR 2,500.",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "Processing fee: PKR 4,000 for each campus.",
+          "source_url": "https://apply.isra.edu.pk"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Financial Aid and Scholarships",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.isra.edu.pk/"
+        },
+        {
+          "text": "Full and partial scholarships available.",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "This is what makes you eligible for our scholarship. Keep a printout or screenshot of your form.",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "Want a scholarship? This is also where you are considered.",
+          "source_url": "https://apply.isra.edu.pk"
+        },
+        {
+          "text": "full or partial scholarship (Drive 1)",
+          "source_url": "https://apply.isra.edu.pk"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Open Campus",
+        "Fall Open House & Campus Tours",
+        "Download copies of \"Isra News\" to read about outstanding campus milestones, social development contributions, and research papers published.",
+        "Highlights various campus activities and visits by distinguished personalities.",
+        "Subscribe to our newsletters to receive campus updates, dates, and event alerts."
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "Fall 2026",
+        "2026",
+        "2025",
+        "Session 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "0d0da695-4626-5169-adf9-760bd12c0595",
+      "directory_index": 93,
+      "canonical_name": "Jinnah Sindh Medical University",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.jsmu.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.jsmu.edu.pk/",
+      "homepage_title": "Jinnah Sindh Medical University | JSMU",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "http_status": 200,
+          "title": "New Admissions | JSMU"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.jsmu.edu.pk/scholarships.html",
+          "http_status": 200,
+          "title": "Scholarships | JSMU"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.jsmu.edu.pk/RESEARCH-department.html",
+          "http_status": 200,
+          "title": "RESEARCH DEPTARTMENT | JSMU"
+        },
+        {
+          "category": "fees",
+          "url": "https://drive.google.com/file/d/1z1CyFEEGaixAN54cD_FENENJm7Oywx5T/view?usp=sharing",
+          "http_status": 200,
+          "title": "Best Graduate Award for Convocation.pdf - Google Drive"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "DPT Prospectus",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS OCCUPATIONAL THERAPY Prospectus",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Mbbs Session 2026-27 Notice for Waiting list of Self finance and Reciprocal",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS (Public) 2026-2027 Admissions Data Verification",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS (Public) Data Verification",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA, BBA HCM",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA/ EMBA",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS 3RD YEAR",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS 4TH YEAR",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS Final year Admit card notice and list",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS 3rd year Planners and Student Group Lists",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil & Ph.D. Orientation (Pharmaceutical Sciences)",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT fee notice 3rd Year",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT Data Verification",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS STUDENTS NOTICE FOR SETTLEMENT OF OVERDUE TRANSPORT FEE",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA & BBA (HCM) SEM IV,VI & VII",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA(HHCM) SEM IV",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA & BBA(HCM) SEM II",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS ANNUAL FEE VOUCHERS NOTICE",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Entry Test Notification",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Entry Test Notification",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Advertisement",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Advertisement",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil & Ph.D in Pharmaceutical Sciences Session 2026-27",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in Anatomy",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D in Anatomy",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Pharmacy Practice and Pharmaceutics",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (2 YEARS)",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 YEARS)",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil & Ph.D. Pharmaceutical Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT 2026",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Occupational Therapy Session 2025-26",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA, MBA Session 2025-26",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Management Sciences Result",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (Management Sciences)",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS NURSING",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA HONS",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA HCM",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA EXECUTIVE",
+          "level": "postgraduate",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D PROGRAMS",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D BIOCHEMISTRY",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D DENTAL HEALTH SCI.",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D HPE",
+          "level": "doctoral",
+          "source_url": "https://www.jsmu.edu.pk/new-admissions.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBBS LIST",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/scholarships.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BDS LIST",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/scholarships.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT LIST",
+          "level": "professional",
+          "source_url": "https://www.jsmu.edu.pk/scholarships.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA LIST",
+          "level": "undergraduate",
+          "source_url": "https://www.jsmu.edu.pk/scholarships.html",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "NOTICE | SUBMISSION OF EXAMINATION FORM FOR RETAKE SEMESTER-III, MHPE BATCH 2024",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "Notice for absent students in Anatomy spotting of Head and Neck And Special Senses.",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "Proposal for Japan International Coordination",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "Attention | Immediate Compliance Required from Afghan National Students/Graduates Under HEC Allama Iqbal Scholarship/PTAP Program",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "CALL FOR RESEARCH PROPOSAL | NATIONAL RESEARCH PROGRAM FOR UNIVERSITIES (NRPU) 2026-27",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "Research Event: International Research Conference (Hybrid)",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTIFICATION | SEEF SCHOLARSHIP PARTICIPANT ARE REQUIRED TO SUBMIT THEIR LATEST OFFICIAL TRANSCRIPT",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTICE | PROHIBITION OF CASH COLLECTION FOR DONATIONS WITHIN SMC",
+          "source_url": "https://www.jsmu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "ATTENTION | NOTICE FOR COLLECTION OF TRANSPORT FEE VOUCHERS 2026",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTIFICATION | REVISED ACADEMIC CALENDER OF ALL MBBS YEARS 2025",
+          "source_url": "https://www.jsmu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTIFICATION | FOR THE ZAKAT FUND SCHOLARSHIP 2026",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTICE | AWARDEES OF THE EHSAAS SCHOLARSHIP FUND",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTICE | AWARDEES OF HEC SCHOLARSHIP 2025",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTICE | AWARDEES OF SEEF SCHOLARSHIP | COLLECT PAY ORDERS FROM FINANCE DEPARTMENT",
+          "source_url": "https://www.jsmu.edu.pk/"
+        },
+        {
+          "text": "NOTICE | AWARDEES OF JSMU SCHOLARSHIP 2023-24 COLLECT THEIR PAY ORDERS FROM FINANCE DEPT",
+          "source_url": "https://www.jsmu.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "and a vibrant campus community. Secure your future today!",
+        "ORIENTATION NOTIFICATION | BS MEDICAL TECHNOLOGY BATCH 7 ORIENTATION WILL BE HELD AT JSMU MAIN CAMPUS",
+        "RAMADAN SCHEDULE FOR POINT BUSES FOR LANDHI CAMPUS"
+      ],
+      "sessions_detected": [
+        "2026-2027",
+        "2025",
+        "2025-2026",
+        "SESSION 2027",
+        "SESSION 2026",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    }
+  ]
+}

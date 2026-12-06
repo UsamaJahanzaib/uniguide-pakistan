@@ -1,0 +1,2215 @@
+{
+  "batch_number": 26,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "1b4c09a3-31d7-5729-a4e3-ee6ab8b5b0b5",
+      "directory_index": 270,
+      "canonical_name": "University of Sialkot, Sialkot",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Sialkot",
+      "configured_url": "http://www.uskt.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uskt.edu.pk/",
+      "homepage_title": "University of Sialkot (USKT) | Official Website",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.uskt.edu.pk/Programs?id=1",
+          "http_status": 200,
+          "title": "Programs | University of Sialkot (USKT)"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uskt.edu.pk/FeeStructure",
+          "http_status": 200,
+          "title": "Fee Structure | University of Sialkot (USKT)"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admissions.uskt.edu.pk/login?ReturnUrl=%2F",
+          "http_status": 200,
+          "title": "Sign In \u2014 Faham Admissions"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uskt.edu.pk/NewsDetail?Id=5108e7ae-b9e6-43e9-a6fe-c69194a72bdc",
+          "http_status": 200,
+          "title": "News Detail | University of Sialkot (USKT)"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS and ADP",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA - Honors",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP International Marketing and E-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aviation Management",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Criminology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Applied Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Biology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Information Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Software Development",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Media and Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media & Communication",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Hons.) in Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition and Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Commerce",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS in Tourism & Hospitality Management",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration ( )",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Economics",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Management Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Criminology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Bioinformatics",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics with Airtificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics (Medical Physics)",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics with Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biological Sciences",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Biotechnology",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Physics",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Zoology",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biological Sciences",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physics",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Zoology",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology Management",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Digital Media and AI",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Education",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS AI Governance",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Digital Media & AI",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Education",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS English",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS International Relations",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Islamic Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Media and Communication Studies",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Urdu",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English Linguistics",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD URDU",
+          "level": "doctoral",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Entrepreneurship",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Marketing & Merchandising",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Food and Nutrition",
+          "level": "postgraduate",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "International Students",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "PCSIR DELEGATION VISITS UNIVERSITY OF SIALKOT | STRENGTHENING RESEARCH, INNOVATION & INDUSTRY\u2013ACADEMIA LINKAGES",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "PCSIR DELEGATION VISITS UNIVERSITY OF SIALKOT | ST...",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "ADP International Marketing and E-Commerce",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1"
+        },
+        {
+          "text": "ADP International Relations",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1"
+        },
+        {
+          "text": "BS International Relations",
+          "source_url": "https://www.uskt.edu.pk/Programs?id=1"
+        },
+        {
+          "text": "MS International Relations",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "50,000 SCHOLARSHIPS. A BRIGHTER FUTURE STARTS HERE!",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "Admission Fee : Rs 15000/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Registration Fee : Rs 15000/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Rs 115957/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Rs 104683/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Rs 40000/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Rs 45000/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        },
+        {
+          "text": "Rs 118792/-",
+          "source_url": "https://www.uskt.edu.pk/FeeStructure"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "YOUR FUTURE DESERVES A SCHOLARSHIP!",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "50,000 SCHOLARSHIPS. A BRIGHTER FUTURE STARTS HERE!",
+          "source_url": "https://www.uskt.edu.pk/"
+        },
+        {
+          "text": "- Up to 100% scholarship under the Honhaar Scholarship Program",
+          "source_url": "https://www.uskt.edu.pk/NewsDetail?Id=5108e7ae-b9e6-43e9-a6fe-c69194a72bdc"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Location"
+      ],
+      "sessions_detected": [
+        "2026",
+        "FALL 2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "0e55c827-7248-56f9-a808-9eea2f7c0384",
+      "directory_index": 271,
+      "canonical_name": "University of Sindh",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Mirpur Khas",
+      "configured_url": "http://www.usindh.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.usindh.edu.pk/",
+      "homepage_title": "University of Sindh",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "http_status": 200,
+          "title": "Research & Graduate Studies"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.usindh.edu.pk/admission/",
+          "http_status": 200,
+          "title": "Directorate of Admissions \u2013 University of Sindh Jamshoro"
+        },
+        {
+          "category": "campuses",
+          "url": "https://usindh.edu.pk/dept/SUNC",
+          "http_status": 200,
+          "title": "University of Sindh"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "M.Phil Fees Structure 2025",
+          "level": "postgraduate",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Fees Structure 2025",
+          "level": "doctoral",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil Thesis submission process.",
+          "level": "postgraduate",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Thesis submission process.",
+          "level": "doctoral",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Thesis corrections Proforma",
+          "level": "doctoral",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil and Ph.D Test Qualified Candidate List 2026",
+          "level": "doctoral",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (3rd Year) / Master Merit List",
+          "level": "undergraduate",
+          "source_url": "https://admission.usindh.edu.pk/admission/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examinations Wing",
+          "source_url": "https://www.usindh.edu.pk/"
+        },
+        {
+          "text": "Public Relations Section",
+          "source_url": "https://www.usindh.edu.pk/"
+        },
+        {
+          "text": "International Journal Of Arts & Humanities (IRJAH)",
+          "source_url": "https://www.usindh.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://www.usindh.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural Science",
+          "source_url": "https://www.usindh.edu.pk/"
+        },
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/"
+        },
+        {
+          "text": "MPhil-PhD Thesis- MS word Template",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/"
+        },
+        {
+          "text": "Congratulations to all Qualified! Candidates! MPhil: 50 marks and above & PhD: 60 marks and above",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Sindh HEC Indigenous Scholarship form for M.Phil/PhD Scholars who have submitted their Research Topic",
+          "source_url": "https://drgs.usindh.edu.pk/drgs_s/public/"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Khan Bahadur Syed Allahndo Shah Sindh University Campus NaushehroFeroze",
+        "Thatta Campus",
+        "Laar Campus At Badin",
+        "Dadu Campus",
+        "Sindh University Thatta Campus"
+      ],
+      "sessions_detected": [
+        "2024",
+        "2024-2025",
+        "2026",
+        "2025",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "0fb24659-a0aa-511b-8e61-3e2abf44cad3",
+      "directory_index": 272,
+      "canonical_name": "University of South Asia",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.usa.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://usa.edu.pk/",
+      "homepage_title": "University of South Asia Lahore | Fall 2026 Admissions & Degree Programs",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://usa.edu.pk/program-finder/",
+          "http_status": 200,
+          "title": "Programs & Program Finder | University of South Asia Lahore"
+        },
+        {
+          "category": "fees",
+          "url": "https://usa.edu.pk/tuition-fees/",
+          "http_status": 200,
+          "title": "Tuition Fees for All Programs - University of South Asia"
+        },
+        {
+          "category": "admissions",
+          "url": "https://usa.edu.pk/admission-guidelines/",
+          "http_status": 200,
+          "title": "University of South Asia USA Admission Guidelines | Admission"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://usa.edu.pk/scholarships/",
+          "http_status": 200,
+          "title": "Scholarships & Financial Support | University of South Asia Lahore"
+        },
+        {
+          "category": "campuses",
+          "url": "https://usa.edu.pk/campus-life/",
+          "http_status": 200,
+          "title": "Best Campus Life in Pakistan | University of South Asia"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Associate Degree Programs",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil./Masters Degree Programs",
+          "level": "postgraduate",
+          "source_url": "https://usa.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB is not eligible for the Work-Based Scholarship or Study Loan.",
+          "level": "professional",
+          "source_url": "https://usa.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree / 14 years education",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/program-finder/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil or equivalent (18 years)",
+          "level": "postgraduate",
+          "source_url": "https://usa.edu.pk/program-finder/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://usa.edu.pk/program-finder/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Computer Games Development",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Data Science",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Health Information",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Human Computer Interaction",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Internet of Things",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Multimedia and Animation",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Network Infrastructure and Cloud Computing",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Robotics",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Business Analytics",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Digital Business & E-Commerce",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Entrepreneurship & Innovation",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Finance",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA HRM",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Marketing",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Operations & Supply Chain Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Project Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (1.5 & 2 Years)",
+          "level": "postgraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Science",
+          "level": "doctoral",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetic & Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Healthcare Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Imaging Technology",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Health",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Visual Communication Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Visual Communication Design",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Commerce",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Hospitality & Tourism Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Hotel Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality & Tourism Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hotel Management",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP English",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP International Relations",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Media and Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media & Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD English",
+          "level": "doctoral",
+          "source_url": "https://usa.edu.pk/tuition-fees/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Architecture not offered",
+          "level": "undergraduate",
+          "source_url": "https://usa.edu.pk/admission-guidelines/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "DPT (Doctor of Physical Therapy)",
+          "level": "professional",
+          "source_url": "https://usa.edu.pk/admission-guidelines/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PharmD (Raiwind only)",
+          "level": "professional",
+          "source_url": "https://usa.edu.pk/admission-guidelines/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (Raiwind only)",
+          "level": "professional",
+          "source_url": "https://usa.edu.pk/admission-guidelines/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "National Launch of Maya AI",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "National Vision",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "Latest from USA",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "University of South Asia Secures 2nd Position Nationwide in Pink Ribbon Campaign",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "Intermediate / FSc / FA / ICS / I.Com / A-Levels",
+          "source_url": "https://usa.edu.pk/program-finder/"
+        },
+        {
+          "text": "Matric / O-Level only",
+          "source_url": "https://usa.edu.pk/program-finder/"
+        },
+        {
+          "text": "Results are indicative. Final eligibility is confirmed by the Admissions Office against your documents and HEC/regulatory requirements.",
+          "source_url": "https://usa.edu.pk/program-finder/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs 200,000",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "Rs 120,000",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "~Rs 72,000",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "200,000",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "100,000",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "125,000",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "160,000",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "30,000 (complete diploma)",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "LLB is not eligible for the Work-Based Scholarship or Study Loan.",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "After 40% Work-Based Scholarship",
+          "source_url": "https://usa.edu.pk/"
+        },
+        {
+          "text": "Work-Based Scholarship available",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Alumni Scholarship available",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        },
+        {
+          "text": "Kinship Scholarship available",
+          "source_url": "https://usa.edu.pk/tuition-fees/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campus Safety",
+        "Visit Campus",
+        "2 Campuses",
+        "Use our Program Finder to explore the programs that match your previous qualification, marks, subject group, campus preference and interests.",
+        "Campus preference"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2025",
+        "2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "412e9d82-775f-5746-8b05-c74d01169c4b",
+      "directory_index": 273,
+      "canonical_name": "University of Southern Punjab",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Multan",
+      "configured_url": "https://usp.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://usp.edu.pk/",
+      "homepage_title": "University of Southern Punjab - We are Exceptional",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://usp.edu.pk/southern-scholars/",
+          "http_status": 200,
+          "title": "Southern Scholars - University of Southern Punjab"
+        },
+        {
+          "category": "programs",
+          "url": "https://usp.edu.pk/verification-of-academic-credentials/",
+          "http_status": 200,
+          "title": "Verification of Academic Credentials - University of Southern Punjab"
+        },
+        {
+          "category": "fees",
+          "url": "https://usp.edu.pk/late-fee-fine-policy/",
+          "http_status": 200,
+          "title": "Late Fee Fine Policy - University of Southern Punjab"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.usp.edu.pk/",
+          "http_status": 200,
+          "title": "Login"
+        },
+        {
+          "category": "campuses",
+          "url": "http://usp.edu.pk/campustour/",
+          "http_status": 200,
+          "title": "USP"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS-M.Phil Program Regulations",
+          "level": "postgraduate",
+          "source_url": "https://usp.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Policy",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Late Fee Fine Policy",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "International Conferences",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Late Fee Fine",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "MS-M.Phil Program Regulations",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Office of the Controller of Examinations",
+          "source_url": "https://usp.edu.pk/verification-of-academic-credentials/"
+        },
+        {
+          "text": "Alternatively, official requests may be dispatched by courier to the following address:",
+          "source_url": "https://usp.edu.pk/verification-of-academic-credentials/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "PKR 10,000 per document",
+          "source_url": "https://usp.edu.pk/verification-of-academic-credentials/"
+        },
+        {
+          "text": "PKR 2,000 per document",
+          "source_url": "https://usp.edu.pk/verification-of-academic-credentials/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "3. Does USP offer scholarships and financial aid?",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Honhaar Scholarship Program by the Government of Punjab.",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Punjab Educational Endowment Fund (PEEF) scholarships for eligible students from Punjab.",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Balochistan Educational Endowment Fund (BEEF) scholarships for eligible students from Balochistan.",
+          "source_url": "https://usp.edu.pk/"
+        },
+        {
+          "text": "Nazir Ahmad Chaudhry Memorial (NACM) Scholarship, offered by USP to recognize and support deserving students.",
+          "source_url": "https://usp.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Unbeatable Campus Life",
+        "Campus Life",
+        "Campus Visuals",
+        "Campus Tour",
+        "University of Southern Punjab, Main Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026",
+        "2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "8ec68043-e505-5411-ac4a-2db604fa7905",
+      "directory_index": 274,
+      "canonical_name": "University of Sufism and Modern Sciences, Bhitshah Sindh",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Bhit Shah",
+      "configured_url": "http://usms.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://usms.edu.pk",
+      "homepage_title": "frontend",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "NEEDS_MANUAL_VERIFICATION"
+    },
+    {
+      "institution_id": "7bc371d5-58e4-5e5d-97ce-b0fec9b65e35",
+      "directory_index": 275,
+      "canonical_name": "University of Swabi",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swabi",
+      "configured_url": "http://www.uoswabi.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.uoswabi.edu.pk/",
+      "homepage_title": "University of Swabi | Khyber Pakhtunkhwa",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.uoswabi.edu.pk/application/index.php",
+          "http_status": 200,
+          "title": "UNIVERSITY OF SWABI"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.uoswabi.edu.pk/category/index/35",
+          "http_status": 200,
+          "title": "Directorate of Academics | University of Swabi"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uoswabi.edu.pk/news/index/bebc796",
+          "http_status": 200,
+          "title": "Announcement of Zakat Foundation of America (ZFA) Scholarship Program-2026 | News and Events"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.uoswabi.edu.pk/data/downloads/1851.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.uoswabi.edu.pk/news/index/bebc790",
+          "http_status": 200,
+          "title": "Provisional Lists of Eligibility and Quantification for Various Positions (BPS-3 to BPS-11), Adverti"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Donate Us",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "Regulations",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "Semester Regulations 2018",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "3rd International Conference on Climate Change Impacts on Agriculture and Food Security",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "ETEA",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "Designation",
+          "source_url": "https://www.uoswabi.edu.pk/category/index/35"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Announcement of Zakat Foundation of America (ZFA) Scholarship Program-2026",
+          "source_url": "http://www.uoswabi.edu.pk/"
+        },
+        {
+          "text": "Announcement of Zakat Foundation of America (ZFA) Scholarship Program-2026 | News and Events",
+          "source_url": "https://www.uoswabi.edu.pk/news/index/bebc796"
+        }
+      ],
+      "campus_mentions": [
+        "Discover The Campus",
+        "Campus Location"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "e3b4656b-4d08-574b-a4da-9ae63d6d9568",
+      "directory_index": 276,
+      "canonical_name": "University of Swat",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Swat",
+      "configured_url": "http://www.uswat.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uswat.edu.pk/",
+      "homepage_title": "UNIVERSITY OF SWAT \u2013 Aspiring for Quality Education with Relevance",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.youtube.com/@Campus_Tv_UoS",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "programs",
+          "url": "https://uswat.edu.pk/department-of-english-and-foreign-languages/",
+          "http_status": 200,
+          "title": "Department of English and Foreign Languages \u2013 UNIVERSITY OF SWAT"
+        },
+        {
+          "category": "admissions",
+          "url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "http_status": 200,
+          "title": "Directorate of Admissions \u2013 UNIVERSITY OF SWAT"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://uswat.edu.pk/department-of-english-and-foreign-languages/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD in Applied Linguistics",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/department-of-english-and-foreign-languages/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil in English Literature",
+          "level": "postgraduate",
+          "source_url": "https://uswat.edu.pk/department-of-english-and-foreign-languages/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil & PhD",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil & PhD Admissions Spring 2024",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil & PhD Admissions Spring 2025",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil/PhD and BS 5th Semester Admissions",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil and PhD Admissions Spring 2021",
+          "level": "doctoral",
+          "source_url": "https://uswat.edu.pk/directorate-of-admissions/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examination Office",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "Public Relation Office",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "3rd National Conference on Literature, Culture, and Climate (NCLCC-2026)",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "International Conference: One Planet One Health; Nature, Climate & Humanity",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "Examinations",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "3rd NCLCC National Conference on Literature, Culture, and Climate",
+          "source_url": "https://uswat.edu.pk/"
+        },
+        {
+          "text": "University of Swat Signs Second International MoU with Manarat International University, Dhaka",
+          "source_url": "https://uswat.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Campus TV",
+        "Campuses",
+        "Main Campus",
+        "Women Campus",
+        "Campus Management System",
+        "CAMPUSES"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "Spring 2025",
+        "Fall 2025",
+        "Fall 2024",
+        "Spring 2024"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a2a2eb39-8831-5f13-b35e-8ec4acf4fefd",
+      "directory_index": 278,
+      "canonical_name": "University of Turbat",
+      "sector": "public",
+      "province": "Balochistan",
+      "city": "Turbat",
+      "configured_url": "http://www.uot.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.uot.edu.pk",
+      "homepage_title": "University Of Turbat",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://uot.edu.pk/#",
+          "http_status": 200,
+          "title": "University Of Turbat"
+        },
+        {
+          "category": "programs",
+          "url": "https://uot.edu.pk/government-degree-college-results",
+          "http_status": 200,
+          "title": "Government Girls/Boys Degree College Results \u2010 University Of Turbat"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uot.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships \u2010 University Of Turbat"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Balochi 2021-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology 2021-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Balochi 2023-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Chemistry 2023-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Economics 2023-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Political Science 2023-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Zoology 2023-2024",
+          "level": "undergraduate",
+          "source_url": "https://uot.edu.pk/government-degree-college-results",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of Natural and Basic Sciences (i4tools)",
+          "source_url": "http://www.uot.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.uot.edu.pk"
+        },
+        {
+          "text": "Scholarships \u2010 University Of Turbat",
+          "source_url": "https://uot.edu.pk/scholarships"
+        },
+        {
+          "text": "Undergraduate scholarships Balochistan, Erstwhile FATA",
+          "source_url": "https://uot.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "University of Turbat, Main Campus, M-8 CPEC Road Turbat, Kech, Balochistan, Pakistan"
+      ],
+      "sessions_detected": [
+        "Spring 2027",
+        "2025",
+        "2026",
+        "2027",
+        "2024",
+        "2024-2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "31ee0944-62fb-5133-b73f-8e835c4a8a17",
+      "directory_index": 279,
+      "canonical_name": "University of Veterinary & Animal Sciences",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.uvas.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uvas.edu.pk/",
+      "homepage_title": "University of Veterinary & Animal Sciences (UVAS), Lahore",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.uvas.edu.pk/Admissions/postGraduate/mPhil-Phd/index.htm",
+          "http_status": 200,
+          "title": "University of Veterinary & Animal Sciences"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uvas.edu.pk/Admissions/diplomaCourses/Re-admission.htm",
+          "http_status": 200,
+          "title": "University of Veterinary & Animal Sciences"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uvas.edu.pk/Merit-Lists/2026/LAD-Merit-List-II.htm",
+          "http_status": 200,
+          "title": "University of Veterinary & Animal Sciences"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.uvas.edu.pk/news-events/2026/notice.php",
+          "http_status": 200,
+          "title": "University of Veterinary & Animal Sciences"
+        },
+        {
+          "category": "fees",
+          "url": "https://uvas-payment.com",
+          "http_status": 200,
+          "title": "University of Veterinary & Animal Sciences"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Applied Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fisheries and Aquaculture",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science and Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Poultry Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dairy Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biological Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil / Ph.D.",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Business Management)",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Written Comprehensive Exam Date Sheet on the website, please",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D (New Scheme) Comprehensive Examination (Written Part) Winter Session, 2026-27",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Faculty Members",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil & Ph.D Degree Programme",
+          "level": "doctoral",
+          "source_url": "https://www.uvas.edu.pk/Admissions/postGraduate/mPhil-Phd/index.htm",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Poulltry Science",
+          "level": "undergraduate",
+          "source_url": "https://uvas-payment.com",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Department of Anatomy & Histology",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Rules and Regulations",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Academic Statues & Regulation",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "UVAS Vice-Chancellor Prof Dr Masood Rabbani attended Punjabi Kisan ta Kisani Summit as a Chief Guest at 4th International Punjabi Conference 2026 - 2026",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Compliance Evaluation Team of the National Business Education Accreditation Council visited UVAS - 2026",
+          "source_url": "https://www.uvas.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Notice for the release of AWT scholarship",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "CM Honhaar Scholarship Phase-IV (",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Notice for PEEF Scholarship",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Notice of extended date for fee submission of Honhaar Scholarship awardees",
+          "source_url": "https://www.uvas.edu.pk/"
+        },
+        {
+          "text": "Notice of HEC Need Based Scholarship",
+          "source_url": "https://www.uvas.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Guidelines For Students To Ensure Discipline On Campus",
+        "Campuses",
+        "RAVI Campus",
+        "Jhang Campus",
+        "Narowal Campus",
+        "Layyah Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "session 2026-27",
+        "Session 2025-26",
+        "2025",
+        "session 2025-26"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "a25f195e-1e3f-52fd-9beb-d794f0469321",
+      "directory_index": 280,
+      "canonical_name": "University of Wah",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Rawalpindi",
+      "configured_url": "http://www.uw.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.uw.edu.pk",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    }
+  ]
+}

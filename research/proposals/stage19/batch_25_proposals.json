@@ -1,0 +1,1950 @@
+{
+  "batch_number": 25,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "c9dd089f-4a9d-5e0f-be45-92b911c0b5a6",
+      "directory_index": 260,
+      "canonical_name": "University of Narowal",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Narowal",
+      "configured_url": "http://uon.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uon.edu.pk/",
+      "homepage_title": "UON - University of Narowal",
+      "discovered_subpages": [
+        {
+          "category": "admissions",
+          "url": "https://admissions.uon.edu.pk/application/application.php",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "programs",
+          "url": "https://uon.edu.pk/Academics",
+          "http_status": 200,
+          "title": "UON - University of Narowal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uon.edu.pk/University/merit_lists",
+          "http_status": 200,
+          "title": "UON - University of Narowal"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS, M.Phil & PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Program",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil. Programs",
+          "level": "postgraduate",
+          "source_url": "https://uon.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D. Programs",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS BioChemistry 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science Evening - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Sciences Evening - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Evening 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS CS Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Education Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature Evening - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Linguistics Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature Evening 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Linguistics Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Environmental Sciences Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fine Arts Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fine Arts Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Sciences Evening - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Sciences Evening 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Sciences Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Heritage & Tourism - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Heritage Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences - 3rd Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences - 2nd Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance Evening - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Evening - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Sciences - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Evening 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance Evening 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MCM Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mass Communication - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS MCM Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Math Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Morning - 3rd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Morning - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology - 2nd Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Zoology - 1st Merit List",
+          "level": "doctoral",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology Morning 1st Merit List",
+          "level": "undergraduate",
+          "source_url": "https://uon.edu.pk/University/merit_lists",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Latest entries are automatically prioritized at the top.",
+          "source_url": "https://uon.edu.pk/University/merit_lists"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Life at Campus",
+        "University of Narowal, New Campus 3KM Shakar Garh Road, Narowal",
+        "University of Narowal, Old Campus, Circular Road, Narowal."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "FALL 2026",
+        "SPRING 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "b3701e5b-14fc-5d86-8451-496f13e9e5ef",
+      "directory_index": 261,
+      "canonical_name": "University of Okara",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Okara",
+      "configured_url": "http://uo.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uo.edu.pk/",
+      "homepage_title": "University of Okara - Empowering Education and Innovation",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://uo.edu.pk/faculty-of-computing/department-of-computer-science--it",
+          "http_status": 200,
+          "title": "University of Okara - Empowering Education and Innovation"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://uo.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / MPhil / PhD",
+          "level": "doctoral",
+          "source_url": "https://uo.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Department of International Relations",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "Societies Coordinator",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "International Collaborations",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "Office of Controller of Examination",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "View Office of Controller of Examination",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "Examinations Team",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "Public Relations Office",
+          "source_url": "https://uo.edu.pk/"
+        },
+        {
+          "text": "View Public Relations Office",
+          "source_url": "https://uo.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "20,000+",
+          "source_url": "https://uo.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "All Campus Facilities",
+        "Latest Campus Bulletins",
+        "No campus updates available at this time.",
+        "Campus Experience",
+        "A vibrant, inclusive, and modern campus designed to foster intellectual growth, creativity, and student well-being",
+        "Campus Overview"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "4eb1986a-49fb-540e-9ce4-199a3778088e",
+      "directory_index": 262,
+      "canonical_name": "University of Peshawar",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Peshawar",
+      "configured_url": "http://www.upesh.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.upesh.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "2e4b10e2-ba5d-5a4d-a572-5342136bc7b2",
+      "directory_index": 263,
+      "canonical_name": "University of Poonch",
+      "sector": "public",
+      "province": "AJK",
+      "city": "Poonch",
+      "configured_url": "http://www.upr.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://upr.edu.pk/home",
+      "homepage_title": "University of Poonch Rawalakot",
+      "discovered_subpages": [
+        {
+          "category": "scholarships",
+          "url": "https://upr.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships"
+        },
+        {
+          "category": "programs",
+          "url": "https://upr.edu.pk/departments/agronomy",
+          "http_status": null,
+          "title": "ERR:RemoteProtocolError"
+        },
+        {
+          "category": "admissions",
+          "url": "https://upr.edu.pk/admission-eligibility-criteria",
+          "http_status": 200,
+          "title": "Admission Eligibility Criteria"
+        },
+        {
+          "category": "campuses",
+          "url": "https://upr.edu.pk/campuses-maps-directions",
+          "http_status": 200,
+          "title": "Campuses Maps & Directions"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Latest News",
+          "source_url": "https://upr.edu.pk/home"
+        },
+        {
+          "text": "International Conference on Emerging Trends in Multidisciplinary Science for Sustainable Development",
+          "source_url": "https://upr.edu.pk/home"
+        },
+        {
+          "text": "Latest Events",
+          "source_url": "https://upr.edu.pk/home"
+        },
+        {
+          "text": "Workshop by Department of Electrical Engineering (report writing using latex)",
+          "source_url": "https://upr.edu.pk/home"
+        },
+        {
+          "text": "Related Links",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "National Scholarships",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "International Scholarships",
+          "source_url": "https://upr.edu.pk/scholarships"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://upr.edu.pk/home"
+        },
+        {
+          "text": "National Scholarships",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "PEEF Scholarship",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "State Talent Scholarship",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "HEC Need Based Scholarship",
+          "source_url": "https://upr.edu.pk/scholarships"
+        },
+        {
+          "text": "International Scholarships",
+          "source_url": "https://upr.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses",
+        "Campuses Maps & Directions",
+        "Kahuta Campus",
+        "Mong Campus",
+        "Foundation stone laying ceremony of The Chota Gala Campus + inauguration of sports complex",
+        "Main Campus University Of Poonch Rawalakot"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025",
+        "Fall 2025",
+        "2024",
+        "Fall 2024"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "db46f4e7-db92-591a-854a-1304f8275095",
+      "directory_index": 264,
+      "canonical_name": "University of Rasul-Mandi Bahauddin",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Mandi Bahauddin",
+      "configured_url": "https://uorm.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://uorm.edu.pk/",
+      "homepage_title": "University of Rasul",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://uorm.edu.pk/admissions/calendar",
+          "http_status": 200,
+          "title": "Academic Calendar | University of Rasul"
+        },
+        {
+          "category": "admissions",
+          "url": "https://uorm.edu.pk/admissions/reasons-to-choose",
+          "http_status": 200,
+          "title": "100 Reasons to Choose UOR | University of Rasul"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://uorm.edu.pk/admissions/scholarships",
+          "http_status": 200,
+          "title": "University Scholarships | Scholarship Policy 2026"
+        },
+        {
+          "category": "fees",
+          "url": "https://uorm.edu.pk/admissions/fee",
+          "http_status": 200,
+          "title": "Fee Structure | University of Rasul"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "National Technology Council VIST",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "National Technology Council Conducts Program Evaluation Visit at University of Rasul",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "Medical Examination for Reserved Seats (Special Persons)",
+          "source_url": "https://uorm.edu.pk/admissions/calendar"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        },
+        {
+          "text": "Your relationships with your UOR mentors will last a lifetime.",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        },
+        {
+          "text": "Our library stays open late for the nights you really need it.",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        },
+        {
+          "text": "BS English and BS International Relations students here go on to real diplomatic and media careers.",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        },
+        {
+          "text": "Late-night conversations with friends are where some of the best ideas happen.",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Rs. 20,000 (First Position)",
+          "source_url": "https://uorm.edu.pk/admissions/scholarships"
+        },
+        {
+          "text": "Rs. 50,000 (one-time)",
+          "source_url": "https://uorm.edu.pk/admissions/scholarships"
+        },
+        {
+          "text": "Rs. 6,500",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        },
+        {
+          "text": "Rs. 5,000",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        },
+        {
+          "text": "Rs. 11,500",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        },
+        {
+          "text": "Rs. 15,000",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        },
+        {
+          "text": "Rs. 22,000",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        },
+        {
+          "text": "Rs. 37,000",
+          "source_url": "https://uorm.edu.pk/admissions/fee"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "Scholarships. Zero Excuses.",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "See All Scholarships",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "Scholarships & Financial Aid",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "Need-Based Scholarships",
+          "source_url": "https://uorm.edu.pk/"
+        },
+        {
+          "text": "Merit, need, and inclusion scholarships mean there\u2019s a reason for everyone to apply.",
+          "source_url": "https://uorm.edu.pk/admissions/reasons-to-choose"
+        }
+      ],
+      "campus_mentions": [
+        "A campus built to inspire curiosity, critical thinking, and lifelong achievement.",
+        "Campus Life",
+        "Pursue research with faculty on real campus projects \u2014 no grad students to compete with.",
+        "Our green, tree-lined campus feels worlds away from the city, in the best way.",
+        "Our campus reached across four faculties without losing its close-knit feel.",
+        "You will have deep academic discussions with your professors over chai at the campus canteen."
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "62e16baf-4304-566a-9037-5b91b0a423fa",
+      "directory_index": 265,
+      "canonical_name": "University of Sahiwal",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Sahiwal",
+      "configured_url": "http://www.uosahiwal.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.uosahiwal.edu.pk/",
+      "homepage_title": "University of Sahiwal",
+      "discovered_subpages": [
+        {
+          "category": "campuses",
+          "url": "https://www.uosahiwal.edu.pk/uni-gallery",
+          "http_status": 200,
+          "title": "University of Sahiwal"
+        },
+        {
+          "category": "programs",
+          "url": "https://www.uosahiwal.edu.pk/directorate/director-academics",
+          "http_status": 200,
+          "title": "University of Sahiwal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.uosahiwal.edu.pk/directorate/scholarship-financial-aid",
+          "http_status": 200,
+          "title": "University of Sahiwal"
+        },
+        {
+          "category": "admissions",
+          "url": "https://www.uosahiwal.edu.pk/prospectus",
+          "http_status": 200,
+          "title": "University of Sahiwal"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Applied Psychology (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Business Administration",
+          "level": "doctoral",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Applied Chemistry (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Banking & Finance (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics with Data Science (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LLB (5 Years)",
+          "level": "professional",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Electronics (4 Years)",
+          "level": "undergraduate",
+          "source_url": "https://www.uosahiwal.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller Examinations",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "For queries related to enrolled students.",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "For queries related to admissions",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Honhaar Scholarships (Financial Aid)",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "Chief Minister Honhaar Undergraduate Scholarship Program",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "Chief Minister Honhaar Undergraduate Scholarship Program 2026",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "honhaarscholarship.punjabhec.gov.pk/register.php",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        },
+        {
+          "text": "https://honhaarscholarship.punjabhec.gov.pk/",
+          "source_url": "https://www.uosahiwal.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Gallery"
+      ],
+      "sessions_detected": [
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "f484b8a0-61aa-5cd1-9d28-a140f00317c3",
+      "directory_index": 266,
+      "canonical_name": "University of Sargodha",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Sargodha",
+      "configured_url": "http://www.uos.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 403,
+      "final_url": "https://www.uos.edu.pk/",
+      "homepage_title": "Just a moment...",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (403)"
+    },
+    {
+      "institution_id": "18e469f8-13e3-5326-b4c3-aef902fb6afa",
+      "directory_index": 267,
+      "canonical_name": "University of Science & Technology",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Bannu",
+      "configured_url": "http://www.ustb.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.ustb.edu.pk/",
+      "homepage_title": "Home - UST Bannu",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "http_status": 200,
+          "title": "UST Bannu"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.ustb.edu.pk/fees.php",
+          "http_status": 200,
+          "title": "UST Bannu"
+        },
+        {
+          "category": "admissions",
+          "url": "https://ustbportal.com.pk//TempStudent/StudentDegreeApplyForm",
+          "http_status": 200,
+          "title": "USTB Admission Portal"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.ustb.edu.pk/merit-list.php",
+          "http_status": 200,
+          "title": "UST Bannu"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.ustb.edu.pk/news_detail.php?id=47",
+          "http_status": 200,
+          "title": "UST Bannu"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS (Computer Science)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Artificial Intelligence)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Data Science)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Computer Science)",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Computer Science)",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/dept-content.php?type=home&page=it",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS / M.Phil Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Programs",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS / Undergraduate Programs (4-Year)",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (5th Semester) Programs",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "LL.B / Law Programs",
+          "level": "professional",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1.5",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Biotechnology",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Botany",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Computer Science",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Education",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Electrical Engineering",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Islamic Studies",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Management Science",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Physics",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Zoology",
+          "level": "doctoral",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Electrical Engineering",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil English Linguistics",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (for Business Graduate",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (for Non Business Graduate",
+          "level": "postgraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting and Fianance",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetics and Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Anesthesia",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Hons",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Hons Updated",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Cardiology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Dental",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Electrical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Emergency Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Hospitality and Tourism Mgt",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Pak Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Radio Graphy and Imaging (Radiology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sports Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Surgical Merit Lis",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Undergraduate Aesthetics and Skin Care Technology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS mathematics (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed 1.5 B.Ed 1.5",
+          "level": "undergraduate",
+          "source_url": "https://www.ustb.edu.pk/merit-list.php",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "Department of Political and International Studies",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "Examination Section",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "Rules & Regulations",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "Latest News & Events",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "Provisional List of Validly Nominated Candidates for University Academic Council Elections 2026",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "MANDATORY EMPLOYEE CARDS AND STUDENT CARDS FOR ENTRY INTO THE UNIVERSITY GATE",
+          "source_url": "https://www.ustb.edu.pk/"
+        },
+        {
+          "text": "One-Day Outreach Program on \u201cNational Narrative Against Violent Extremism",
+          "source_url": "https://www.ustb.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Need Base Scholarships",
+          "source_url": "https://www.ustb.edu.pk/"
+        }
+      ],
+      "campus_mentions": [
+        "Women Campus",
+        "UST Bannu Announces Resumption of On-Campus Classes from May 25, 2026",
+        "Campus Labs",
+        "all classes w.e.f. May 25, 2026 shall be conducted physically/on-campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "Fall 2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "6d9c772c-eb84-5f9b-924a-5de442d67294",
+      "directory_index": 268,
+      "canonical_name": "University of Science and Technology, Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "https://ust.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://ust.edu.pk/",
+      "homepage_title": "University of Science and Technology",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ust.edu.pk/program-post/bs-cyber-security/",
+          "http_status": 200,
+          "title": "BS Cyber Security \u2013 University of Science and Technology"
+        },
+        {
+          "category": "admissions",
+          "url": "https://ust.edu.pk/apply-now/",
+          "http_status": 200,
+          "title": "Apply Now \u2013 University of Science and Technology"
+        },
+        {
+          "category": "campuses",
+          "url": "http://ust.edu.pk/about-campus/",
+          "http_status": 200,
+          "title": "About Campus \u2013 University of Science and Technology"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Computer Science",
+          "level": "postgraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Laboratory Technology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Aesthetic & Skincare Technology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Business Administration",
+          "level": "postgraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Regular",
+          "level": "postgraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA Executive",
+          "level": "postgraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Applied Psychology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English Literature",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Clinical Psychology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Clinical Psychology",
+          "level": "postgraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Generic Nursing",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Gereric Nursing",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/apply-now/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Sciences (BSCS)",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/apply-now/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology (BSIT)",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/apply-now/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Software Engineering (BSSE)",
+          "level": "undergraduate",
+          "source_url": "https://ust.edu.pk/apply-now/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Examination Office",
+          "source_url": "https://ust.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://ust.edu.pk/"
+        },
+        {
+          "text": "F.Sc Pre-Engineering/F.Sc Pre-Medical/ICS/Intermediate with Mathematics 50%",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "Matric (Science)",
+          "source_url": "https://ust.edu.pk/apply-now/"
+        },
+        {
+          "text": "FSc (Pre-Medical)",
+          "source_url": "https://ust.edu.pk/apply-now/"
+        },
+        {
+          "text": "FSc (Pre-Engineering)",
+          "source_url": "https://ust.edu.pk/apply-now/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "The following scholarships are available at the University for the students:",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "Merit/Need Scholarship",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "Kinship Scholarship",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "UST Alumni Scholarship",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        },
+        {
+          "text": "Scholars Scholarship",
+          "source_url": "https://ust.edu.pk/program-post/bs-cyber-security/"
+        }
+      ],
+      "campus_mentions": [
+        "Take A Campus Tour",
+        "These groups not only enhance campus life but also cultivate lifelong abilities.",
+        "About Campus \u2013 University of Science and Technology",
+        "About Campus",
+        "CAMPUS",
+        "UST Campus"
+      ],
+      "sessions_detected": [
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "d91fc69e-4f64-5dda-a011-334c5e3b3d02",
+      "directory_index": 269,
+      "canonical_name": "University of Shangla",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Shangla",
+      "configured_url": "http://www.ushangla.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.ushangla.edu.pk",
+      "homepage_title": "Univeristy of ShanglaUniversity of Shangla",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://ushangla.edu.pk/Department/viewDepartmentNow/16",
+          "http_status": 200,
+          "title": "Department View || UOS Admin PanelUniversity of Shangla"
+        },
+        {
+          "category": "admissions",
+          "url": "https://apply.ushangla.edu.pk/",
+          "http_status": 200,
+          "title": ""
+        },
+        {
+          "category": "scholarships",
+          "url": "https://ushangla.edu.pk/Event/viewEvent/111",
+          "http_status": 200,
+          "title": "AnnouncementsUniversity of Shangla"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ms. Javeria completed her MS degree in Environmental Sciences",
+          "level": "postgraduate",
+          "source_url": "http://www.ushangla.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Students",
+          "level": "undergraduate",
+          "source_url": "http://www.ushangla.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Students",
+          "level": "postgraduate",
+          "source_url": "http://www.ushangla.edu.pk",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "PUBLIC RELATIONS & MEDIA CELL",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "Latest",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "ETEA CBT-Test Roll numbers issued for the Administrative and Support Staff Positions at University of Shangla",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "ETEA Computer-Based Test (CBT) Schedule Announced for the Lecturers, University of Shangla",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "The 5th meeting of senate of the University of Shangla",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "University of Shangla Celebrates Independence Day with National Spirit and Enthusiasm",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "International Day against drug abuse",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "Invitation to bid, Tender document for procurement of Nursing Science Lab, Nursing Skill Lab, Anatomy Lab & Anatomy Museum, University of Shangla",
+          "source_url": "http://www.ushangla.edu.pk"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarship Opportunity for University of Shangla Students",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "http://www.ushangla.edu.pk"
+        },
+        {
+          "text": "The Khyber Pakhtunkhwa Education Foundation (KPEF) invites eligible students to apply for the Merit-Cum-Inaffordability Scholarship Scheme 2026\u201327.",
+          "source_url": "https://ushangla.edu.pk/Event/viewEvent/111"
+        },
+        {
+          "text": "This scholarship provides an opportunity for deserving and talented students facing financial constraints to pursue their higher education.",
+          "source_url": "https://ushangla.edu.pk/Event/viewEvent/111"
+        }
+      ],
+      "campus_mentions": [
+        "Campuses"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2025"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    }
+  ]
+}

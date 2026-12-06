@@ -1,0 +1,1726 @@
+{
+  "batch_number": 6,
+  "batch_size": 10,
+  "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "institutions": [
+    {
+      "institution_id": "61ae22aa-192d-5f09-8536-8ae6802ca7d6",
+      "directory_index": 54,
+      "canonical_name": "Global Institute, Lahore",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://global.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://global.edu.pk",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "87fc4f63-9cd0-56a6-ada6-c7454ac8f3aa",
+      "directory_index": 55,
+      "canonical_name": "Gomal University",
+      "sector": "public",
+      "province": "Khyber_Pakhtunkhwa",
+      "city": "Dera Ismail Khan",
+      "configured_url": "http://www.gu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.gu.edu.pk/",
+      "homepage_title": "Gomal UniversityExamination Fee Notification",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://gu.edu.pk/index.php/faculty-departments/",
+          "http_status": 200,
+          "title": "Faculty & Departments \u2013 Gomal University"
+        },
+        {
+          "category": "fees",
+          "url": "http://gu.edu.pk/index.php/examination-fee-2/",
+          "http_status": 200,
+          "title": "Examination Fee \u2013 Gomal University"
+        },
+        {
+          "category": "admissions",
+          "url": "http://admission.gu.edu.pk",
+          "http_status": null,
+          "title": "ERR:ConnectTimeout"
+        },
+        {
+          "category": "campuses",
+          "url": "http://gu.edu.pk/index.php/paharpur-campus/",
+          "http_status": 200,
+          "title": "\u06af\u0648\u0631\u0646\u0631 \u062e\u06cc\u0628\u0631\u067e\u062e\u062a\u0648\u0646\u062e\u0648\u0627 \u0641\u06cc\u0635\u0644 \u06a9\u0631\u06cc\u0645 \u06a9\u0646\u0688\u06cc \u06a9\u06cc \u062c\u0627\u0646\u0628 \u0633\u06d2 \u067e\u06c1\u0627\u0691 \u067e\u0648\u0631 \u0645\u06cc\u06ba \u06af\u0648\u0645\u0644 \u06cc\u0648\u0646\u06cc\u0648\u0631\u0633\u0679\u06cc \u06a9\u06cc\u0645\u067e\u0633 \u06a9\u06d2 \u0642\u06cc\u0627\u0645 \u06a9\u06d2 \u0644\u06cc\u0626\u06d2 \u0639\u0645\u0644\u06cc "
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "Ph.D. Programs",
+          "level": "doctoral",
+          "source_url": "http://www.gu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ph.D Faculties",
+          "level": "doctoral",
+          "source_url": "http://www.gu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Senate Members",
+          "source_url": "http://www.gu.edu.pk/"
+        },
+        {
+          "text": "Examination Fee",
+          "source_url": "http://www.gu.edu.pk/"
+        },
+        {
+          "text": "Examination Fee Notification",
+          "source_url": "http://www.gu.edu.pk/"
+        },
+        {
+          "text": "Please Click to Check Examination Fee",
+          "source_url": "http://www.gu.edu.pk/"
+        },
+        {
+          "text": "GU Examination Fee",
+          "source_url": "http://www.gu.edu.pk/"
+        },
+        {
+          "text": "Examination Fee \u2013 Gomal University",
+          "source_url": "http://gu.edu.pk/index.php/examination-fee-2/"
+        },
+        {
+          "text": "Gomal University Examination Fee",
+          "source_url": "http://gu.edu.pk/index.php/examination-fee-2/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [
+        "Main Campus",
+        "Quaid-E-Azam Campus",
+        "Tank Campus"
+      ],
+      "sessions_detected": [
+        "2025",
+        "2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "c3558375-2aa6-5016-9582-bed9c0bec4f8",
+      "directory_index": 56,
+      "canonical_name": "Government College for Women University, Sialkot",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Sialkot",
+      "configured_url": "http://www.gcwus.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gcwus.edu.pk/",
+      "homepage_title": "Welcome to :: Govt. College Women University, SialkotGovernment College Women University Sialkot \u2013 Official Website of GCWUS",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://lms.gcwus.com/RequestForms/MiscChallanRequest",
+          "http_status": 200,
+          "title": "GCWUS-Portal"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.gcwus.com/",
+          "http_status": 200,
+          "title": "Login Page"
+        },
+        {
+          "category": "fees",
+          "url": "https://gcwus.edu.pk/affiliated-colleges-rules-and-fee-structure/",
+          "http_status": 200,
+          "title": "Welcome to :: Govt. College Women University, SialkotAffiliated colleges rules and fee structure \u2013 G"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://gcwus.edu.pk/news/honhaar-scholarship-phase-iv-announcement/",
+          "http_status": 200,
+          "title": "Welcome to :: Govt. College Women University, SialkotHonhaar Scholarship Phase-IV Announcement \u2013 Gov"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Controller of Examinations",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Faculty of Natural Sciences",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Department of Politics & International Relations",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "International Students",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Notification of PhD Final Examination Zonaira Qaiser",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "HIGH ALERT: Fake Instagram Account Impersonating GCWUS Vice Chancellor",
+          "source_url": "https://gcwus.edu.pk/"
+        }
+      ],
+      "fee_snippets": [],
+      "scholarship_snippets": [
+        {
+          "text": "Honhaar Scholarship Phase-IV Announcement",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://gcwus.edu.pk/"
+        },
+        {
+          "text": "Honhaar Scholarship Phase-IV Announcement \u2013 Government College Women University Sialkot",
+          "source_url": "https://gcwus.edu.pk/news/honhaar-scholarship-phase-iv-announcement/"
+        }
+      ],
+      "campus_mentions": [
+        "This awareness session and camp at Imam Bibi campus GCWUS to create awareness among.."
+      ],
+      "sessions_detected": [
+        "2026",
+        "FALL 2026"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "87371e23-88a0-50ad-8037-b63870f14532",
+      "directory_index": 57,
+      "canonical_name": "Government College University, Faisalabad",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Faisalabad",
+      "configured_url": "http://www.gcuf.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.gcuf.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "8a06d58c-9e6f-55e3-9698-92923ab3f847",
+      "directory_index": 58,
+      "canonical_name": "Government College University, Hyderabad",
+      "sector": "public",
+      "province": "Sindh",
+      "city": "Hyderabad",
+      "configured_url": "http://www.gcuh.edu.pk",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "http://www.gcuh.edu.pk",
+      "homepage_title": "GC University Hyderabad",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "http://www.gcuh.edu.pk/pages/finance.html",
+          "http_status": 200,
+          "title": "Department of Finance"
+        },
+        {
+          "category": "admissions",
+          "url": "http://www.gcuh.edu.pk/pages/gch_admissions_2026.html",
+          "http_status": 200,
+          "title": "Government College Hyderabad ADMISSIONS 2027"
+        },
+        {
+          "category": "scholarships",
+          "url": "http://www.gcuh.edu.pk/downloads/admissions/1st-Merit-List-GCUH-2027.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        },
+        {
+          "category": "fees",
+          "url": "http://www.gcuh.edu.pk/downloads/notification-fees.pdf",
+          "http_status": 200,
+          "title": "pdf"
+        }
+      ],
+      "proposed_programs": [],
+      "eligibility_snippets": [
+        {
+          "text": "Faculty of Natural Science",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "Controller of Examinations",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "Public Relations Office",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "01-06-2024 Call for Application: Program Coordinator, English Language Teachers, 21st Century Skills Teacher & TA (English Works - GCUH)",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "International Conference on Role of Mathematics and Allied Sciences for Sustainable Development: Bridging Industry and Academia.(ICRMASSD: BIAs'24)",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "SUPPLY AND INSTALLATION OF 40KW HYBRID SOLAR SYSTEM AT GC UNIVERSITY HYDERABAD",
+          "source_url": "http://www.gcuh.edu.pk"
+        },
+        {
+          "text": "Designation:",
+          "source_url": "http://www.gcuh.edu.pk/pages/finance.html"
+        },
+        {
+          "text": "PROVISIONAL ADMISSION LIST \u2013 HSSC PART-I at Government College Kali Mori, Hyderabad (GCUH)",
+          "source_url": "http://www.gcuh.edu.pk/pages/gch_admissions_2026.html"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "9. Affidavit on Stamp Paper of Rs. 100/- or Rs. 200/-",
+          "source_url": "http://www.gcuh.edu.pk/downloads/admissions/1st-Merit-List-GCUH-2027.pdf"
+        },
+        {
+          "text": "\uf0b7 Confirmation/Freeze Challan (Rs. 500): Payment of this challan is optional. You may pay this challan if you wish to",
+          "source_url": "http://www.gcuh.edu.pk/downloads/admissions/1st-Merit-List-GCUH-2027.pdf"
+        }
+      ],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [
+        "2027",
+        "2026",
+        "2025",
+        "2024"
+      ],
+      "evidence_status": "NEEDS_MANUAL_VERIFICATION",
+      "completion_status": "PARTIAL_RESEARCH"
+    },
+    {
+      "institution_id": "26061a69-61a2-5962-926f-09c5be08abca",
+      "directory_index": 59,
+      "canonical_name": "Government College University, Lahore",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Lahore",
+      "configured_url": "http://www.gcu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.gcu.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    },
+    {
+      "institution_id": "6358d9a1-5f99-50e0-a74a-c723ccf6033c",
+      "directory_index": 60,
+      "canonical_name": "Government College Women University, Faisalabad",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Faisalabad",
+      "configured_url": "https://gcwuf.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gcwuf.edu.pk/",
+      "homepage_title": "Government College Women University Faisalabad | GCWUF",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://gcwuf.edu.pk/academics",
+          "http_status": 200,
+          "title": "Academics | Faculties, Departments & Programs | GCWUF"
+        },
+        {
+          "category": "admissions",
+          "url": "https://admission.gcwuf.edu.pk/",
+          "http_status": 200,
+          "title": "admission.gcwuf.edu.pk"
+        },
+        {
+          "category": "fees",
+          "url": "https://gcwuf.edu.pk/fee-structure",
+          "http_status": 200,
+          "title": "Fee Structure | GCWUF"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://gcwuf.edu.pk/admission-policy",
+          "http_status": 200,
+          "title": "Eligibility Criteria | GCWUF"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://gcwuf.edu.pk/scholarships",
+          "http_status": 200,
+          "title": "Scholarships | GCWUF"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "BS CS Admission Closed",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Arabic",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil",
+          "level": "postgraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Graphic Design",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Interior Design",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BFA Visual Arts",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS English",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Pakistan Studies",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS History",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Home Economics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Studies",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Fashion Design",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Textile Design",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Urdu",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Urdu",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Cyber Security",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Technology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Data Analytics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Mathematics",
+          "level": "postgraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Mathematics",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Statistics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BBA Business Administration",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Accounting & Finance",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Islamic Banking & Finance",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Management Sciences",
+          "level": "postgraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Commerce",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Public Administration",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Government & Public Policy",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Psychology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Psychology (Clinical Psychology)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Economics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Economics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Education (ADE)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Early Childhood Education (ECE)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (1.5 year)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed (2.5 year)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Health & Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Media and Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Information Management",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Political Science",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS International Relations",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Sociology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Gender Studies",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Sociology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Gender Studies",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Medical Lab Technology (Allied Health Sciences)",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biotechnology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Botany",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Biology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Botany",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Science",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Chemistry",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Food Science & Technology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Food Science & Technology",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Geography",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Geography",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Remote Sensing & GIS",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Global Climate Change",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Human Nutrition & Dietetics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computational Physics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Associate Degree in Zoology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Zoology",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology & Molecular Genetics",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Zoology",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "ADP Programs",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Programs",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Ed Programs",
+          "level": "undergraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS/MPhil Programs",
+          "level": "postgraduate",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://gcwuf.edu.pk/academics",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Global Recognition & International Rankings",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Examination",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Latest News",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "VC GCWUF Visits Sports & Fitness Arena, Appreciates Equipment Donation",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "VC GCWUF Visits Sports & Fitness Arena, Appreciates Equipment Donation October 14, 2026: Vice Chancellor Prof. Dr. Kanw\u2026",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Check the latest admission notices, eligibility criteria and deadlines, then apply through the official online admission portal.",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Examination Notices",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Political Science and International Relations",
+          "source_url": "https://gcwuf.edu.pk/academics"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "11,107",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "27,000",
+          "source_url": "https://gcwuf.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://gcwuf.edu.pk/"
+        },
+        {
+          "text": "Scholarships | GCWUF",
+          "source_url": "https://gcwuf.edu.pk/scholarships"
+        },
+        {
+          "text": "Available Scholarships",
+          "source_url": "https://gcwuf.edu.pk/scholarships"
+        },
+        {
+          "text": "Merit-based and need-based scholarship opportunities for GCWUF students \u2014 eligibility and application periods.",
+          "source_url": "https://gcwuf.edu.pk/scholarships"
+        },
+        {
+          "text": "Scholarship List",
+          "source_url": "https://gcwuf.edu.pk/scholarships"
+        },
+        {
+          "text": "13 scholarships are currently listed. Application windows are tentative and may vary each academic year.",
+          "source_url": "https://gcwuf.edu.pk/scholarships"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Life",
+        "Campuses",
+        "VC GCWUF Reviews Academic Activities on Campus at the Start of Fall Semester",
+        "VC GCWUF Reviews Academic Activities on Campus at the Start of Fall Semester Vice Chancellor Prof. Dr. Kanwal Ameen (T.\u2026",
+        "Repair & Renovation of Science Block Main Campus GCWUF",
+        "FOR LEASE AND OPERATION OF THE MAIN CAMPUS CANTEEN Financial Year 2026-27"
+      ],
+      "sessions_detected": [
+        "Fall 2026",
+        "2026",
+        "2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "714dd637-6ab2-5067-a1a4-e203d0ec7a4d",
+      "directory_index": 61,
+      "canonical_name": "Government Sadiq College Women University",
+      "sector": "public",
+      "province": "Punjab",
+      "city": "Bahawal Pur",
+      "configured_url": "http://www.gscwu.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://www.gscwu.edu.pk/",
+      "homepage_title": "The Govt. Sadiq College Women University, Bahawalpur",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://www.gscwu.edu.pk/index.php?page=16",
+          "http_status": 200,
+          "title": "Department of Chemistry"
+        },
+        {
+          "category": "fees",
+          "url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "http_status": 200,
+          "title": "Fee Structure 2026-27"
+        },
+        {
+          "category": "scholarships",
+          "url": "https://www.gscwu.edu.pk/index.php?page=47",
+          "http_status": 200,
+          "title": "Scholarships"
+        },
+        {
+          "category": "eligibility",
+          "url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "http_status": 200,
+          "title": "Eligibility Criteria"
+        },
+        {
+          "category": "campuses",
+          "url": "https://www.gscwu.edu.pk/index.php?page=67&newsId=5357",
+          "http_status": 200,
+          "title": "News & Events"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "MS & PhD GAT Test Composition",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=16",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Chemistry (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=16",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Chemistry",
+          "level": "postgraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=16",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Ms. Nazia Nawaz",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=16",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-IT, CS, AI",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-IT, CS, AI",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-English",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-English",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-English",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-APSy",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-APSy",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-APSy",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Food Sci)",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Food Sci)",
+          "level": "postgraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Food Sci)",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (Bio-Tech)",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS (Bio-Tech)",
+          "level": "postgraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD (Bio-Tech)",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-MGNT",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-MGNT",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Education",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Education",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Education",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Chemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Chemistry",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Physics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Physics",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Zoology",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Zoology",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Math",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-MathWith AI",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-MathWith DS",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Mathematics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Mathematics",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-IS",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-IS",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-IS",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Economics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Economics",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-FA",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-FA",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-FA",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Urdu",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Urdu",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS-Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD-Botany",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Nursing",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-MLT",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Biochemistry",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Media Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Environmental Science",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Forensics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Genetics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Physical Education & Sports Sciences",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS-Media & Communication Studies",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=124",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS (5th Semester)",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Physical Education",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Artificial Intelligence",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (For Business Graduates) 1.5 years",
+          "level": "postgraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MBA (For Non-Business Graduates) 2 years",
+          "level": "postgraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Botany",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Microbiology",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Genetics",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Forensic Science",
+          "level": "undergraduate",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Admission Requirements",
+          "level": "doctoral",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=58",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Toggle navigation",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "University Act, Rules and Regulations",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "Controller of Examination",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "MS & PhD GAT Test Composition",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "AUCTION FOR RENTING OF INTENDS TO RENT DESIGNATED UNIVERSITY SPACE FOR THE INSTALLATION OF A CELLULAR TELECOMMUNICATION TOWER",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "A special session on digital policing and AI-based modern criminal investigation at Sadiq Women University",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "Vice Chancellor Prof. Dr. Shazia Anjum congratulated Dr. Yasmin Nazir on securing first position at the International Seerat Conference",
+          "source_url": "https://www.gscwu.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "Repair / Renovation of Existing Servant Quarters 1,2,3, & Renovation of Dean office Management Science GSCWU BWP",
+          "source_url": "https://www.gscwu.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "Scholarships",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "Financial AID & Scholarship",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "Office of Financial Aid & Scholarship",
+          "source_url": "https://www.gscwu.edu.pk/"
+        },
+        {
+          "text": "MORA (The Ministry of Religious Affairs) Scholarship",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=47"
+        },
+        {
+          "text": "Merit Scholarship",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=47"
+        },
+        {
+          "text": "Students securing high percentages in Board examinations and maintaining a high GPA in university examinations are eligible for Merit Scholarships.",
+          "source_url": "https://www.gscwu.edu.pk/index.php?page=47"
+        }
+      ],
+      "campus_mentions": [
+        "Auction Notice for New Campus Canteen and Photocopy Shop rented The Govt. Sadiq College Women University Bahawalpur",
+        "Hiring of Security Guards for GSCWU BWP New Campus Tender No. 03/2025-26"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2027",
+        "Fall 2026",
+        "Spring 2027",
+        "2025",
+        "2026-2027"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "382751c0-9c84-528c-b8b5-a1d90baebf3f",
+      "directory_index": 62,
+      "canonical_name": "Grand Asian University, Sialkot",
+      "sector": "private",
+      "province": "Punjab",
+      "city": "Sialkot",
+      "configured_url": "https://gaus.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": 200,
+      "final_url": "https://gaus.edu.pk/",
+      "homepage_title": "Grand Asian University, Sialkot",
+      "discovered_subpages": [
+        {
+          "category": "programs",
+          "url": "https://gaus.edu.pk/page/summer-skills-development-program",
+          "http_status": 200,
+          "title": "Summer Skills Development Program 2026 | Grand Asian University, Sialkot"
+        },
+        {
+          "category": "admissions",
+          "url": "https://gaus.edu.pk/page/admissions",
+          "http_status": 200,
+          "title": "Admissions \u2014 Fall 2026 | Grand Asian University, Sialkot"
+        },
+        {
+          "category": "campuses",
+          "url": "https://gaus.edu.pk/page/campus-gallery",
+          "http_status": 200,
+          "title": "Campus Gallery | Grand Asian University, Sialkot"
+        }
+      ],
+      "proposed_programs": [
+        {
+          "official_title": "ADP (14 Years)",
+          "level": "undergraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil / MS (18 Years)",
+          "level": "postgraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD Programs",
+          "level": "doctoral",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "Be a Part of the GAUS Family",
+          "level": "undergraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "BS Computer Science",
+          "level": "undergraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "B.Sc Mechanical Engineering",
+          "level": "undergraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "M.Phil./MS (18 Years) Programs",
+          "level": "postgraduate",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "PhD. Programs",
+          "level": "doctoral",
+          "source_url": "https://gaus.edu.pk/",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        },
+        {
+          "official_title": "MS Office",
+          "level": "postgraduate",
+          "source_url": "https://gaus.edu.pk/page/summer-skills-development-program",
+          "evidence_status": "VERIFIED_OFFICIAL"
+        }
+      ],
+      "eligibility_snippets": [
+        {
+          "text": "Controller Examination Office",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "3rd National Workshop on UI GreenMetric",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "3rd National Workshop on UI GreenMetric 2025",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "Latest",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "\ud83c\udfc6 GAUS wins the International Hamdan\u2013ICESCO Award",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "Grand Asian University Sialkot on the international stage of sustainability and higher education.",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "\ud83c\udf0d International Recognition",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "National Coordinator for Pakistani Universities",
+          "source_url": "https://gaus.edu.pk/"
+        }
+      ],
+      "fee_snippets": [
+        {
+          "text": "The university has a total land area of 10 acres, with constructed area of 324,517 sq. ft. located at Pusrur road Sialkot, Punjab.",
+          "source_url": "https://gaus.edu.pk/"
+        }
+      ],
+      "scholarship_snippets": [
+        {
+          "text": "\ud83c\udf93 Fully funded merit scholarships \u2014 financial assistance up to 30 million",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "Scholarships",
+          "source_url": "https://gaus.edu.pk/"
+        },
+        {
+          "text": "Scholarship",
+          "source_url": "https://gaus.edu.pk/page/campus-gallery"
+        },
+        {
+          "text": "Scholarship \u00b7 10 Sep 2026",
+          "source_url": "https://gaus.edu.pk/page/campus-gallery"
+        },
+        {
+          "text": "Celebrating Excellence in Legal Scholarship!",
+          "source_url": "https://gaus.edu.pk/page/campus-gallery"
+        },
+        {
+          "text": "GAUS & Forward Sports Sign MoU to Promote Scholarships and Industry, Academia Co...",
+          "source_url": "https://gaus.edu.pk/page/campus-gallery"
+        }
+      ],
+      "campus_mentions": [
+        "Campus Gallery",
+        "Sialkot Campus",
+        "Campus Tour",
+        "Explore our 10-acre campus, modern labs, library and vibrant student spaces.",
+        "Acres Green Campus",
+        "Faculties on Campus"
+      ],
+      "sessions_detected": [
+        "2026",
+        "2024",
+        "2025",
+        "Fall 2026",
+        "FALL 2026",
+        "Spring 2026"
+      ],
+      "evidence_status": "VERIFIED_OFFICIAL",
+      "completion_status": "RESEARCHED_WITH_EVIDENCE"
+    },
+    {
+      "institution_id": "b740f6ef-3b21-54b3-a433-b2c51dfe9cfe",
+      "directory_index": 63,
+      "canonical_name": "Greenwich University",
+      "sector": "private",
+      "province": "Sindh",
+      "city": "Karachi",
+      "configured_url": "http://www.greenwichuniversity.edu.pk/",
+      "retrieved_at": "2026-12-06T09:45:37.149189+00:00",
+      "http_status": null,
+      "final_url": "https://www.greenwichuniversity.edu.pk/",
+      "homepage_title": "ERR:ConnectError",
+      "discovered_subpages": [],
+      "proposed_programs": [],
+      "eligibility_snippets": [],
+      "fee_snippets": [],
+      "scholarship_snippets": [],
+      "campus_mentions": [],
+      "sessions_detected": [],
+      "evidence_status": "SOURCE_UNAVAILABLE",
+      "completion_status": "SOURCE_UNAVAILABLE",
+      "notes": "Homepage failed (ERR:ConnectError)"
+    }
+  ]
+}

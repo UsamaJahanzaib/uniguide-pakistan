@@ -1,0 +1,118 @@
+{
+  "verification_baseline": "2026-12-03",
+  "workstream_1_manifest": {
+    "status": "PASS",
+    "total_entries": 365,
+    "unique_correction_ids": true,
+    "duplicate_entity_field_triples": [],
+    "missing_provenance_ids": [],
+    "invalid_entity_refs": [],
+    "by_action": {
+      "ADD_CANDIDATE": 24,
+      "HISTORICAL_ONLY": 1,
+      "BLOCKED_BY_MISSING_EVIDENCE": 4,
+      "FLAG_FOR_REVIEW": 130,
+      "RETAIN": 203,
+      "UPDATE_CANDIDATE": 3
+    },
+    "by_type": {
+      "fee_schedule": 26,
+      "campus": 16,
+      "admission_cycle": 8,
+      "program_accreditation": 314,
+      "institution": 1
+    }
+  },
+  "workstream_2_database_preservation": {
+    "status": "PASS",
+    "database": "uniguide_test_6b",
+    "alembic_version": "0005_stage9b_app_role",
+    "total_17_tables": 30404,
+    "table_counts_17": {
+      "sources": 1605,
+      "accreditation_bodies": 16,
+      "institutions": 285,
+      "campuses": 500,
+      "departments": 726,
+      "programs": 2621,
+      "program_offerings": 3152,
+      "eligibility_rules": 182,
+      "admission_cycles": 61,
+      "fee_schedules": 793,
+      "fee_components": 2562,
+      "scholarships": 226,
+      "qualifications": 4734,
+      "program_accreditations": 10788,
+      "recognition_records": 500,
+      "fact_verifications": 285,
+      "change_log": 1368
+    },
+    "institution_publication_states": {
+      "draft": 285
+    },
+    "published_view_counts": {
+      "published_institutions": 0,
+      "published_campuses": 0,
+      "published_programs": 0,
+      "published_program_offerings": 0,
+      "published_accreditations": 0,
+      "published_current_admissions": 0,
+      "published_historical_admissions": 0,
+      "published_current_fee_schedules": 0,
+      "published_historical_fee_schedules": 0,
+      "published_scholarships": 0,
+      "published_eligibility_rules": 0,
+      "published_fee_components": 0
+    },
+    "change_log_count": 1368,
+    "audit_events_count": 48,
+    "pilot_pk_and_hash_checks": {
+      "Aga Khan University": {
+        "institution_row_hash_match": true,
+        "campuses_pk_and_hash_match": true,
+        "admissions_pk_and_hash_match": true
+      },
+      "Karakurum International University": {
+        "institution_row_hash_match": true,
+        "campuses_pk_and_hash_match": true,
+        "admissions_pk_and_hash_match": true
+      },
+      "National University of Sciences & Technology": {
+        "institution_row_hash_match": true,
+        "campuses_pk_and_hash_match": true,
+        "admissions_pk_and_hash_match": true
+      },
+      "University of Engineering & Technology, Lahore": {
+        "institution_row_hash_match": true,
+        "campuses_pk_and_hash_match": true,
+        "admissions_pk_and_hash_match": true
+      },
+      "University of Balochistan": {
+        "institution_row_hash_match": true,
+        "campuses_pk_and_hash_match": true,
+        "admissions_pk_and_hash_match": true
+      }
+    },
+    "snapshot_limitation": "stage9c_db_snapshot.json covers full row payloads for the 5 pilot institutions (institutions, campuses, admission_cycles, scholarships, recognition_records) and 12-row fee sample; remaining 280 institutions are verified via exact 17-table counts, draft=285, published_views=0, and change_log=1368."
+  },
+  "workstream_3_accreditations": {
+    "status": "PASS",
+    "audited_count": 314,
+    "total_db_count": 10788,
+    "unaudited_count": 10474,
+    "coverage_percent": 2.91,
+    "exact_id_set_match": true,
+    "misclassified_undated": []
+  },
+  "workstream_4_aku_fees": {
+    "status": "PASS_WITH_CONDITIONS",
+    "manifest_fee_entries": 26,
+    "condition_note": "All 26 AKU fee entries match the 12 PDFs and 20 DB schedules, distinguish PKR vs USD, preserve 2023-24 historical, and block PhD-HS 2027-28 'To be updated'; however, ADD_CANDIDATE entries are schedule-level summaries rather than itemized per-component numeric JSON rows."
+  },
+  "workstream_5_campuses_and_admissions": {
+    "status": "PASS",
+    "campus_entries": 16,
+    "bad_campus_promotions": [],
+    "admission_entries": 8
+  }
+}

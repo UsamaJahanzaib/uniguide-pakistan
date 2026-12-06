@@ -1,0 +1,400 @@
+{
+  "health": {
+    "status": "ok",
+    "database": "connected"
+  },
+  "ready": {
+    "status": "ready",
+    "checks": {
+      "database": "ok",
+      "redis": "ok"
+    }
+  },
+  "universities_list": {
+    "items": [
+      {
+        "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+        "canonical_name": "Alpha Synth University",
+        "official_name_as_published": "Alpha Synth University",
+        "short_name": null,
+        "slug": "alpha-synth-university",
+        "sector": "public",
+        "institution_type": "university",
+        "has_classification_caveat": false,
+        "province_territory": "ICT",
+        "city": "Islamabad",
+        "official_website_url": "https://alpha.example",
+        "provenance": {
+          "source_url": "https://hec.gov.pk/alpha",
+          "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+          "provenance_status": "verified"
+        },
+        "caveats": []
+      },
+      {
+        "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+        "canonical_name": "Beta Synth Institute",
+        "official_name_as_published": "Beta Synth Institute",
+        "short_name": null,
+        "slug": "beta-synth-institute",
+        "sector": "private",
+        "institution_type": "university",
+        "has_classification_caveat": false,
+        "province_territory": "Punjab",
+        "city": "Lahore",
+        "official_website_url": "https://beta.example",
+        "provenance": {
+          "source_url": "https://hec.gov.pk/beta",
+          "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+          "provenance_status": "verified"
+        },
+        "caveats": []
+      }
+    ],
+    "total": 2,
+    "page": 1,
+    "page_size": 20,
+    "total_pages": 1
+  },
+  "university_detail": {
+    "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+    "canonical_name": "Alpha Synth University",
+    "official_name_as_published": "Alpha Synth University",
+    "short_name": null,
+    "slug": "alpha-synth-university",
+    "sector": "public",
+    "institution_type": "university",
+    "has_classification_caveat": false,
+    "province_territory": "ICT",
+    "city": "Islamabad",
+    "official_website_url": "https://alpha.example",
+    "provenance": {
+      "source_url": "https://hec.gov.pk/alpha",
+      "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+      "provenance_status": "verified"
+    },
+    "caveats": [],
+    "chartered_by": null,
+    "operational_status": "active",
+    "verification_status": "official_listed",
+    "campuses": [
+      {
+        "campus_id": "dcf8f413-acda-4ac0-a5e3-04fb19306840",
+        "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+        "official_name": "Alpha Main",
+        "normalized_name": "alpha main",
+        "campus_type": "main_campus",
+        "campus_record_origin": "documented_stage3_main_campus",
+        "province_territory": "ICT",
+        "city": "Islamabad",
+        "hec_recognition_status": "recognized",
+        "operational_status": "active",
+        "is_main_campus": true,
+        "publication_campus_label": "documented_main_campus_parent_hec_listed",
+        "caveats": [
+          {
+            "code": "MAIN_CAMPUS_PARENT_LISTED",
+            "severity": "info",
+            "message": "Main campus documented via official university website; parent institution is HEC-listed."
+          }
+        ]
+      }
+    ],
+    "program_counts_by_level": {
+      "undergraduate": 1
+    }
+  },
+  "programs_list": {
+    "items": [
+      {
+        "program_id": "53176416-5296-4d2d-b8a6-deef195da7e1",
+        "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+        "official_title": "BS Civil Engineering",
+        "normalized_title": "bs civil engineering",
+        "award_title": null,
+        "discipline_broad": "Engineering",
+        "discipline_specific": null,
+        "level": "undergraduate",
+        "mode": "on_campus",
+        "duration_years": 4.0,
+        "credit_hours": null,
+        "provenance": {
+          "source_url": "https://beta.example/ce",
+          "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+          "provenance_status": "verified"
+        },
+        "caveats": []
+      },
+      {
+        "program_id": "40041433-bb8c-4b57-a769-f491b1d7505a",
+        "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+        "official_title": "BS Computer Science",
+        "normalized_title": "bs computer science",
+        "award_title": null,
+        "discipline_broad": "Computing",
+        "discipline_specific": null,
+        "level": "undergraduate",
+        "mode": "on_campus",
+        "duration_years": 4.0,
+        "credit_hours": null,
+        "provenance": {
+          "source_url": "https://alpha.example/cs",
+          "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+          "provenance_status": "verified"
+        },
+        "caveats": []
+      }
+    ],
+    "total": 2,
+    "page": 1,
+    "page_size": 20,
+    "total_pages": 1
+  },
+  "compare": {
+    "institutions": [
+      {
+        "institution": {
+          "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+          "canonical_name": "Alpha Synth University",
+          "official_name_as_published": "Alpha Synth University",
+          "short_name": null,
+          "slug": "alpha-synth-university",
+          "sector": "public",
+          "institution_type": "university",
+          "has_classification_caveat": false,
+          "province_territory": "ICT",
+          "city": "Islamabad",
+          "official_website_url": "https://alpha.example",
+          "provenance": {
+            "source_url": "https://hec.gov.pk/alpha",
+            "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+            "provenance_status": "verified"
+          },
+          "caveats": [],
+          "chartered_by": null,
+          "operational_status": "active",
+          "verification_status": "official_listed",
+          "campuses": [
+            {
+              "campus_id": "dcf8f413-acda-4ac0-a5e3-04fb19306840",
+              "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+              "official_name": "Alpha Main",
+              "normalized_name": "alpha main",
+              "campus_type": "main_campus",
+              "campus_record_origin": "documented_stage3_main_campus",
+              "province_territory": "ICT",
+              "city": "Islamabad",
+              "hec_recognition_status": "recognized",
+              "operational_status": "active",
+              "is_main_campus": true,
+              "publication_campus_label": "documented_main_campus_parent_hec_listed",
+              "caveats": [
+                {
+                  "code": "MAIN_CAMPUS_PARENT_LISTED",
+                  "severity": "info",
+                  "message": "Main campus documented via official university website; parent institution is HEC-listed."
+                }
+              ]
+            }
+          ],
+          "program_counts_by_level": {
+            "undergraduate": 1
+          }
+        },
+        "current_open_admissions_count": 1,
+        "current_fee_schedules_count": 1,
+        "caveats": []
+      },
+      {
+        "institution": {
+          "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+          "canonical_name": "Beta Synth Institute",
+          "official_name_as_published": "Beta Synth Institute",
+          "short_name": null,
+          "slug": "beta-synth-institute",
+          "sector": "private",
+          "institution_type": "university",
+          "has_classification_caveat": false,
+          "province_territory": "Punjab",
+          "city": "Lahore",
+          "official_website_url": "https://beta.example",
+          "provenance": {
+            "source_url": "https://hec.gov.pk/beta",
+            "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+            "provenance_status": "verified"
+          },
+          "caveats": [],
+          "chartered_by": null,
+          "operational_status": "active",
+          "verification_status": "official_listed",
+          "campuses": [
+            {
+              "campus_id": "5a44254f-8616-4a87-b50c-4a2d7dcc0575",
+              "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+              "official_name": "Beta Main",
+              "normalized_name": "beta main",
+              "campus_type": "main_campus",
+              "campus_record_origin": "documented_stage3_main_campus",
+              "province_territory": "Punjab",
+              "city": "Lahore",
+              "hec_recognition_status": "recognized",
+              "operational_status": "active",
+              "is_main_campus": true,
+              "publication_campus_label": "documented_main_campus_parent_hec_listed",
+              "caveats": [
+                {
+                  "code": "MAIN_CAMPUS_PARENT_LISTED",
+                  "severity": "info",
+                  "message": "Main campus documented via official university website; parent institution is HEC-listed."
+                }
+              ]
+            }
+          ],
+          "program_counts_by_level": {
+            "undergraduate": 1
+          }
+        },
+        "current_open_admissions_count": 0,
+        "current_fee_schedules_count": 0,
+        "caveats": [
+          {
+            "code": "NO_CURRENT_OPEN_ADMISSIONS",
+            "severity": "info",
+            "message": "No verified currently open admission cycles."
+          }
+        ]
+      }
+    ],
+    "programs": [
+      {
+        "program": {
+          "program_id": "40041433-bb8c-4b57-a769-f491b1d7505a",
+          "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+          "official_title": "BS Computer Science",
+          "normalized_title": "bs computer science",
+          "award_title": null,
+          "discipline_broad": "Computing",
+          "discipline_specific": null,
+          "level": "undergraduate",
+          "mode": "on_campus",
+          "duration_years": 4.0,
+          "credit_hours": null,
+          "provenance": {
+            "source_url": "https://alpha.example/cs",
+            "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+            "provenance_status": "verified"
+          },
+          "caveats": [],
+          "offerings": [
+            {
+              "offering_id": "14b6d5f3-72ce-4936-a766-2b9762f6009d",
+              "program_id": "40041433-bb8c-4b57-a769-f491b1d7505a",
+              "campus_id": "dcf8f413-acda-4ac0-a5e3-04fb19306840",
+              "institution_id": "096d3a9b-3f8c-4973-9a28-6b2c63c3727c",
+              "raw_campus_name": null,
+              "campus_resolution_status": "verified_main_campus",
+              "is_campus_unresolved": false,
+              "mode": "on_campus",
+              "study_shift": null,
+              "provenance": {
+                "source_url": "https://alpha.example/cs",
+                "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+                "provenance_status": "verified"
+              },
+              "caveats": []
+            }
+          ],
+          "accreditations": []
+        },
+        "caveats": []
+      },
+      {
+        "program": {
+          "program_id": "53176416-5296-4d2d-b8a6-deef195da7e1",
+          "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+          "official_title": "BS Civil Engineering",
+          "normalized_title": "bs civil engineering",
+          "award_title": null,
+          "discipline_broad": "Engineering",
+          "discipline_specific": null,
+          "level": "undergraduate",
+          "mode": "on_campus",
+          "duration_years": 4.0,
+          "credit_hours": null,
+          "provenance": {
+            "source_url": "https://beta.example/ce",
+            "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+            "provenance_status": "verified"
+          },
+          "caveats": [],
+          "offerings": [
+            {
+              "offering_id": "a86ccb37-6205-4f5a-a94c-ad50090989f5",
+              "program_id": "53176416-5296-4d2d-b8a6-deef195da7e1",
+              "campus_id": "5a44254f-8616-4a87-b50c-4a2d7dcc0575",
+              "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+              "raw_campus_name": null,
+              "campus_resolution_status": "verified_main_campus",
+              "is_campus_unresolved": false,
+              "mode": "on_campus",
+              "study_shift": null,
+              "provenance": {
+                "source_url": "https://beta.example/ce",
+                "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+                "provenance_status": "verified"
+              },
+              "caveats": []
+            }
+          ],
+          "accreditations": [
+            {
+              "accreditation_id": "dd2d2e75-29c0-4ece-b281-0e848fd1d053",
+              "authority_acronym": "PEC",
+              "institution_id": "617229d6-81ad-4b22-abb1-843ae39ac69f",
+              "campus_id": "5a44254f-8616-4a87-b50c-4a2d7dcc0575",
+              "program_title": "BS Civil Engineering",
+              "qualification_level": null,
+              "status_normalized": "accredited",
+              "status_as_published": null,
+              "publication_accreditation_tier": "accredited_undated_caution",
+              "valid_from_date": null,
+              "valid_to_date": null,
+              "validity_precision": "undated",
+              "batch_from": null,
+              "batch_to": null,
+              "session_start": null,
+              "session_end": null,
+              "provenance": {
+                "source_url": "https://pec.org.pk/ce",
+                "retrieved_at": "2026-12-03T23:22:54.624329+05:00",
+                "provenance_status": "verified"
+              },
+              "caveats": [
+                {
+                  "code": "ACCREDITATION_UNDATED",
+                  "severity": "warning",
+                  "message": "Validity end date not published by regulator; do not assume permanent accreditation."
+                }
+              ]
+            }
+          ]
+        },
+        "caveats": [
+          {
+            "code": "ACCREDITATION_UNDATED",
+            "severity": "warning",
+            "message": "Validity end date not published by regulator; do not assume permanent accreditation."
+          }
+        ]
+      }
+    ]
+  },
+  "error_404": {
+    "error": {
+      "code": "NOT_FOUND",
+      "message": "Published university 'nonexistent-slug' not found",
+      "request_id": "5f5a3380-cb4c-49fd-b3c9-95b7f4aedc33",
+      "details": []
+    }
+  }
+}
