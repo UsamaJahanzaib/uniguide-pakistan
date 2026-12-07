@@ -116,6 +116,15 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def validate_production_security(self) -> "Settings":
+        for attr in ("database_url", "public_ro_database_url", "preview_database_url"):
+            val = getattr(self, attr)
+            if val and val.strip():
+                v = val.strip()
+                if v.startswith("postgres://"):
+                    setattr(self, attr, "postgresql+psycopg://" + v[len("postgres://"):])
+                elif v.startswith("postgresql://"):
+                    setattr(self, attr, "postgresql+psycopg://" + v[len("postgresql://"):])
+
         env = self.app_env.strip().lower()
         if "*" in self.cors_allowed_origins:
             raise ValueError("Wildcard '*' is forbidden in cors_allowed_origins when credentials are enabled.")
