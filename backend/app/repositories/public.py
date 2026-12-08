@@ -1,4 +1,11 @@
-"""Read-only repository querying strictly published_* PostgreSQL views under uniguide_public_ro."""
+"""Read-only repository querying strictly published_* PostgreSQL views under uniguide_public_ro.
+
+Pagination stability: every paginated ORDER BY ends with the row's unique id
+as a tiebreaker. Ordering by a non-unique column alone (e.g. session year,
+program title) leaves page boundaries non-deterministic, so paginating the
+same query can return duplicate rows and silently omit others. The id
+tiebreaker makes the order total and every page disjoint.
+"""
 
 import math
 import uuid
@@ -142,7 +149,7 @@ class PublicRepository:
             where.append("institution_type = :itype")
             params["itype"] = institution_type
 
-        order_col = "city ASC NULLS LAST, canonical_name ASC" if sort == "city" else "canonical_name ASC"
+        order_col = "city ASC NULLS LAST, canonical_name ASC, institution_id ASC" if sort == "city" else "canonical_name ASC, institution_id ASC"
         w_sql = " AND ".join(where)
         total = self.db.execute(text(f"SELECT COUNT(*) FROM {self._vp}institutions WHERE {w_sql}"), params).scalar_one()
         params["limit"] = page_size
@@ -221,7 +228,7 @@ class PublicRepository:
         if recognized_only:
             where.append("publication_campus_label = 'verified_hec_recognized_campus'")
         rows = self.db.execute(
-            text(f"SELECT * FROM {self._vp}campuses WHERE {' AND '.join(where)} ORDER BY is_main_campus DESC, normalized_name ASC"),
+            text(f"SELECT * FROM {self._vp}campuses WHERE {' AND '.join(where)} ORDER BY is_main_campus DESC, normalized_name ASC, campus_id ASC"),
             params,
         ).mappings().all()
         return [
@@ -301,7 +308,7 @@ class PublicRepository:
         params["limit"] = page_size
         params["offset"] = (page - 1) * page_size
         rows = self.db.execute(
-            text(f"SELECT * FROM {self._vp}programs p WHERE {w_sql} ORDER BY p.official_title ASC LIMIT :limit OFFSET :offset"),
+            text(f"SELECT * FROM {self._vp}programs p WHERE {w_sql} ORDER BY p.official_title ASC, p.program_id ASC LIMIT :limit OFFSET :offset"),
             params,
         ).mappings().all()
 
@@ -412,7 +419,7 @@ class PublicRepository:
             SELECT * FROM {self._vp}eligibility_rules
             WHERE offering_id IN (SELECT offering_id FROM {self._vp}program_offerings WHERE program_id = :pid)
                OR (institution_id = :iid AND offering_id IS NULL)
-            ORDER BY scope_type ASC
+            ORDER BY scope_type ASC, rule_id ASC
             """),
             {"pid": program_id, "iid": iid},
         ).mappings().all()
@@ -467,7 +474,7 @@ class PublicRepository:
         params["limit"] = page_size
         params["offset"] = (page - 1) * page_size
         rows = self.db.execute(
-            text(f"SELECT * FROM ({sql}) sub WHERE {w_sql} ORDER BY application_deadline_date DESC NULLS LAST LIMIT :limit OFFSET :offset"),
+            text(f"SELECT * FROM ({sql}) sub WHERE {w_sql} ORDER BY application_deadline_date DESC NULLS LAST, cycle_id ASC LIMIT :limit OFFSET :offset"),
             params,
         ).mappings().all()
 
@@ -535,7 +542,7 @@ class PublicRepository:
         params["limit"] = page_size
         params["offset"] = (page - 1) * page_size
         rows = self.db.execute(
-            text(f"SELECT * FROM ({sql}) sub WHERE {w_sql} ORDER BY session_end_year DESC NULLS LAST LIMIT :limit OFFSET :offset"),
+            text(f"SELECT * FROM ({sql}) sub WHERE {w_sql} ORDER BY session_end_year DESC NULLS LAST, schedule_id ASC LIMIT :limit OFFSET :offset"),
             params,
         ).mappings().all()
 
@@ -598,7 +605,7 @@ class PublicRepository:
         params["limit"] = page_size
         params["offset"] = (page - 1) * page_size
         rows = self.db.execute(
-            text(f"SELECT * FROM {self._vp}scholarships WHERE {w_sql} ORDER BY name ASC LIMIT :limit OFFSET :offset"),
+            text(f"SELECT * FROM {self._vp}scholarships WHERE {w_sql} ORDER BY name ASC, scholarship_id ASC LIMIT :limit OFFSET :offset"),
             params,
         ).mappings().all()
         items = []
@@ -648,7 +655,7 @@ class PublicRepository:
         params["limit"] = page_size
         params["offset"] = (page - 1) * page_size
         rows = self.db.execute(
-            text(f"SELECT * FROM {self._vp}accreditations WHERE {w_sql} ORDER BY authority_acronym, program_title LIMIT :limit OFFSET :offset"),
+            text(f"SELECT * FROM {self._vp}accreditations WHERE {w_sql} ORDER BY authority_acronym, program_title, accreditation_id ASC LIMIT :limit OFFSET :offset"),
             params,
         ).mappings().all()
         items = [
