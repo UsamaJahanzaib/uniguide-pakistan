@@ -56,6 +56,32 @@ def _acc_caveats(tier: str) -> list[CaveatItem]:
 
 ALLOWED_VIEW_PREFIXES = frozenset({"published_", "preview_"})
 
+# Derives the acronym (initials of the significant words) of canonical_name,
+# e.g. "National University of Modern Languages" -> "NUML".
+# Evaluated by PostgreSQL per row; the published directory is small
+# (281 institutions), so this is cheap. If the directory ever grows by orders
+# of magnitude, replace it with a stored acronym column and an index instead.
+_ACRONYM_SQL = (
+    "(SELECT string_agg(upper(substring(w, 1, 1)), '' ORDER BY n) "
+    "FROM regexp_split_to_table("
+    "regexp_replace(canonical_name, '[^A-Za-z0-9]+', ' ', 'g'), '\\s+') "
+    "WITH ORDINALITY AS t(w, n) "
+    "WHERE w <> '' AND lower(w) NOT IN ('of', 'and', 'the', 'for', 'in', 'on', 'at'))"
+)
+
+
+def _escape_like(value: str) -> str:
+    """Escape LIKE/ILIKE wildcards so user input is matched literally."""
+    return value.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+
+
+def _token_search_expr(param: str) -> str:
+    """One search token must match the name, short name, or city."""
+    return (
+        f"canonical_name ILIKE :{param} OR COALESCE(short_name, '') ILIKE :{param} "
+        f"OR city ILIKE :{param}"
+    )
+
 
 class PublicRepository:
     def __init__(self, db: Session, view_prefix: str = "published_"):
@@ -79,8 +105,30 @@ class PublicRepository:
         where = ["1=1"]
         params: dict = {}
         if q:
-            where.append("(canonical_name ILIKE :q OR COALESCE(short_name,'') ILIKE :q)")
-            params["q"] = f"%{q}%"
+            # Tokenise on whitespace (also collapses repeated whitespace, and a
+            # whitespace-only query yields no tokens, i.e. no search filter).
+            # Every token must match the name, short name, or city, so
+            # "National University of Modern Languages Islamabad" matches the
+            # institution whose city is Islamabad instead of requiring the
+            # whole phrase to be a substring of the name.
+            tokens = q.split()
+            if len(tokens) == 1:
+                token = tokens[0]
+                expr = _token_search_expr("q0")
+                params["q0"] = f"%{_escape_like(token)}%"
+                if len(token) >= 2:
+                    # Acronym match on the initials of the name (NUML, LUMS).
+                    # Prefix match so "UET" also finds names whose initials
+                    # continue with a city word ("... Technology, Lahore").
+                    # A one-letter query would match every institution whose
+                    # name starts with that letter, so it is excluded here.
+                    expr += f" OR {_ACRONYM_SQL} LIKE :acronym"
+                    params["acronym"] = _escape_like(token.upper()) + "%"
+                where.append(f"({expr})")
+            else:
+                for i, token in enumerate(tokens):
+                    where.append(f"({_token_search_expr(f'q{i}')})")
+                    params[f"q{i}"] = f"%{_escape_like(token)}%"
         if sector:
             where.append("sector = :sector")
             params["sector"] = sector
