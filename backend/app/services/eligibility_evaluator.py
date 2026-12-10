@@ -35,6 +35,14 @@ class CandidateRecord:
     is_campus_unresolved: bool
     admission_status: str | None = None
     has_classification_caveat: bool = False
+    # Catalog study mode of the offering/program (on_campus | online |
+    # hybrid), where populated; None means unrecorded, never assumed.
+    mode: str | None = None
+    # Which degree query fetched this candidate (primary vs an alternative
+    # degree query). Set by the repository; defaults keep existing
+    # positional/keyword constructions working unchanged.
+    source_query: str | None = None
+    is_alternative: bool = False
 
 
 @dataclass(frozen=True)
@@ -56,6 +64,45 @@ class EligibilityRuleRecord:
     structured_criteria: dict | None
     source_url: str | None
     retrieved_at: object | None = None
+
+
+def _normalize_test_name(value: str) -> str:
+    import re
+
+    cleaned = re.sub(r"[^a-z0-9\s]+", " ", value.lower())
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+_GENERIC_TEST_WORDS = frozenset({"test", "exam", "entry", "admission", "university", "institutional"})
+
+
+def _test_name_tokens(value: str) -> frozenset[str]:
+    return frozenset(
+        t for t in _normalize_test_name(value).split() if t not in _GENERIC_TEST_WORDS
+    )
+
+
+def _test_names_match(student_test: str, required_test: str) -> bool:
+    """True when a student's named test plausibly is the required test.
+
+    Exact match, or one side's discriminating tokens are a subset of the
+    other's ("NAT" vs "NTS NAT", "GAT" vs "GAT-General"). A purely generic
+    name on either side ("Entry Test") carries no discriminating information
+    and is treated as a match rather than a mismatch. Anything else is a
+    mismatch — handled by the caller as UNKNOWN, never SATISFIED.
+    """
+    student_tokens = _test_name_tokens(student_test)
+    required_tokens = _test_name_tokens(required_test)
+    if not student_tokens or not required_tokens:
+        return True
+    return student_tokens <= required_tokens or required_tokens <= student_tokens
+
+
+def _split_test_alternatives(test_name: str) -> list[str]:
+    import re
+
+    parts = re.split(r"\s*/\s*|\s*,\s*|\s*;\s*|\s+or\s+", test_name)
+    return [p.strip() for p in parts if p and p.strip()]
 
 
 def is_graduate_only_rule(rule: EligibilityRuleRecord) -> bool:
@@ -511,10 +558,12 @@ class EligibilityEvaluator:
         rule: EligibilityRuleRecord,
         sc: dict | None,
     ) -> RequirementCheckResult:
+        accepted_tests: list[str] = []
+        if sc is not None:
+            accepted_tests = [str(t) for t in (sc.get("accepted_tests") or []) if str(t).strip()]
         test_name = rule.entry_test_name
-        if not test_name and sc is not None:
-            tests = sc.get("accepted_tests") or []
-            test_name = ", ".join(tests) if tests else None
+        if not test_name and accepted_tests:
+            test_name = ", ".join(accepted_tests)
         if not test_name:
             if sc is not None and sc.get("entry_test_required") is False:
                 return RequirementCheckResult(
@@ -536,6 +585,25 @@ class EligibilityEvaluator:
                 detail=f"Session-specific test policy: {test_name}.",
                 evidence_field="entry_test_name",
             )
+        # Entry-test NAME matching: a score for a different named test is not
+        # evidence for the required test. Different named test -> UNKNOWN
+        # (never SATISFIED, never a pass). Only applies when the student
+        # actually named the test they took; an unnamed test keeps the
+        # pre-existing score-only behaviour.
+        if profile.entry_test_taken and profile.entry_test_name:
+            alternatives = accepted_tests or _split_test_alternatives(test_name)
+            if alternatives and not any(
+                _test_names_match(profile.entry_test_name, alt) for alt in alternatives
+            ):
+                return RequirementCheckResult(
+                    dimension="entry_test_requirement",
+                    status="UNKNOWN",
+                    detail=(
+                        f"Student took '{profile.entry_test_name}' but this program "
+                        f"requires '{test_name}'; the required test cannot be confirmed taken."
+                    ),
+                    evidence_field="entry_test_name",
+                )
         if not profile.entry_test_taken or profile.entry_test_score_percent is None:
             return RequirementCheckResult(
                 dimension="entry_test_requirement",

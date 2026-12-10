@@ -152,11 +152,40 @@ export function useCareerQualificationsQuery() {
   });
 }
 
-export function useCareerDegreesQuery(q: string, level = 'undergraduate', limit = 40) {
+export function useCareerDegreesQuery(
+  q: string,
+  level = 'undergraduate',
+  limit = 40,
+  opts: { category?: string; offset?: number } = {},
+) {
   return useQuery({
-    queryKey: ['public', 'career-guidance', 'degrees', q, level, limit] as const,
-    queryFn: () => publicApi.listCareerDegrees({ q: q || undefined, level, limit }),
+    queryKey: ['public', 'career-guidance', 'degrees', q, level, limit, opts.category ?? '', opts.offset ?? 0] as const,
+    queryFn: () =>
+      publicApi.listCareerDegrees({ q: q || undefined, level, limit, category: opts.category || undefined, offset: opts.offset }),
     staleTime: 60_000,
+  });
+}
+
+export function useCareerDegreeCategoriesQuery() {
+  return useQuery({
+    queryKey: ['public', 'career-guidance', 'degrees', 'categories'] as const,
+    queryFn: () => publicApi.listCareerDegreeCategories(),
+    staleTime: 10 * 60_000,
+  });
+}
+
+export function useExploreCareerFieldsQuery(subjects: string, interests: string, enabled = false) {
+  return useQuery({
+    queryKey: ['public', 'career-guidance', 'explore', subjects, interests] as const,
+    queryFn: () => publicApi.exploreCareerFields({ subjects: subjects || undefined, interests: interests || undefined }),
+    enabled,
+    staleTime: 60_000,
+  });
+}
+
+export function useCareerEvaluationMutation() {
+  return useMutation({
+    mutationFn: (profile: StudentGuidanceProfile) => publicApi.evaluateCareerProfile(profile),
   });
 }
 

@@ -41,7 +41,16 @@ PREFIX_STRIP_RE = re.compile(
     r"^(?:bachelor(?:'s|s)?\s+of\s+science(?:\s+in)?|bachelor(?:'s|s)?\s+of|b\.?\s*sc\.?\s*(?:\(hons\.?\))?\s*(?:in)?|bs|be|b\.e)\s+",
     re.I,
 )
-PAREN_QUALIFIER_RE = re.compile(r"\((?:pec|non-pec|non\s*engineering|bsse|bscs|bsai|bsds|it|4\s*years?)\)", re.I)
+# Award/abbreviation parentheticals that qualify a title without being the
+# discipline itself, e.g. "BS Computer Science (BS CS)". A parenthetical
+# that *is* the discipline, e.g. "Bachelor of Science (Electrical
+# Engineering)", is never stripped (see DEF-17.4.4-01 tests).
+PAREN_QUALIFIER_RE = re.compile(
+    r"\((?:pec|non-pec|non\s*engineering|bsse|bs\s*se|bscs|bs\s*cs|bsai|bs\s*ai"
+    r"|bsds|bs\s*ds|bsit|bs\s*it|b\.?\s*sc\.?|hons\.?|honours|morning|evening"
+    r"|4\s*years?|5th\s*semester)\)",
+    re.I,
+)
 
 
 @dataclass(frozen=True)
@@ -205,18 +214,120 @@ CANONICAL_PROGRAMS: tuple[CanonicalProgramSpec, ...] = (
             "bachelor of science in psychology",
         ),
     ),
+    # Professional degrees (level "professional" in the catalog). These were
+    # structurally unreachable before: the matcher only knew undergraduate
+    # degrees. Aliases are degree-specific forms only, so a bare discipline
+    # phrase such as "BS Physiotherapy" still falls through to the strict
+    # core-phrase match instead of being forced into a professional degree.
+    CanonicalProgramSpec(
+        canonical_id="mbbs",
+        canonical_title="MBBS",
+        level="professional",
+        approved_aliases=(
+            "mbbs",
+            "bachelor of medicine bachelor of surgery",
+            "bachelor of medicine and bachelor of surgery",
+            "bachelor of medicine bachelor of surgery mbbs",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="dvm",
+        canonical_title="Doctor of Veterinary Medicine (DVM)",
+        level="professional",
+        approved_aliases=(
+            "dvm",
+            "doctor of veterinary medicine",
+            "doctor of veterinary medicine dvm",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="pharm_d",
+        canonical_title="Doctor of Pharmacy (Pharm-D)",
+        level="professional",
+        approved_aliases=(
+            "pharm d",
+            "pharm-d",
+            "pharmd",
+            "doctor of pharmacy",
+            "doctor of pharmacy pharm d",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="dpt",
+        canonical_title="Doctor of Physiotherapy (DPT)",
+        level="professional",
+        approved_aliases=(
+            "dpt",
+            "doctor of physiotherapy",
+            "doctor of physical therapy",
+            "doctor of physiotherapy dpt",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="bds",
+        canonical_title="Bachelor of Dental Surgery (BDS)",
+        level="professional",
+        approved_aliases=(
+            "bds",
+            "bachelor of dental surgery",
+            "bachelor of dental surgery bds",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="llb",
+        canonical_title="Bachelor of Laws (LLB)",
+        level="professional",
+        approved_aliases=(
+            "llb",
+            "bachelor of laws",
+            "bachelor of law",
+            "bachelor of laws llb",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="bs_nursing",
+        canonical_title="BS Nursing",
+        level="undergraduate",
+        approved_aliases=(
+            "nursing",
+            "bs nursing",
+            "bachelor of science in nursing",
+            "bsc nursing",
+            "b.sc. nursing",
+        ),
+    ),
+    CanonicalProgramSpec(
+        canonical_id="b_arch",
+        canonical_title="Bachelor of Architecture (B.Arch)",
+        level="professional",
+        approved_aliases=(
+            "b.arch",
+            "b arch",
+            "bachelor of architecture",
+            "bachelor of architecture b arch",
+        ),
+    ),
 )
 
 
 def normalize_program_text(value: str) -> str:
+    """Shared normalisation: punctuation/case-insensitive, so
+    "BS in Computer Science", "BS-Computer Sciences" and "BS Computer
+    Science (BS CS)" all normalise to the same core form. "Sciences" is
+    singularised so plural/singular title variants match; distinct
+    disciplines are never merged by this step."""
     cleaned = PAREN_QUALIFIER_RE.sub(" ", value.lower())
     cleaned = re.sub(r"[^a-z0-9\s]+", " ", cleaned)
+    cleaned = re.sub(r"\bsciences\b", "science", cleaned)
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
 def extract_core_discipline(value: str) -> str:
     norm = normalize_program_text(value)
     stripped = PREFIX_STRIP_RE.sub("", norm).strip()
+    # "BS in Computer Science" -> prefix strip leaves "in computer science";
+    # "in"/"of" are connectors, not part of the discipline.
+    stripped = re.sub(r"^(?:in|of)\s+", "", stripped)
     return stripped
 
 
@@ -247,8 +358,15 @@ def match_program_title(
     program_level: str,
     expected_level: str = "undergraduate",
 ) -> ProgramMatchResult:
-    """Strictly evaluate whether a DB program title matches the student's requested degree."""
-    if program_level.lower() != expected_level.lower():
+    """Strictly evaluate whether a DB program title matches the student's requested degree.
+
+    ``expected_level="all"`` (the discovery default) accepts any program
+    level; any other value requires an exact level match. The strict guards
+    are unchanged: post-ADP/lateral variants stay excluded unless explicitly
+    allowed, and a query must match a canonical alias or the exact core
+    discipline phrase — never a stopword or a substring of it.
+    """
+    if expected_level not in (None, "all") and program_level.lower() != expected_level.lower():
         return ProgramMatchResult(
             matched=False,
             match_type="no_match",

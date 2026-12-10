@@ -4,7 +4,11 @@ import type { ProgramSearchParams, UniversitySearchParams } from '@/schemas/sear
 import type {
   CompareRequest,
   CompareResponse,
+  DegreeCategoryItem,
+  DegreeCategoriesResponse,
   DegreesMetadataResponse,
+  ExploreResponse,
+  GuidanceEvaluateResponse,
   GuidanceRecommendationResponse,
   HealthResponse,
   PaginatedResponse,
@@ -111,12 +115,24 @@ export const publicApi = {
     const { data } = await apiClient.get<QualificationsMetadataResponse>(`${API_SCOPE_PREFIX}/career-guidance/qualifications`);
     return data;
   },
-  async listCareerDegrees(params: { q?: string; level?: string; limit?: number } = {}): Promise<DegreesMetadataResponse> {
+  async listCareerDegrees(params: { q?: string; level?: string; category?: string; limit?: number; offset?: number } = {}): Promise<DegreesMetadataResponse> {
     const { data } = await apiClient.get<DegreesMetadataResponse>(`${API_SCOPE_PREFIX}/career-guidance/degrees`, { params });
+    return data;
+  },
+  async listCareerDegreeCategories(): Promise<DegreeCategoryItem[]> {
+    const { data } = await apiClient.get<DegreeCategoriesResponse>(`${API_SCOPE_PREFIX}/career-guidance/degrees/categories`);
+    return data.categories;
+  },
+  async exploreCareerFields(params: { subjects?: string; interests?: string } = {}): Promise<ExploreResponse> {
+    const { data } = await apiClient.get<ExploreResponse>(`${API_SCOPE_PREFIX}/career-guidance/explore`, { params });
     return data;
   },
   async validateCareerProfile(profile: StudentGuidanceProfile): Promise<ProfileValidationResponse> {
     const { data } = await apiClient.post<ProfileValidationResponse>(`${API_SCOPE_PREFIX}/career-guidance/profile/validate`, profile);
+    return data;
+  },
+  async evaluateCareerProfile(profile: StudentGuidanceProfile): Promise<GuidanceEvaluateResponse> {
+    const { data } = await apiClient.post<GuidanceEvaluateResponse>(`${API_SCOPE_PREFIX}/career-guidance/evaluate`, profile);
     return data;
   },
   async getCareerRecommendations(profile: StudentGuidanceProfile): Promise<GuidanceRecommendationResponse> {
