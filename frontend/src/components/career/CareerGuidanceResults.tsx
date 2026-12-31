@@ -739,6 +739,33 @@ export function CareerGuidanceResults({
         </Card>
       )}
 
+      {!!result.admission_checks?.length && (
+        <section aria-label="BSCS admission checks" className="space-y-3 rounded-2xl bg-emerald-950 p-5 text-white sm:p-7">
+          <h2 className="text-xl font-bold">BS Computer Science · Academic checks</h2>
+          <p className="text-sm text-emerald-100">
+            Compare published minimums for two test routes. These examples are independent of campus,
+            budget and city filters. An aggregate cannot predict admission or the closing merit.
+          </p>
+          <div className="grid gap-3 md:grid-cols-2">
+            {result.admission_checks.map(check => (
+              <article key={check.institution} className="flex flex-col gap-3 rounded-xl bg-white p-5 text-sm text-slate-800">
+                <h3 className="text-lg font-bold">{check.institution}</h3>
+                <p>Minimum marks · Matric 60% · HSSC {check.minimum_hssc}%</p>
+                <div className={check.failed.length ? 'rounded-lg bg-rose-50 p-3 text-rose-900' : 'rounded-lg bg-emerald-50 p-3 text-emerald-950'}>
+                  <strong>{check.failed.length ? 'Below minimum' : check.aggregate == null ? 'More details needed' : `Estimated aggregate · ${check.aggregate.toFixed(2)}%`}</strong>
+                  {[...check.failed, ...check.pending].map(note => <p className="mt-1" key={note}>{note}</p>)}
+                </div>
+                <p className="text-xs text-slate-600">{check.formula}</p>
+                <div className="mt-auto flex flex-wrap gap-4 font-semibold text-emerald-800 underline">
+                  <a href={check.source} target="_blank" rel="noreferrer">Official criteria</a>
+                  {check.merit_source !== check.source && <a href={check.merit_source} target="_blank" rel="noreferrer">Merit formula</a>}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
       {compareNotice && (
         <div className="rounded-lg border border-[#C5DEC9] bg-[#EEF5F0] px-4 py-2.5 text-xs text-[var(--color-primary)]">
           {compareNotice}

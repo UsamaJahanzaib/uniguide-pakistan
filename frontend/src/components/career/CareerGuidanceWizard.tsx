@@ -1277,8 +1277,12 @@ export function CareerGuidanceWizard({
                   id="cg-test-name"
                   value={entryTestName}
                   onChange={(e) => setEntryTestName(e.target.value)}
-                  placeholder="e.g., NTS NAT-IE, NU Test, MDCAT"
+                  list="test-names"
+                  placeholder="e.g., NET-Engineering or NU Test"
                 />
+                <datalist id="test-names">
+                  {['NET-Engineering', 'NU Test', 'NTS NAT-IE', 'NTS NAT-ICS', 'ECAT', 'MDCAT'].map(name => <option key={name} value={name} />)}
+                </datalist>
               </div>
               {entryTestStatus === 'taken' ? (
                 <div className="space-y-1.5">

@@ -25,6 +25,7 @@ v2 notes
 
 import uuid
 
+from app.services.bscs import compare
 from app.schemas.career_guidance import (
     ExcludedCandidateSummary,
     FeeSummary,
@@ -44,7 +45,7 @@ from app.services.eligibility_evaluator import (
 from app.services.program_matcher import ProgramMatchResult, match_program_title
 
 SCORING_VERSION = "1.2.0"
-ALGORITHM_VERSION = "1.3.0"
+ALGORITHM_VERSION = "1.4.0"
 
 WEIGHTS: dict[str, float] = {
     "eligibility_tier": 0.35,
@@ -201,6 +202,7 @@ class RecommendationService:
             notice: str | None = None,
         ) -> GuidanceRecommendationResponse:
             return GuidanceRecommendationResponse(
+                admission_checks=compare(profile),
                 algorithm_version=ALGORITHM_VERSION,
                 scoring_version=SCORING_VERSION,
                 data_visibility_scope=scope,
@@ -494,11 +496,12 @@ class RecommendationService:
             )
         elif all(it.overall_status == "INSUFFICIENT_INFORMATION" for it in top_items):
             insufficient_notice = (
-                "Matching institutions lack populated structured_criteria in the database; "
-                "requirements remain unverified and must be confirmed via official prospectuses."
+                "We could not confirm every admission requirement for these programs. "
+                "Review the missing details with each admissions office."
             )
 
         return GuidanceRecommendationResponse(
+            admission_checks=compare(profile),
             algorithm_version=ALGORITHM_VERSION,
             scoring_version=SCORING_VERSION,
             data_visibility_scope=scope,

@@ -368,7 +368,19 @@ class ExcludedCandidateSummary(BaseModel):
     exclusion_reason: str
 
 
+class AdmissionCheck(BaseModel):
+    institution: str
+    minimum_hssc: int
+    failed: list[str]
+    pending: list[str]
+    aggregate: float | None
+    formula: str
+    source: str
+    merit_source: str
+
+
 class GuidanceRecommendationResponse(BaseModel):
+    admission_checks: list[AdmissionCheck] = Field(default_factory=list)
     algorithm_version: str = "1.0.0"
     scoring_version: str = "1.0.0"
     data_visibility_scope: Literal["published", "preview"]

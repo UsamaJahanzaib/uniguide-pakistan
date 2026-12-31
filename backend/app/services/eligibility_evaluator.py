@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from decimal import Decimal
+from app.services import bscs
 import uuid
 
 from app.schemas.career_guidance import (
@@ -84,19 +85,17 @@ def _test_name_tokens(value: str) -> frozenset[str]:
 
 
 def _test_names_match(student_test: str, required_test: str) -> bool:
-    """True when a student's named test plausibly is the required test.
-
-    Exact match, or one side's discriminating tokens are a subset of the
-    other's ("NAT" vs "NTS NAT", "GAT" vs "GAT-General"). A purely generic
-    name on either side ("Entry Test") carries no discriminating information
-    and is treated as a match rather than a mismatch. Anything else is a
-    mismatch — handled by the caller as UNKNOWN, never SATISFIED.
-    """
-    student_tokens = _test_name_tokens(student_test)
-    required_tokens = _test_name_tokens(required_test)
-    if not student_tokens or not required_tokens:
+    """Preserve test variants. A generic or incomplete label cannot prove a named test."""
+    student = _normalize_test_name(student_test)
+    required = _normalize_test_name(required_test)
+    if student and student == required:
         return True
-    return student_tokens <= required_tokens or required_tokens <= student_tokens
+    left, right = _test_name_tokens(student), _test_name_tokens(required)
+    if not left or not right:
+        return False
+    if "nat" in left and "nat" in right:
+        return left - {"nts"} == right - {"nts"}
+    return left == right
 
 
 def _split_test_alternatives(test_name: str) -> list[str]:
@@ -232,6 +231,7 @@ class EligibilityEvaluator:
                     message="No verified eligibility rule is linked to this institution or program offering.",
                 )
             )
+            self._check_bscs_floors(profile, candidate, checks)
             return self._assemble_result(candidate, None, checks, caveats)
 
         sc = rule.structured_criteria if isinstance(rule.structured_criteria, dict) and rule.structured_criteria else None
@@ -263,7 +263,33 @@ class EligibilityEvaluator:
         checks.append(self._check_offering_availability(candidate))
         checks.append(self._check_rule_verification_and_session(candidate, rule, sc, multi_rule_ambiguity))
 
+        self._check_bscs_floors(profile, candidate, checks)
         return self._assemble_result(candidate, rule, checks, caveats)
+
+    @staticmethod
+    def _check_bscs_floors(profile, candidate, checks):
+        if candidate.level != "undergraduate" or not bscs.is_bscs(candidate.program_title):
+            return
+        info = bscs.check(profile, candidate.institution_slug)
+        if not info:
+            return
+        for i, current in enumerate(checks):
+            if current.status == "NOT_SATISFIED":
+                continue
+            if current.dimension == "minimum_percentage" and profile.result_status == "completed":
+                value = bscs.percent(profile.obtained_marks, profile.total_marks)
+                floor = info.minimum_hssc
+            elif current.dimension == "ssc_requirement" and profile.ssc_total_marks is not None:
+                value = bscs.percent(profile.ssc_obtained_marks, profile.ssc_total_marks)
+                floor = 60
+            else:
+                continue
+            if value < floor or current.status == "UNKNOWN":
+                checks[i] = RequirementCheckResult(
+                    dimension=current.dimension, status="NOT_SATISFIED" if value < floor else "SATISFIED",
+                    detail=f"{info.institution} BSCS minimum {floor}% ({info.source})",
+                    evidence_field=info.source,
+                )
 
     def _build_no_rule_checks(self, candidate: CandidateRecord) -> list[RequirementCheckResult]:
         dims = [
@@ -587,11 +613,11 @@ class EligibilityEvaluator:
                 detail=f"Session-specific test policy: {test_name}.",
                 evidence_field="entry_test_name",
             )
-        # Entry-test NAME matching: a score for a different named test is not
-        # evidence for the required test. Different named test -> UNKNOWN
-        # (never SATISFIED, never a pass). Only applies when the student
-        # actually named the test they took; an unnamed test keeps the
-        # pre-existing score-only behaviour.
+        if profile.entry_test_taken and not profile.entry_test_name and _test_name_tokens(test_name):
+            return RequirementCheckResult(
+                dimension="entry_test_requirement", status="UNKNOWN",
+                detail=f"Provide the test name to verify {test_name}.", evidence_field="entry_test_name",
+            )
         if profile.entry_test_taken and profile.entry_test_name:
             alternatives = accepted_tests or _split_test_alternatives(test_name)
             if alternatives and not any(

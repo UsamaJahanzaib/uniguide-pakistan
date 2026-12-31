@@ -1252,3 +1252,49 @@ def test_second_selected_city_allowed_without_relocation():
     cand = _make_candidate(1, name="Lahore University")
     result = RecommendationService().recommend(profile, [cand], {cand.institution_id: [_make_rule(1)]})
     assert result.recommendations[0].institution_name == cand.institution_name
+
+
+@pytest.mark.parametrize("test,expected", [
+    ("NU Test", [74, None]), ("NET-Engineering", [None, 71.5]),
+    ("NET", [None, None]), ("MDCAT", [None, None]), (None, [None, None]),
+])
+def test_bscs_route_specific_aggregate(test, expected):
+    profile = _base_profile(obtained_marks=880, ssc_obtained_marks=770,
+                            entry_test_name=test, entry_test_score_percent=70)
+    result = RecommendationService().recommend(profile, [], {})
+    assert [c.aggregate for c in result.admission_checks] == expected
+
+
+@pytest.mark.parametrize("overrides", [
+    {"result_status": "expected_marks"},
+    {"ssc_obtained_marks": None, "ssc_total_marks": None},
+    {"subjects": ["Physics"]},
+    {"subject_group": "commerce"},
+    {"qualification": "fsc_pre_med", "subject_group": "pre_medical"},
+])
+def test_missing_evidence_blocks_fast_aggregate(overrides):
+    profile = _base_profile(entry_test_name="NU Test", **overrides)
+    fast = RecommendationService().recommend(profile, [], {}).admission_checks[0]
+    assert fast.aggregate is None and fast.pending
+
+
+def test_bscs_floors_without_database_rules():
+    from dataclasses import replace
+    from app.services.bscs import FAST, NUST
+    for slug, floor in [(FAST, 550), (NUST, 660)]:
+        cand = replace(_make_candidate(1, name="Example"), institution_slug=slug)
+        for marks in (floor - 0.01, floor):
+            result = RecommendationService().recommend(_base_profile(obtained_marks=marks), [cand], {})
+            if marks < floor:
+                assert not result.recommendations and result.ineligible_explained
+            else:
+                assert result.recommendations[0].overall_status == "INSUFFICIENT_INFORMATION"
+    for title in ("ADP Computer Science", "BS Software Engineering"):
+        assert not RecommendationService().recommend(_base_profile(preferred_degree_query=title), [], {}).admission_checks
+
+
+@pytest.mark.parametrize("name", [None, "Entry Test", "NAT", "NTS NAT-ICS"])
+def test_incomplete_or_wrong_nat_variant(name):
+    result = EligibilityEvaluator().evaluate(_base_profile(entry_test_name=name),
+        _make_candidate(1, name="Example"), [_make_rule(1, entry_test="NTS NAT-IE")])
+    assert result.overall_status == "INSUFFICIENT_INFORMATION"
