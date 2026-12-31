@@ -1,3 +1,4 @@
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -75,10 +76,10 @@ test('P1: Methodology, Career Guide, Privacy, and Contact pages render real cont
   assert.match(methodologyHtml, /id="corrections"/);
 
   const careerHtml = renderToStaticMarkup(
-    React.createElement(MemoryRouter, null, React.createElement(CareerGuidePage)),
+    React.createElement(QueryClientProvider, { client: new QueryClient() }, React.createElement(MemoryRouter, null, React.createElement(CareerGuidePage))),
   );
-  assert.match(careerHtml, /Student Career &amp; Program Research Guide/);
-  assert.match(careerHtml, /does not guarantee employment/);
+  assert.match(careerHtml, /Which universities fit your plans/);
+  assert.match(careerHtml, /does not guarantee admission/);
 
   const privacyHtml = renderToStaticMarkup(
     React.createElement(MemoryRouter, null, React.createElement(PrivacyPage)),

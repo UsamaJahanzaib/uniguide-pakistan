@@ -19,7 +19,7 @@ export function MainLayout() {
         Skip to main content
       </a>
       <header className="sticky top-0 z-30 border-b border-[#E5E7EB] bg-white">
-        <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
+        <div className="mx-auto flex h-16 max-w-[1360px] items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" className="flex items-center gap-2.5">
             <img src={logoUrl} alt="UniGuide Pakistan" className="h-8 w-8" />
             <div>
@@ -40,7 +40,7 @@ export function MainLayout() {
                 end={item.to === '/'}
                 className={({ isActive }) =>
                   cn(
-                    'rounded-md px-2 py-1.5 text-sm font-medium transition-colors',
+                    'rounded-md px-2 py-1.5 text-[13px] font-medium transition-colors',
                     isActive
                       ? 'bg-[#F0FDF4] text-[#14532D] font-semibold'
                       : 'text-[#4B5563] hover:bg-[#F8FAF9] hover:text-[#111827]',
@@ -112,7 +112,7 @@ export function MainLayout() {
           <div>
             <p className="font-semibold text-[#111827]">UniGuide Pakistan</p>
             <p className="text-xs text-[#6B7280]">
-              Source-verified higher education data ({ENV.APP_ENV} environment).
+              Check current requirements with the university before applying.
             </p>
           </div>
           <div className="flex flex-wrap gap-5">

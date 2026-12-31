@@ -1262,7 +1262,7 @@ def test_bscs_route_specific_aggregate(test, expected):
     profile = _base_profile(obtained_marks=880, ssc_obtained_marks=770,
                             entry_test_name=test, entry_test_score_percent=70)
     result = RecommendationService().recommend(profile, [], {})
-    assert [c.aggregate for c in result.admission_checks] == expected
+    assert [c.aggregate for c in result.admission_checks] == expected + [None, None]
 
 
 @pytest.mark.parametrize("overrides", [
@@ -1298,3 +1298,28 @@ def test_incomplete_or_wrong_nat_variant(name):
     result = EligibilityEvaluator().evaluate(_base_profile(entry_test_name=name),
         _make_candidate(1, name="Example"), [_make_rule(1, entry_test="NTS NAT-IE")])
     assert result.overall_status == "INSUFFICIENT_INFORMATION"
+
+
+@pytest.mark.parametrize("exam,math,physics,cust,giki", [
+    ("CUST Admission Test", None, None, 75, None),
+    ("GIKI Admission Test", 60, 60, None, 70),
+    ("GIKI Admission Test", 59.99, 80, None, None),
+    ("GIKI Admission Test", 90, None, None, None),
+])
+def test_cust_giki(exam, math, physics, cust, giki):
+    profile = _base_profile(obtained_marks=880, ssc_obtained_marks=770,
+                            entry_test_name=exam, entry_test_score_percent=70,
+                            math_percent=math, physics_percent=physics)
+    checks = RecommendationService().recommend(profile, [], {}).admission_checks
+    assert [c.aggregate for c in checks] == [None, None, cust, giki]
+    assert bool(checks[3].failed) == (math == 59.99)
+
+
+def test_giki_math_floor_only_disqualifies_on_final_results():
+    from dataclasses import replace
+    from app.services.bscs import GIKI
+    candidate = replace(_make_candidate(1, name="GIKI"), institution_slug=GIKI)
+    for status in ["completed", "expected_marks"]:
+        profile = _base_profile(result_status=status, math_percent=59, physics_percent=75)
+        evaluation = EligibilityEvaluator().evaluate(profile, candidate, [])
+        assert (evaluation.overall_status == "INELIGIBLE") == (status == "completed")

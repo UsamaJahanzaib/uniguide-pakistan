@@ -20,7 +20,7 @@ export default function RankingsPage() {
   return <div className="mx-auto max-w-5xl space-y-6 text-slate-900">
     <header className="rounded-2xl bg-gradient-to-br from-emerald-950 to-teal-800 p-6 text-white sm:p-10">
       <p className="text-xs font-semibold uppercase tracking-widest text-emerald-200">Times Higher Education · 2026</p>
-      <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">University rankings in Pakistan</h1>
+      <h1 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">University rankings in Pakistan</h1>
       <p className="mt-3 max-w-xl text-sm leading-6 text-emerald-50">Compare {universities.length} Pakistani universities across the World and Asia tables. For a shortlist based on your marks and preferences, use the <Link className="font-semibold underline" to="/career-guide">Career Guide</Link>.</p>
       <div className="mt-5 flex flex-wrap gap-5">{scopes.map(scope =>
         <a key={scope} href={sources[scope]} className="inline-flex items-center gap-1 text-sm font-semibold hover:underline">

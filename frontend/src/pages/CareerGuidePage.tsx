@@ -17,22 +17,10 @@ import { useCareerRecommendationsMutation } from '@/hooks/usePublicQueries';
 import type { GuidanceRecommendationResponse, StudentGuidanceProfile } from '@/types/api';
 
 const GUIDANCE_HIGHLIGHTS = [
-  {
-    title: '1. Qualification & Subject Alignment',
-    body: 'Evaluates your FSc, ICS, FA, I.Com, A-Level, or DAE background, marks, and subjects against institutional eligibility rules.',
-  },
-  {
-    title: '2. Transparent Preferences & Location',
-    body: 'Groups recommendations into strong matches, other suitable options, needs-more-information, alternative pathways, and ineligible-with-reasons, based on your desired degree, public/private preference, province, cities, and relocation choice.',
-  },
-  {
-    title: '3. Honest Unknown & Evidence Disclosure',
-    body: 'Never guesses unverified eligibility rules. Missing or unstructured criteria remain visibly marked as UNKNOWN / INSUFFICIENT INFORMATION. Verified fees and scholarships are shown only where the data exists.',
-  },
-  {
-    title: '4. Side-by-Side Comparison Ready',
-    body: 'Shortlist recommended universities directly into the 3-university comparison matrix to review campuses, programs, and admissions, and save options to revisit later.',
-  },
+  {title: '01 · Your academic record', body: 'Have your Matric and Intermediate marks ready. Select your subjects so we can check program requirements.'},
+  {title: '02 · Where you want to study', body: 'Choose cities, campus type and a semester budget. You can include other cities if you are willing to move.'},
+  {title: '03 · Entry tests and merit', body: 'For BS Computer Science, enter your NU Test, NET-Engineering, CUST or GIKI admission test percentage to check the matching formula.'},
+  {title: '04 · Your shortlist', body: 'See which requirements you meet, what still needs confirmation and which campuses to compare.'},
 ] as const;
 
 const SESSION_PROFILE_KEY = 'uniguide-career-guidance-profile';
@@ -71,6 +59,7 @@ export function CareerGuidePage() {
   const handleSubmitProfile = async (profile: StudentGuidanceProfile): Promise<GuidanceRecommendationResponse> => {
     setSavedProfile(profile);
     try {
+      sessionStorage.removeItem(SESSION_RESULT_KEY);
       sessionStorage.setItem(SESSION_PROFILE_KEY, JSON.stringify(profile));
     } catch {
       // Session storage unavailable — results still work for this page view.
@@ -126,25 +115,20 @@ export function CareerGuidePage() {
     <div className="space-y-6 pb-24">
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Career Guidance' }]} />
 
-      {/* Header */}
-      <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="space-y-2">
-          <h1 className="text-3xl font-bold text-[var(--color-primary)]">
-            Career Guidance &amp; University Recommendations
+      <header className="flex flex-wrap items-center justify-between gap-5 rounded-3xl bg-gradient-to-br from-emerald-950 to-teal-800 p-6 sm:p-9">
+        <div className="max-w-xl">
+          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-emerald-200">Career Guide</p>
+          <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            {mode === 'results' ? 'Your university options' : 'Which universities fit your plans?'}
           </h1>
-          <p className="max-w-3xl text-sm text-[var(--color-text-secondary)]">
-            Discover suitable degree programs and university matches tailored to your academic qualifications,
-            subjects, marks, and location preferences — grouped into strong matches, suitable options, options that
-            need more information, alternative pathways, and ineligible options with reasons.
-          </p>
+          <p className="mt-3 text-sm leading-relaxed text-emerald-50">Check your marks against published requirements and narrow your options by degree, location and budget.</p>
         </div>
         {mode === 'landing' && (
-          <Button type="button" onClick={() => openWizard(false)}>
-            <Sparkles className="mr-2 h-4 w-4" aria-hidden="true" />
-            Find My Universities
-          </Button>
+          <button className="inline-flex items-center rounded-xl bg-[#c7f79d] px-5 py-3 font-bold text-emerald-950" type="button" onClick={() => openWizard(false)}>
+            <Sparkles className="mr-2 h-4 w-4" aria-hidden="true" />Find My Universities
+          </button>
         )}
-      </div>
+      </header>
 
       {/* Preview Mode Notice */}
       {ENV.ENABLE_PREVIEW_MODE && (
@@ -186,10 +170,10 @@ export function CareerGuidePage() {
             <div className="space-y-1">
               <h2 className="inline-flex items-center gap-2 text-base font-semibold text-[var(--color-primary)]">
                 <GraduationCap className="h-5 w-5 text-[var(--color-accent-action)]" aria-hidden="true" />
-                Start Your Personalized 5-Step Assessment
+                Start your assessment
               </h2>
               <p className="text-sm text-[var(--color-text-secondary)]">
-                Takes under 2 minutes. No account required and no personal data saved. Not sure what to study? Explore
+                No account needed. Your profile stays in this browser tab. Not sure what to study? Explore
                 fields first — no degree choice needed to start.
               </p>
             </div>

@@ -160,6 +160,8 @@ export function CareerGuidanceWizard({
   const [cgpa, setCgpa] = useState(
     initialProfile?.cgpa != null ? String(initialProfile.cgpa) : '',
   );
+  const [mathPercent, setMathPercent] = useState(String(initialProfile?.math_percent ?? ''));
+  const [physicsPercent, setPhysicsPercent] = useState(String(initialProfile?.physics_percent ?? ''));
   const [includeSsc, setIncludeSsc] = useState(initialProfile?.ssc_obtained_marks != null);
   const [sscObtained, setSscObtained] = useState(
     initialProfile?.ssc_obtained_marks != null ? String(initialProfile.ssc_obtained_marks) : '',
@@ -275,6 +277,8 @@ export function CareerGuidanceWizard({
       subjects,
       obtained_marks: ob,
       total_marks: tot,
+      math_percent: subjects.includes('Mathematics') && mathPercent ? Number(mathPercent) : null,
+      physics_percent: subjects.includes('Physics') && physicsPercent ? Number(physicsPercent) : null,
       ssc_obtained_marks: sscOb,
       ssc_total_marks: sscTot,
       result_status: resultStatus === '' ? 'completed' : resultStatus,
@@ -361,6 +365,10 @@ export function CareerGuidanceWizard({
     }
 
     if (step === 2) {
+      if ([mathPercent, physicsPercent].some(x => x && !(Number(x) >= 0 && Number(x) <= 100))) {
+        setStepError('Subject percentages must be between 0 and 100.');
+        return false;
+      }
       if (!subjectGroup) {
         setStepError('Please select your subject group.');
         return false;
@@ -815,6 +823,17 @@ export function CareerGuidanceWizard({
                   </span>
                 </div>
               </div>
+            )}
+            {(subjects.includes('Mathematics') || subjects.includes('Physics')) && (
+              <fieldset className="mt-4 grid gap-3 rounded-xl border border-slate-200 p-4 sm:grid-cols-2">
+                <legend className="px-1 text-sm font-semibold">GIKI BSCS subject marks · optional</legend>
+                {subjects.includes('Mathematics') && <label className="text-sm">HSSC Mathematics (%)
+                  <Input type="number" min="0" max="100" step="any" value={mathPercent} onChange={e => setMathPercent(e.target.value)} />
+                </label>}
+                {subjects.includes('Physics') && <label className="text-sm">HSSC Physics (%)
+                  <Input type="number" min="0" max="100" step="any" value={physicsPercent} onChange={e => setPhysicsPercent(e.target.value)} />
+                </label>}
+              </fieldset>
             )}
           </div>
         </div>
@@ -1281,7 +1300,7 @@ export function CareerGuidanceWizard({
                   placeholder="e.g., NET-Engineering or NU Test"
                 />
                 <datalist id="test-names">
-                  {['NET-Engineering', 'NU Test', 'NTS NAT-IE', 'NTS NAT-ICS', 'ECAT', 'MDCAT'].map(name => <option key={name} value={name} />)}
+                  {['NET-Engineering', 'NU Test', 'GIKI Admission Test', 'CUST Admission Test', 'NTS NAT-IE', 'NTS NAT-ICS', 'ECAT', 'MDCAT'].map(name => <option key={name} value={name} />)}
                 </datalist>
               </div>
               {entryTestStatus === 'taken' ? (

@@ -370,6 +370,8 @@ export interface DegreesMetadataResponse {
 }
 
 export interface StudentGuidanceProfile {
+  math_percent?: number | null;
+  physics_percent?: number | null;
   qualification: string;
   subject_group: string;
   subjects: string[];
@@ -487,7 +489,7 @@ export interface ExcludedCandidateSummary {
 }
 
 export interface GuidanceRecommendationResponse {
-  admission_checks?: Array<{ institution: string; minimum_hssc: number; failed: string[]; pending: string[]; aggregate: number | null; formula: string; source: string; merit_source: string }>;
+  admission_checks?: Array<{ institution: string; minimum_hssc: number; minimum_ssc?: number | null; failed: string[]; pending: string[]; aggregate: number | null; formula: string; source: string; merit_source: string }>;
   algorithm_version: string;
   scoring_version: string;
   data_visibility_scope: 'published' | 'preview';

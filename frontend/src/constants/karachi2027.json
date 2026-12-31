@@ -1,0 +1,242 @@
+[
+  {
+    "title": "APPLIED CHEMISTRY AND CHEMICAL TECHNOLOGY",
+    "code": "ACH",
+    "test": 50,
+    "closing": "52.73"
+  },
+  {
+    "title": "APPLIED CHEMISTRY AND CHEMICAL TECHNOLOGY",
+    "code": "ACH",
+    "test": 25,
+    "closing": "45.09"
+  },
+  {
+    "title": "APPLIED CHEMISTRY AND CHEMICAL TECHNOLOGY (DAE)",
+    "code": "ACH",
+    "test": 25,
+    "closing": "70.38"
+  },
+  {
+    "title": "APPLIED PHYSICS",
+    "code": "APH",
+    "test": 50,
+    "closing": "45.82"
+  },
+  {
+    "title": "APPLIED PHYSICS",
+    "code": "APH",
+    "test": 35,
+    "closing": "45.27"
+  },
+  {
+    "title": "BIOTECHNOLOGY",
+    "code": "BTH",
+    "test": 50,
+    "closing": "75.27"
+  },
+  {
+    "title": "CHEMICAL ENGINEERING (B.E)",
+    "code": "CHE",
+    "test": 50,
+    "closing": "63.64"
+  },
+  {
+    "title": "CHEMICAL ENGINEERING (B.E) (DAE)",
+    "code": "CHE",
+    "test": 50,
+    "closing": "70.84"
+  },
+  {
+    "title": "COMMERCE (Arts / Science)",
+    "code": "COM",
+    "test": 50,
+    "closing": "51.27"
+  },
+  {
+    "title": "COMMERCE (with Commerce)",
+    "code": "COM",
+    "test": 50,
+    "closing": "66.91"
+  },
+  {
+    "title": "COMPUTER SCIENCE (BSCS)",
+    "code": "BSCS",
+    "test": 50,
+    "closing": "80.00"
+  },
+  {
+    "title": "COMPUTER SCIENCE (BSSE)",
+    "code": "BSSE",
+    "test": 50,
+    "closing": "78.82"
+  },
+  {
+    "title": "COMPUTER SCIENCE (BSAI)",
+    "code": "BSAI",
+    "test": 50,
+    "closing": "79.73"
+  },
+  {
+    "title": "DOCTOR OF PHYSICAL THERAPY",
+    "code": "DPT",
+    "test": 50,
+    "closing": "60.91"
+  },
+  {
+    "title": "DOCTOR OF PHYSICAL THERAPY",
+    "code": "DPT",
+    "test": 40,
+    "closing": "60.09"
+  },
+  {
+    "title": "EDUCATION (Arts / Sci. / Com. / Home-Eco.)",
+    "code": "EDU",
+    "test": 50,
+    "closing": "46.09"
+  },
+  {
+    "title": "EDUCATION (Arts / Sci. / Com. / Home-Eco.)",
+    "code": "EDU",
+    "test": 40,
+    "closing": "53.45"
+  },
+  {
+    "title": "EDUCATION (Arts with Education)",
+    "code": "EDU",
+    "test": 50,
+    "closing": "49.36"
+  },
+  {
+    "title": "EDUCATION (Arts with Education)",
+    "code": "EDU",
+    "test": 40,
+    "closing": "46.27"
+  },
+  {
+    "title": "EDUCATION (DAE)",
+    "code": "EDU",
+    "test": 50,
+    "closing": "77.88"
+  },
+  {
+    "title": "EDUCATION (DAE)",
+    "code": "EDU",
+    "test": 40,
+    "closing": "72.72"
+  },
+  {
+    "title": "ENVIRONMENTAL STUDIES",
+    "code": "ENV",
+    "test": 50,
+    "closing": "50.09"
+  },
+  {
+    "title": "ENVIRONMENTAL STUDIES",
+    "code": "ENV",
+    "test": 35,
+    "closing": "49.45"
+  },
+  {
+    "title": "FOOD SCIENCE AND TECHNOLOGY",
+    "code": "FST",
+    "test": 50,
+    "closing": "79.09"
+  },
+  {
+    "title": "HUMAN NUTRITION & DIETETICS",
+    "code": "HND",
+    "test": 50,
+    "closing": "77.73"
+  },
+  {
+    "title": "INTERNATIONAL RELATIONS (Arts with CIV / GHS / ECO / SCL / LOG / GGR)",
+    "code": "IRL",
+    "test": 50,
+    "closing": "45.36"
+  },
+  {
+    "title": "INTERNATIONAL RELATIONS (Arts with CIV / GHS / ECO / SCL / LOG / GGR)",
+    "code": "IRL",
+    "test": 40,
+    "closing": "46.55"
+  },
+  {
+    "title": "INTERNATIONAL RELATIONS (Commerce / Science)",
+    "code": "IRL",
+    "test": 50,
+    "closing": "60.09"
+  },
+  {
+    "title": "INTERNATIONAL RELATIONS (Commerce / Science)",
+    "code": "IRL",
+    "test": 40,
+    "closing": "61.73"
+  },
+  {
+    "title": "KARACHI UNIVERSITY BUSINESS SCHOOL",
+    "code": "BBA",
+    "test": 50,
+    "closing": "73.82"
+  },
+  {
+    "title": "MASS COMMUNICATION",
+    "code": "MCD",
+    "test": 50,
+    "closing": "60.18"
+  },
+  {
+    "title": "MASS COMMUNICATION (DAE)",
+    "code": "MCD",
+    "test": 50,
+    "closing": "76.31"
+  },
+  {
+    "title": "PUBLIC ADMINISTRATION",
+    "code": "BSPA",
+    "test": 50,
+    "closing": "61.91"
+  },
+  {
+    "title": "PUBLIC ADMINISTRATION (DAE / DBA)",
+    "code": "BSPA",
+    "test": 50,
+    "closing": "71.81"
+  },
+  {
+    "title": "TEACHER EDUCATION B.ED.(H)",
+    "code": "TED",
+    "test": 50,
+    "closing": "50.09"
+  },
+  {
+    "title": "TEACHER EDUCATION B.ED.(H)",
+    "code": "TED",
+    "test": 35,
+    "closing": "55.73"
+  },
+  {
+    "title": "DOCTOR OF PHARMACY (MORNING)",
+    "code": "PHM",
+    "test": 50,
+    "closing": "84.27"
+  },
+  {
+    "title": "DOCTOR OF PHARMACY (EVENING)",
+    "code": "PHE",
+    "test": 50,
+    "closing": "80.00"
+  },
+  {
+    "title": "COMPUTER SCIENCE (BSCS) (EVENING)",
+    "code": "BSCS",
+    "test": 50,
+    "closing": "71.81"
+  },
+  {
+    "title": "COMPUTER SCIENCE (BSSE) (EVENING)",
+    "code": "BSSE",
+    "test": 50,
+    "closing": "64.00"
+  }
+]

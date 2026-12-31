@@ -274,14 +274,22 @@ class EligibilityEvaluator:
         if not info:
             return
         for i, current in enumerate(checks):
+            if current.dimension == "required_subjects" and candidate.institution_slug == bscs.GIKI:
+                below, pending = bscs.giki_subjects(profile)
+                if below or (pending and current.status != "NOT_SATISFIED"):
+                    checks[i] = RequirementCheckResult(
+                        dimension=current.dimension, status="NOT_SATISFIED" if below else "UNKNOWN",
+                        detail=" ".join(below or pending), evidence_field=info.source,
+                    )
+                continue
             if current.status == "NOT_SATISFIED":
                 continue
             if current.dimension == "minimum_percentage" and profile.result_status == "completed":
                 value = bscs.percent(profile.obtained_marks, profile.total_marks)
                 floor = info.minimum_hssc
-            elif current.dimension == "ssc_requirement" and profile.ssc_total_marks is not None:
+            elif current.dimension == "ssc_requirement" and info.minimum_ssc and profile.ssc_total_marks is not None:
                 value = bscs.percent(profile.ssc_obtained_marks, profile.ssc_total_marks)
-                floor = 60
+                floor = info.minimum_ssc
             else:
                 continue
             if value < floor or current.status == "UNKNOWN":

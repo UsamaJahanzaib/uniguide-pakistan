@@ -70,6 +70,6 @@ test('Stage 17.1: ComparePage uses searchable university picker, Selected Univer
   assert.match(src, /role="combobox"/);
   assert.match(src, /role="listbox"/);
   assert.match(src, /Selected Universities \(\{stagedIds\.length\}\/\{MAX_COMPARE_INSTITUTIONS\}\)/);
-  assert.match(src, /Select three universities to start comparing\./);
+  assert.match(src, /Select 2 or 3 universities to start comparing\./);
   assert.match(src, /Compare Universities/);
 });

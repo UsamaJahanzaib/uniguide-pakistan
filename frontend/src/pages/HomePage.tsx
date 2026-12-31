@@ -1,242 +1,54 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import {
-  ArrowRight,
-  Award,
-  Banknote,
-  Building2,
-  CalendarClock,
-  Compass,
-  GitCompare,
-  GraduationCap,
-} from 'lucide-react';
-import heroMosqueUrl from '@/assets/faisal-mosque-hero.jpg';
-import { Button } from '@/components/ui/Button';
-import { Card } from '@/components/ui/Card';
+import { ArrowRight, Award, Banknote, Building2, CalendarClock, ChartNoAxesColumn, GitCompare, GraduationCap, History } from 'lucide-react';
+import hero from '@/assets/faisal-mosque-hero.jpg';
 import { SearchField } from '@/components/ui/SearchField';
 
-const PORTAL_PILLARS = [
-  {
-    id: 'explore-universities',
-    title: 'Explore Universities',
-    description:
-      'Discover chartered public and private Pakistani universities by province, city, sector, and verified campus status.',
-    to: '/universities',
-    cta: 'Browse Universities Directory',
-    icon: Building2,
-    highlights: ['Provincial & city filtering', 'Main & sub-campus HEC recognition', 'Charter & provenance details'],
-  },
-  {
-    id: 'explore-programs',
-    title: 'Explore Degree Programs',
-    description:
-      'Inspect undergraduate, postgraduate, and professional degree programs with campus-level offerings and regulator status.',
-    to: '/programs',
-    cta: 'Browse Degree Programs',
-    icon: GraduationCap,
-    highlights: ['Degree level & study mode', 'PEC, NCEAC, PMDC & council checks', 'Campus resolution transparency'],
-  },
-  {
-    id: 'compare-universities',
-    title: 'Compare Universities',
-    description:
-      'Evaluate up to three universities side by side in a structured horizontal matrix without artificial rankings or scores.',
-    to: '/compare',
-    cta: 'Open 3-University Comparison',
-    icon: GitCompare,
-    highlights: ['Up to 3 parallel columns', 'Highlight differences only', 'Expandable comparison sections'],
-  },
-  {
-    id: 'admissions-eligibility',
-    title: 'Admissions and Eligibility',
-    description:
-      'Distinguish currently open admission intakes from upcoming, closed, or stale cycles alongside published minimum eligibility.',
-    to: '/admissions',
-    cta: 'Check Admissions & Deadlines',
-    icon: CalendarClock,
-    highlights: ['Current vs. historical separation', 'Minimum marks & entry test rules', 'Merit vs. eligibility clarity'],
-  },
-  {
-    id: 'fees-scholarships',
-    title: 'Tuition & Fees and Scholarships',
-    description:
-      'Review itemized PKR and USD fee schedules by academic session and explore institutional financial aid opportunities.',
-    to: '/fees',
-    cta: 'Explore Fee Schedules',
-    secondaryTo: '/scholarships',
-    secondaryCta: 'View Scholarships',
-    icon: Banknote,
-    highlights: ['Itemized fee components', 'Current vs. historical/undated', 'Need-based & merit aid'],
-  },
+const tools = [
+  [Building2, 'Universities', 'Find campuses by city and sector.', '/universities'],
+  [GraduationCap, 'Degree programs', 'See where your subject is offered.', '/programs'],
+  [CalendarClock, 'Admissions', 'Check dates and application windows.', '/admissions'],
+  [History, 'Past merits', 'View Punjab and Karachi merit sheets.', '/merits'],
+  [ChartNoAxesColumn, 'Rankings', 'Compare THE World and Asia tables.', '/rankings'],
+  [GitCompare, 'Compare', 'Review three universities side by side.', '/compare'],
+  [Banknote, 'Tuition & Fees', 'Check tuition and billing periods.', '/fees'],
+  [Award, 'Scholarships', 'Explore financial aid options.', '/scholarships'],
 ] as const;
 
 export function HomePage() {
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
-
-  function handleSearchSubmit(event: FormEvent<HTMLFormElement>) {
+  function search(event: FormEvent) {
     event.preventDefault();
-    const trimmed = query.trim();
-    navigate(trimmed ? `/universities?q=${encodeURIComponent(trimmed)}` : '/universities');
+    navigate(query.trim() ? '/universities?q=' + encodeURIComponent(query.trim()) : '/universities');
   }
-
-  return (
-    <div className="space-y-14">
-      {/* 1. Hero Section — Faisal Mosque & Margalla Hills */}
-      <section aria-label="Introduction" className="space-y-5">
-        <div className="relative overflow-hidden rounded-xl border border-[#E5E7EB] bg-white sm:bg-[#F8FAF9]">
-          <img
-            src={heroMosqueUrl}
-            alt="Faisal Mosque in Islamabad with the Margalla Hills in the background"
-            className="h-[220px] w-full object-cover object-center sm:h-[420px] lg:h-[460px]"
-          />
-          <div
-            aria-hidden="true"
-            className="hidden sm:block sm:absolute sm:inset-0 sm:bg-gradient-to-r sm:from-white/95 sm:via-white/78 sm:to-transparent"
-          />
-
-          <div className="sm:absolute sm:inset-0 sm:flex sm:items-center">
-            <div className="max-w-2xl space-y-4 px-5 py-6 sm:space-y-5 sm:px-10 sm:py-8 lg:px-12">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#14532D]">
-                Academic Discovery, Comparison &amp; Career Guidance
-              </p>
-              <h1 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl lg:text-[42px] lg:leading-[1.12]">
-                Your Future Starts With the Right University.
-              </h1>
-              <p className="max-w-xl text-sm leading-relaxed text-[#374151] sm:text-base">
-                Explore universities, compare degree programs, understand admission requirements, and discover the right academic path for your future.
-              </p>
-              <div className="flex flex-wrap items-center gap-3 pt-1">
-                <Link
-                  to="/career-guide"
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-[#14532D] px-5 text-sm font-medium text-white transition-colors hover:bg-[#166534]"
-                >
-                  Find My Best-Fit Universities
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  to="/universities"
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-md border border-[#D1D5DB] bg-white px-5 text-sm font-medium text-[#111827] transition-colors hover:bg-[#F8FAF9]"
-                >
-                  Explore Universities
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Quick Lookup Strip */}
-        <form
-          onSubmit={handleSearchSubmit}
-          className="flex flex-col gap-3 rounded-lg border border-[#E5E7EB] bg-[#F8FAF9] p-4 sm:flex-row sm:items-center"
-        >
-          <SearchField
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            onClear={() => setQuery('')}
-            placeholder="Quick lookup by university name or city (e.g., QAU, COMSATS, Lahore)..."
-            aria-label="Quick university search"
-            className="flex-1"
-          />
-          <Button type="submit" variant="primary" size="md" className="shrink-0">
-            Search Directory
-          </Button>
+  return <div className="space-y-10">
+    <section className="relative isolate overflow-hidden rounded-3xl bg-[#053c35] text-white">
+      <img src={hero} alt="" className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover object-center md:w-2/3" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#033931] via-[#033931]/95 to-[#033931]/55 md:via-[#033931]/75 md:to-transparent" />
+      <div className="max-w-xl px-6 py-10 sm:p-12 lg:py-16">
+        <p className="mb-5 text-xs font-bold uppercase tracking-[.18em] text-emerald-200">Pakistan · University guide</p>
+        <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">Find your next <span className="block text-[#c7f79d]">campus.</span></h1>
+        <p className="mt-5 max-w-md leading-relaxed text-emerald-50">Explore degrees across Pakistan or use your marks, city and budget to build a shortlist.</p>
+        <form onSubmit={search} className="mt-7 flex items-center gap-1 rounded-xl bg-white p-1.5 shadow-lg">
+          <SearchField value={query} className="min-w-0 flex-1 [&_input]:border-0" onClear={() => setQuery('')} placeholder="Name or city" aria-label="University or city" />
+          <button className="rounded-lg bg-emerald-800 px-4 py-2.5 text-sm font-semibold hover:bg-emerald-900">Search</button>
         </form>
-      </section>
-
-      {/* 2–6. Core Portal Sections */}
-      <section aria-labelledby="portal-sections-heading" className="space-y-6">
-        <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-          <div>
-            <h2 id="portal-sections-heading" className="text-2xl font-semibold text-[#111827]">
-              Everything You Need to Research Higher Education in Pakistan
-            </h2>
-            <p className="mt-1 text-sm text-[#4B5563]">
-              Built around verified institutional, campus, program, admission, fee, and scholarship records.
-            </p>
-          </div>
-          <Link
-            to="/methodology"
-            className="inline-flex items-center gap-1 text-sm font-medium text-[#14532D] hover:underline"
-          >
-            Verification methodology
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {PORTAL_PILLARS.map((item) => {
-            const Icon = item.icon;
-            return (
-              <Card key={item.id} className="flex flex-col justify-between gap-5 transition-colors hover:border-[#D1D5DB]">
-                <div className="space-y-3">
-                  <div className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[#E5E7EB] bg-[#F8FAF9] text-[#14532D]">
-                    <Icon className="h-4 w-4" aria-hidden="true" />
-                  </div>
-                  <div>
-                    <h3 className="text-base font-semibold text-[#111827]">{item.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-[#4B5563]">{item.description}</p>
-                  </div>
-                  <ul className="space-y-1 border-t border-[#E5E7EB] pt-3 text-xs text-[#4B5563]">
-                    {item.highlights.map((h) => (
-                      <li key={h}>· {h}</li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-4 pt-1">
-                  <Link
-                    to={item.to}
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-[#14532D] hover:underline"
-                  >
-                    {item.cta}
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </Link>
-                  {'secondaryTo' in item && item.secondaryTo && (
-                    <Link
-                      to={item.secondaryTo}
-                      className="inline-flex items-center gap-1 text-sm font-medium text-[#4B5563] hover:text-[#111827] hover:underline"
-                    >
-                      <Award className="h-3.5 w-3.5 text-[#14532D]" aria-hidden="true" />
-                      {item.secondaryCta}
-                    </Link>
-                  )}
-                </div>
-              </Card>
-            );
-          })}
-
-          {/* 7. Career Guidance / Find Your Best-Fit University */}
-          <Card className="flex flex-col justify-between gap-5 border-[#E5E7EB] bg-[#F8FAF9]">
-            <div className="space-y-3">
-              <div className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[#E5E7EB] bg-white text-[#14532D]">
-                <Compass className="h-4 w-4" aria-hidden="true" />
-              </div>
-              <div>
-                <h3 className="text-base font-semibold text-[#111827]">
-                  Career Guidance &amp; Best-Fit Discovery
-                </h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#4B5563]">
-                  Match your academic background (FSc, ICS, FA, ICom, A-Level), marks, and preferred degree with transparent eligibility guidance.
-                </p>
-              </div>
-              <ul className="space-y-1 border-t border-[#E5E7EB] pt-3 text-xs text-[#4B5563]">
-                <li>· Step-by-step qualification &amp; subject matching</li>
-                <li>· Clear distinction between eligibility &amp; merit</li>
-                <li>· Source-backed caveats on unverified criteria</li>
-              </ul>
-            </div>
-
-            <Link
-              to="/career-guide"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#14532D] hover:underline"
-            >
-              Find Your Best-Fit University
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </Link>
-          </Card>
-        </div>
-      </section>
+        <Link to="/career-guide" className="mt-6 inline-flex items-center gap-2 font-semibold text-white hover:underline">Find my university matches <ArrowRight size={18}/></Link>
+      </div>
+    </section>
+    <section aria-label="Explore UniGuide">
+      <h2 className="mb-5 text-2xl font-bold tracking-tight text-emerald-950">Plan your application</h2>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{tools.map(([Icon,title,copy,url]) =>
+        <Link key={url} to={url} className="group rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-emerald-500 hover:shadow-md">
+          <div className="flex items-center justify-between"><Icon className="rounded-xl bg-emerald-50 p-2 text-emerald-800" size={40}/><ArrowRight className="text-slate-400 group-hover:text-emerald-800" size={18}/></div>
+          <h3 className="mt-4 font-bold">{title}</h3><p className="mt-1 text-sm text-slate-600">{copy}</p>
+        </Link>)}</div>
+    </section>
+    <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-emerald-50 p-6">
+      <div><h2 className="font-bold text-emerald-950">Applying for BS Computer Science?</h2><p className="mt-1 text-sm text-slate-700">Check published formulas for FAST, NUST, CUST and GIKI.</p></div>
+      <Link className="rounded-xl bg-emerald-900 px-5 py-3 text-sm font-semibold text-white" to="/career-guide">Start Career Guide</Link>
     </div>
-  );
+    <Link to="/methodology" className="block text-sm font-semibold text-emerald-800 underline">How we check university information</Link>
+  </div>;
 }

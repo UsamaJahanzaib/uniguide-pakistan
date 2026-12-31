@@ -182,6 +182,8 @@ class DegreesMetadataResponse(BaseModel):
 class StudentGuidanceProfile(BaseModel):
     """Validated student academic profile. Not persisted server-side."""
 
+    math_percent: float | None = Field(None, ge=0, le=100)
+    physics_percent: float | None = Field(None, ge=0, le=100)
     qualification: QualificationCode
     subject_group: SubjectGroupCode
     subjects: list[str] = Field(default_factory=list, max_length=15)
@@ -369,6 +371,7 @@ class ExcludedCandidateSummary(BaseModel):
 
 
 class AdmissionCheck(BaseModel):
+    minimum_ssc: int | None
     institution: str
     minimum_hssc: int
     failed: list[str]

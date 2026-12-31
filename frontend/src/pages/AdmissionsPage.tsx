@@ -116,11 +116,12 @@ export function AdmissionsPage() {
       <div className="space-y-2">
         <h1 className="text-3xl font-bold text-[#111827]">Admissions & Deadlines</h1>
         <p className="max-w-3xl text-sm text-[#4B5563]">
-          Explore published admission cycles using backend-supported filters (cycle scope and university).
+          Filter by university or intake to find application dates.
           Only cycles verified as open with valid non-expired deadlines appear under Currently Open.
         </p>
       </div>
 
+      <Link to="/merits" className="block rounded-xl bg-emerald-900 p-4 font-semibold text-white">Check published merits for Punjab University and University of Karachi →</Link>
       <div className="flex items-start gap-2 rounded-lg border border-[#C2DAE6] bg-[#EAF2F6] px-4 py-3 text-xs text-[#1D4E66]">
         <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
         <span>

@@ -45,7 +45,7 @@ from app.services.eligibility_evaluator import (
 from app.services.program_matcher import ProgramMatchResult, match_program_title
 
 SCORING_VERSION = "1.2.0"
-ALGORITHM_VERSION = "1.4.0"
+ALGORITHM_VERSION = "1.5.0"
 
 WEIGHTS: dict[str, float] = {
     "eligibility_tier": 0.35,

@@ -3,6 +3,7 @@ import { createBrowserRouter } from 'react-router-dom';
 import { LoadingState } from '@/components/ui/States';
 import { MainLayout } from '@/layouts/MainLayout';
 
+const MeritsPage = lazy(() => import('@/pages/MeritsPage'));
 const RankingsPage = lazy(() => import('@/pages/RankingsPage'));
 const HomePage = lazy(() => import('@/pages/HomePage').then((m) => ({ default: m.HomePage })));
 const UniversitiesPage = lazy(() =>
@@ -69,6 +70,7 @@ export const appRouter = createBrowserRouter([
       { path: 'scholarships', element: withSuspense(<ScholarshipsPage />) },
       { path: 'career-guide', element: withSuspense(<CareerGuidePage />) },
       { path: 'rankings', element: withSuspense(<RankingsPage />) },
+      { path: 'merits', element: withSuspense(<MeritsPage />) },
       { path: 'methodology', element: withSuspense(<MethodologyPage />) },
       { path: 'privacy', element: withSuspense(<PrivacyPage />) },
       { path: 'contact', element: withSuspense(<ContactPage />) },

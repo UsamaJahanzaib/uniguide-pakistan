@@ -743,14 +743,14 @@ export function CareerGuidanceResults({
         <section aria-label="BSCS admission checks" className="space-y-3 rounded-2xl bg-emerald-950 p-5 text-white sm:p-7">
           <h2 className="text-xl font-bold">BS Computer Science · Academic checks</h2>
           <p className="text-sm text-emerald-100">
-            Compare published minimums for two test routes. These examples are independent of campus,
+            Compare published minimums for selected test routes. These examples are independent of campus,
             budget and city filters. An aggregate cannot predict admission or the closing merit.
           </p>
           <div className="grid gap-3 md:grid-cols-2">
             {result.admission_checks.map(check => (
               <article key={check.institution} className="flex flex-col gap-3 rounded-xl bg-white p-5 text-sm text-slate-800">
                 <h3 className="text-lg font-bold">{check.institution}</h3>
-                <p>Minimum marks · Matric 60% · HSSC {check.minimum_hssc}%</p>
+                <p>Minimum marks · {check.minimum_ssc != null && `Matric ${check.minimum_ssc}% · `}HSSC {check.minimum_hssc}%</p>
                 <div className={check.failed.length ? 'rounded-lg bg-rose-50 p-3 text-rose-900' : 'rounded-lg bg-emerald-50 p-3 text-emerald-950'}>
                   <strong>{check.failed.length ? 'Below minimum' : check.aggregate == null ? 'More details needed' : `Estimated aggregate · ${check.aggregate.toFixed(2)}%`}</strong>
                   {[...check.failed, ...check.pending].map(note => <p className="mt-1" key={note}>{note}</p>)}
@@ -763,6 +763,12 @@ export function CareerGuidanceResults({
               </article>
             ))}
           </div>
+          <details className="rounded-xl bg-white/10 p-4 text-sm">
+            <summary className="cursor-pointer font-semibold">ITU Lahore · BSCS 2026 entry requirements</summary>
+            <p className="mt-3">For the 2026 session, ITU listed at least 50% in both Matric and Intermediate, plus 50% in its admission test or a qualifying exemption. Students without HSSC Mathematics had to pass six additional credit hours of foundation Mathematics in the first year.</p>
+            <a href="https://itu.edu.pk/admissions/bs-computer-science/" target="_blank" rel="noreferrer" className="mt-2 inline-block underline">Check ITU subject groups and exemptions</a>
+          </details>
+          <Link className="mt-4 inline-block font-semibold text-white underline" to="/merits">Browse published merits for Punjab University and University of Karachi</Link>
         </section>
       )}
 
