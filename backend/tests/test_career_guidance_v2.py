@@ -325,9 +325,14 @@ def test_fee_affordability_soft_bonus_only_with_verified_fee():
     assert within.recommendations[0].ranking_score == pytest.approx(
         base.recommendations[0].ranking_score + 0.02
     )
-    assert over.recommendations[0].ranking_score == pytest.approx(
-        base.recommendations[0].ranking_score - 0.02
+    assert not over.recommendations
+    assert "budget" in over.excluded_candidates[0].exclusion_reason
+    general = RecommendationService().recommend(
+        _base_profile(preferred_city=None, budget_pkr_per_semester=50000), [cand], rules,
+        fee_by_institution={cand.institution_id: fee},
     )
+    assert general.recommendations[0].fees is None
+    assert general.recommendations[0].score_breakdown["fee_affordability"] == 0
     # No fee data + budget given: neutral, never a penalty.
     no_fee = RecommendationService().recommend(
         _base_profile(preferred_city=None, budget_pkr_per_semester=50000.0), [cand], rules
@@ -678,12 +683,17 @@ def test_restricted_budget_orders_by_verified_fee():
         prof, [pricey, cheap], rules,
         fee_by_offering={cheap.offering_id: cheap_fee, pricey.offering_id: pricey_fee},
     )
-    assert [r.institution_name for r in res.recommendations] == ["Cheap Univ", "Pricey Univ"]
+    assert [r.institution_name for r in res.recommendations] == ["Cheap Univ"]
     assert res.recommendations[0].fees.total_amount == 80000.0
-    assert res.recommendations[1].fees.total_amount == 200000.0
-    assert res.recommendations[0].ranking_score == pytest.approx(
-        res.recommendations[1].ranking_score + 0.04
-    )
+
+
+@pytest.mark.parametrize("field,threshold", [("obtained_marks", 550), ("ssc_obtained_marks", 660)])
+def test_cutoff_before_rounding(field, threshold):
+    cand = _make_candidate(1, name="Threshold University")
+    for offset in (-0.01, 0):
+        profile = _base_profile(**{field: threshold + offset})
+        result = RecommendationService().recommend(profile, [cand], {cand.institution_id: [_make_rule(1)]})
+        assert bool(result.recommendations) == (offset == 0)
 
 
 def test_junk_pattern_gap_trailing_fee_title():
@@ -1234,3 +1244,11 @@ def test_fetch_scholarship_counts(cg_repo):
         [_uid(_ALPHA), _uid(_BETA), _uid(_GAMMA), _uid(_DELTA)]
     )
     assert counts == {_uid(_ALPHA): 2, _uid(_GAMMA): 1}
+
+
+def test_second_selected_city_allowed_without_relocation():
+    profile = _base_profile(preferred_city="Multan", preferred_cities=["Multan", "Lahore"],
+                            willing_to_relocate=False)
+    cand = _make_candidate(1, name="Lahore University")
+    result = RecommendationService().recommend(profile, [cand], {cand.institution_id: [_make_rule(1)]})
+    assert result.recommendations[0].institution_name == cand.institution_name

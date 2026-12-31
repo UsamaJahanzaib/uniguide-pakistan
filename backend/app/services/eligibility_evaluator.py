@@ -1,6 +1,7 @@
 """Deterministic 10-dimension EligibilityEvaluator for Stage 17.4 Career Guidance."""
 
 from dataclasses import dataclass
+from decimal import Decimal
 import uuid
 
 from app.schemas.career_guidance import (
@@ -459,11 +460,12 @@ class EligibilityEvaluator:
                 evidence_field="minimum_marks_percent",
             )
         pct = profile.calculated_percentage
-        if pct < min_pct:
+        # Compare raw marks before display rounding, including fractional marks.
+        if Decimal(str(profile.obtained_marks)) * 100 < Decimal(str(min_pct)) * Decimal(str(profile.total_marks)):
             return RequirementCheckResult(
                 dimension="minimum_percentage",
                 status="NOT_SATISFIED",
-                detail=f"Calculated percentage {pct:.2f}% is below required minimum {min_pct:.2f}%.",
+                detail=f"HSSC marks {profile.obtained_marks}/{profile.total_marks} are below required minimum {min_pct:.2f}%.",
                 evidence_field="minimum_marks_percent",
             )
         if profile.result_status in ("awaiting_results", "expected_marks"):
@@ -504,11 +506,11 @@ class EligibilityEvaluator:
                 detail=f"SSC minimum {min_ssc_f:.2f}% is required, but SSC marks were not provided.",
                 evidence_field="structured_criteria.min_ssc_percentage",
             )
-        if profile.ssc_percentage < min_ssc_f:
+        if Decimal(str(profile.ssc_obtained_marks)) * 100 < Decimal(str(min_ssc_f)) * Decimal(str(profile.ssc_total_marks)):
             return RequirementCheckResult(
                 dimension="ssc_requirement",
                 status="NOT_SATISFIED",
-                detail=f"SSC percentage {profile.ssc_percentage:.2f}% is below required {min_ssc_f:.2f}%.",
+                detail=f"SSC marks {profile.ssc_obtained_marks}/{profile.ssc_total_marks} are below required {min_ssc_f:.2f}%.",
                 evidence_field="structured_criteria.min_ssc_percentage",
             )
         return RequirementCheckResult(

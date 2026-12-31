@@ -12,10 +12,12 @@ export const MAIN_NAV_ITEMS: readonly NavItem[] = [
   { label: 'Fees', to: '/fees' },
   { label: 'Scholarships', to: '/scholarships' },
   { label: 'Career Guide', to: '/career-guide' },
-  { label: 'About / Methodology', to: '/methodology' },
+  { label: 'Rankings', to: '/rankings' },
+  { label: 'About', to: '/methodology' },
 ] as const;
 
 export const FOOTER_LINKS: readonly NavItem[] = [
+  { label: 'Rankings', to: '/rankings' },
   { label: 'Methodology', to: '/methodology' },
   { label: 'Corrections & Provenance', to: '/methodology#corrections' },
   { label: 'Privacy Policy', to: '/privacy' },

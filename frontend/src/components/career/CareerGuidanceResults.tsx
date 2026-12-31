@@ -404,7 +404,7 @@ export function CareerGuidanceResults({
               <div className="space-y-0.5 text-[var(--color-text-secondary)]">
                 <p>
                   <span className="text-base font-bold text-[var(--color-primary)]">{formatPkr(feeValue, fees.currency)}</span>
-                  {fees.billing_basis ? ` ${fees.billing_basis.replace(/_/g, ' ')}` : ' per semester'}
+                  {fees.billing_basis ? ` ${fees.billing_basis.replace(/_/g, ' ')}` : ' (billing period unconfirmed)'}
                 </p>
                 <p>
                   {fees.academic_session ? `Session: ${fees.academic_session} · ` : ''}
@@ -460,7 +460,7 @@ export function CareerGuidanceResults({
         <div className="grid gap-4 md:grid-cols-2">
           <div className="space-y-1.5">
             <h3 className="text-xs font-semibold uppercase tracking-wide text-[var(--color-primary)]">
-              Why This University Was Recommended
+              How this option fits your profile
             </h3>
             <ul className="list-disc space-y-1 pl-4 text-xs text-[var(--color-text-secondary)]">
               {rec.selection_reasons.map((r) => (
@@ -477,6 +477,12 @@ export function CareerGuidanceResults({
             </ul>
           </div>
 
+          {rec.overall_status === 'INSUFFICIENT_INFORMATION' ? (
+            <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+              <h3 className="font-semibold">Eligibility unconfirmed</h3>
+              <p className="mt-1">We need more information to assess this program. Check the missing requirements below against the current campus prospectus before applying.</p>
+            </div>
+          ) : (
           <div className="rounded-lg border border-[var(--color-border)] bg-[#FAFAFA] p-3 text-xs">
             <div className="flex items-center justify-between font-semibold text-[var(--color-primary)]">
               <span>Recommendation Match Score (Not Merit / Probability)</span>
@@ -494,6 +500,7 @@ export function CareerGuidanceResults({
               ))}
             </div>
           </div>
+          )}
         </div>
 
         {/* Summary Buckets */}

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "i-07734502",
+    "name": "Quaid-i-Azam University",
+    "asia": "=148",
+    "world": "401–500"
+  },
+  {
+    "id": "i-19793352",
+    "name": "Air University",
+    "asia": "251–300",
+    "world": "601–800"
+  },
+  {
+    "id": "i-83696693",
+    "name": "Bahauddin Zakariya University",
+    "asia": "251–300",
+    "world": "601–800"
+  },
+  {
+    "id": "i-28474042",
+    "name": "COMSATS University Islamabad",
+    "asia": "201–250",
+    "world": "601–800"
+  },
+  {
+    "id": "i-90172002",
+    "name": "Government College University Faisalabad",
+    "asia": "251–300",
+    "world": "601–800"
+  },
+  {
+    "id": "i-70814121",
+    "name": "National University of Sciences and Technology",
+    "asia": "=150",
+    "world": "601–800"
+  },
+  {
+    "id": "i-02852413",
+    "name": "Sukkur IBA University",
+    "asia": "201–250",
+    "world": "601–800"
+  },
+  {
+    "id": "i-91007371",
+    "name": "University of Lahore",
+    "asia": "301–350",
+    "world": "601–800"
+  },
+  {
+    "id": "i-28146523",
+    "name": "University of Veterinary and Animal Sciences, Lahore",
+    "asia": "301–350",
+    "world": "601–800"
+  },
+  {
+    "id": "i-55787561",
+    "name": "Abdul Wali Khan University Mardan",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-69129648",
+    "name": "Capital University of Science and Technology",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-71306252",
+    "name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-62065221",
+    "name": "Government College University Lahore",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-02006112",
+    "name": "International Islamic University, Islamabad",
+    "asia": "351–400",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-00733966",
+    "name": "Iqra University",
+    "asia": "351–400",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-65037134",
+    "name": "Khwaja Fareed University of Engineering and Information Technology",
+    "asia": "351–400",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-62090171",
+    "name": "Lahore University of Management Sciences",
+    "asia": "251–300",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-68171771",
+    "name": "The Islamia University of Bahawalpur",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-43396161",
+    "name": "University of Central Punjab",
+    "asia": "401–500",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-96431263",
+    "name": "University of Engineering and Technology, Taxila",
+    "asia": "251–300",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-90270811",
+    "name": "University of Gujrat",
+    "asia": "401–500",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-93855772",
+    "name": "University of Malakand",
+    "asia": "301–350",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-24217323",
+    "name": "University of Management and Technology",
+    "asia": "351–400",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-90439812",
+    "name": "University of the Punjab",
+    "asia": "251–300",
+    "world": "801–1000"
+  },
+  {
+    "id": "i-94518031",
+    "name": "Bahria University",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-65405315",
+    "name": "Hazara University Mansehra",
+    "asia": "501–600",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-66950391",
+    "name": "Institute of Space Technology",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-32211831",
+    "name": "PMAS Arid Agriculture University Rawalpindi",
+    "asia": "351–400",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-84339202",
+    "name": "Riphah International University",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-06630084",
+    "name": "The University of Haripur",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-95730513",
+    "name": "University of Education, Lahore",
+    "asia": "601–800",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-05986794",
+    "name": "University of Engineering and Technology, Peshawar",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-99522362",
+    "name": "University of Okara",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-98251213",
+    "name": "University of Peshawar",
+    "asia": "401–500",
+    "world": "1001–1200"
+  },
+  {
+    "id": "i-08430321",
+    "name": "Kohat University of Science and Technology",
+    "asia": "501–600",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-48251367",
+    "name": "Lahore College for Women University (LCWU)",
+    "asia": "601–800",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-11649561",
+    "name": "Mehran University of Engineering and Technology, Jamshoro, Pakistan",
+    "asia": "501–600",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-53405154",
+    "name": "MNS University of Agriculture, Multan",
+    "asia": "601–800",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-34653722",
+    "name": "National Textile University",
+    "asia": "601–800",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-05561183",
+    "name": "National University of Computer and Emerging Sciences",
+    "asia": "501–600",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-64006523",
+    "name": "University of Engineering & Technology (UET) Lahore",
+    "asia": "401–500",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-01848284",
+    "name": "University of Sargodha",
+    "asia": "501–600",
+    "world": "1201–1500"
+  },
+  {
+    "id": "i-62688891",
+    "name": "Balochistan University of Information Technology, Engineering and Management Sciences (BUITEMS)",
+    "asia": "601–800",
+    "world": "1501+"
+  },
+  {
+    "id": "i-06664602",
+    "name": "Dow University of Health Sciences",
+    "asia": "601–800",
+    "world": "1501+"
+  },
+  {
+    "id": "i-25700654",
+    "name": "Mirpur University of Science and Technology",
+    "asia": "601–800",
+    "world": "1501+"
+  },
+  {
+    "id": "i-64417415",
+    "name": "National University of Medical Sciences (NUMS)",
+    "asia": "801+",
+    "world": "1501+"
+  },
+  {
+    "id": "i-23195594",
+    "name": "NED University of Engineering and Technology",
+    "asia": "801+",
+    "world": "1501+"
+  },
+  {
+    "id": "i-75866903",
+    "name": "University of Karachi",
+    "asia": "601–800",
+    "world": "1501+"
+  }
+]

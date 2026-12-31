@@ -32,7 +32,7 @@ export function MainLayout() {
             </div>
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-1 xl:flex">
             {MAIN_NAV_ITEMS.map((item) => (
               <NavLink
                 key={item.to}
@@ -40,7 +40,7 @@ export function MainLayout() {
                 end={item.to === '/'}
                 className={({ isActive }) =>
                   cn(
-                    'rounded-md px-3 py-1.5 text-sm font-medium transition-colors',
+                    'rounded-md px-2 py-1.5 text-sm font-medium transition-colors',
                     isActive
                       ? 'bg-[#F0FDF4] text-[#14532D] font-semibold'
                       : 'text-[#4B5563] hover:bg-[#F8FAF9] hover:text-[#111827]',
@@ -57,14 +57,14 @@ export function MainLayout() {
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[#D1D5DB] text-[#111827] hover:bg-[#F8FAF9] lg:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-[#D1D5DB] text-[#111827] hover:bg-[#F8FAF9] xl:hidden"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
 
         {mobileMenuOpen && (
-          <nav aria-label="Mobile" className="border-t border-[#E5E7EB] bg-white px-4 py-3 lg:hidden">
+          <nav aria-label="Mobile" className="border-t border-[#E5E7EB] bg-white px-4 py-3 xl:hidden">
             <div className="flex flex-col gap-1">
               {MAIN_NAV_ITEMS.map((item) => (
                 <NavLink

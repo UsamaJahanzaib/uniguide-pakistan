@@ -11,8 +11,8 @@ v2 notes
   into ``recommendations``.
 - Soft scoring bonuses (additive, small, documented here; the 5 core weights
   and their relative order are unchanged):
-  * fee_affordability +0.02 / -0.02 — only when a budget was given AND a
-    verified current per-semester PKR fee exists for the offering/institution.
+  * fee_affordability +0.02 — only when a budget was given AND a
+    verified current per-semester PKR fee fits the budget for this offering. Over-budget offerings are excluded.
     Missing fee data is neutral, never a penalty. Never invents fees.
   * scholarship_availability +0.02 — only when scholarship_required is true
     and published scholarships exist for the institution.
@@ -43,8 +43,8 @@ from app.services.eligibility_evaluator import (
 )
 from app.services.program_matcher import ProgramMatchResult, match_program_title
 
-SCORING_VERSION = "1.1.0"
-ALGORITHM_VERSION = "1.2.0"
+SCORING_VERSION = "1.2.0"
+ALGORITHM_VERSION = "1.3.0"
 
 WEIGHTS: dict[str, float] = {
     "eligibility_tier": 0.35,
@@ -110,6 +110,13 @@ def _normalised_mode(preferred_mode: str | None) -> str | None:
     if mode in ("on_campus", "online", "hybrid"):
         return mode
     return None  # "part_time" has no catalog mode; stays neutral.
+
+
+def _semester_fee(fee: FeeSummary | None) -> float | None:
+    if not fee or not fee.is_current or fee.currency != "PKR":
+        return None
+    basis = (fee.billing_basis or "").strip().lower().replace(" ", "_")
+    return fee.total_amount if basis in {"semester", "per_semester", "semester_wise"} else None
 
 
 class RecommendationService:
@@ -287,7 +294,7 @@ class RecommendationService:
                     )
                     continue
 
-            if profile.preferred_city is not None and not profile.willing_to_relocate:
+            if profile.preferred_city is not None and not profile.preferred_cities and not profile.willing_to_relocate:
                 if campus_city is None:
                     excluded_by_inst.setdefault(
                         cand.institution_id,
@@ -405,6 +412,15 @@ class RecommendationService:
                 fee_by_institution=fee_by_institution,
                 scholarship_counts=scholarship_counts,
             )
+            amount = _semester_fee(fee_by_offering.get(cand.offering_id))
+            if amount is not None and profile.budget_pkr_per_semester is not None and amount > profile.budget_pkr_per_semester:
+                excluded_by_inst[cand.institution_id] = ExcludedCandidateSummary(
+                    institution_id=cand.institution_id,
+                    institution_name=cand.institution_name,
+                    program_title=cand.program_title,
+                    exclusion_reason=f"Published semester fee of PKR {amount:,.0f} exceeds your maximum budget.",
+                )
+                continue
             if cand.is_alternative:
                 item.recommendation_category = "alternative_pathway"
             else:
@@ -421,8 +437,9 @@ class RecommendationService:
             excluded_by_inst.pop(inst_id, None)
             entries.sort(
                 key=lambda x: (
-                    -x[0].ranking_score,
                     -x[1],
+                    -x[0].score_breakdown["fee_affordability"],
+                    -x[0].ranking_score,
                     not x[2],
                     x[0].campus_name or "",
                 )
@@ -445,8 +462,9 @@ class RecommendationService:
             bucket = sorted(
                 (x for x in best_per_inst if x[0].recommendation_category == category),
                 key=lambda x: (
-                    -x[0].ranking_score,
                     -x[1],
+                    -x[0].score_breakdown["fee_affordability"],
+                    -x[0].ranking_score,
                     not x[2],
                     x[0].institution_name.lower(),
                 ),
@@ -461,7 +479,7 @@ class RecommendationService:
         insufficient_notice = None
         if not top_items:
             insufficient_notice = (
-                "No matching universities met your exact degree, campus location, and eligibility filters in the current dataset."
+                "No matching universities met your exact degree, campus location, budget and eligibility filters in the current dataset."
             )
             if ineligible_explained:
                 insufficient_notice += (
@@ -573,29 +591,19 @@ class RecommendationService:
         fee_summary: FeeSummary | None = None
         if fee_by_offering and cand.offering_id is not None:
             fee_summary = fee_by_offering.get(cand.offering_id)
-        if fee_summary is None and fee_by_institution:
-            fee_summary = fee_by_institution.get(cand.institution_id)
         scholarship_count = int((scholarship_counts or {}).get(cand.institution_id, 0))
-
         fee_bonus = 0.0
-        if (
-            profile.budget_pkr_per_semester is not None
-            and fee_summary is not None
-            and fee_summary.total_amount is not None
-            and fee_summary.currency == "PKR"
-            and fee_summary.billing_basis
-            and "semester" in fee_summary.billing_basis.lower()
-        ):
-            if fee_summary.total_amount <= profile.budget_pkr_per_semester:
+        amount = _semester_fee(fee_summary)
+        if profile.budget_pkr_per_semester is not None:
+            if amount is None:
+                pref_mismatches.append("Confirm this program’s semester fee before budgeting. No comparable PKR fee is available.")
+            elif amount <= profile.budget_pkr_per_semester:
                 fee_bonus = FEE_AFFORDABILITY_BONUS
-                pref_matches.append(
-                    f"Verified current fee ({fee_summary.total_amount:,.0f} PKR per semester) is within budget."
-                )
-            else:
-                fee_bonus = -FEE_AFFORDABILITY_BONUS
-                pref_mismatches.append(
-                    f"Verified current fee ({fee_summary.total_amount:,.0f} PKR per semester) exceeds budget."
-                )
+                pref_matches.append(f"Published semester fee of PKR {amount:,.0f} fits your budget.")
+        if profile.hostel_required:
+            pref_mismatches.append("Confirm hostel availability directly with the campus.")
+        if profile.scholarship_required and not scholarship_count:
+            pref_mismatches.append("Scholarship availability is unconfirmed.")
         breakdown["fee_affordability"] = round(fee_bonus, 4)
 
         scholarship_bonus = 0.0
@@ -609,6 +617,8 @@ class RecommendationService:
         if wanted_mode and cand.mode and cand.mode.strip().lower() == wanted_mode:
             mode_bonus = STUDY_MODE_BONUS
             pref_matches.append(f"Study mode matches '{wanted_mode}'.")
+        elif wanted_mode:
+            pref_mismatches.append("Your preferred study mode is unconfirmed for this offering.")
         breakdown["study_mode_match"] = round(mode_bonus, 4)
 
         total_score = round(sum(breakdown.values()), 4)

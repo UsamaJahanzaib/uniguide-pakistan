@@ -1194,8 +1194,7 @@ export function CareerGuidanceWizard({
                 placeholder="e.g., 150000"
               />
               <p className="text-[11px] text-[var(--color-text-secondary)]">
-                Only verified fee data is used for affordability; options without verified fees are shown as
-                &ldquo;fee information not available&rdquo;, never as free.
+                Programs with a published semester fee above your limit are excluded. Confirm missing fees with the university.
               </p>
             </div>
 
